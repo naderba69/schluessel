@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d3",
+  "level": "B2",
+  "unit": 8,
+  "day": 3,
+  "kind": "content",
+  "ziel": {
+    "de": "Der Umstieg ist kurz: die Zugverbindung ist gut und die Zwischenlandung ist lang!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم الثالث: التغيير بين وسائل النقل وخط القطار والهبوط الوسيط!"
+  },
+  "canDoDaily": [
+    "يصف التغيير بين وسائل النقل! (der Umstieg!)",
+    "يصف خط القطار والهبوط الوسيط! (die Zugverbindung! die Zwischenlandung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "rueckfahrt",
+      "billett",
+      "umleitung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«التغيير قصير.»؟"
+        },
+        "choices": [
+          "Der Umstieg ist kurz.",
+          "Das Umstieg ist kurz.",
+          "Die Umstieg ist kurz."
+        ],
+        "answer": "Der Umstieg ist kurz.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«خط القطار جيد.»؟"
+        },
+        "choices": [
+          "Die Zugverbindung ist gut.",
+          "Der Zugverbindung ist gut.",
+          "Das Zugverbindung ist gut."
+        ],
+        "answer": "Die Zugverbindung ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "umstieg",
+      "zugverbindung",
+      "zwischenlandung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s3"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Umstieg, Zugverbindung, Zwischenlandung: Wir reisen zusammen!",
+        "ar": "اليوم الثالث من الوحدة 8! (التغيير! خط القطار! الهبوط!)"
+      },
+      "situation": {
+        "de": "Umstieg, Zugverbindung, Zwischenlandung — zusammen reisen.",
+        "ar": "تغيير! خط قطار! هبوط! — نسافر معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "der Umstieg (der! مركّب!) وdie Zugverbindung (die! -ung!) وdie Zwischenlandung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: einen Umstieg machen! die Zugverbindung haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett",
+          "umleitung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "der Umstieg",
+                "ar": "التغيير بين وسائل النقل"
+              },
+              {
+                "de": "die Zugverbindung",
+                "ar": "خط القطار (الربط)"
+              },
+              {
+                "de": "die Zwischenlandung",
+                "ar": "الهبوط الوسيط"
+              }
+            ],
+            "why": "der Umstieg التغيير بين وسائل النقل (der! der!) · die Zugverbindung خط القطار (الربط) (die! -ung مؤنثة!) · die Zwischenlandung الهبوط الوسيط (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Rückfahrt",
+                "ar": "رحلة العودة"
+              },
+              {
+                "de": "das Billett",
+                "ar": "تذكرة (كلمة سويسرية!)"
+              },
+              {
+                "de": "die Umleitung",
+                "ar": "طريق بديل"
+              }
+            ],
+            "why": "استدعاء سابق: die Rückfahrt رحلة العودة · das Billett تذكرة (كلمة سويسرية!) · die Umleitung طريق بديل"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Umstieg",
+                "ar": "التغيير بين وسائل النقل"
+              },
+              {
+                "de": "die Rückfahrt",
+                "ar": "رحلة العودة"
+              },
+              {
+                "de": "die Zugverbindung",
+                "ar": "خط القطار (الربط)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett",
+          "umleitung"
+        ],
+        "items": [
+          {
+            "q": "der ___ ist wichtig. (التغيير بين وسائل النقل!)",
+            "a": "Umstieg",
+            "why": "der Umstieg التغيير بين وسائل النقل (der! der!) — Der Umstieg ist kurz."
+          },
+          {
+            "q": "die ___ ist wichtig. (خط القطار (الربط)!)",
+            "a": "Zugverbindung",
+            "why": "die Zugverbindung خط القطار (الربط) (die! -ung مؤنثة!) — Die Zugverbindung ist gut."
+          },
+          {
+            "q": "die ___ ist wichtig. (الهبوط الوسيط!)",
+            "a": "Zwischenlandung",
+            "why": "die Zwischenlandung الهبوط الوسيط (die! -ung مؤنثة!) — Die Zwischenlandung ist lang."
+          },
+          {
+            "q": "Die ___ dauert eine Stunde.",
+            "a": "Rückfahrt",
+            "why": "الكلمة الناقصة «Rückfahrt» تعني «رحلة العودة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "In der Schweiz sagt man ___.",
+            "a": "Billett",
+            "why": "الكلمة الناقصة «Billett» تعني «تذكرة (كلمة سويسرية!)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Es gibt eine ___.",
+            "a": "Umleitung",
+            "why": "الكلمة الناقصة «Umleitung» تعني «طريق بديل» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett",
+          "umleitung"
+        ],
+        "items": [
+          {
+            "q": "~~die Umstieg!~~",
+            "a": "Der Umstieg ist kurz.",
+            "why": "العربية: «التغيير» مؤنث! والألمانية: der Umstieg (der! مركّب مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Zugverbindung!~~",
+            "a": "Die Zugverbindung ist gut.",
+            "why": "الألمانية: die Zugverbindung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Zwischenlandung!~~",
+            "a": "Die Zwischenlandung ist lang.",
+            "why": "الألمانية: die Zwischenlandung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die rückfahrt dauert eine Stunde.~~",
+            "a": "Die Rückfahrt dauert eine Stunde.",
+            "why": "الخطأ في «rückfahrt»! الصواب «Rückfahrt» — راجع القاعدة (رحلة العودة)."
+          },
+          {
+            "q": "~~In der Schweiz sagt man billett.~~",
+            "a": "In der Schweiz sagt man Billett.",
+            "why": "الخطأ في «billett»! الصواب «Billett» — راجع القاعدة (تذكرة (كلمة سويسرية!))."
+          },
+          {
+            "q": "~~Es gibt eine umleitung.~~",
+            "a": "Es gibt eine Umleitung.",
+            "why": "الخطأ في «umleitung»! الصواب «Umleitung» — راجع القاعدة (طريق بديل)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett",
+          "umleitung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالتغيير بين وسائل النقل! (جملتان!)",
+            "a": "Der Umstieg ist kurz. Die Zugverbindung ist gut.",
+            "why": "التغيير بين وسائل النقل أولًا!"
+          },
+          {
+            "q": "تحدّث عن خط القطار (الربط)! (جملتان!)",
+            "a": "Die Zugverbindung ist gut. Das ist gut.",
+            "why": "خط القطار (الربط) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الهبوط الوسيط! (جملتان!)",
+            "a": "Die Zwischenlandung ist lang. die Zwischenlandung hilft.",
+            "why": "الهبوط الوسيط — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Rückfahrt» («رحلة العودة») ثم تحدّث بها.",
+            "a": "Die Rückfahrt dauert eine Stunde.",
+            "why": "استعمل «die Rückfahrt» («رحلة العودة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Billett» («تذكرة (كلمة سويسرية!)») ثم تحدّث بها.",
+            "a": "In der Schweiz sagt man Billett.",
+            "why": "استعمل «das Billett» («تذكرة (كلمة سويسرية!)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Umleitung» («طريق بديل») ثم تحدّث بها.",
+            "a": "Es gibt eine Umleitung.",
+            "why": "استعمل «die Umleitung» («طريق بديل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett",
+          "umleitung"
+        ],
+        "items": [
+          {
+            "audioId": "word-umstieg",
+            "speakText": "der Umstieg.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التغيير بين وسائل النقل",
+              "خط القطار (الربط)",
+              "الهبوط الوسيط"
+            ],
+            "a": "التغيير بين وسائل النقل",
+            "why": "الصوت يقول «der Umstieg» — معناها «التغيير بين وسائل النقل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-zugverbindung",
+            "speakText": "die Zugverbindung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "خط القطار (الربط)",
+              "الهبوط الوسيط",
+              "التغيير بين وسائل النقل"
+            ],
+            "a": "خط القطار (الربط)",
+            "why": "الصوت يقول «die Zugverbindung» — معناها «خط القطار (الربط)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-zwischenlandung",
+            "speakText": "die Zwischenlandung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الهبوط الوسيط",
+              "التغيير بين وسائل النقل",
+              "خط القطار (الربط)"
+            ],
+            "a": "الهبوط الوسيط",
+            "why": "الصوت يقول «die Zwischenlandung» — معناها «الهبوط الوسيط». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-rueckfahrt",
+            "speakText": "die Rückfahrt.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "رحلة العودة",
+              "تذكرة (كلمة سويسرية!)",
+              "التغيير بين وسائل النقل"
+            ],
+            "a": "رحلة العودة",
+            "why": "الكلمة المسموعة «die Rückfahrt» تعني «رحلة العودة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-billett",
+            "speakText": "das Billett.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "تذكرة (كلمة سويسرية!)",
+              "طريق بديل",
+              "خط القطار (الربط)"
+            ],
+            "a": "تذكرة (كلمة سويسرية!)",
+            "why": "الكلمة المسموعة «das Billett» تعني «تذكرة (كلمة سويسرية!)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-umleitung",
+            "speakText": "die Umleitung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "طريق بديل",
+              "رحلة العودة",
+              "الهبوط الوسيط"
+            ],
+            "a": "طريق بديل",
+            "why": "الكلمة المسموعة «die Umleitung» تعني «طريق بديل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-rueckfahrt",
+            "speakText": "die Rückfahrt.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "رحلة العودة",
+              "تذكرة (كلمة سويسرية!)",
+              "التغيير بين وسائل النقل"
+            ],
+            "a": "رحلة العودة",
+            "why": "الكلمة المسموعة «die Rückfahrt» تعني «رحلة العودة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "rueckfahrt",
+          "billett"
+        ],
+        "items": [
+          {
+            "audioId": "word-umstieg",
+            "speakText": "der Umstieg.",
+            "a": "der Umstieg",
+            "why": "اكتب ما تسمعه حرفياً: «der Umstieg» تعني «التغيير بين وسائل النقل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zugverbindung",
+            "speakText": "die Zugverbindung.",
+            "a": "die Zugverbindung",
+            "why": "اكتب ما تسمعه حرفياً: «die Zugverbindung» تعني «خط القطار (الربط)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-rueckfahrt",
+            "speakText": "die Rückfahrt.",
+            "a": "die Rückfahrt",
+            "why": "اكتب ما تسمعه حرفياً: «die Rückfahrt» تعني «رحلة العودة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-billett",
+            "speakText": "das Billett.",
+            "a": "das Billett",
+            "why": "اكتب ما تسمعه حرفياً: «das Billett» تعني «تذكرة (كلمة سويسرية!)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«التغيير بين وسائل النقل»؟",
+            "a": "der Umstieg"
+          },
+          {
+            "q": "«خط القطار (الربط)»؟",
+            "a": "die Zugverbindung"
+          },
+          {
+            "q": "«الهبوط الوسيط»؟",
+            "a": "die Zwischenlandung"
+          },
+          {
+            "q": "«التغيير قصير.»؟",
+            "a": "Der Umstieg ist kurz."
+          },
+          {
+            "q": "«خط القطار جيد.»؟",
+            "a": "Die Zugverbindung ist gut."
+          },
+          {
+            "q": "«الهبوط الوسيط طويل.»؟",
+            "a": "Die Zwischenlandung ist lang."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "der Umstieg",
+            "a": "التغيير بين وسائل النقل"
+          },
+          {
+            "q": "die Zugverbindung",
+            "a": "خط القطار (الربط)"
+          },
+          {
+            "q": "die Zwischenlandung",
+            "a": "الهبوط الوسيط"
+          },
+          {
+            "q": "«الهبوط الوسيط طويل.»؟",
+            "a": "Die Zwischenlandung ist lang."
+          },
+          {
+            "q": "«خط القطار جيد.»؟",
+            "a": "Die Zugverbindung ist gut."
+          },
+          {
+            "q": "«التغيير قصير.»؟",
+            "a": "Der Umstieg ist kurz."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الهبوط الوسيط»؟",
+            "a": "die Zwischenlandung"
+          },
+          {
+            "q": "«خط القطار (الربط)»؟",
+            "a": "die Zugverbindung"
+          },
+          {
+            "q": "«التغيير بين وسائل النقل»؟",
+            "a": "der Umstieg"
+          },
+          {
+            "q": "der Umstieg",
+            "a": "التغيير بين وسائل النقل"
+          },
+          {
+            "q": "die Zugverbindung",
+            "a": "خط القطار (الربط)"
+          },
+          {
+            "q": "die Zwischenlandung",
+            "a": "الهبوط الوسيط"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Der Umstieg ist kurz. Die Zugverbindung ist gut. Die Zwischenlandung ist lang. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم الثالث: التغيير بين وسائل النقل وخط القطار والهبوط الوسيط! نتعلّم اليوم: التغيير بين وسائل النقل وخط القطار (الربط) والهبوط الوسيط!"
+    },
+    "srsBundleWordIds": [
+      "umstieg",
+      "zugverbindung",
+      "zwischenlandung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "die Umstieg!",
+          "de": "~~die Umstieg ist kurz.~~"
+        },
+        "correct": {
+          "ar": "der Umstieg!",
+          "de": "Der Umstieg ist kurz."
+        },
+        "exercise": {
+          "q": "___ Umstieg ist kurz.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «التغيير» مؤنث! والألمانية: der Umstieg (der! مركّب مذكّر!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Zugverbindung!",
+          "de": "~~das Zugverbindung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Zugverbindung!",
+          "de": "Die Zugverbindung ist gut."
+        },
+        "exercise": {
+          "q": "___ Zugverbindung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Zugverbindung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Zwischenlandung!",
+          "de": "~~der Zwischenlandung ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Zwischenlandung!",
+          "de": "Die Zwischenlandung ist lang."
+        },
+        "exercise": {
+          "q": "___ Zwischenlandung ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Zwischenlandung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Umstieg",
+      "https://www.duden.de/rechtschreibung/Zugverbindung",
+      "https://www.duden.de/rechtschreibung/Zwischenlandung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-umstieg",
+    "word-zugverbindung",
+    "word-zwischenlandung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) التغيير بين وسائل النقل",
+    "goetheWordListOverlap": [
+      "umstieg",
+      "zugverbindung",
+      "zwischenlandung"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d4",
+  "level": "B2",
+  "unit": 8,
+  "day": 4,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Vorhersage ist klar: die Windstärke ist groß und die Sichtweite ist gut!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم الرابع: التنبؤ وقوّة الرياح ومدى الرؤية!"
+  },
+  "canDoDaily": [
+    "يفهم التنبؤ بالطقس! (die Vorhersage!)",
+    "يصف قوّة الرياح ومدى الرؤية! (die Windstärke! die Sichtweite!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "sturm",
+      "risiko",
+      "krise"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«التنبؤ واضح.»؟"
+        },
+        "choices": [
+          "Die Vorhersage ist klar.",
+          "Der Vorhersage ist klar.",
+          "Das Vorhersage ist klar."
+        ],
+        "answer": "Die Vorhersage ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«مدى الرؤية جيد.»؟"
+        },
+        "choices": [
+          "Die Sichtweite ist gut.",
+          "Der Sichtweite ist gut.",
+          "Das Sichtweite ist gut."
+        ],
+        "answer": "Die Sichtweite ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "vorhersage",
+      "windstaerke",
+      "sichtweite"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s4"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Vorhersage, Windstärke, Sichtweite: Wir sehen das Wetter!",
+        "ar": "اليوم الرابع من الوحدة 8! (التنبؤ! الرياح! الرؤية!)"
+      },
+      "situation": {
+        "de": "Vorhersage, Windstärke, Sichtweite — zusammen sehen.",
+        "ar": "تنبؤ! رياح! رؤية! — نشاهد معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Vorhersage (die! على -e!) وdie Windstärke (die! مركّبة!) وdie Sichtweite (die! مركّبة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Vorhersage machen! die Sichtweite haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "sturm",
+          "risiko",
+          "krise"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Vorhersage",
+                "ar": "التنبؤ"
+              },
+              {
+                "de": "die Windstärke",
+                "ar": "قوّة الرياح"
+              },
+              {
+                "de": "die Sichtweite",
+                "ar": "مدى الرؤية"
+              }
+            ],
+            "why": "die Vorhersage التنبؤ (die! -e مؤنثة!) · die Windstärke قوّة الرياح (die! -e مؤنثة!) · die Sichtweite مدى الرؤية (die! -e مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Sturm",
+                "ar": "العاصفة"
+              },
+              {
+                "de": "das Risiko",
+                "ar": "المخاطرة (الخطر)"
+              },
+              {
+                "de": "die Krise",
+                "ar": "الأزمة"
+              }
+            ],
+            "why": "استدعاء سابق: der Sturm العاصفة · das Risiko المخاطرة (الخطر) · die Krise الأزمة"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Vorhersage",
+                "ar": "التنبؤ"
+              },
+              {
+                "de": "der Sturm",
+                "ar": "العاصفة"
+              },
+              {
+                "de": "die Windstärke",
+                "ar": "قوّة الرياح"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "sturm",
+          "risiko",
+          "krise"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (التنبؤ!)",
+            "a": "Vorhersage",
+            "why": "die Vorhersage التنبؤ (die! -e مؤنثة!) — Die Vorhersage ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (قوّة الرياح!)",
+            "a": "Windstärke",
+            "why": "die Windstärke قوّة الرياح (die! -e مؤنثة!) — Die Windstärke ist groß."
+          },
+          {
+            "q": "die ___ ist wichtig. (مدى الرؤية!)",
+            "a": "Sichtweite",
+            "why": "die Sichtweite مدى الرؤية (die! -e مؤنثة!) — Die Sichtweite ist gut."
+          },
+          {
+            "q": "Der ___ ist stark!",
+            "a": "Sturm",
+            "why": "الكلمة الناقصة «Sturm» تعني «العاصفة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist hoch.",
+            "a": "Risiko",
+            "why": "الكلمة الناقصة «Risiko» تعني «المخاطرة (الخطر)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist schwer.",
+            "a": "Krise",
+            "why": "الكلمة الناقصة «Krise» تعني «الأزمة» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "sturm",
+          "risiko",
+          "krise"
+        ],
+        "items": [
+          {
+            "q": "~~der Vorhersage!~~",
+            "a": "Die Vorhersage ist klar.",
+            "why": "الألمانية: die Vorhersage (die! على -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Windstärke!~~",
+            "a": "Die Windstärke ist groß.",
+            "why": "العربية: «القوّة» مؤنثة! والألمانية: die Windstärke (die! مركّبة على Stärke!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Sichtweite!~~",
+            "a": "Die Sichtweite ist gut.",
+            "why": "الألمانية: die Sichtweite (die! مركّبة على Weite!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der sturm ist stark!~~",
+            "a": "Der Sturm ist stark!",
+            "why": "الخطأ في «sturm»! الصواب «Sturm» — راجع القاعدة (العاصفة)."
+          },
+          {
+            "q": "~~Das risiko ist hoch.~~",
+            "a": "Das Risiko ist hoch.",
+            "why": "الخطأ في «risiko»! الصواب «Risiko» — راجع القاعدة (المخاطرة (الخطر))."
+          },
+          {
+            "q": "~~Die krise ist schwer.~~",
+            "a": "Die Krise ist schwer.",
+            "why": "الخطأ في «krise»! الصواب «Krise» — راجع القاعدة (الأزمة)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "sturm",
+          "risiko",
+          "krise"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالتنبؤ! (جملتان!)",
+            "a": "Die Vorhersage ist klar. Die Windstärke ist groß.",
+            "why": "التنبؤ أولًا!"
+          },
+          {
+            "q": "تحدّث عن قوّة الرياح! (جملتان!)",
+            "a": "Die Windstärke ist groß. Das ist gut.",
+            "why": "قوّة الرياح — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن مدى الرؤية! (جملتان!)",
+            "a": "Die Sichtweite ist gut. die Sichtweite hilft.",
+            "why": "مدى الرؤية — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Sturm» («العاصفة») ثم تحدّث بها.",
+            "a": "Der Sturm ist stark!",
+            "why": "استعمل «der Sturm» («العاصفة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Risiko» («المخاطرة (الخطر)») ثم تحدّث بها.",
+            "a": "Das Risiko ist hoch.",
+            "why": "استعمل «das Risiko» («المخاطرة (الخطر)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Krise» («الأزمة») ثم تحدّث بها.",
+            "a": "Die Krise ist schwer.",
+            "why": "استعمل «die Krise» («الأزمة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "sturm",
+          "risiko",
+          "krise"
+        ],
+        "items": [
+          {
+            "audioId": "word-vorhersage",
+            "speakText": "die Vorhersage.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التنبؤ",
+              "قوّة الرياح",
+              "مدى الرؤية"
+            ],
+            "a": "التنبؤ",
+            "why": "الصوت يقول «die Vorhersage» — معناها «التنبؤ». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-windstaerke",
+            "speakText": "die Windstärke.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "قوّة الرياح",
+              "مدى الرؤية",
+              "التنبؤ"
+            ],
+            "a": "قوّة الرياح",
+            "why": "الصوت يقول «die Windstärke» — معناها «قوّة الرياح». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sichtweite",
+            "speakText": "die Sichtweite.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مدى الرؤية",
+              "التنبؤ",
+              "قوّة الرياح"
+            ],
+            "a": "مدى الرؤية",
+            "why": "الصوت يقول «die Sichtweite» — معناها «مدى الرؤية». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sturm",
+            "speakText": "der Sturm.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "العاصفة",
+              "المخاطرة (الخطر)",
+              "التنبؤ"
+            ],
+            "a": "العاصفة",
+            "why": "الكلمة المسموعة «der Sturm» تعني «العاصفة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-risiko",
+            "speakText": "das Risiko.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "المخاطرة (الخطر)",
+              "الأزمة",
+              "قوّة الرياح"
+            ],
+            "a": "المخاطرة (الخطر)",
+            "why": "الكلمة المسموعة «das Risiko» تعني «المخاطرة (الخطر)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-krise",
+            "speakText": "die Krise.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الأزمة",
+              "العاصفة",
+              "مدى الرؤية"
+            ],
+            "a": "الأزمة",
+            "why": "الكلمة المسموعة «die Krise» تعني «الأزمة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-sturm",
+            "speakText": "der Sturm.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "العاصفة",
+              "المخاطرة (الخطر)",
+              "التنبؤ"
+            ],
+            "a": "العاصفة",
+            "why": "الكلمة المسموعة «der Sturm» تعني «العاصفة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "sturm",
+          "risiko"
+        ],
+        "items": [
+          {
+            "audioId": "word-vorhersage",
+            "speakText": "die Vorhersage.",
+            "a": "die Vorhersage",
+            "why": "اكتب ما تسمعه حرفياً: «die Vorhersage» تعني «التنبؤ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-windstaerke",
+            "speakText": "die Windstärke.",
+            "a": "die Windstärke",
+            "why": "اكتب ما تسمعه حرفياً: «die Windstärke» تعني «قوّة الرياح». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sturm",
+            "speakText": "der Sturm.",
+            "a": "der Sturm",
+            "why": "اكتب ما تسمعه حرفياً: «der Sturm» تعني «العاصفة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-risiko",
+            "speakText": "das Risiko.",
+            "a": "das Risiko",
+            "why": "اكتب ما تسمعه حرفياً: «das Risiko» تعني «المخاطرة (الخطر)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«التنبؤ»؟",
+            "a": "die Vorhersage"
+          },
+          {
+            "q": "«قوّة الرياح»؟",
+            "a": "die Windstärke"
+          },
+          {
+            "q": "«مدى الرؤية»؟",
+            "a": "die Sichtweite"
+          },
+          {
+            "q": "«التنبؤ واضح.»؟",
+            "a": "Die Vorhersage ist klar."
+          },
+          {
+            "q": "«قوّة الرياح كبيرة.»؟",
+            "a": "Die Windstärke ist groß."
+          },
+          {
+            "q": "«مدى الرؤية جيد.»؟",
+            "a": "Die Sichtweite ist gut."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Vorhersage",
+            "a": "التنبؤ"
+          },
+          {
+            "q": "die Windstärke",
+            "a": "قوّة الرياح"
+          },
+          {
+            "q": "die Sichtweite",
+            "a": "مدى الرؤية"
+          },
+          {
+            "q": "«مدى الرؤية جيد.»؟",
+            "a": "Die Sichtweite ist gut."
+          },
+          {
+            "q": "«قوّة الرياح كبيرة.»؟",
+            "a": "Die Windstärke ist groß."
+          },
+          {
+            "q": "«التنبؤ واضح.»؟",
+            "a": "Die Vorhersage ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«مدى الرؤية»؟",
+            "a": "die Sichtweite"
+          },
+          {
+            "q": "«قوّة الرياح»؟",
+            "a": "die Windstärke"
+          },
+          {
+            "q": "«التنبؤ»؟",
+            "a": "die Vorhersage"
+          },
+          {
+            "q": "die Vorhersage",
+            "a": "التنبؤ"
+          },
+          {
+            "q": "die Windstärke",
+            "a": "قوّة الرياح"
+          },
+          {
+            "q": "die Sichtweite",
+            "a": "مدى الرؤية"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Vorhersage ist klar. Die Windstärke ist groß. Die Sichtweite ist gut. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم الرابع: التنبؤ وقوّة الرياح ومدى الرؤية! نتعلّم اليوم: التنبؤ وقوّة الرياح ومدى الرؤية!"
+    },
+    "srsBundleWordIds": [
+      "vorhersage",
+      "windstaerke",
+      "sichtweite"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Vorhersage!",
+          "de": "~~der Vorhersage ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Vorhersage!",
+          "de": "Die Vorhersage ist klar."
+        },
+        "exercise": {
+          "q": "___ Vorhersage ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Vorhersage (die! على -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Windstärke!",
+          "de": "~~das Windstärke ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Windstärke!",
+          "de": "Die Windstärke ist groß."
+        },
+        "exercise": {
+          "q": "___ Windstärke ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «القوّة» مؤنثة! والألمانية: die Windstärke (die! مركّبة على Stärke!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Sichtweite!",
+          "de": "~~der Sichtweite ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Sichtweite!",
+          "de": "Die Sichtweite ist gut."
+        },
+        "exercise": {
+          "q": "___ Sichtweite ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Sichtweite (die! مركّبة على Weite!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Vorhersage",
+      "https://www.duden.de/rechtschreibung/Windstaerke",
+      "https://www.duden.de/rechtschreibung/Sichtweite"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-vorhersage",
+    "word-windstaerke",
+    "word-sichtweite"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) التنبؤ",
+    "goetheWordListOverlap": [
+      "vorhersage",
+      "windstaerke",
+      "sichtweite"
+    ]
+  }
+}
