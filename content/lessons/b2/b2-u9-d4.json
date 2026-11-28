@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u9-d4",
+  "level": "B2",
+  "unit": 9,
+  "day": 4,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Vorlesung ist lang: die Hausarbeit ist schwer und die Anwesenheit ist wichtig!",
+    "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الرابع: المحاضرة والورقة والحضور!"
+  },
+  "canDoDaily": [
+    "يصف المحاضرة! (die Vorlesung!)",
+    "يصف الورقة والحضور! (die Hausarbeit! die Anwesenheit!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "abschluss",
+      "zeugnis",
+      "pruefung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«المحاضرة طويلة.»؟"
+        },
+        "choices": [
+          "Die Vorlesung ist lang.",
+          "Der Vorlesung ist lang.",
+          "Das Vorlesung ist lang."
+        ],
+        "answer": "Die Vorlesung ist lang.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الحضور مهم.»؟"
+        },
+        "choices": [
+          "Die Anwesenheit ist wichtig.",
+          "Der Anwesenheit ist wichtig.",
+          "Das Anwesenheit ist wichtig."
+        ],
+        "answer": "Die Anwesenheit ist wichtig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "vorlesung",
+      "hausarbeit",
+      "anwesenheit"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u9-s4"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Vorlesung, Hausarbeit, Anwesenheit: Wir studieren zusammen!",
+        "ar": "اليوم الرابع من الوحدة 9! (المحاضرة! الورقة! الحضور!)"
+      },
+      "situation": {
+        "de": "Vorlesung, Hausarbeit, Anwesenheit — zusammen studieren.",
+        "ar": "محاضرة! ورقة! حضور! — ندرس معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Vorlesung (die! -ung!) وdie Hausarbeit (die! مركّبة!) وdie Anwesenheit (die! على -heit!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: in die Vorlesung gehen! die Hausarbeit schreiben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis",
+          "pruefung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Vorlesung",
+                "ar": "المحاضرة (الجامعية)"
+              },
+              {
+                "de": "die Hausarbeit",
+                "ar": "الورقة (العمل البحثي/المنزلي)"
+              },
+              {
+                "de": "die Anwesenheit",
+                "ar": "الحضور"
+              }
+            ],
+            "why": "die Vorlesung المحاضرة (الجامعية) (die! -ung مؤنثة!) · die Hausarbeit الورقة (العمل البحثي/المنزلي) (die! die!) · die Anwesenheit الحضور (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Abschluss",
+                "ar": "الختام"
+              },
+              {
+                "de": "das Zeugnis",
+                "ar": "شهادة (مدرسية)"
+              },
+              {
+                "de": "die Prüfung",
+                "ar": "الامتحان"
+              }
+            ],
+            "why": "استدعاء سابق: der Abschluss الختام · das Zeugnis شهادة (مدرسية) · die Prüfung الامتحان"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Vorlesung",
+                "ar": "المحاضرة (الجامعية)"
+              },
+              {
+                "de": "der Abschluss",
+                "ar": "الختام"
+              },
+              {
+                "de": "die Hausarbeit",
+                "ar": "الورقة (العمل البحثي/المنزلي)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis",
+          "pruefung"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (المحاضرة (الجامعية)!)",
+            "a": "Vorlesung",
+            "why": "die Vorlesung المحاضرة (الجامعية) (die! -ung مؤنثة!) — Die Vorlesung ist lang."
+          },
+          {
+            "q": "die ___ ist wichtig. (الورقة (العمل البحثي/المنزلي)!)",
+            "a": "Hausarbeit",
+            "why": "die Hausarbeit الورقة (العمل البحثي/المنزلي) (die! die!) — Die Hausarbeit ist lang."
+          },
+          {
+            "q": "die ___ ist wichtig. (الحضور!)",
+            "a": "Anwesenheit",
+            "why": "die Anwesenheit الحضور (die! die!) — Die Anwesenheit ist wichtig."
+          },
+          {
+            "q": "Das ist der ___.",
+            "a": "Abschluss",
+            "why": "الكلمة الناقصة «Abschluss» تعني «الختام» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist gut.",
+            "a": "Zeugnis",
+            "why": "الكلمة الناقصة «Zeugnis» تعني «شهادة (مدرسية)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist bald.",
+            "a": "Prüfung",
+            "why": "الكلمة الناقصة «Prüfung» تعني «الامتحان» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis",
+          "pruefung"
+        ],
+        "items": [
+          {
+            "q": "~~das Vorlesung!~~",
+            "a": "Die Vorlesung ist lang.",
+            "why": "العربية: «المحاضرة» مذكّر! والألمانية: die Vorlesung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Hausarbeit!~~",
+            "a": "Die Hausarbeit ist schwer.",
+            "why": "العربية: «العمل» مذكّر! والألمانية: die Hausarbeit (die! مركّبة على Arbeit!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Anwesenheit!~~",
+            "a": "Die Anwesenheit ist wichtig.",
+            "why": "الألمانية: die Anwesenheit (die! على -heit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist der abschluss.~~",
+            "a": "Das ist der Abschluss.",
+            "why": "الخطأ في «abschluss»! الصواب «Abschluss» — راجع القاعدة (الختام)."
+          },
+          {
+            "q": "~~Das zeugnis ist gut.~~",
+            "a": "Das Zeugnis ist gut.",
+            "why": "الخطأ في «zeugnis»! الصواب «Zeugnis» — راجع القاعدة (شهادة (مدرسية))."
+          },
+          {
+            "q": "~~Die prüfung ist bald.~~",
+            "a": "Die Prüfung ist bald.",
+            "why": "الخطأ في «prüfung»! الصواب «Prüfung» — راجع القاعدة (الامتحان)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis",
+          "pruefung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالمحاضرة (الجامعية)! (جملتان!)",
+            "a": "Die Vorlesung ist lang. Die Hausarbeit ist lang.",
+            "why": "المحاضرة (الجامعية) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الورقة (العمل البحثي/المنزلي)! (جملتان!)",
+            "a": "Die Hausarbeit ist lang. Das ist gut.",
+            "why": "الورقة (العمل البحثي/المنزلي) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الحضور! (جملتان!)",
+            "a": "Die Anwesenheit ist wichtig. die Anwesenheit hilft.",
+            "why": "الحضور — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Abschluss» («الختام») ثم تحدّث بها.",
+            "a": "Das ist der Abschluss.",
+            "why": "استعمل «der Abschluss» («الختام») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Zeugnis» («شهادة (مدرسية)») ثم تحدّث بها.",
+            "a": "Das Zeugnis ist gut.",
+            "why": "استعمل «das Zeugnis» («شهادة (مدرسية)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Prüfung» («الامتحان») ثم تحدّث بها.",
+            "a": "Die Prüfung ist bald.",
+            "why": "استعمل «die Prüfung» («الامتحان») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis",
+          "pruefung"
+        ],
+        "items": [
+          {
+            "audioId": "word-vorlesung",
+            "speakText": "die Vorlesung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المحاضرة (الجامعية)",
+              "الورقة (العمل البحثي/المنزلي)",
+              "الحضور"
+            ],
+            "a": "المحاضرة (الجامعية)",
+            "why": "الصوت يقول «die Vorlesung» — معناها «المحاضرة (الجامعية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-hausarbeit",
+            "speakText": "die Hausarbeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الورقة (العمل البحثي/المنزلي)",
+              "الحضور",
+              "المحاضرة (الجامعية)"
+            ],
+            "a": "الورقة (العمل البحثي/المنزلي)",
+            "why": "الصوت يقول «die Hausarbeit» — معناها «الورقة (العمل البحثي/المنزلي)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-anwesenheit",
+            "speakText": "die Anwesenheit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحضور",
+              "المحاضرة (الجامعية)",
+              "الورقة (العمل البحثي/المنزلي)"
+            ],
+            "a": "الحضور",
+            "why": "الصوت يقول «die Anwesenheit» — معناها «الحضور». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-abschluss",
+            "speakText": "der Abschluss.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الختام",
+              "شهادة (مدرسية)",
+              "المحاضرة (الجامعية)"
+            ],
+            "a": "الختام",
+            "why": "الكلمة المسموعة «der Abschluss» تعني «الختام». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeugnis",
+            "speakText": "das Zeugnis.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "شهادة (مدرسية)",
+              "الامتحان",
+              "الورقة (العمل البحثي/المنزلي)"
+            ],
+            "a": "شهادة (مدرسية)",
+            "why": "الكلمة المسموعة «das Zeugnis» تعني «شهادة (مدرسية)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الامتحان",
+              "الختام",
+              "الحضور"
+            ],
+            "a": "الامتحان",
+            "why": "الكلمة المسموعة «die Prüfung» تعني «الامتحان». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-abschluss",
+            "speakText": "der Abschluss.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الختام",
+              "شهادة (مدرسية)",
+              "المحاضرة (الجامعية)"
+            ],
+            "a": "الختام",
+            "why": "الكلمة المسموعة «der Abschluss» تعني «الختام». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "abschluss",
+          "zeugnis"
+        ],
+        "items": [
+          {
+            "audioId": "word-vorlesung",
+            "speakText": "die Vorlesung.",
+            "a": "die Vorlesung",
+            "why": "اكتب ما تسمعه حرفياً: «die Vorlesung» تعني «المحاضرة (الجامعية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hausarbeit",
+            "speakText": "die Hausarbeit.",
+            "a": "die Hausarbeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Hausarbeit» تعني «الورقة (العمل البحثي/المنزلي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-abschluss",
+            "speakText": "der Abschluss.",
+            "a": "der Abschluss",
+            "why": "اكتب ما تسمعه حرفياً: «der Abschluss» تعني «الختام». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeugnis",
+            "speakText": "das Zeugnis.",
+            "a": "das Zeugnis",
+            "why": "اكتب ما تسمعه حرفياً: «das Zeugnis» تعني «شهادة (مدرسية)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«المحاضرة (الجامعية)»؟",
+            "a": "die Vorlesung"
+          },
+          {
+            "q": "«الورقة (العمل البحثي/المنزلي)»؟",
+            "a": "die Hausarbeit"
+          },
+          {
+            "q": "«الحضور»؟",
+            "a": "die Anwesenheit"
+          },
+          {
+            "q": "«المحاضرة طويلة.»؟",
+            "a": "Die Vorlesung ist lang."
+          },
+          {
+            "q": "«الورقة طويلة.»؟",
+            "a": "Die Hausarbeit ist lang."
+          },
+          {
+            "q": "«الحضور مهم.»؟",
+            "a": "Die Anwesenheit ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Vorlesung",
+            "a": "المحاضرة (الجامعية)"
+          },
+          {
+            "q": "die Hausarbeit",
+            "a": "الورقة (العمل البحثي/المنزلي)"
+          },
+          {
+            "q": "die Anwesenheit",
+            "a": "الحضور"
+          },
+          {
+            "q": "«الحضور مهم.»؟",
+            "a": "Die Anwesenheit ist wichtig."
+          },
+          {
+            "q": "«الورقة طويلة.»؟",
+            "a": "Die Hausarbeit ist lang."
+          },
+          {
+            "q": "«المحاضرة طويلة.»؟",
+            "a": "Die Vorlesung ist lang."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الحضور»؟",
+            "a": "die Anwesenheit"
+          },
+          {
+            "q": "«الورقة (العمل البحثي/المنزلي)»؟",
+            "a": "die Hausarbeit"
+          },
+          {
+            "q": "«المحاضرة (الجامعية)»؟",
+            "a": "die Vorlesung"
+          },
+          {
+            "q": "die Vorlesung",
+            "a": "المحاضرة (الجامعية)"
+          },
+          {
+            "q": "die Hausarbeit",
+            "a": "الورقة (العمل البحثي/المنزلي)"
+          },
+          {
+            "q": "die Anwesenheit",
+            "a": "الحضور"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Vorlesung ist lang. Die Hausarbeit ist lang. Die Anwesenheit ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الرابع: المحاضرة والورقة والحضور! نتعلّم اليوم: المحاضرة (الجامعية) والورقة (العمل البحثي/المنزلي) والحضور!"
+    },
+    "srsBundleWordIds": [
+      "vorlesung",
+      "hausarbeit",
+      "anwesenheit"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das Vorlesung!",
+          "de": "~~das Vorlesung ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Vorlesung!",
+          "de": "Die Vorlesung ist lang."
+        },
+        "exercise": {
+          "q": "___ Vorlesung ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المحاضرة» مذكّر! والألمانية: die Vorlesung (die! -ung!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Hausarbeit!",
+          "de": "~~der Hausarbeit ist schwer.~~"
+        },
+        "correct": {
+          "ar": "die Hausarbeit!",
+          "de": "Die Hausarbeit ist schwer."
+        },
+        "exercise": {
+          "q": "___ Hausarbeit ist schwer.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «العمل» مذكّر! والألمانية: die Hausarbeit (die! مركّبة على Arbeit!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Anwesenheit!",
+          "de": "~~der Anwesenheit ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Anwesenheit!",
+          "de": "Die Anwesenheit ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Anwesenheit ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Anwesenheit (die! على -heit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Vorlesung",
+      "https://www.duden.de/rechtschreibung/Hausarbeit",
+      "https://www.duden.de/rechtschreibung/Anwesenheit"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-vorlesung",
+    "word-hausarbeit",
+    "word-anwesenheit"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 9 (التعليم والتعلم!) المحاضرة",
+    "goetheWordListOverlap": [
+      "vorlesung",
+      "hausarbeit",
+      "anwesenheit"
+    ]
+  }
+}

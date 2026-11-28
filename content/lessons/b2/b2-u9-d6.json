@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u9-d6",
+  "level": "B2",
+  "unit": 9,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Zielsetzung ist klar: die Anforderung ist hoch und die Schulung ist lang!",
+    "ar": "الوحدة 9 (التعليم والتعلم!) اليوم السادس: تحديد الأهداف والمتطلبات والتدريب!"
+  },
+  "canDoDaily": [
+    "يصف تحديد الأهداف! (die Zielsetzung!)",
+    "يصف المتطلبات والتدريب! (die Anforderung! die Schulung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "zeitplan",
+      "disziplin",
+      "konzentration"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«تحديد الأهداف واضح.»؟"
+        },
+        "choices": [
+          "Die Zielsetzung ist klar.",
+          "Der Zielsetzung ist klar.",
+          "Das Zielsetzung ist klar."
+        ],
+        "answer": "Die Zielsetzung ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«المتطلب مرتفع.»؟"
+        },
+        "choices": [
+          "Die Anforderung ist hoch.",
+          "Der Anforderung ist hoch.",
+          "Das Anforderung ist hoch."
+        ],
+        "answer": "Die Anforderung ist hoch.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "zielsetzung",
+      "anforderung",
+      "schulung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u9-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Zielsetzung, Anforderung, Schulung: Wir machen einen Plan!",
+        "ar": "اليوم السادس من الوحدة 9! (الأهداف! المتطلبات! التدريب!)"
+      },
+      "situation": {
+        "de": "Zielsetzung, Anforderung, Schulung — zusammen planen.",
+        "ar": "أهداف! متطلبات! تدريب! — نخطّط معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Zielsetzung (die! -ung!) وdie Anforderung (die! -ung!) وdie Schulung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Zielsetzung machen! die Anforderung kennen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin",
+          "konzentration"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Zielsetzung",
+                "ar": "تحديد الأهداف"
+              },
+              {
+                "de": "die Anforderung",
+                "ar": "المتطلب (الشرط)"
+              },
+              {
+                "de": "die Schulung",
+                "ar": "التدريب (الدورة)"
+              }
+            ],
+            "why": "die Zielsetzung تحديد الأهداف (die! -ung مؤنثة!) · die Anforderung المتطلب (الشرط) (die! -ung مؤنثة!) · die Schulung التدريب (الدورة) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Zeitplan",
+                "ar": "جدول الوقت"
+              },
+              {
+                "de": "die Disziplin",
+                "ar": "الانضباط"
+              },
+              {
+                "de": "die Konzentration",
+                "ar": "التركيز"
+              }
+            ],
+            "why": "استدعاء سابق: der Zeitplan جدول الوقت · die Disziplin الانضباط · die Konzentration التركيز"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Zielsetzung",
+                "ar": "تحديد الأهداف"
+              },
+              {
+                "de": "der Zeitplan",
+                "ar": "جدول الوقت"
+              },
+              {
+                "de": "die Anforderung",
+                "ar": "المتطلب (الشرط)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin",
+          "konzentration"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (تحديد الأهداف!)",
+            "a": "Zielsetzung",
+            "why": "die Zielsetzung تحديد الأهداف (die! -ung مؤنثة!) — Die Zielsetzung ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (المتطلب (الشرط)!)",
+            "a": "Anforderung",
+            "why": "die Anforderung المتطلب (الشرط) (die! -ung مؤنثة!) — Die Anforderung ist hoch."
+          },
+          {
+            "q": "die ___ ist wichtig. (التدريب (الدورة)!)",
+            "a": "Schulung",
+            "why": "die Schulung التدريب (الدورة) (die! -ung مؤنثة!) — Die Schulung ist lang."
+          },
+          {
+            "q": "Der ___ ist wichtig.",
+            "a": "Zeitplan",
+            "why": "الكلمة الناقصة «Zeitplan» تعني «جدول الوقت» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist gut.",
+            "a": "Disziplin",
+            "why": "الكلمة الناقصة «Disziplin» تعني «الانضباط» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist gut.",
+            "a": "Konzentration",
+            "why": "الكلمة الناقصة «Konzentration» تعني «التركيز» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin",
+          "konzentration"
+        ],
+        "items": [
+          {
+            "q": "~~der Zielsetzung!~~",
+            "a": "Die Zielsetzung ist klar.",
+            "why": "العربية: «التحديد» مذكّر! والألمانية: die Zielsetzung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Anforderung!~~",
+            "a": "Die Anforderung ist hoch.",
+            "why": "الألمانية: die Anforderung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Schulung!~~",
+            "a": "Die Schulung ist lang.",
+            "why": "العربية: «التدريب» مذكّر! والألمانية: die Schulung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der zeitplan ist wichtig.~~",
+            "a": "Der Zeitplan ist wichtig.",
+            "why": "الخطأ في «zeitplan»! الصواب «Zeitplan» — راجع القاعدة (جدول الوقت)."
+          },
+          {
+            "q": "~~Die disziplin ist gut.~~",
+            "a": "Die Disziplin ist gut.",
+            "why": "الخطأ في «disziplin»! الصواب «Disziplin» — راجع القاعدة (الانضباط)."
+          },
+          {
+            "q": "~~Die konzentration ist gut.~~",
+            "a": "Die Konzentration ist gut.",
+            "why": "الخطأ في «konzentration»! الصواب «Konzentration» — راجع القاعدة (التركيز)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin",
+          "konzentration"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـتحديد الأهداف! (جملتان!)",
+            "a": "Die Zielsetzung ist klar. Die Anforderung ist hoch.",
+            "why": "تحديد الأهداف أولًا!"
+          },
+          {
+            "q": "تحدّث عن المتطلب (الشرط)! (جملتان!)",
+            "a": "Die Anforderung ist hoch. Das ist gut.",
+            "why": "المتطلب (الشرط) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التدريب (الدورة)! (جملتان!)",
+            "a": "Die Schulung ist lang. die Schulung hilft.",
+            "why": "التدريب (الدورة) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Zeitplan» («جدول الوقت») ثم تحدّث بها.",
+            "a": "Der Zeitplan ist wichtig.",
+            "why": "استعمل «der Zeitplan» («جدول الوقت») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Disziplin» («الانضباط») ثم تحدّث بها.",
+            "a": "Die Disziplin ist gut.",
+            "why": "استعمل «die Disziplin» («الانضباط») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Konzentration» («التركيز») ثم تحدّث بها.",
+            "a": "Die Konzentration ist gut.",
+            "why": "استعمل «die Konzentration» («التركيز») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin",
+          "konzentration"
+        ],
+        "items": [
+          {
+            "audioId": "word-zielsetzung",
+            "speakText": "die Zielsetzung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تحديد الأهداف",
+              "المتطلب (الشرط)",
+              "التدريب (الدورة)"
+            ],
+            "a": "تحديد الأهداف",
+            "why": "الصوت يقول «die Zielsetzung» — معناها «تحديد الأهداف». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-anforderung",
+            "speakText": "die Anforderung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المتطلب (الشرط)",
+              "التدريب (الدورة)",
+              "تحديد الأهداف"
+            ],
+            "a": "المتطلب (الشرط)",
+            "why": "الصوت يقول «die Anforderung» — معناها «المتطلب (الشرط)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-schulung",
+            "speakText": "die Schulung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التدريب (الدورة)",
+              "تحديد الأهداف",
+              "المتطلب (الشرط)"
+            ],
+            "a": "التدريب (الدورة)",
+            "why": "الصوت يقول «die Schulung» — معناها «التدريب (الدورة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-zeitplan",
+            "speakText": "der Zeitplan.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "جدول الوقت",
+              "الانضباط",
+              "تحديد الأهداف"
+            ],
+            "a": "جدول الوقت",
+            "why": "الكلمة المسموعة «der Zeitplan» تعني «جدول الوقت». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-disziplin",
+            "speakText": "die Disziplin.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الانضباط",
+              "التركيز",
+              "المتطلب (الشرط)"
+            ],
+            "a": "الانضباط",
+            "why": "الكلمة المسموعة «die Disziplin» تعني «الانضباط». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-konzentration",
+            "speakText": "die Konzentration.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التركيز",
+              "جدول الوقت",
+              "التدريب (الدورة)"
+            ],
+            "a": "التركيز",
+            "why": "الكلمة المسموعة «die Konzentration» تعني «التركيز». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeitplan",
+            "speakText": "der Zeitplan.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "جدول الوقت",
+              "الانضباط",
+              "تحديد الأهداف"
+            ],
+            "a": "جدول الوقت",
+            "why": "الكلمة المسموعة «der Zeitplan» تعني «جدول الوقت». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "zeitplan",
+          "disziplin"
+        ],
+        "items": [
+          {
+            "audioId": "word-zielsetzung",
+            "speakText": "die Zielsetzung.",
+            "a": "die Zielsetzung",
+            "why": "اكتب ما تسمعه حرفياً: «die Zielsetzung» تعني «تحديد الأهداف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anforderung",
+            "speakText": "die Anforderung.",
+            "a": "die Anforderung",
+            "why": "اكتب ما تسمعه حرفياً: «die Anforderung» تعني «المتطلب (الشرط)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeitplan",
+            "speakText": "der Zeitplan.",
+            "a": "der Zeitplan",
+            "why": "اكتب ما تسمعه حرفياً: «der Zeitplan» تعني «جدول الوقت». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-disziplin",
+            "speakText": "die Disziplin.",
+            "a": "die Disziplin",
+            "why": "اكتب ما تسمعه حرفياً: «die Disziplin» تعني «الانضباط». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«تحديد الأهداف»؟",
+            "a": "die Zielsetzung"
+          },
+          {
+            "q": "«المتطلب (الشرط)»؟",
+            "a": "die Anforderung"
+          },
+          {
+            "q": "«التدريب (الدورة)»؟",
+            "a": "die Schulung"
+          },
+          {
+            "q": "«تحديد الأهداف واضح.»؟",
+            "a": "Die Zielsetzung ist klar."
+          },
+          {
+            "q": "«المتطلب مرتفع.»؟",
+            "a": "Die Anforderung ist hoch."
+          },
+          {
+            "q": "«التدريب طويل.»؟",
+            "a": "Die Schulung ist lang."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Zielsetzung",
+            "a": "تحديد الأهداف"
+          },
+          {
+            "q": "die Anforderung",
+            "a": "المتطلب (الشرط)"
+          },
+          {
+            "q": "die Schulung",
+            "a": "التدريب (الدورة)"
+          },
+          {
+            "q": "«التدريب طويل.»؟",
+            "a": "Die Schulung ist lang."
+          },
+          {
+            "q": "«المتطلب مرتفع.»؟",
+            "a": "Die Anforderung ist hoch."
+          },
+          {
+            "q": "«تحديد الأهداف واضح.»؟",
+            "a": "Die Zielsetzung ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التدريب (الدورة)»؟",
+            "a": "die Schulung"
+          },
+          {
+            "q": "«المتطلب (الشرط)»؟",
+            "a": "die Anforderung"
+          },
+          {
+            "q": "«تحديد الأهداف»؟",
+            "a": "die Zielsetzung"
+          },
+          {
+            "q": "die Zielsetzung",
+            "a": "تحديد الأهداف"
+          },
+          {
+            "q": "die Anforderung",
+            "a": "المتطلب (الشرط)"
+          },
+          {
+            "q": "die Schulung",
+            "a": "التدريب (الدورة)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Zielsetzung ist klar. Die Anforderung ist hoch. Die Schulung ist lang. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 9 (التعليم والتعلم!) اليوم السادس: تحديد الأهداف والمتطلبات والتدريب! نتعلّم اليوم: تحديد الأهداف والمتطلب (الشرط) والتدريب (الدورة)!"
+    },
+    "srsBundleWordIds": [
+      "zielsetzung",
+      "anforderung",
+      "schulung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Zielsetzung!",
+          "de": "~~der Zielsetzung ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Zielsetzung!",
+          "de": "Die Zielsetzung ist klar."
+        },
+        "exercise": {
+          "q": "___ Zielsetzung ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التحديد» مذكّر! والألمانية: die Zielsetzung (die! -ung!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Anforderung!",
+          "de": "~~das Anforderung ist hoch.~~"
+        },
+        "correct": {
+          "ar": "die Anforderung!",
+          "de": "Die Anforderung ist hoch."
+        },
+        "exercise": {
+          "q": "___ Anforderung ist hoch.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Anforderung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Schulung!",
+          "de": "~~der Schulung ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Schulung!",
+          "de": "Die Schulung ist lang."
+        },
+        "exercise": {
+          "q": "___ Schulung ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التدريب» مذكّر! والألمانية: die Schulung (die! -ung!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Zielsetzung",
+      "https://www.duden.de/rechtschreibung/Anforderung",
+      "https://www.duden.de/rechtschreibung/Schulung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-zielsetzung",
+    "word-anforderung",
+    "word-schulung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 9 (التعليم والتعلم!) تحديد الأهداف",
+    "goetheWordListOverlap": [
+      "zielsetzung",
+      "anforderung",
+      "schulung"
+    ]
+  }
+}
