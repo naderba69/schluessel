@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u10-d6",
+  "level": "B2",
+  "unit": 10,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Beurteilung ist gut: die Grundlage ist wichtig und die Veröffentlichung ist neu!",
+    "ar": "الوحدة 10 (نقد المصادر!) اليوم السادس: التقييم والأساس والنشر!"
+  },
+  "canDoDaily": [
+    "يصف التقييم! (die Beurteilung!)",
+    "يصف الأساس والنشر! (die Grundlage! die Veröffentlichung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "argument",
+      "argumentation",
+      "vortrag"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«التقييم جيد.»؟"
+        },
+        "choices": [
+          "Die Beurteilung ist gut.",
+          "Der Beurteilung ist gut.",
+          "Das Beurteilung ist gut."
+        ],
+        "answer": "Die Beurteilung ist gut.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الأساس مهم.»؟"
+        },
+        "choices": [
+          "Die Grundlage ist wichtig.",
+          "Der Grundlage ist wichtig.",
+          "Das Grundlage ist wichtig."
+        ],
+        "answer": "Die Grundlage ist wichtig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "beurteilung",
+      "grundlage",
+      "veroeffentlichung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u10-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Beurteilung, Grundlage, Veröffentlichung: Wir lesen den Text!",
+        "ar": "اليوم السادس من الوحدة 10! (التقييم! الأساس! النشر!)"
+      },
+      "situation": {
+        "de": "Beurteilung, Grundlage, Veröffentlichung — zusammen lesen.",
+        "ar": "تقييم! أساس! نشر! — نقرأ معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Beurteilung (die! -ung!) وdie Grundlage (die! على -e!) وdie Veröffentlichung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Beurteilung geben! die Grundlage haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "argument",
+          "argumentation",
+          "vortrag"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Beurteilung",
+                "ar": "التقييم (الحكم)"
+              },
+              {
+                "de": "die Grundlage",
+                "ar": "الأساس"
+              },
+              {
+                "de": "die Veröffentlichung",
+                "ar": "النشر (العمل المنشور)"
+              }
+            ],
+            "why": "die Beurteilung التقييم (الحكم) (die! -ung مؤنثة!) · die Grundlage الأساس (die! -e مؤنثة!) · die Veröffentlichung النشر (العمل المنشور) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Argument",
+                "ar": "الحجة"
+              },
+              {
+                "de": "die Argumentation",
+                "ar": "سلسلة الحجج"
+              },
+              {
+                "de": "der Vortrag",
+                "ar": "العرض (الشفهي)"
+              }
+            ],
+            "why": "استدعاء سابق: das Argument الحجة · die Argumentation سلسلة الحجج · der Vortrag العرض (الشفهي)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Beurteilung",
+                "ar": "التقييم (الحكم)"
+              },
+              {
+                "de": "das Argument",
+                "ar": "الحجة"
+              },
+              {
+                "de": "die Grundlage",
+                "ar": "الأساس"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "argument",
+          "argumentation",
+          "vortrag"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (التقييم (الحكم)!)",
+            "a": "Beurteilung",
+            "why": "die Beurteilung التقييم (الحكم) (die! -ung مؤنثة!) — Die Beurteilung ist gut."
+          },
+          {
+            "q": "die ___ ist wichtig. (الأساس!)",
+            "a": "Grundlage",
+            "why": "die Grundlage الأساس (die! -e مؤنثة!) — Die Grundlage ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (النشر (العمل المنشور)!)",
+            "a": "Veröffentlichung",
+            "why": "die Veröffentlichung النشر (العمل المنشور) (die! -ung مؤنثة!) — Die Veröffentlichung ist neu."
+          },
+          {
+            "q": "Das ___ ist wichtig.",
+            "a": "Argument",
+            "why": "الكلمة الناقصة «Argument» تعني «الحجة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Argumentation",
+            "why": "الكلمة الناقصة «Argumentation» تعني «سلسلة الحجج» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Mein ___ ist kurz.",
+            "a": "Vortrag",
+            "why": "الكلمة الناقصة «Vortrag» تعني «العرض (الشفهي)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "argument",
+          "argumentation",
+          "vortrag"
+        ],
+        "items": [
+          {
+            "q": "~~das Beurteilung!~~",
+            "a": "Die Beurteilung ist gut.",
+            "why": "العربية: «التقييم» مذكّر! والألمانية: die Beurteilung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Grundlage!~~",
+            "a": "Die Grundlage ist wichtig.",
+            "why": "العربية: «الأساس» مذكّر! والألمانية: die Grundlage (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Veröffentlichung!~~",
+            "a": "Die Veröffentlichung ist neu.",
+            "why": "الألمانية: die Veröffentlichung (die! -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das argument ist wichtig.~~",
+            "a": "Das Argument ist wichtig.",
+            "why": "الخطأ في «argument»! الصواب «Argument» — راجع القاعدة (الحجة)."
+          },
+          {
+            "q": "~~Die argumentation ist klar.~~",
+            "a": "Die Argumentation ist klar.",
+            "why": "الخطأ في «argumentation»! الصواب «Argumentation» — راجع القاعدة (سلسلة الحجج)."
+          },
+          {
+            "q": "~~Mein vortrag ist kurz.~~",
+            "a": "Mein Vortrag ist kurz.",
+            "why": "الخطأ في «vortrag»! الصواب «Vortrag» — راجع القاعدة (العرض (الشفهي))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "argument",
+          "argumentation",
+          "vortrag"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالتقييم (الحكم)! (جملتان!)",
+            "a": "Die Beurteilung ist gut. Die Grundlage ist wichtig.",
+            "why": "التقييم (الحكم) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الأساس! (جملتان!)",
+            "a": "Die Grundlage ist wichtig. Das ist gut.",
+            "why": "الأساس — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن النشر (العمل المنشور)! (جملتان!)",
+            "a": "Die Veröffentlichung ist neu. die Veröffentlichung hilft.",
+            "why": "النشر (العمل المنشور) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «das Argument» («الحجة») ثم تحدّث بها.",
+            "a": "Das Argument ist wichtig.",
+            "why": "استعمل «das Argument» («الحجة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Argumentation» («سلسلة الحجج») ثم تحدّث بها.",
+            "a": "Die Argumentation ist klar.",
+            "why": "استعمل «die Argumentation» («سلسلة الحجج») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Vortrag» («العرض (الشفهي)») ثم تحدّث بها.",
+            "a": "Mein Vortrag ist kurz.",
+            "why": "استعمل «der Vortrag» («العرض (الشفهي)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "argument",
+          "argumentation",
+          "vortrag"
+        ],
+        "items": [
+          {
+            "audioId": "word-beurteilung",
+            "speakText": "die Beurteilung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التقييم (الحكم)",
+              "الأساس",
+              "النشر (العمل المنشور)"
+            ],
+            "a": "التقييم (الحكم)",
+            "why": "الصوت يقول «die Beurteilung» — معناها «التقييم (الحكم)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-grundlage",
+            "speakText": "die Grundlage.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأساس",
+              "النشر (العمل المنشور)",
+              "التقييم (الحكم)"
+            ],
+            "a": "الأساس",
+            "why": "الصوت يقول «die Grundlage» — معناها «الأساس». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-veroeffentlichung",
+            "speakText": "die Veröffentlichung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النشر (العمل المنشور)",
+              "التقييم (الحكم)",
+              "الأساس"
+            ],
+            "a": "النشر (العمل المنشور)",
+            "why": "الصوت يقول «die Veröffentlichung» — معناها «النشر (العمل المنشور)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-argument",
+            "speakText": "das Argument.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الحجة",
+              "سلسلة الحجج",
+              "التقييم (الحكم)"
+            ],
+            "a": "الحجة",
+            "why": "الكلمة المسموعة «das Argument» تعني «الحجة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-argumentation",
+            "speakText": "die Argumentation.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "سلسلة الحجج",
+              "العرض (الشفهي)",
+              "الأساس"
+            ],
+            "a": "سلسلة الحجج",
+            "why": "الكلمة المسموعة «die Argumentation» تعني «سلسلة الحجج». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-vortrag",
+            "speakText": "der Vortrag.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "العرض (الشفهي)",
+              "الحجة",
+              "النشر (العمل المنشور)"
+            ],
+            "a": "العرض (الشفهي)",
+            "why": "الكلمة المسموعة «der Vortrag» تعني «العرض (الشفهي)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-argument",
+            "speakText": "das Argument.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الحجة",
+              "سلسلة الحجج",
+              "التقييم (الحكم)"
+            ],
+            "a": "الحجة",
+            "why": "الكلمة المسموعة «das Argument» تعني «الحجة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "argument",
+          "argumentation"
+        ],
+        "items": [
+          {
+            "audioId": "word-beurteilung",
+            "speakText": "die Beurteilung.",
+            "a": "die Beurteilung",
+            "why": "اكتب ما تسمعه حرفياً: «die Beurteilung» تعني «التقييم (الحكم)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-grundlage",
+            "speakText": "die Grundlage.",
+            "a": "die Grundlage",
+            "why": "اكتب ما تسمعه حرفياً: «die Grundlage» تعني «الأساس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-argument",
+            "speakText": "das Argument.",
+            "a": "das Argument",
+            "why": "اكتب ما تسمعه حرفياً: «das Argument» تعني «الحجة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-argumentation",
+            "speakText": "die Argumentation.",
+            "a": "die Argumentation",
+            "why": "اكتب ما تسمعه حرفياً: «die Argumentation» تعني «سلسلة الحجج». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«التقييم (الحكم)»؟",
+            "a": "die Beurteilung"
+          },
+          {
+            "q": "«الأساس»؟",
+            "a": "die Grundlage"
+          },
+          {
+            "q": "«النشر (العمل المنشور)»؟",
+            "a": "die Veröffentlichung"
+          },
+          {
+            "q": "«التقييم جيد.»؟",
+            "a": "Die Beurteilung ist gut."
+          },
+          {
+            "q": "«الأساس مهم.»؟",
+            "a": "Die Grundlage ist wichtig."
+          },
+          {
+            "q": "«النشر جديد.»؟",
+            "a": "Die Veröffentlichung ist neu."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Beurteilung",
+            "a": "التقييم (الحكم)"
+          },
+          {
+            "q": "die Grundlage",
+            "a": "الأساس"
+          },
+          {
+            "q": "die Veröffentlichung",
+            "a": "النشر (العمل المنشور)"
+          },
+          {
+            "q": "«النشر جديد.»؟",
+            "a": "Die Veröffentlichung ist neu."
+          },
+          {
+            "q": "«الأساس مهم.»؟",
+            "a": "Die Grundlage ist wichtig."
+          },
+          {
+            "q": "«التقييم جيد.»؟",
+            "a": "Die Beurteilung ist gut."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«النشر (العمل المنشور)»؟",
+            "a": "die Veröffentlichung"
+          },
+          {
+            "q": "«الأساس»؟",
+            "a": "die Grundlage"
+          },
+          {
+            "q": "«التقييم (الحكم)»؟",
+            "a": "die Beurteilung"
+          },
+          {
+            "q": "die Beurteilung",
+            "a": "التقييم (الحكم)"
+          },
+          {
+            "q": "die Grundlage",
+            "a": "الأساس"
+          },
+          {
+            "q": "die Veröffentlichung",
+            "a": "النشر (العمل المنشور)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Beurteilung ist gut. Die Grundlage ist wichtig. Die Veröffentlichung ist neu. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 10 (نقد المصادر!) اليوم السادس: التقييم والأساس والنشر! نتعلّم اليوم: التقييم (الحكم) والأساس والنشر (العمل المنشور)!"
+    },
+    "srsBundleWordIds": [
+      "beurteilung",
+      "grundlage",
+      "veroeffentlichung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das Beurteilung!",
+          "de": "~~das Beurteilung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Beurteilung!",
+          "de": "Die Beurteilung ist gut."
+        },
+        "exercise": {
+          "q": "___ Beurteilung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التقييم» مذكّر! والألمانية: die Beurteilung (die! -ung!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Grundlage!",
+          "de": "~~der Grundlage ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Grundlage!",
+          "de": "Die Grundlage ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Grundlage ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الأساس» مذكّر! والألمانية: die Grundlage (die! على -e!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Veröffentlichung!",
+          "de": "~~das Veröffentlichung ist neu.~~"
+        },
+        "correct": {
+          "ar": "die Veröffentlichung!",
+          "de": "Die Veröffentlichung ist neu."
+        },
+        "exercise": {
+          "q": "___ Veröffentlichung ist neu.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Veröffentlichung (die! -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Beurteilung",
+      "https://www.duden.de/rechtschreibung/Grundlage",
+      "https://www.duden.de/rechtschreibung/Veroeffentlichung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-beurteilung",
+    "word-grundlage",
+    "word-veroeffentlichung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 10 (نقد المصادر!) التقييم",
+    "goetheWordListOverlap": [
+      "beurteilung",
+      "grundlage",
+      "veroeffentlichung"
+    ]
+  }
+}

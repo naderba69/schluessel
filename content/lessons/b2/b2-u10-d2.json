@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u10-d2",
+  "level": "B2",
+  "unit": 10,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Das Faktum ist wichtig: der Irrtum ist groß und die Täuschung ist alt!",
+    "ar": "الوحدة 10 (نقد المصادر!) اليوم الثاني: الحقيقة والخطأ والخدعة!"
+  },
+  "canDoDaily": [
+    "يصف الحقيقة! (das Faktum!)",
+    "يصف الخطأ والخدعة! (der Irrtum! die Täuschung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "ursache",
+      "zusammenhang",
+      "bedingung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الحقيقة مهمة.»؟"
+        },
+        "choices": [
+          "Das Faktum ist wichtig.",
+          "Die Faktum ist wichtig.",
+          "Der Faktum ist wichtig."
+        ],
+        "answer": "Das Faktum ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الخطأ كبير.»؟"
+        },
+        "choices": [
+          "Der Irrtum ist groß.",
+          "Das Irrtum ist groß.",
+          "Die Irrtum ist groß."
+        ],
+        "answer": "Der Irrtum ist groß.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "faktum",
+      "irrtum",
+      "taeuschung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u10-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Faktum, Irrtum, Täuschung: Wir suchen zusammen!",
+        "ar": "اليوم الثاني من الوحدة 10! (الحقيقة! الخطأ! الخدعة!)"
+      },
+      "situation": {
+        "de": "Faktum, Irrtum, Täuschung — zusammen suchen.",
+        "ar": "حقيقة! خطأ! خدعة! — نبحث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "das Faktum (das! محايد!) وder Irrtum (der! مذكّر! جمعه بالقلب!) وdie Täuschung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: ein Faktum zeigen! einen Irrtum haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang",
+          "bedingung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "das Faktum",
+                "ar": "الحقيقة (المعلومة الثابتة)"
+              },
+              {
+                "de": "der Irrtum",
+                "ar": "الخطأ (الزلل)"
+              },
+              {
+                "de": "die Täuschung",
+                "ar": "الخدعة (الإيهام)"
+              }
+            ],
+            "why": "das Faktum الحقيقة (المعلومة الثابتة) (das! das!) · der Irrtum الخطأ (الزلل) (der! der!) · die Täuschung الخدعة (الإيهام) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Ursache",
+                "ar": "سبب"
+              },
+              {
+                "de": "der Zusammenhang",
+                "ar": "الاتّساق"
+              },
+              {
+                "de": "die Bedingung",
+                "ar": "الشرط"
+              }
+            ],
+            "why": "استدعاء سابق: die Ursache سبب · der Zusammenhang الاتّساق · die Bedingung الشرط"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Faktum",
+                "ar": "الحقيقة (المعلومة الثابتة)"
+              },
+              {
+                "de": "die Ursache",
+                "ar": "سبب"
+              },
+              {
+                "de": "der Irrtum",
+                "ar": "الخطأ (الزلل)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang",
+          "bedingung"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (الحقيقة (المعلومة الثابتة)!)",
+            "a": "Faktum",
+            "why": "das Faktum الحقيقة (المعلومة الثابتة) (das! das!) — Das Faktum ist wichtig."
+          },
+          {
+            "q": "der ___ ist wichtig. (الخطأ (الزلل)!)",
+            "a": "Irrtum",
+            "why": "der Irrtum الخطأ (الزلل) (der! der!) — Der Irrtum ist groß."
+          },
+          {
+            "q": "die ___ ist wichtig. (الخدعة (الإيهام)!)",
+            "a": "Täuschung",
+            "why": "die Täuschung الخدعة (الإيهام) (die! -ung مؤنثة!) — Die Täuschung ist alt."
+          },
+          {
+            "q": "Das ist die ___.",
+            "a": "Ursache",
+            "why": "الكلمة الناقصة «Ursache» تعني «سبب» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist klar.",
+            "a": "Zusammenhang",
+            "why": "الكلمة الناقصة «Zusammenhang» تعني «الاتّساق» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Bedingung",
+            "why": "الكلمة الناقصة «Bedingung» تعني «الشرط» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang",
+          "bedingung"
+        ],
+        "items": [
+          {
+            "q": "~~der Faktum!~~",
+            "a": "Das Faktum ist wichtig.",
+            "why": "العربية: «الحقيقة» مؤنثة! والألمانية: das Faktum (محايد لاتيني!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Irrtum!~~",
+            "a": "Der Irrtum ist groß.",
+            "why": "العربية: «الخطأ» مؤنث! والألمانية: der Irrtum (der! مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Täuschung!~~",
+            "a": "Die Täuschung ist alt.",
+            "why": "الألمانية: die Täuschung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist die ursache.~~",
+            "a": "Das ist die Ursache.",
+            "why": "الخطأ في «ursache»! الصواب «Ursache» — راجع القاعدة (سبب)."
+          },
+          {
+            "q": "~~Der zusammenhang ist klar.~~",
+            "a": "Der Zusammenhang ist klar.",
+            "why": "الخطأ في «zusammenhang»! الصواب «Zusammenhang» — راجع القاعدة (الاتّساق)."
+          },
+          {
+            "q": "~~Die bedingung ist wichtig.~~",
+            "a": "Die Bedingung ist wichtig.",
+            "why": "الخطأ في «bedingung»! الصواب «Bedingung» — راجع القاعدة (الشرط)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang",
+          "bedingung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالحقيقة (المعلومة الثابتة)! (جملتان!)",
+            "a": "Das Faktum ist wichtig. Der Irrtum ist groß.",
+            "why": "الحقيقة (المعلومة الثابتة) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الخطأ (الزلل)! (جملتان!)",
+            "a": "Der Irrtum ist groß. Das ist gut.",
+            "why": "الخطأ (الزلل) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الخدعة (الإيهام)! (جملتان!)",
+            "a": "Die Täuschung ist alt. die Täuschung hilft.",
+            "why": "الخدعة (الإيهام) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Ursache» («سبب») ثم تحدّث بها.",
+            "a": "Das ist die Ursache.",
+            "why": "استعمل «die Ursache» («سبب») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Zusammenhang» («الاتّساق») ثم تحدّث بها.",
+            "a": "Der Zusammenhang ist klar.",
+            "why": "استعمل «der Zusammenhang» («الاتّساق») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Bedingung» («الشرط») ثم تحدّث بها.",
+            "a": "Die Bedingung ist wichtig.",
+            "why": "استعمل «die Bedingung» («الشرط») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang",
+          "bedingung"
+        ],
+        "items": [
+          {
+            "audioId": "word-faktum",
+            "speakText": "das Faktum.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحقيقة (المعلومة الثابتة)",
+              "الخطأ (الزلل)",
+              "الخدعة (الإيهام)"
+            ],
+            "a": "الحقيقة (المعلومة الثابتة)",
+            "why": "الصوت يقول «das Faktum» — معناها «الحقيقة (المعلومة الثابتة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-irrtum",
+            "speakText": "der Irrtum.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الخطأ (الزلل)",
+              "الخدعة (الإيهام)",
+              "الحقيقة (المعلومة الثابتة)"
+            ],
+            "a": "الخطأ (الزلل)",
+            "why": "الصوت يقول «der Irrtum» — معناها «الخطأ (الزلل)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-taeuschung",
+            "speakText": "die Täuschung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الخدعة (الإيهام)",
+              "الحقيقة (المعلومة الثابتة)",
+              "الخطأ (الزلل)"
+            ],
+            "a": "الخدعة (الإيهام)",
+            "why": "الصوت يقول «die Täuschung» — معناها «الخدعة (الإيهام)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-ursache",
+            "speakText": "die Ursache.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "سبب",
+              "الاتّساق",
+              "الحقيقة (المعلومة الثابتة)"
+            ],
+            "a": "سبب",
+            "why": "الكلمة المسموعة «die Ursache» تعني «سبب». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zusammenhang",
+            "speakText": "der Zusammenhang.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الاتّساق",
+              "الشرط",
+              "الخطأ (الزلل)"
+            ],
+            "a": "الاتّساق",
+            "why": "الكلمة المسموعة «der Zusammenhang» تعني «الاتّساق». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-bedingung",
+            "speakText": "die Bedingung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الشرط",
+              "سبب",
+              "الخدعة (الإيهام)"
+            ],
+            "a": "الشرط",
+            "why": "الكلمة المسموعة «die Bedingung» تعني «الشرط». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-ursache",
+            "speakText": "die Ursache.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "سبب",
+              "الاتّساق",
+              "الحقيقة (المعلومة الثابتة)"
+            ],
+            "a": "سبب",
+            "why": "الكلمة المسموعة «die Ursache» تعني «سبب». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "ursache",
+          "zusammenhang"
+        ],
+        "items": [
+          {
+            "audioId": "word-faktum",
+            "speakText": "das Faktum.",
+            "a": "das Faktum",
+            "why": "اكتب ما تسمعه حرفياً: «das Faktum» تعني «الحقيقة (المعلومة الثابتة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-irrtum",
+            "speakText": "der Irrtum.",
+            "a": "der Irrtum",
+            "why": "اكتب ما تسمعه حرفياً: «der Irrtum» تعني «الخطأ (الزلل)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ursache",
+            "speakText": "die Ursache.",
+            "a": "die Ursache",
+            "why": "اكتب ما تسمعه حرفياً: «die Ursache» تعني «سبب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zusammenhang",
+            "speakText": "der Zusammenhang.",
+            "a": "der Zusammenhang",
+            "why": "اكتب ما تسمعه حرفياً: «der Zusammenhang» تعني «الاتّساق». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الحقيقة (المعلومة الثابتة)»؟",
+            "a": "das Faktum"
+          },
+          {
+            "q": "«الخطأ (الزلل)»؟",
+            "a": "der Irrtum"
+          },
+          {
+            "q": "«الخدعة (الإيهام)»؟",
+            "a": "die Täuschung"
+          },
+          {
+            "q": "«الحقيقة مهمة.»؟",
+            "a": "Das Faktum ist wichtig."
+          },
+          {
+            "q": "«الخطأ كبير.»؟",
+            "a": "Der Irrtum ist groß."
+          },
+          {
+            "q": "«الخدعة قديمة.»؟",
+            "a": "Die Täuschung ist alt."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "das Faktum",
+            "a": "الحقيقة (المعلومة الثابتة)"
+          },
+          {
+            "q": "der Irrtum",
+            "a": "الخطأ (الزلل)"
+          },
+          {
+            "q": "die Täuschung",
+            "a": "الخدعة (الإيهام)"
+          },
+          {
+            "q": "«الخدعة قديمة.»؟",
+            "a": "Die Täuschung ist alt."
+          },
+          {
+            "q": "«الخطأ كبير.»؟",
+            "a": "Der Irrtum ist groß."
+          },
+          {
+            "q": "«الحقيقة مهمة.»؟",
+            "a": "Das Faktum ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الخدعة (الإيهام)»؟",
+            "a": "die Täuschung"
+          },
+          {
+            "q": "«الخطأ (الزلل)»؟",
+            "a": "der Irrtum"
+          },
+          {
+            "q": "«الحقيقة (المعلومة الثابتة)»؟",
+            "a": "das Faktum"
+          },
+          {
+            "q": "das Faktum",
+            "a": "الحقيقة (المعلومة الثابتة)"
+          },
+          {
+            "q": "der Irrtum",
+            "a": "الخطأ (الزلل)"
+          },
+          {
+            "q": "die Täuschung",
+            "a": "الخدعة (الإيهام)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das Faktum ist wichtig. Der Irrtum ist groß. Die Täuschung ist alt. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 10 (نقد المصادر!) اليوم الثاني: الحقيقة والخطأ والخدعة! نتعلّم اليوم: الحقيقة (المعلومة الثابتة) والخطأ (الزلل) والخدعة (الإيهام)!"
+    },
+    "srsBundleWordIds": [
+      "faktum",
+      "irrtum",
+      "taeuschung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Faktum!",
+          "de": "~~der Faktum ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "das Faktum!",
+          "de": "Das Faktum ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Faktum ist wichtig.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الحقيقة» مؤنثة! والألمانية: das Faktum (محايد لاتيني!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Irrtum!",
+          "de": "~~die Irrtum ist groß.~~"
+        },
+        "correct": {
+          "ar": "der Irrtum!",
+          "de": "Der Irrtum ist groß."
+        },
+        "exercise": {
+          "q": "___ Irrtum ist groß.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «الخطأ» مؤنث! والألمانية: der Irrtum (der! مذكّر!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Täuschung!",
+          "de": "~~das Täuschung ist alt.~~"
+        },
+        "correct": {
+          "ar": "die Täuschung!",
+          "de": "Die Täuschung ist alt."
+        },
+        "exercise": {
+          "q": "___ Täuschung ist alt.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Täuschung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Faktum",
+      "https://www.duden.de/rechtschreibung/Irrtum",
+      "https://www.duden.de/rechtschreibung/Taeuschung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-faktum",
+    "word-irrtum",
+    "word-taeuschung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 10 (نقد المصادر!) الحقيقة",
+    "goetheWordListOverlap": [
+      "faktum",
+      "irrtum",
+      "taeuschung"
+    ]
+  }
+}
