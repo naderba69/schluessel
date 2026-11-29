@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d6",
+  "level": "B2",
+  "unit": 11,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Vollmacht ist fertig: die Akte ist neu und die Registrierung ist fertig!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم السادس: التوكيل والملف الرسمي والتسجيل!"
+  },
+  "canDoDaily": [
+    "يصف التوكيل! (die Vollmacht!)",
+    "يصف الملف الرسمي والتسجيل! (die Akte! die Registrierung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "brief",
+      "antwort",
+      "adresse"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«التوكيل جاهز.»؟"
+        },
+        "choices": [
+          "Die Vollmacht ist fertig.",
+          "Der Vollmacht ist fertig.",
+          "Das Vollmacht ist fertig."
+        ],
+        "answer": "Die Vollmacht ist fertig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«التسجيل جاهز.»؟"
+        },
+        "choices": [
+          "Die Registrierung ist fertig.",
+          "Der Registrierung ist fertig.",
+          "Das Registrierung ist fertig."
+        ],
+        "answer": "Die Registrierung ist fertig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "vollmacht",
+      "akte",
+      "registrierung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Vollmacht, Akte, Registrierung: Wir schreiben zusammen!",
+        "ar": "اليوم السادس من الوحدة 11! (التوكيل! الملف! التسجيل!)"
+      },
+      "situation": {
+        "de": "Vollmacht, Akte, Registrierung — zusammen schreiben.",
+        "ar": "توكيل! ملف! تسجيل! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Vollmacht (die! مركّبة!) وdie Akte (die! على -e!) وdie Registrierung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Vollmacht haben! eine Registrierung machen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "brief",
+          "antwort",
+          "adresse"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Vollmacht",
+                "ar": "التوكيل"
+              },
+              {
+                "de": "die Akte",
+                "ar": "الملف (الرسمي)"
+              },
+              {
+                "de": "die Registrierung",
+                "ar": "التسجيل (الرسمية)"
+              }
+            ],
+            "why": "die Vollmacht التوكيل (die! die!) · die Akte الملف (الرسمي) (die! -e مؤنثة!) · die Registrierung التسجيل (الرسمية) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Brief",
+                "ar": "رسالة (بريدية)"
+              },
+              {
+                "de": "die Antwort",
+                "ar": "الجواب"
+              },
+              {
+                "de": "die Adresse",
+                "ar": "العنوان"
+              }
+            ],
+            "why": "استدعاء سابق: der Brief رسالة (بريدية) · die Antwort الجواب · die Adresse العنوان"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Vollmacht",
+                "ar": "التوكيل"
+              },
+              {
+                "de": "der Brief",
+                "ar": "رسالة (بريدية)"
+              },
+              {
+                "de": "die Akte",
+                "ar": "الملف (الرسمي)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "brief",
+          "antwort",
+          "adresse"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (التوكيل!)",
+            "a": "Vollmacht",
+            "why": "die Vollmacht التوكيل (die! die!) — Die Vollmacht ist fertig."
+          },
+          {
+            "q": "die ___ ist wichtig. (الملف (الرسمي)!)",
+            "a": "Akte",
+            "why": "die Akte الملف (الرسمي) (die! -e مؤنثة!) — Die Akte ist neu."
+          },
+          {
+            "q": "die ___ ist wichtig. (التسجيل (الرسمية)!)",
+            "a": "Registrierung",
+            "why": "die Registrierung التسجيل (الرسمية) (die! -ung مؤنثة!) — Die Registrierung ist fertig."
+          },
+          {
+            "q": "Ich habe einen ___ geschrieben.",
+            "a": "Brief",
+            "why": "الكلمة الناقصة «Brief» تعني «رسالة (بريدية)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist die ___.",
+            "a": "Antwort",
+            "why": "الكلمة الناقصة «Antwort» تعني «الجواب» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist meine ___.",
+            "a": "Adresse",
+            "why": "الكلمة الناقصة «Adresse» تعني «العنوان» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "brief",
+          "antwort",
+          "adresse"
+        ],
+        "items": [
+          {
+            "q": "~~der Vollmacht!~~",
+            "a": "Die Vollmacht ist fertig.",
+            "why": "العربية: «التوكيل» مذكّر! والألمانية: die Vollmacht (die! مركّبة على Macht!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Akte!~~",
+            "a": "Die Akte ist neu.",
+            "why": "العربية: «الملف» مذكّر! والألمانية: die Akte (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Registrierung!~~",
+            "a": "Die Registrierung ist fertig.",
+            "why": "الألمانية: die Registrierung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich habe einen brief geschrieben.~~",
+            "a": "Ich habe einen Brief geschrieben.",
+            "why": "الخطأ في «brief»! الصواب «Brief» — راجع القاعدة (رسالة (بريدية))."
+          },
+          {
+            "q": "~~Das ist die antwort.~~",
+            "a": "Das ist die Antwort.",
+            "why": "الخطأ في «antwort»! الصواب «Antwort» — راجع القاعدة (الجواب)."
+          },
+          {
+            "q": "~~Das ist meine adresse.~~",
+            "a": "Das ist meine Adresse.",
+            "why": "الخطأ في «adresse»! الصواب «Adresse» — راجع القاعدة (العنوان)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "brief",
+          "antwort",
+          "adresse"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالتوكيل! (جملتان!)",
+            "a": "Die Vollmacht ist fertig. Die Akte ist neu.",
+            "why": "التوكيل أولًا!"
+          },
+          {
+            "q": "تحدّث عن الملف (الرسمي)! (جملتان!)",
+            "a": "Die Akte ist neu. Das ist gut.",
+            "why": "الملف (الرسمي) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التسجيل (الرسمية)! (جملتان!)",
+            "a": "Die Registrierung ist fertig. die Registrierung hilft.",
+            "why": "التسجيل (الرسمية) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Brief» («رسالة (بريدية)») ثم تحدّث بها.",
+            "a": "Ich habe einen Brief geschrieben.",
+            "why": "استعمل «der Brief» («رسالة (بريدية)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Antwort» («الجواب») ثم تحدّث بها.",
+            "a": "Das ist die Antwort.",
+            "why": "استعمل «die Antwort» («الجواب») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Adresse» («العنوان») ثم تحدّث بها.",
+            "a": "Das ist meine Adresse.",
+            "why": "استعمل «die Adresse» («العنوان») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "brief",
+          "antwort",
+          "adresse"
+        ],
+        "items": [
+          {
+            "audioId": "word-vollmacht",
+            "speakText": "die Vollmacht.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التوكيل",
+              "الملف (الرسمي)",
+              "التسجيل (الرسمية)"
+            ],
+            "a": "التوكيل",
+            "why": "الصوت يقول «die Vollmacht» — معناها «التوكيل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-akte",
+            "speakText": "die Akte.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الملف (الرسمي)",
+              "التسجيل (الرسمية)",
+              "التوكيل"
+            ],
+            "a": "الملف (الرسمي)",
+            "why": "الصوت يقول «die Akte» — معناها «الملف (الرسمي)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-registrierung",
+            "speakText": "die Registrierung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التسجيل (الرسمية)",
+              "التوكيل",
+              "الملف (الرسمي)"
+            ],
+            "a": "التسجيل (الرسمية)",
+            "why": "الصوت يقول «die Registrierung» — معناها «التسجيل (الرسمية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-brief",
+            "speakText": "der Brief.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "رسالة (بريدية)",
+              "الجواب",
+              "التوكيل"
+            ],
+            "a": "رسالة (بريدية)",
+            "why": "الكلمة المسموعة «der Brief» تعني «رسالة (بريدية)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-antwort",
+            "speakText": "die Antwort.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الجواب",
+              "العنوان",
+              "الملف (الرسمي)"
+            ],
+            "a": "الجواب",
+            "why": "الكلمة المسموعة «die Antwort» تعني «الجواب». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-adresse",
+            "speakText": "die Adresse.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "العنوان",
+              "رسالة (بريدية)",
+              "التسجيل (الرسمية)"
+            ],
+            "a": "العنوان",
+            "why": "الكلمة المسموعة «die Adresse» تعني «العنوان». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-brief",
+            "speakText": "der Brief.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "رسالة (بريدية)",
+              "الجواب",
+              "التوكيل"
+            ],
+            "a": "رسالة (بريدية)",
+            "why": "الكلمة المسموعة «der Brief» تعني «رسالة (بريدية)». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "brief",
+          "antwort"
+        ],
+        "items": [
+          {
+            "audioId": "word-vollmacht",
+            "speakText": "die Vollmacht.",
+            "a": "die Vollmacht",
+            "why": "اكتب ما تسمعه حرفياً: «die Vollmacht» تعني «التوكيل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-akte",
+            "speakText": "die Akte.",
+            "a": "die Akte",
+            "why": "اكتب ما تسمعه حرفياً: «die Akte» تعني «الملف (الرسمي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-brief",
+            "speakText": "der Brief.",
+            "a": "der Brief",
+            "why": "اكتب ما تسمعه حرفياً: «der Brief» تعني «رسالة (بريدية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-antwort",
+            "speakText": "die Antwort.",
+            "a": "die Antwort",
+            "why": "اكتب ما تسمعه حرفياً: «die Antwort» تعني «الجواب». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«التوكيل»؟",
+            "a": "die Vollmacht"
+          },
+          {
+            "q": "«الملف (الرسمي)»؟",
+            "a": "die Akte"
+          },
+          {
+            "q": "«التسجيل (الرسمية)»؟",
+            "a": "die Registrierung"
+          },
+          {
+            "q": "«التوكيل جاهز.»؟",
+            "a": "Die Vollmacht ist fertig."
+          },
+          {
+            "q": "«الملف جديد.»؟",
+            "a": "Die Akte ist neu."
+          },
+          {
+            "q": "«التسجيل جاهز.»؟",
+            "a": "Die Registrierung ist fertig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Vollmacht",
+            "a": "التوكيل"
+          },
+          {
+            "q": "die Akte",
+            "a": "الملف (الرسمي)"
+          },
+          {
+            "q": "die Registrierung",
+            "a": "التسجيل (الرسمية)"
+          },
+          {
+            "q": "«التسجيل جاهز.»؟",
+            "a": "Die Registrierung ist fertig."
+          },
+          {
+            "q": "«الملف جديد.»؟",
+            "a": "Die Akte ist neu."
+          },
+          {
+            "q": "«التوكيل جاهز.»؟",
+            "a": "Die Vollmacht ist fertig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التسجيل (الرسمية)»؟",
+            "a": "die Registrierung"
+          },
+          {
+            "q": "«الملف (الرسمي)»؟",
+            "a": "die Akte"
+          },
+          {
+            "q": "«التوكيل»؟",
+            "a": "die Vollmacht"
+          },
+          {
+            "q": "die Vollmacht",
+            "a": "التوكيل"
+          },
+          {
+            "q": "die Akte",
+            "a": "الملف (الرسمي)"
+          },
+          {
+            "q": "die Registrierung",
+            "a": "التسجيل (الرسمية)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Vollmacht ist fertig. Die Akte ist neu. Die Registrierung ist fertig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم السادس: التوكيل والملف الرسمي والتسجيل! نتعلّم اليوم: التوكيل والملف (الرسمي) والتسجيل (الرسمية)!"
+    },
+    "srsBundleWordIds": [
+      "vollmacht",
+      "akte",
+      "registrierung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Vollmacht!",
+          "de": "~~der Vollmacht ist fertig.~~"
+        },
+        "correct": {
+          "ar": "die Vollmacht!",
+          "de": "Die Vollmacht ist fertig."
+        },
+        "exercise": {
+          "q": "___ Vollmacht ist fertig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التوكيل» مذكّر! والألمانية: die Vollmacht (die! مركّبة على Macht!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Akte!",
+          "de": "~~das Akte ist neu.~~"
+        },
+        "correct": {
+          "ar": "die Akte!",
+          "de": "Die Akte ist neu."
+        },
+        "exercise": {
+          "q": "___ Akte ist neu.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الملف» مذكّر! والألمانية: die Akte (die! على -e!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Registrierung!",
+          "de": "~~der Registrierung ist fertig.~~"
+        },
+        "correct": {
+          "ar": "die Registrierung!",
+          "de": "Die Registrierung ist fertig."
+        },
+        "exercise": {
+          "q": "___ Registrierung ist fertig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Registrierung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Vollmacht",
+      "https://www.duden.de/rechtschreibung/Akte",
+      "https://www.duden.de/rechtschreibung/Registrierung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-vollmacht",
+    "word-akte",
+    "word-registrierung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) التوكيل",
+    "goetheWordListOverlap": [
+      "vollmacht",
+      "akte",
+      "registrierung"
+    ]
+  }
+}

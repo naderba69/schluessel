@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d4",
+  "level": "B2",
+  "unit": 11,
+  "day": 4,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Branche ist groß: der Sektor ist wichtig und der Arbeitsmarkt ist schwer!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الرابع: القطاع والمجال وسوق العمل!"
+  },
+  "canDoDaily": [
+    "يصف القطاع والمجال! (die Branche! der Sektor!)",
+    "يصف سوق العمل! (der Arbeitsmarkt!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "arbeitsplatz",
+      "beruf",
+      "werkstatt"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«القطاع كبير.»؟"
+        },
+        "choices": [
+          "Die Branche ist groß.",
+          "Der Branche ist groß.",
+          "Das Branche ist groß."
+        ],
+        "answer": "Die Branche ist groß.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«سوق العمل صعب.»؟"
+        },
+        "choices": [
+          "Der Arbeitsmarkt ist schwer.",
+          "Das Arbeitsmarkt ist schwer.",
+          "Die Arbeitsmarkt ist schwer."
+        ],
+        "answer": "Der Arbeitsmarkt ist schwer.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "branche",
+      "sektor",
+      "arbeitsmarkt"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s4"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Branche, Sektor, Arbeitsmarkt: Wir lesen zusammen!",
+        "ar": "اليوم الرابع من الوحدة 11! (القطاع! المجال! السوق!)"
+      },
+      "situation": {
+        "de": "Branche, Sektor, Arbeitsmarkt — zusammen lesen.",
+        "ar": "قطاع! مجال! سوق! — نقرأ معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Branche (مؤنثة! والجمع Branchen! قرض فرنسي!) وder Sektor (مذكّر! والجمع Sektoren!) وder Arbeitsmarkt (مذكّر! والجمع Arbeitsmärkte مع التحويل!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: in der Branche arbeiten! auf dem Arbeitsmarkt suchen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf",
+          "werkstatt"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Branche",
+                "ar": "القطاع (المجال المهني)"
+              },
+              {
+                "de": "der Sektor",
+                "ar": "المجال (الفرع)"
+              },
+              {
+                "de": "der Arbeitsmarkt",
+                "ar": "سوق العمل"
+              }
+            ],
+            "why": "die Branche القطاع (المجال المهني) (die! -e مؤنثة!) · der Sektor المجال (الفرع) (der! der!) · der Arbeitsmarkt سوق العمل (der! der!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Arbeitsplatz",
+                "ar": "مكان العمل"
+              },
+              {
+                "de": "der Beruf",
+                "ar": "المهنة"
+              },
+              {
+                "de": "die Werkstatt",
+                "ar": "ورشة"
+              }
+            ],
+            "why": "استدعاء سابق: der Arbeitsplatz مكان العمل · der Beruf المهنة · die Werkstatt ورشة"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Branche",
+                "ar": "القطاع (المجال المهني)"
+              },
+              {
+                "de": "der Arbeitsplatz",
+                "ar": "مكان العمل"
+              },
+              {
+                "de": "der Sektor",
+                "ar": "المجال (الفرع)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf",
+          "werkstatt"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (القطاع (المجال المهني)!)",
+            "a": "Branche",
+            "why": "die Branche القطاع (المجال المهني) (die! -e مؤنثة!) — Die Branche ist groß."
+          },
+          {
+            "q": "der ___ ist wichtig. (المجال (الفرع)!)",
+            "a": "Sektor",
+            "why": "der Sektor المجال (الفرع) (der! der!) — Der Sektor ist wichtig."
+          },
+          {
+            "q": "der ___ ist wichtig. (سوق العمل!)",
+            "a": "Arbeitsmarkt",
+            "why": "der Arbeitsmarkt سوق العمل (der! der!) — Der Arbeitsmarkt ist schwer."
+          },
+          {
+            "q": "Mein ___ ist klein: ein Tisch und ein Computer.",
+            "a": "Arbeitsplatz",
+            "why": "الكلمة الناقصة «Arbeitsplatz» تعني «مكان العمل» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Was ist sein ___?",
+            "a": "Beruf",
+            "why": "الكلمة الناقصة «Beruf» تعني «المهنة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist neu.",
+            "a": "Werkstatt",
+            "why": "الكلمة الناقصة «Werkstatt» تعني «ورشة» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf",
+          "werkstatt"
+        ],
+        "items": [
+          {
+            "q": "~~der Branche!~~",
+            "a": "Die Branche ist groß.",
+            "why": "العربية: «القطاع» مذكّر! والألمانية: die Branche (die! على -e! قرض فرنسي!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Sektor!~~",
+            "a": "Der Sektor ist wichtig.",
+            "why": "الألمانية: der Sektor (der! مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Arbeitsmarkt!~~",
+            "a": "Der Arbeitsmarkt ist schwer.",
+            "why": "العربية: «السوق» مؤنثة! والألمانية: der Arbeitsmarkt (der! مركّب مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Mein arbeitsplatz ist klein: ein Tisch und ein Computer.~~",
+            "a": "Mein Arbeitsplatz ist klein: ein Tisch und ein Computer.",
+            "why": "الخطأ في «arbeitsplatz»! الصواب «Arbeitsplatz» — راجع القاعدة (مكان العمل)."
+          },
+          {
+            "q": "~~Was ist sein beruf?~~",
+            "a": "Was ist sein Beruf?",
+            "why": "الخطأ في «beruf»! الصواب «Beruf» — راجع القاعدة (المهنة)."
+          },
+          {
+            "q": "~~Die werkstatt ist neu.~~",
+            "a": "Die Werkstatt ist neu.",
+            "why": "الخطأ في «werkstatt»! الصواب «Werkstatt» — راجع القاعدة (ورشة)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf",
+          "werkstatt"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالقطاع (المجال المهني)! (جملتان!)",
+            "a": "Die Branche ist groß. Der Sektor ist wichtig.",
+            "why": "القطاع (المجال المهني) أولًا!"
+          },
+          {
+            "q": "تحدّث عن المجال (الفرع)! (جملتان!)",
+            "a": "Der Sektor ist wichtig. Das ist gut.",
+            "why": "المجال (الفرع) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن سوق العمل! (جملتان!)",
+            "a": "Der Arbeitsmarkt ist schwer. der Arbeitsmarkt hilft.",
+            "why": "سوق العمل — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Arbeitsplatz» («مكان العمل») ثم تحدّث بها.",
+            "a": "Mein Arbeitsplatz ist klein: ein Tisch und ein Computer.",
+            "why": "استعمل «der Arbeitsplatz» («مكان العمل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Beruf» («المهنة») ثم تحدّث بها.",
+            "a": "Was ist sein Beruf?",
+            "why": "استعمل «der Beruf» («المهنة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Werkstatt» («ورشة») ثم تحدّث بها.",
+            "a": "Die Werkstatt ist neu.",
+            "why": "استعمل «die Werkstatt» («ورشة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf",
+          "werkstatt"
+        ],
+        "items": [
+          {
+            "audioId": "word-branche",
+            "speakText": "die Branche.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القطاع (المجال المهني)",
+              "المجال (الفرع)",
+              "سوق العمل"
+            ],
+            "a": "القطاع (المجال المهني)",
+            "why": "الصوت يقول «die Branche» — معناها «القطاع (المجال المهني)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sektor",
+            "speakText": "der Sektor.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المجال (الفرع)",
+              "سوق العمل",
+              "القطاع (المجال المهني)"
+            ],
+            "a": "المجال (الفرع)",
+            "why": "الصوت يقول «der Sektor» — معناها «المجال (الفرع)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-arbeitsmarkt",
+            "speakText": "der Arbeitsmarkt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "سوق العمل",
+              "القطاع (المجال المهني)",
+              "المجال (الفرع)"
+            ],
+            "a": "سوق العمل",
+            "why": "الصوت يقول «der Arbeitsmarkt» — معناها «سوق العمل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-arbeitsplatz",
+            "speakText": "der Arbeitsplatz.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "مكان العمل",
+              "المهنة",
+              "القطاع (المجال المهني)"
+            ],
+            "a": "مكان العمل",
+            "why": "الكلمة المسموعة «der Arbeitsplatz» تعني «مكان العمل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-beruf",
+            "speakText": "der Beruf.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "المهنة",
+              "ورشة",
+              "المجال (الفرع)"
+            ],
+            "a": "المهنة",
+            "why": "الكلمة المسموعة «der Beruf» تعني «المهنة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-werkstatt",
+            "speakText": "die Werkstatt.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "ورشة",
+              "مكان العمل",
+              "سوق العمل"
+            ],
+            "a": "ورشة",
+            "why": "الكلمة المسموعة «die Werkstatt» تعني «ورشة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-arbeitsplatz",
+            "speakText": "der Arbeitsplatz.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "مكان العمل",
+              "المهنة",
+              "القطاع (المجال المهني)"
+            ],
+            "a": "مكان العمل",
+            "why": "الكلمة المسموعة «der Arbeitsplatz» تعني «مكان العمل». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "arbeitsplatz",
+          "beruf"
+        ],
+        "items": [
+          {
+            "audioId": "word-branche",
+            "speakText": "die Branche.",
+            "a": "die Branche",
+            "why": "اكتب ما تسمعه حرفياً: «die Branche» تعني «القطاع (المجال المهني)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sektor",
+            "speakText": "der Sektor.",
+            "a": "der Sektor",
+            "why": "اكتب ما تسمعه حرفياً: «der Sektor» تعني «المجال (الفرع)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-arbeitsplatz",
+            "speakText": "der Arbeitsplatz.",
+            "a": "der Arbeitsplatz",
+            "why": "اكتب ما تسمعه حرفياً: «der Arbeitsplatz» تعني «مكان العمل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-beruf",
+            "speakText": "der Beruf.",
+            "a": "der Beruf",
+            "why": "اكتب ما تسمعه حرفياً: «der Beruf» تعني «المهنة». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«القطاع (المجال المهني)»؟",
+            "a": "die Branche"
+          },
+          {
+            "q": "«المجال (الفرع)»؟",
+            "a": "der Sektor"
+          },
+          {
+            "q": "«سوق العمل»؟",
+            "a": "der Arbeitsmarkt"
+          },
+          {
+            "q": "«القطاع كبير.»؟",
+            "a": "Die Branche ist groß."
+          },
+          {
+            "q": "«المجال مهم.»؟",
+            "a": "Der Sektor ist wichtig."
+          },
+          {
+            "q": "«سوق العمل صعب.»؟",
+            "a": "Der Arbeitsmarkt ist schwer."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Branche",
+            "a": "القطاع (المجال المهني)"
+          },
+          {
+            "q": "der Sektor",
+            "a": "المجال (الفرع)"
+          },
+          {
+            "q": "der Arbeitsmarkt",
+            "a": "سوق العمل"
+          },
+          {
+            "q": "«سوق العمل صعب.»؟",
+            "a": "Der Arbeitsmarkt ist schwer."
+          },
+          {
+            "q": "«المجال مهم.»؟",
+            "a": "Der Sektor ist wichtig."
+          },
+          {
+            "q": "«القطاع كبير.»؟",
+            "a": "Die Branche ist groß."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«سوق العمل»؟",
+            "a": "der Arbeitsmarkt"
+          },
+          {
+            "q": "«المجال (الفرع)»؟",
+            "a": "der Sektor"
+          },
+          {
+            "q": "«القطاع (المجال المهني)»؟",
+            "a": "die Branche"
+          },
+          {
+            "q": "die Branche",
+            "a": "القطاع (المجال المهني)"
+          },
+          {
+            "q": "der Sektor",
+            "a": "المجال (الفرع)"
+          },
+          {
+            "q": "der Arbeitsmarkt",
+            "a": "سوق العمل"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Branche ist groß. Der Sektor ist wichtig. Der Arbeitsmarkt ist schwer. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الرابع: القطاع والمجال وسوق العمل! نتعلّم اليوم: القطاع (المجال المهني) والمجال (الفرع) وسوق العمل!"
+    },
+    "srsBundleWordIds": [
+      "branche",
+      "sektor",
+      "arbeitsmarkt"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Branche!",
+          "de": "~~der Branche ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Branche!",
+          "de": "Die Branche ist groß."
+        },
+        "exercise": {
+          "q": "___ Branche ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «القطاع» مذكّر! والألمانية: die Branche (die! على -e! قرض فرنسي!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Sektor!",
+          "de": "~~die Sektor ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "der Sektor!",
+          "de": "Der Sektor ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Sektor ist wichtig.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Sektor (der! مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Arbeitsmarkt!",
+          "de": "~~das Arbeitsmarkt ist schwer.~~"
+        },
+        "correct": {
+          "ar": "der Arbeitsmarkt!",
+          "de": "Der Arbeitsmarkt ist schwer."
+        },
+        "exercise": {
+          "q": "___ Arbeitsmarkt ist schwer.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «السوق» مؤنثة! والألمانية: der Arbeitsmarkt (der! مركّب مذكّر!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Branche",
+      "https://www.duden.de/rechtschreibung/Sektor",
+      "https://www.duden.de/rechtschreibung/Arbeitsmarkt"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-branche",
+    "word-sektor",
+    "word-arbeitsmarkt"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) القطاع",
+    "goetheWordListOverlap": [
+      "branche",
+      "sektor",
+      "arbeitsmarkt"
+    ]
+  }
+}
