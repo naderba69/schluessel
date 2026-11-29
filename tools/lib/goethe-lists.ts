@@ -65,7 +65,7 @@ export const HERKUNFT: ReadonlySet<string> = new Set([
 ]);
 
 /** صيغ إملائية مزدوجة مقبولة (Duden) — صريحة لا قاعدة عامة */
-const ORTHO_VARIANTS: Readonly<Record<string, string>> = { "tschüss": "tschüs" };
+const ORTHO_VARIANTS: Readonly<Record<string, string>> = { "tschüss": "tschüs", "usw.": "und so weiter", usw: "und so weiter" }; // D602: «usw.» صيغة مختصرة لـ«und so weiter» (صفّ fit1)
 
 /** الدمج الإلزامي لحرف الجر بالأداة (قواعد A1 — لا مداخل مستقلة في القوائم) */
 const CONTRACTIONS: Readonly<Record<string, string>> = {
@@ -256,7 +256,7 @@ function lookup(ix: ListIndex, lemma: string, noun: boolean, article?: string): 
   // D312 (N-165): أداة المدخل لأصله لا لمثاله — «die Feier (z. B. Feierabend)» أصلها die لكن المثال der Feierabend
   if (noun) hits = hits.filter((h) => isCap(h.lemma) && (isExampleHit(h) || articleOk(h.entry, article)));
   // غير الاسم لا يُثبته اسم: الأداة «mal» ليست «das Mal» — إلا اسماً مُدرجاً بحرفه الكبير نفسه (قطعة «Danke» تطابق danke أعلاه)
-  else hits = hits.filter((h) => !isCap(h.lemma) || (isCap(k) && h.lemma === k && !h.entry.article));
+  else hits = hits.filter((h) => !isCap(h.lemma) || (isCap(k) && h.lemma === k)); // D602: القطعة الكبيرة «Achtung!» تغطّي صفيها الاسمي «Achtung (Sg.)» — الحماية تبقى للصغيرة (bitte ≠ die Bitte)
   return hits;
 }
 
@@ -265,6 +265,9 @@ const ev = (ix: ListIndex, kind: EvidenceKind, e: WordlistEntry, via?: string): 
   ({ list: ix.id, level: ix.level, kind, headword: e.headword, page: e.page, ...(via ? { via } : {}) });
 
 function stemEvidence(ix: ListIndex, lemma: string): Evidence | null {
+  // D602: الكلمة-السابقة نفسها («Lieblings-») تُطابق صفّها في stems — المدخل يعلّمها فتغطّيها
+  const self = ix.stems.find((s) => normKey(s.lemma) === normKey(lemma).replace(/-$/, ""));
+  if (self && lemma.endsWith("-")) return ev(ix, "stem", self.entry, self.entry.headword);
   for (const s of ix.stems) {
     if (isCap(s.lemma)) {
       // Lieblings- + Farbe · Geburts- + Tag : الجزء الثاني مُدرج اسماً

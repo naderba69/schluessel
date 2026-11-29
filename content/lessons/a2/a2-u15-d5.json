@@ -1,0 +1,590 @@
+{
+  "audioManifestRefs": [
+    "word-verrueckt",
+    "word-kleid",
+    "word-hemd"
+  ],
+  "canDoDaily": [
+    "يصف الجنون! (verrückt!)",
+    "يصف الثوب والقميص! (das Kleid! das Hemd!)"
+  ],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu A2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية!) مجنون",
+    "goetheWordListOverlap": [
+      "verrueckt",
+      "kleid",
+      "hemd"
+    ]
+  },
+  "day": 5,
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«هذا مجنون!»؟"
+        },
+        "choices": [
+          "Das ist verrückt!",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Das ist verrückt!",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الثوب جميل.»؟"
+        },
+        "choices": [
+          "Meine Schwester mag dieses Kleid.",
+          "Die Schwester mag dieses Kleid.",
+          "Der Schwester mag dieses Kleid."
+        ],
+        "answer": "Meine Schwester mag dieses Kleid.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/verrueckt",
+      "https://www.duden.de/rechtschreibung/Kleid",
+      "https://www.duden.de/rechtschreibung/Hemd"
+    ]
+  },
+  "id": "a2-u15-d5",
+  "imageManifestRefs": [],
+  "kind": "content",
+  "level": "A2",
+  "praesentation": {
+    "wordIds": [
+      "verrueckt",
+      "kleid",
+      "hemd"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-perfekt"
+    ],
+    "storySentenceIds": [
+      "story-a2-u15-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": [
+      "auslaut-d"
+    ]
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«مجنون (مضحك!)»؟",
+            "a": "verrückt"
+          },
+          {
+            "q": "«فستان»؟",
+            "a": "Kleid"
+          },
+          {
+            "q": "«قميص»؟",
+            "a": "Hemd"
+          },
+          {
+            "q": "«هذا مجنون!»؟",
+            "a": "Das ist verrückt!"
+          },
+          {
+            "q": "«أختي تحبّ هذا الفستان.»؟",
+            "a": "Meine Schwester mag dieses Kleid."
+          },
+          {
+            "q": "«أبي يلبس قميصاً كل يوم.»؟",
+            "a": "Mein Vater trägt jeden Tag ein Hemd."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "verrückt",
+            "a": "مجنون (مضحك!)"
+          },
+          {
+            "q": "Kleid",
+            "a": "فستان"
+          },
+          {
+            "q": "Hemd",
+            "a": "قميص"
+          },
+          {
+            "q": "«أبي يلبس قميصاً كل يوم.»؟",
+            "a": "Mein Vater trägt jeden Tag ein Hemd."
+          },
+          {
+            "q": "«أختي تحبّ هذا الفستان.»؟",
+            "a": "Meine Schwester mag dieses Kleid."
+          },
+          {
+            "q": "«هذا مجنون!»؟",
+            "a": "Das ist verrückt!"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«قميص»؟",
+            "a": "Hemd"
+          },
+          {
+            "q": "«فستان»؟",
+            "a": "Kleid"
+          },
+          {
+            "q": "«مجنون (مضحك!)»؟",
+            "a": "verrückt"
+          },
+          {
+            "q": "verrückt",
+            "a": "مجنون (مضحك!)"
+          },
+          {
+            "q": "Kleid",
+            "a": "فستان"
+          },
+          {
+            "q": "Hemd",
+            "a": "قميص"
+          }
+        ]
+      }
+    ]
+  },
+  "schemaVersion": "1.0.0",
+  "slider": {
+    "max": 100,
+    "min": 0,
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "questionDe": "Wie viel Prozent wirst du schaffen?"
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "verrückt, Kleid, Hemd: Wir lachen zusammen!",
+        "ar": "اليوم الخامس من الوحدة 15! (مجنون! ثوب! قميص!)"
+      },
+      "situation": {
+        "de": "verrückt, Kleid, Hemd — zusammen lachen.",
+        "ar": "مجنون! ثوب! قميص! — نضحك معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "verrückt (صفة بلا أداة!) وdas Kleid (محايد! والجمع Kleider!) وdas Hemd (محايد! والجمع Hemden!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: verrückt sein! das Kleid tragen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hose",
+          "schuh",
+          "schoen"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "verrückt",
+                "ar": "مجنون (مضحك!)"
+              },
+              {
+                "de": "Kleid",
+                "ar": "فستان"
+              },
+              {
+                "de": "Hemd",
+                "ar": "قميص"
+              }
+            ],
+            "why": "verrückt مجنون (مضحك!) (—! None!) · Kleid فستان (das! das!) · Hemd قميص (das! das!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "Hose",
+                "ar": "بنطال"
+              },
+              {
+                "de": "Schuh",
+                "ar": "حذاء"
+              },
+              {
+                "de": "schön",
+                "ar": "جميل/حسن"
+              }
+            ],
+            "why": "استدعاء سابق: Hose بنطال · Schuh حذاء · schön جميل/حسن"
+          },
+          {
+            "pairs": [
+              {
+                "de": "verrückt",
+                "ar": "مجنون (مضحك!)"
+              },
+              {
+                "de": "Hose",
+                "ar": "بنطال"
+              },
+              {
+                "de": "Kleid",
+                "ar": "فستان"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hose",
+          "schuh",
+          "schoen"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (فستان!)",
+            "a": "Kleid",
+            "why": "Kleid فستان (das! das!) — Meine Schwester mag dieses Kleid."
+          },
+          {
+            "q": "das ___ ist wichtig. (قميص!)",
+            "a": "Hemd",
+            "why": "Hemd قميص (das! das!) — Mein Vater trägt jeden Tag ein Hemd."
+          },
+          {
+            "q": "Diese ___ ist zu lang für mich.",
+            "a": "Hose",
+            "why": "الكلمة الناقصة «Hose» تعني «بنطال» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Meine ___ sind neu.",
+            "a": "Schuh",
+            "why": "الكلمة الناقصة «Schuh» تعني «حذاء» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das Foto ist sehr ___.",
+            "a": "schön",
+            "why": "الكلمة الناقصة «schön» تعني «جميل/حسن» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hose",
+          "schuh",
+          "schoen"
+        ],
+        "items": [
+          {
+            "q": "~~das Verrückt!~~",
+            "a": "Das ist verrückt.",
+            "why": "«verrückt» صفة — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~der Kleid!~~",
+            "a": "Das Kleid ist schön.",
+            "why": "العربية: «الثوب» مذكّر! والألمانية: das Kleid (محايد!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~die Hemd!~~",
+            "a": "Das Hemd ist weiß.",
+            "why": "العربية: «القميص» مذكّر! والألمانية: das Hemd (محايد!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Diese hose ist zu lang für mich.~~",
+            "a": "Diese Hose ist zu lang für mich.",
+            "why": "الخطأ في «hose»! الصواب «Hose» — راجع القاعدة (بنطال)."
+          },
+          {
+            "q": "~~Meine schuhe sind neu.~~",
+            "a": "Meine Schuhe sind neu.",
+            "why": "الخطأ في «schuh»! الصواب «Schuh» — راجع القاعدة (حذاء)."
+          },
+          {
+            "q": "~~Das Foto ist sehr schön.~~",
+            "a": "Das Foto ist sehr schön.",
+            "why": "الخطأ في «schön»! الصواب «schön» — راجع القاعدة (جميل/حسن)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hose",
+          "schuh",
+          "schoen"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـمجنون (مضحك!)! (جملتان!)",
+            "a": "Das ist verrückt! Meine Schwester mag dieses Kleid.",
+            "why": "مجنون (مضحك!) أولًا!"
+          },
+          {
+            "q": "تحدّث عن فستان! (جملتان!)",
+            "a": "Meine Schwester mag dieses Kleid. Das ist gut.",
+            "why": "فستان — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن قميص! (جملتان!)",
+            "a": "Mein Vater trägt jeden Tag ein Hemd. Hemd hilft.",
+            "why": "قميص — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «Hose» («بنطال») ثم تحدّث بها.",
+            "a": "Diese Hose ist zu lang für mich.",
+            "why": "استعمل «Hose» («بنطال») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «Schuh» («حذاء») ثم تحدّث بها.",
+            "a": "Meine Schuhe sind neu.",
+            "why": "استعمل «Schuh» («حذاء») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «schön» («جميل/حسن») ثم تحدّث بها.",
+            "a": "Das Foto ist sehr schön.",
+            "why": "استعمل «schön» («جميل/حسن») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hose",
+          "schuh",
+          "schoen"
+        ],
+        "items": [
+          {
+            "audioId": "word-verrueckt",
+            "speakText": "verrückt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مجنون (مضحك!)",
+              "فستان",
+              "قميص"
+            ],
+            "a": "مجنون (مضحك!)",
+            "why": "الصوت يقول «verrückt» — معناها «مجنون (مضحك!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-kleid",
+            "speakText": "das Kleid.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "فستان",
+              "قميص",
+              "مجنون (مضحك!)"
+            ],
+            "a": "فستان",
+            "why": "الصوت يقول «Kleid» — معناها «فستان». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-hemd",
+            "speakText": "das Hemd.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "قميص",
+              "مجنون (مضحك!)",
+              "فستان"
+            ],
+            "a": "قميص",
+            "why": "الصوت يقول «Hemd» — معناها «قميص». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-hose",
+            "speakText": "die Hose.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "بنطال",
+              "حذاء",
+              "مجنون (مضحك!)"
+            ],
+            "a": "بنطال",
+            "why": "الكلمة المسموعة «Hose» تعني «بنطال». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-schuh",
+            "speakText": "der Schuh.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "حذاء",
+              "جميل/حسن",
+              "فستان"
+            ],
+            "a": "حذاء",
+            "why": "الكلمة المسموعة «Schuh» تعني «حذاء». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-schoen",
+            "speakText": "schön.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "جميل/حسن",
+              "بنطال",
+              "قميص"
+            ],
+            "a": "جميل/حسن",
+            "why": "الكلمة المسموعة «schön» تعني «جميل/حسن». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-hose",
+            "speakText": "die Hose.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "بنطال",
+              "حذاء",
+              "مجنون (مضحك!)"
+            ],
+            "a": "بنطال",
+            "why": "الكلمة المسموعة «Hose» تعني «بنطال». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hose",
+          "schuh"
+        ],
+        "items": [
+          {
+            "audioId": "word-verrueckt",
+            "speakText": "verrückt.",
+            "a": "verrückt.",
+            "why": "اكتب ما تسمعه حرفياً: «verrückt» تعني «مجنون (مضحك!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kleid",
+            "speakText": "das Kleid.",
+            "a": "das Kleid.",
+            "why": "اكتب ما تسمعه حرفياً: «Kleid» تعني «فستان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hose",
+            "speakText": "die Hose.",
+            "a": "die Hose.",
+            "why": "اكتب ما تسمعه حرفياً: «Hose» تعني «بنطال». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schuh",
+            "speakText": "der Schuh.",
+            "a": "der Schuh.",
+            "why": "اكتب ما تسمعه حرفياً: «Schuh» تعني «حذاء». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "unit": 15,
+  "usedArsenalIds": [
+    "ars-perfekt"
+  ],
+  "warmup": {
+    "cardIds": [
+      "hose",
+      "schuh",
+      "schoen"
+    ]
+  },
+  "ziel": {
+    "de": "Das ist verrückt: das Kleid ist schön und das Hemd ist weiß!",
+    "ar": "الوحدة 15 (الكلمات الرسمية!) اليوم الخامس: مجنون والثوب والقميص!"
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das ist verrückt! Meine Schwester mag dieses Kleid. Mein Vater trägt jeden Tag ein Hemd. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية!) اليوم الخامس: مجنون والثوب والقميص! نتعلّم اليوم: مجنون (مضحك!) وفستان وقميص!"
+    },
+    "srsBundleWordIds": [
+      "verrueckt",
+      "kleid",
+      "hemd"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das Verrückt!",
+          "de": "~~das Verrückt ist groß.~~"
+        },
+        "correct": {
+          "ar": "verrückt!",
+          "de": "Das ist verrückt."
+        },
+        "exercise": {
+          "q": "Das ist ___!",
+          "a": "بلا أداة!"
+        },
+        "whyArabicSpeakerFails": "«verrückt» صفة — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Kleid!",
+          "de": "~~der Kleid ist schön.~~"
+        },
+        "correct": {
+          "ar": "das Kleid!",
+          "de": "Das Kleid ist schön."
+        },
+        "exercise": {
+          "q": "___ Kleid ist schön.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الثوب» مذكّر! والألمانية: das Kleid (محايد!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Hemd!",
+          "de": "~~die Hemd ist weiß.~~"
+        },
+        "correct": {
+          "ar": "das Hemd!",
+          "de": "Das Hemd ist weiß."
+        },
+        "exercise": {
+          "q": "___ Hemd ist weiß.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «القميص» مذكّر! والألمانية: das Hemd (محايد!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  }
+}
