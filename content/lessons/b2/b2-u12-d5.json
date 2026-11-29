@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d5",
+  "level": "B2",
+  "unit": 12,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Das Tempo ist hoch: der Rhythmus ist gut und der Takt ist gleich!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الخامس: السرعة والإيقاع والنبض الثابت!"
+  },
+  "canDoDaily": [
+    "يصف السرعة! (das Tempo!)",
+    "يصف الإيقاع الثابت! (der Rhythmus! der Takt!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "zeit",
+      "minute",
+      "stunde"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«السرعة عالية.»؟"
+        },
+        "choices": [
+          "Das Tempo ist hoch.",
+          "Die Tempo ist hoch.",
+          "Der Tempo ist hoch."
+        ],
+        "answer": "Das Tempo ist hoch.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الإيقاع جيد.»؟"
+        },
+        "choices": [
+          "Der Rhythmus ist gut.",
+          "Das Rhythmus ist gut.",
+          "Die Rhythmus ist gut."
+        ],
+        "answer": "Der Rhythmus ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "tempo",
+      "rhythmus",
+      "takt"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Tempo, Rhythmus, Takt: Wir machen zusammen!",
+        "ar": "اليوم الخامس من الوحدة 12! (السرعة! الإيقاع! النبض!)"
+      },
+      "situation": {
+        "de": "Tempo, Rhythmus, Takt — zusammen machen.",
+        "ar": "سرعة! إيقاع! نبض! — نعمل معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "das Tempo (محايد! والجمع Tempi إيطالي!) وder Rhythmus (مذكّر! والجمع Rhythmen!) وder Takt (مذكّر! والجمع Takte!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: das Tempo haben! im Takt bleiben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeit",
+          "minute",
+          "stunde"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "das Tempo",
+                "ar": "السرعة (الوتيرة)"
+              },
+              {
+                "de": "der Rhythmus",
+                "ar": "الإيقاع"
+              },
+              {
+                "de": "der Takt",
+                "ar": "النبض (الإيقاع الثابت)"
+              }
+            ],
+            "why": "das Tempo السرعة (الوتيرة) (das! das!) · der Rhythmus الإيقاع (der! der!) · der Takt النبض (الإيقاع الثابت) (der! der!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Zeit",
+                "ar": "الوقت"
+              },
+              {
+                "de": "die Minute",
+                "ar": "الدقيقة"
+              },
+              {
+                "de": "die Stunde",
+                "ar": "الساعة (الوحدة: 60 دقيقة)"
+              }
+            ],
+            "why": "استدعاء سابق: die Zeit الوقت · die Minute الدقيقة · die Stunde الساعة (الوحدة: 60 دقيقة)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Tempo",
+                "ar": "السرعة (الوتيرة)"
+              },
+              {
+                "de": "die Zeit",
+                "ar": "الوقت"
+              },
+              {
+                "de": "der Rhythmus",
+                "ar": "الإيقاع"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeit",
+          "minute",
+          "stunde"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (السرعة (الوتيرة)!)",
+            "a": "Tempo",
+            "why": "das Tempo السرعة (الوتيرة) (das! das!) — Das Tempo ist hoch."
+          },
+          {
+            "q": "der ___ ist wichtig. (الإيقاع!)",
+            "a": "Rhythmus",
+            "why": "der Rhythmus الإيقاع (der! der!) — Der Rhythmus ist gut."
+          },
+          {
+            "q": "der ___ ist wichtig. (النبض (الإيقاع الثابت)!)",
+            "a": "Takt",
+            "why": "der Takt النبض (الإيقاع الثابت) (der! der!) — Der Takt ist gleich."
+          },
+          {
+            "q": "Ich habe ___.",
+            "a": "Zeit",
+            "why": "الكلمة الناقصة «Zeit» تعني «الوقت» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Fünf ___, bitte!",
+            "a": "Minute",
+            "why": "الكلمة الناقصة «Minute» تعني «الدقيقة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ hat sechzig Minuten.",
+            "a": "Stunde",
+            "why": "الكلمة الناقصة «Stunde» تعني «الساعة (الوحدة: 60 دقيقة)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeit",
+          "minute",
+          "stunde"
+        ],
+        "items": [
+          {
+            "q": "~~der Tempo!~~",
+            "a": "Das Tempo ist hoch.",
+            "why": "العربية: «السرعة» مؤنثة! والألمانية: das Tempo (محايد! لاتيني!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Rhythmus!~~",
+            "a": "Der Rhythmus ist gut.",
+            "why": "الألمانية: der Rhythmus (der! مذكّر لاتيني على -us!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Takt!~~",
+            "a": "Der Takt ist gleich.",
+            "why": "العربية: «النبض» محايد! والألمانية: der Takt (der! مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich habe zeit.~~",
+            "a": "Ich habe Zeit.",
+            "why": "الخطأ في «zeit»! الصواب «Zeit» — راجع القاعدة (الوقت)."
+          },
+          {
+            "q": "~~Fünf minuten, bitte!~~",
+            "a": "Fünf Minuten, bitte!",
+            "why": "الخطأ في «minute»! الصواب «Minute» — راجع القاعدة (الدقيقة)."
+          },
+          {
+            "q": "~~Die stunde hat sechzig Minuten.~~",
+            "a": "Die Stunde hat sechzig Minuten.",
+            "why": "الخطأ في «stunde»! الصواب «Stunde» — راجع القاعدة (الساعة (الوحدة: 60 دقيقة))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "zeit",
+          "minute",
+          "stunde"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالسرعة (الوتيرة)! (جملتان!)",
+            "a": "Das Tempo ist hoch. Der Rhythmus ist gut.",
+            "why": "السرعة (الوتيرة) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الإيقاع! (جملتان!)",
+            "a": "Der Rhythmus ist gut. Das ist gut.",
+            "why": "الإيقاع — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن النبض (الإيقاع الثابت)! (جملتان!)",
+            "a": "Der Takt ist gleich. der Takt hilft.",
+            "why": "النبض (الإيقاع الثابت) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Zeit» («الوقت») ثم تحدّث بها.",
+            "a": "Ich habe Zeit.",
+            "why": "استعمل «die Zeit» («الوقت») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Minute» («الدقيقة») ثم تحدّث بها.",
+            "a": "Fünf Minuten, bitte!",
+            "why": "استعمل «die Minute» («الدقيقة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Stunde» («الساعة (الوحدة: 60 دقيقة)») ثم تحدّث بها.",
+            "a": "Die Stunde hat sechzig Minuten.",
+            "why": "استعمل «die Stunde» («الساعة (الوحدة: 60 دقيقة)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "zeit",
+          "minute",
+          "stunde"
+        ],
+        "items": [
+          {
+            "audioId": "word-tempo",
+            "speakText": "das Tempo.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السرعة (الوتيرة)",
+              "الإيقاع",
+              "النبض (الإيقاع الثابت)"
+            ],
+            "a": "السرعة (الوتيرة)",
+            "why": "الصوت يقول «das Tempo» — معناها «السرعة (الوتيرة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-rhythmus",
+            "speakText": "der Rhythmus.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإيقاع",
+              "النبض (الإيقاع الثابت)",
+              "السرعة (الوتيرة)"
+            ],
+            "a": "الإيقاع",
+            "why": "الصوت يقول «der Rhythmus» — معناها «الإيقاع». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-takt",
+            "speakText": "der Takt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النبض (الإيقاع الثابت)",
+              "السرعة (الوتيرة)",
+              "الإيقاع"
+            ],
+            "a": "النبض (الإيقاع الثابت)",
+            "why": "الصوت يقول «der Takt» — معناها «النبض (الإيقاع الثابت)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-zeit",
+            "speakText": "die Zeit.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الوقت",
+              "الدقيقة",
+              "السرعة (الوتيرة)"
+            ],
+            "a": "الوقت",
+            "why": "الكلمة المسموعة «die Zeit» تعني «الوقت». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-minute",
+            "speakText": "die Minute.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الدقيقة",
+              "الساعة (الوحدة: 60 دقيقة)",
+              "الإيقاع"
+            ],
+            "a": "الدقيقة",
+            "why": "الكلمة المسموعة «die Minute» تعني «الدقيقة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-stunde",
+            "speakText": "die Stunde.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الساعة (الوحدة: 60 دقيقة)",
+              "الوقت",
+              "النبض (الإيقاع الثابت)"
+            ],
+            "a": "الساعة (الوحدة: 60 دقيقة)",
+            "why": "الكلمة المسموعة «die Stunde» تعني «الساعة (الوحدة: 60 دقيقة)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeit",
+            "speakText": "die Zeit.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الوقت",
+              "الدقيقة",
+              "السرعة (الوتيرة)"
+            ],
+            "a": "الوقت",
+            "why": "الكلمة المسموعة «die Zeit» تعني «الوقت». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "zeit",
+          "minute"
+        ],
+        "items": [
+          {
+            "audioId": "word-tempo",
+            "speakText": "das Tempo.",
+            "a": "das Tempo",
+            "why": "اكتب ما تسمعه حرفياً: «das Tempo» تعني «السرعة (الوتيرة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-rhythmus",
+            "speakText": "der Rhythmus.",
+            "a": "der Rhythmus",
+            "why": "اكتب ما تسمعه حرفياً: «der Rhythmus» تعني «الإيقاع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeit",
+            "speakText": "die Zeit.",
+            "a": "die Zeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Zeit» تعني «الوقت». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-minute",
+            "speakText": "die Minute.",
+            "a": "die Minute",
+            "why": "اكتب ما تسمعه حرفياً: «die Minute» تعني «الدقيقة». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«السرعة (الوتيرة)»؟",
+            "a": "das Tempo"
+          },
+          {
+            "q": "«الإيقاع»؟",
+            "a": "der Rhythmus"
+          },
+          {
+            "q": "«النبض (الإيقاع الثابت)»؟",
+            "a": "der Takt"
+          },
+          {
+            "q": "«السرعة عالية.»؟",
+            "a": "Das Tempo ist hoch."
+          },
+          {
+            "q": "«الإيقاع جيد.»؟",
+            "a": "Der Rhythmus ist gut."
+          },
+          {
+            "q": "«الإيقاع ثابت.»؟",
+            "a": "Der Takt ist gleich."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "das Tempo",
+            "a": "السرعة (الوتيرة)"
+          },
+          {
+            "q": "der Rhythmus",
+            "a": "الإيقاع"
+          },
+          {
+            "q": "der Takt",
+            "a": "النبض (الإيقاع الثابت)"
+          },
+          {
+            "q": "«الإيقاع ثابت.»؟",
+            "a": "Der Takt ist gleich."
+          },
+          {
+            "q": "«الإيقاع جيد.»؟",
+            "a": "Der Rhythmus ist gut."
+          },
+          {
+            "q": "«السرعة عالية.»؟",
+            "a": "Das Tempo ist hoch."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«النبض (الإيقاع الثابت)»؟",
+            "a": "der Takt"
+          },
+          {
+            "q": "«الإيقاع»؟",
+            "a": "der Rhythmus"
+          },
+          {
+            "q": "«السرعة (الوتيرة)»؟",
+            "a": "das Tempo"
+          },
+          {
+            "q": "das Tempo",
+            "a": "السرعة (الوتيرة)"
+          },
+          {
+            "q": "der Rhythmus",
+            "a": "الإيقاع"
+          },
+          {
+            "q": "der Takt",
+            "a": "النبض (الإيقاع الثابت)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das Tempo ist hoch. Der Rhythmus ist gut. Der Takt ist gleich. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الخامس: السرعة والإيقاع والنبض الثابت! نتعلّم اليوم: السرعة (الوتيرة) والإيقاع والنبض (الإيقاع الثابت)!"
+    },
+    "srsBundleWordIds": [
+      "tempo",
+      "rhythmus",
+      "takt"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Tempo!",
+          "de": "~~der Tempo ist hoch.~~"
+        },
+        "correct": {
+          "ar": "das Tempo!",
+          "de": "Das Tempo ist hoch."
+        },
+        "exercise": {
+          "q": "___ Tempo ist hoch.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «السرعة» مؤنثة! والألمانية: das Tempo (محايد! لاتيني!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Rhythmus!",
+          "de": "~~die Rhythmus ist gut.~~"
+        },
+        "correct": {
+          "ar": "der Rhythmus!",
+          "de": "Der Rhythmus ist gut."
+        },
+        "exercise": {
+          "q": "___ Rhythmus ist gut.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Rhythmus (der! مذكّر لاتيني على -us!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Takt!",
+          "de": "~~das Takt ist gleich.~~"
+        },
+        "correct": {
+          "ar": "der Takt!",
+          "de": "Der Takt ist gleich."
+        },
+        "exercise": {
+          "q": "___ Takt ist gleich.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «النبض» محايد! والألمانية: der Takt (der! مذكّر!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Tempo",
+      "https://www.duden.de/rechtschreibung/Rhythmus",
+      "https://www.duden.de/rechtschreibung/Takt"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-tempo",
+    "word-rhythmus",
+    "word-takt"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) السرعة",
+    "goetheWordListOverlap": [
+      "tempo",
+      "rhythmus",
+      "takt"
+    ]
+  }
+}

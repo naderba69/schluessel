@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d4",
+  "level": "B2",
+  "unit": 12,
+  "day": 4,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Simulation ist wichtig: die Probeprüfung ist morgen und die Musterklausur ist lang!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الرابع: المحاكاة والامتحان التجريبي والورقة النموذجية!"
+  },
+  "canDoDaily": [
+    "يصف المحاكاة! (die Simulation!)",
+    "يصف الامتحان التجريبي والورقة النموذجية! (die Probeprüfung! die Musterklausur!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "pruefung",
+      "aufgabe",
+      "heft"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«المحاكاة مهمة.»؟"
+        },
+        "choices": [
+          "Die Simulation ist wichtig.",
+          "Der Simulation ist wichtig.",
+          "Das Simulation ist wichtig."
+        ],
+        "answer": "Die Simulation ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الامتحان التجريبي غدًا.»؟"
+        },
+        "choices": [
+          "Die Probeprüfung ist morgen.",
+          "Der Probeprüfung ist morgen.",
+          "Das Probeprüfung ist morgen."
+        ],
+        "answer": "Die Probeprüfung ist morgen.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "simulation",
+      "probepruefung",
+      "musterklausur"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s4"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Simulation, Probeprüfung, Musterklausur: Wir schreiben zusammen!",
+        "ar": "اليوم الرابع من الوحدة 12! (المحاكاة! التجريبي! النموذجية!)"
+      },
+      "situation": {
+        "de": "Simulation, Probeprüfung, Musterklausur — zusammen schreiben.",
+        "ar": "محاكاة! تجريبي! نموذجية! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Simulation (مؤنثة! والجمع Simulationen!) وdie Probeprüfung (مؤنثة! والجمع Probeprüfungen!) وdie Musterklausur (مؤنثة! والجمع Musterklausuren!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Simulation machen! eine Musterklausur lesen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe",
+          "heft"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Simulation",
+                "ar": "المحاكاة"
+              },
+              {
+                "de": "die Probeprüfung",
+                "ar": "الامتحان التجريبي"
+              },
+              {
+                "de": "die Musterklausur",
+                "ar": "الورقة النموذجية (الامتحان النموذجي)"
+              }
+            ],
+            "why": "die Simulation المحاكاة (die! die!) · die Probeprüfung الامتحان التجريبي (die! -ung مؤنثة!) · die Musterklausur الورقة النموذجية (الامتحان النموذجي) (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Prüfung",
+                "ar": "الامتحان"
+              },
+              {
+                "de": "die Aufgabe",
+                "ar": "مهمة"
+              },
+              {
+                "de": "das Heft",
+                "ar": "كراس"
+              }
+            ],
+            "why": "استدعاء سابق: die Prüfung الامتحان · die Aufgabe مهمة · das Heft كراس"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Simulation",
+                "ar": "المحاكاة"
+              },
+              {
+                "de": "die Prüfung",
+                "ar": "الامتحان"
+              },
+              {
+                "de": "die Probeprüfung",
+                "ar": "الامتحان التجريبي"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe",
+          "heft"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (المحاكاة!)",
+            "a": "Simulation",
+            "why": "die Simulation المحاكاة (die! die!) — Die Simulation ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (الامتحان التجريبي!)",
+            "a": "Probeprüfung",
+            "why": "die Probeprüfung الامتحان التجريبي (die! -ung مؤنثة!) — Die Probeprüfung ist morgen."
+          },
+          {
+            "q": "die ___ ist wichtig. (الورقة النموذجية (الامتحان النموذجي)!)",
+            "a": "Musterklausur",
+            "why": "die Musterklausur الورقة النموذجية (الامتحان النموذجي) (die! die!) — Die Musterklausur ist lang."
+          },
+          {
+            "q": "Die ___ ist bald.",
+            "a": "Prüfung",
+            "why": "الكلمة الناقصة «Prüfung» تعني «الامتحان» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist die ___.",
+            "a": "Aufgabe",
+            "why": "الكلمة الناقصة «Aufgabe» تعني «مهمة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich habe ins ___ geschrieben.",
+            "a": "Heft",
+            "why": "الكلمة الناقصة «Heft» تعني «كراس» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe",
+          "heft"
+        ],
+        "items": [
+          {
+            "q": "~~der Simulation!~~",
+            "a": "Die Simulation ist wichtig.",
+            "why": "العربية: «المحاكاة» مذكّرة! والألمانية: die Simulation (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Probeprüfung!~~",
+            "a": "Die Probeprüfung ist morgen.",
+            "why": "الألمانية: die Probeprüfung (die! مركّبة على -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Musterklausur!~~",
+            "a": "Die Musterklausur ist lang.",
+            "why": "العربية: «الورقة» مذكّرة! والألمانية: die Musterklausur (die! مركّبة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die prüfung ist bald.~~",
+            "a": "Die Prüfung ist bald.",
+            "why": "الخطأ في «prüfung»! الصواب «Prüfung» — راجع القاعدة (الامتحان)."
+          },
+          {
+            "q": "~~Das ist die aufgabe.~~",
+            "a": "Das ist die Aufgabe.",
+            "why": "الخطأ في «aufgabe»! الصواب «Aufgabe» — راجع القاعدة (مهمة)."
+          },
+          {
+            "q": "~~Ich habe ins heft geschrieben.~~",
+            "a": "Ich habe ins Heft geschrieben.",
+            "why": "الخطأ في «heft»! الصواب «Heft» — راجع القاعدة (كراس)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe",
+          "heft"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالمحاكاة! (جملتان!)",
+            "a": "Die Simulation ist wichtig. Die Probeprüfung ist morgen.",
+            "why": "المحاكاة أولًا!"
+          },
+          {
+            "q": "تحدّث عن الامتحان التجريبي! (جملتان!)",
+            "a": "Die Probeprüfung ist morgen. Das ist gut.",
+            "why": "الامتحان التجريبي — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الورقة النموذجية (الامتحان النموذجي)! (جملتان!)",
+            "a": "Die Musterklausur ist lang. die Musterklausur hilft.",
+            "why": "الورقة النموذجية (الامتحان النموذجي) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Prüfung» («الامتحان») ثم تحدّث بها.",
+            "a": "Die Prüfung ist bald.",
+            "why": "استعمل «die Prüfung» («الامتحان») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Aufgabe» («مهمة») ثم تحدّث بها.",
+            "a": "Das ist die Aufgabe.",
+            "why": "استعمل «die Aufgabe» («مهمة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Heft» («كراس») ثم تحدّث بها.",
+            "a": "Ich habe ins Heft geschrieben.",
+            "why": "استعمل «das Heft» («كراس») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe",
+          "heft"
+        ],
+        "items": [
+          {
+            "audioId": "word-simulation",
+            "speakText": "die Simulation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المحاكاة",
+              "الامتحان التجريبي",
+              "الورقة النموذجية (الامتحان النموذجي)"
+            ],
+            "a": "المحاكاة",
+            "why": "الصوت يقول «die Simulation» — معناها «المحاكاة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-probepruefung",
+            "speakText": "die Probeprüfung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الامتحان التجريبي",
+              "الورقة النموذجية (الامتحان النموذجي)",
+              "المحاكاة"
+            ],
+            "a": "الامتحان التجريبي",
+            "why": "الصوت يقول «die Probeprüfung» — معناها «الامتحان التجريبي». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-musterklausur",
+            "speakText": "die Musterklausur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الورقة النموذجية (الامتحان النموذجي)",
+              "المحاكاة",
+              "الامتحان التجريبي"
+            ],
+            "a": "الورقة النموذجية (الامتحان النموذجي)",
+            "why": "الصوت يقول «die Musterklausur» — معناها «الورقة النموذجية (الامتحان النموذجي)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الامتحان",
+              "مهمة",
+              "المحاكاة"
+            ],
+            "a": "الامتحان",
+            "why": "الكلمة المسموعة «die Prüfung» تعني «الامتحان». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-aufgabe",
+            "speakText": "die Aufgabe.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "مهمة",
+              "كراس",
+              "الامتحان التجريبي"
+            ],
+            "a": "مهمة",
+            "why": "الكلمة المسموعة «die Aufgabe» تعني «مهمة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-heft",
+            "speakText": "das Heft.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "كراس",
+              "الامتحان",
+              "الورقة النموذجية (الامتحان النموذجي)"
+            ],
+            "a": "كراس",
+            "why": "الكلمة المسموعة «das Heft» تعني «كراس». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الامتحان",
+              "مهمة",
+              "المحاكاة"
+            ],
+            "a": "الامتحان",
+            "why": "الكلمة المسموعة «die Prüfung» تعني «الامتحان». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "pruefung",
+          "aufgabe"
+        ],
+        "items": [
+          {
+            "audioId": "word-simulation",
+            "speakText": "die Simulation.",
+            "a": "die Simulation",
+            "why": "اكتب ما تسمعه حرفياً: «die Simulation» تعني «المحاكاة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-probepruefung",
+            "speakText": "die Probeprüfung.",
+            "a": "die Probeprüfung",
+            "why": "اكتب ما تسمعه حرفياً: «die Probeprüfung» تعني «الامتحان التجريبي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "a": "die Prüfung",
+            "why": "اكتب ما تسمعه حرفياً: «die Prüfung» تعني «الامتحان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-aufgabe",
+            "speakText": "die Aufgabe.",
+            "a": "die Aufgabe",
+            "why": "اكتب ما تسمعه حرفياً: «die Aufgabe» تعني «مهمة». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«المحاكاة»؟",
+            "a": "die Simulation"
+          },
+          {
+            "q": "«الامتحان التجريبي»؟",
+            "a": "die Probeprüfung"
+          },
+          {
+            "q": "«الورقة النموذجية (الامتحان النموذجي)»؟",
+            "a": "die Musterklausur"
+          },
+          {
+            "q": "«المحاكاة مهمة.»؟",
+            "a": "Die Simulation ist wichtig."
+          },
+          {
+            "q": "«الامتحان التجريبي غدًا.»؟",
+            "a": "Die Probeprüfung ist morgen."
+          },
+          {
+            "q": "«الورقة النموذجية طويلة.»؟",
+            "a": "Die Musterklausur ist lang."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Simulation",
+            "a": "المحاكاة"
+          },
+          {
+            "q": "die Probeprüfung",
+            "a": "الامتحان التجريبي"
+          },
+          {
+            "q": "die Musterklausur",
+            "a": "الورقة النموذجية (الامتحان النموذجي)"
+          },
+          {
+            "q": "«الورقة النموذجية طويلة.»؟",
+            "a": "Die Musterklausur ist lang."
+          },
+          {
+            "q": "«الامتحان التجريبي غدًا.»؟",
+            "a": "Die Probeprüfung ist morgen."
+          },
+          {
+            "q": "«المحاكاة مهمة.»؟",
+            "a": "Die Simulation ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الورقة النموذجية (الامتحان النموذجي)»؟",
+            "a": "die Musterklausur"
+          },
+          {
+            "q": "«الامتحان التجريبي»؟",
+            "a": "die Probeprüfung"
+          },
+          {
+            "q": "«المحاكاة»؟",
+            "a": "die Simulation"
+          },
+          {
+            "q": "die Simulation",
+            "a": "المحاكاة"
+          },
+          {
+            "q": "die Probeprüfung",
+            "a": "الامتحان التجريبي"
+          },
+          {
+            "q": "die Musterklausur",
+            "a": "الورقة النموذجية (الامتحان النموذجي)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Simulation ist wichtig. Die Probeprüfung ist morgen. Die Musterklausur ist lang. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الرابع: المحاكاة والامتحان التجريبي والورقة النموذجية! نتعلّم اليوم: المحاكاة والامتحان التجريبي والورقة النموذجية (الامتحان النموذجي)!"
+    },
+    "srsBundleWordIds": [
+      "simulation",
+      "probepruefung",
+      "musterklausur"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Simulation!",
+          "de": "~~der Simulation ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Simulation!",
+          "de": "Die Simulation ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Simulation ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المحاكاة» مذكّرة! والألمانية: die Simulation (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Probeprüfung!",
+          "de": "~~das Probeprüfung ist morgen.~~"
+        },
+        "correct": {
+          "ar": "die Probeprüfung!",
+          "de": "Die Probeprüfung ist morgen."
+        },
+        "exercise": {
+          "q": "___ Probeprüfung ist morgen.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Probeprüfung (die! مركّبة على -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Musterklausur!",
+          "de": "~~der Musterklausur ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Musterklausur!",
+          "de": "Die Musterklausur ist lang."
+        },
+        "exercise": {
+          "q": "___ Musterklausur ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الورقة» مذكّرة! والألمانية: die Musterklausur (die! مركّبة!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Simulation",
+      "https://www.duden.de/rechtschreibung/Probepruefung",
+      "https://www.duden.de/rechtschreibung/Musterklausur"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-simulation",
+    "word-probepruefung",
+    "word-musterklausur"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) المحاكاة",
+    "goetheWordListOverlap": [
+      "simulation",
+      "probepruefung",
+      "musterklausur"
+    ]
+  }
+}

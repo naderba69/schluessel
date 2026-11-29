@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d2",
+  "level": "B2",
+  "unit": 12,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Aufregung ist groß: die Stille ist gut und die Beharrlichkeit ist wichtig!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الثاني: الانفعال والصمت والمثابرة!"
+  },
+  "canDoDaily": [
+    "يصف الانفعال والصمت! (die Aufregung! die Stille!)",
+    "يصف المثابرة! (die Beharrlichkeit!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "geduld",
+      "mut",
+      "angst"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الانفعال كبير.»؟"
+        },
+        "choices": [
+          "Die Aufregung ist groß.",
+          "Der Aufregung ist groß.",
+          "Das Aufregung ist groß."
+        ],
+        "answer": "Die Aufregung ist groß.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«المثابرة مهمة.»؟"
+        },
+        "choices": [
+          "Die Beharrlichkeit ist wichtig.",
+          "Der Beharrlichkeit ist wichtig.",
+          "Das Beharrlichkeit ist wichtig."
+        ],
+        "answer": "Die Beharrlichkeit ist wichtig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "aufregung",
+      "stille",
+      "beharrlichkeit"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Aufregung, Stille, Beharrlichkeit: Wir bleiben zusammen!",
+        "ar": "اليوم الثاني من الوحدة 12! (الانفعال! الصمت! المثابرة!)"
+      },
+      "situation": {
+        "de": "Aufregung, Stille, Beharrlichkeit — zusammen bleiben.",
+        "ar": "انفعال! صمت! مثابرة! — نبقى معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Aufregung (مؤنثة! والجمع Aufregungen!) وdie Stille (مؤنثة! والجمع Stillen نادر!) وdie Beharrlichkeit (مؤنثة! والجمع Beharrlichkeiten!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Aufregung haben! die Beharrlichkeit haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "geduld",
+          "mut",
+          "angst"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Aufregung",
+                "ar": "الانفعال (القلق)"
+              },
+              {
+                "de": "die Stille",
+                "ar": "الصمت (الهدوء)"
+              },
+              {
+                "de": "die Beharrlichkeit",
+                "ar": "المثابرة"
+              }
+            ],
+            "why": "die Aufregung الانفعال (القلق) (die! -ung مؤنثة!) · die Stille الصمت (الهدوء) (die! -e مؤنثة!) · die Beharrlichkeit المثابرة (die! -keit مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Geduld",
+                "ar": "صبر"
+              },
+              {
+                "de": "der Mut",
+                "ar": "الشجاعة"
+              },
+              {
+                "de": "die Angst",
+                "ar": "خوف"
+              }
+            ],
+            "why": "استدعاء سابق: die Geduld صبر · der Mut الشجاعة · die Angst خوف"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Aufregung",
+                "ar": "الانفعال (القلق)"
+              },
+              {
+                "de": "die Geduld",
+                "ar": "صبر"
+              },
+              {
+                "de": "die Stille",
+                "ar": "الصمت (الهدوء)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "geduld",
+          "mut",
+          "angst"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الانفعال (القلق)!)",
+            "a": "Aufregung",
+            "why": "die Aufregung الانفعال (القلق) (die! -ung مؤنثة!) — Die Aufregung ist groß."
+          },
+          {
+            "q": "die ___ ist wichtig. (الصمت (الهدوء)!)",
+            "a": "Stille",
+            "why": "die Stille الصمت (الهدوء) (die! -e مؤنثة!) — In der Stille ist Ruhe."
+          },
+          {
+            "q": "die ___ ist wichtig. (المثابرة!)",
+            "a": "Beharrlichkeit",
+            "why": "die Beharrlichkeit المثابرة (die! -keit مؤنثة!) — Die Beharrlichkeit ist wichtig."
+          },
+          {
+            "q": "Bitte haben Sie ___!",
+            "a": "Geduld",
+            "why": "الكلمة الناقصة «Geduld» تعني «صبر» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist wichtig.",
+            "a": "Mut",
+            "why": "الكلمة الناقصة «Mut» تعني «الشجاعة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich hatte ___.",
+            "a": "Angst",
+            "why": "الكلمة الناقصة «Angst» تعني «خوف» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "geduld",
+          "mut",
+          "angst"
+        ],
+        "items": [
+          {
+            "q": "~~der Aufregung!~~",
+            "a": "Die Aufregung ist groß.",
+            "why": "العربية: «الانفعال» مذكّر! والألمانية: die Aufregung (die! مركّبة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Stille!~~",
+            "a": "Die Stille ist gut.",
+            "why": "الألمانية: die Stille (die! مؤنثة على -e!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Beharrlichkeit!~~",
+            "a": "Die Beharrlichkeit ist wichtig.",
+            "why": "العربية: «المثابرة» مذكّرة! والألمانية: die Beharrlichkeit (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Bitte haben Sie geduld!~~",
+            "a": "Bitte haben Sie Geduld!",
+            "why": "الخطأ في «geduld»! الصواب «Geduld» — راجع القاعدة (صبر)."
+          },
+          {
+            "q": "~~Der mut ist wichtig.~~",
+            "a": "Der Mut ist wichtig.",
+            "why": "الخطأ في «mut»! الصواب «Mut» — راجع القاعدة (الشجاعة)."
+          },
+          {
+            "q": "~~Ich hatte angst.~~",
+            "a": "Ich hatte Angst.",
+            "why": "الخطأ في «angst»! الصواب «Angst» — راجع القاعدة (خوف)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "geduld",
+          "mut",
+          "angst"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالانفعال (القلق)! (جملتان!)",
+            "a": "Die Aufregung ist groß. In der Stille ist Ruhe.",
+            "why": "الانفعال (القلق) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الصمت (الهدوء)! (جملتان!)",
+            "a": "In der Stille ist Ruhe. Das ist gut.",
+            "why": "الصمت (الهدوء) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن المثابرة! (جملتان!)",
+            "a": "Die Beharrlichkeit ist wichtig. die Beharrlichkeit hilft.",
+            "why": "المثابرة — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Geduld» («صبر») ثم تحدّث بها.",
+            "a": "Bitte haben Sie Geduld!",
+            "why": "استعمل «die Geduld» («صبر») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Mut» («الشجاعة») ثم تحدّث بها.",
+            "a": "Der Mut ist wichtig.",
+            "why": "استعمل «der Mut» («الشجاعة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Angst» («خوف») ثم تحدّث بها.",
+            "a": "Ich hatte Angst.",
+            "why": "استعمل «die Angst» («خوف») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "geduld",
+          "mut",
+          "angst"
+        ],
+        "items": [
+          {
+            "audioId": "word-aufregung",
+            "speakText": "die Aufregung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الانفعال (القلق)",
+              "الصمت (الهدوء)",
+              "المثابرة"
+            ],
+            "a": "الانفعال (القلق)",
+            "why": "الصوت يقول «die Aufregung» — معناها «الانفعال (القلق)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-stille",
+            "speakText": "die Stille.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الصمت (الهدوء)",
+              "المثابرة",
+              "الانفعال (القلق)"
+            ],
+            "a": "الصمت (الهدوء)",
+            "why": "الصوت يقول «die Stille» — معناها «الصمت (الهدوء)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-beharrlichkeit",
+            "speakText": "die Beharrlichkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المثابرة",
+              "الانفعال (القلق)",
+              "الصمت (الهدوء)"
+            ],
+            "a": "المثابرة",
+            "why": "الصوت يقول «die Beharrlichkeit» — معناها «المثابرة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-geduld",
+            "speakText": "die Geduld.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "صبر",
+              "الشجاعة",
+              "الانفعال (القلق)"
+            ],
+            "a": "صبر",
+            "why": "الكلمة المسموعة «die Geduld» تعني «صبر». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-mut",
+            "speakText": "der Mut.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الشجاعة",
+              "خوف",
+              "الصمت (الهدوء)"
+            ],
+            "a": "الشجاعة",
+            "why": "الكلمة المسموعة «der Mut» تعني «الشجاعة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-angst",
+            "speakText": "die Angst.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "خوف",
+              "صبر",
+              "المثابرة"
+            ],
+            "a": "خوف",
+            "why": "الكلمة المسموعة «die Angst» تعني «خوف». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-geduld",
+            "speakText": "die Geduld.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "صبر",
+              "الشجاعة",
+              "الانفعال (القلق)"
+            ],
+            "a": "صبر",
+            "why": "الكلمة المسموعة «die Geduld» تعني «صبر». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "geduld",
+          "mut"
+        ],
+        "items": [
+          {
+            "audioId": "word-aufregung",
+            "speakText": "die Aufregung.",
+            "a": "die Aufregung",
+            "why": "اكتب ما تسمعه حرفياً: «die Aufregung» تعني «الانفعال (القلق)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-stille",
+            "speakText": "die Stille.",
+            "a": "die Stille",
+            "why": "اكتب ما تسمعه حرفياً: «die Stille» تعني «الصمت (الهدوء)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geduld",
+            "speakText": "die Geduld.",
+            "a": "die Geduld",
+            "why": "اكتب ما تسمعه حرفياً: «die Geduld» تعني «صبر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mut",
+            "speakText": "der Mut.",
+            "a": "der Mut",
+            "why": "اكتب ما تسمعه حرفياً: «der Mut» تعني «الشجاعة». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الانفعال (القلق)»؟",
+            "a": "die Aufregung"
+          },
+          {
+            "q": "«الصمت (الهدوء)»؟",
+            "a": "die Stille"
+          },
+          {
+            "q": "«المثابرة»؟",
+            "a": "die Beharrlichkeit"
+          },
+          {
+            "q": "«الانفعال كبير.»؟",
+            "a": "Die Aufregung ist groß."
+          },
+          {
+            "q": "«في الصمت راحة.»؟",
+            "a": "In der Stille ist Ruhe."
+          },
+          {
+            "q": "«المثابرة مهمة.»؟",
+            "a": "Die Beharrlichkeit ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Aufregung",
+            "a": "الانفعال (القلق)"
+          },
+          {
+            "q": "die Stille",
+            "a": "الصمت (الهدوء)"
+          },
+          {
+            "q": "die Beharrlichkeit",
+            "a": "المثابرة"
+          },
+          {
+            "q": "«المثابرة مهمة.»؟",
+            "a": "Die Beharrlichkeit ist wichtig."
+          },
+          {
+            "q": "«في الصمت راحة.»؟",
+            "a": "In der Stille ist Ruhe."
+          },
+          {
+            "q": "«الانفعال كبير.»؟",
+            "a": "Die Aufregung ist groß."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«المثابرة»؟",
+            "a": "die Beharrlichkeit"
+          },
+          {
+            "q": "«الصمت (الهدوء)»؟",
+            "a": "die Stille"
+          },
+          {
+            "q": "«الانفعال (القلق)»؟",
+            "a": "die Aufregung"
+          },
+          {
+            "q": "die Aufregung",
+            "a": "الانفعال (القلق)"
+          },
+          {
+            "q": "die Stille",
+            "a": "الصمت (الهدوء)"
+          },
+          {
+            "q": "die Beharrlichkeit",
+            "a": "المثابرة"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Aufregung ist groß. In der Stille ist Ruhe. Die Beharrlichkeit ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الثاني: الانفعال والصمت والمثابرة! نتعلّم اليوم: الانفعال (القلق) والصمت (الهدوء) والمثابرة!"
+    },
+    "srsBundleWordIds": [
+      "aufregung",
+      "stille",
+      "beharrlichkeit"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Aufregung!",
+          "de": "~~der Aufregung ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Aufregung!",
+          "de": "Die Aufregung ist groß."
+        },
+        "exercise": {
+          "q": "___ Aufregung ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الانفعال» مذكّر! والألمانية: die Aufregung (die! مركّبة!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Stille!",
+          "de": "~~das Stille ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Stille!",
+          "de": "Die Stille ist gut."
+        },
+        "exercise": {
+          "q": "___ Stille ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Stille (die! مؤنثة على -e!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Beharrlichkeit!",
+          "de": "~~der Beharrlichkeit ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Beharrlichkeit!",
+          "de": "Die Beharrlichkeit ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Beharrlichkeit ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المثابرة» مذكّرة! والألمانية: die Beharrlichkeit (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Aufregung",
+      "https://www.duden.de/rechtschreibung/Stille",
+      "https://www.duden.de/rechtschreibung/Beharrlichkeit"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-aufregung",
+    "word-stille",
+    "word-beharrlichkeit"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) الانفعال",
+    "goetheWordListOverlap": [
+      "aufregung",
+      "stille",
+      "beharrlichkeit"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d3",
+  "level": "B2",
+  "unit": 12,
+  "day": 3,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Bereitschaft ist wichtig: das Selbstbewusstsein ist gut und die Sorgfalt ist wichtig!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الثالث: الاستعداد والثقة بالنفس والعناية!"
+  },
+  "canDoDaily": [
+    "يصف الاستعداد! (die Bereitschaft!)",
+    "يصف الثقة والعناية! (das Selbstbewusstsein! die Sorgfalt!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "erfahrung",
+      "uebung",
+      "sicherheit"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الاستعداد مهم.»؟"
+        },
+        "choices": [
+          "Die Bereitschaft ist wichtig.",
+          "Der Bereitschaft ist wichtig.",
+          "Das Bereitschaft ist wichtig."
+        ],
+        "answer": "Die Bereitschaft ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الثقة بالنفس مهمة.»؟"
+        },
+        "choices": [
+          "Das Selbstbewusstsein ist wichtig.",
+          "Die Selbstbewusstsein ist wichtig.",
+          "Der Selbstbewusstsein ist wichtig."
+        ],
+        "answer": "Das Selbstbewusstsein ist wichtig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "bereitschaft",
+      "selbstbewusstsein",
+      "sorgfalt"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s3"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Bereitschaft, Selbstbewusstsein, Sorgfalt: Wir arbeiten zusammen!",
+        "ar": "اليوم الثالث من الوحدة 12! (الاستعداد! الثقة! العناية!)"
+      },
+      "situation": {
+        "de": "Bereitschaft, Selbstbewusstsein, Sorgfalt — zusammen arbeiten.",
+        "ar": "استعداد! ثقة! عناية! — نعمل معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Bereitschaft (مؤنثة! والجمع Bereitschaften!) وdas Selbstbewusstsein (محايد! والجمع Selbstbewusstseine نادر!) وdie Sorgfalt (مؤنثة! والجمع Sorgfalten نادر!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Bereitschaft zeigen! mit Sorgfalt arbeiten!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "erfahrung",
+          "uebung",
+          "sicherheit"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Bereitschaft",
+                "ar": "الاستعداد (الجاهزية)"
+              },
+              {
+                "de": "das Selbstbewusstsein",
+                "ar": "الثقة بالنفس"
+              },
+              {
+                "de": "die Sorgfalt",
+                "ar": "العناية (الدقّة)"
+              }
+            ],
+            "why": "die Bereitschaft الاستعداد (الجاهزية) (die! die!) · das Selbstbewusstsein الثقة بالنفس (das! das!) · die Sorgfalt العناية (الدقّة) (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Erfahrung",
+                "ar": "تجربة"
+              },
+              {
+                "de": "die Übung",
+                "ar": "التمرين"
+              },
+              {
+                "de": "die Sicherheit",
+                "ar": "اليقين"
+              }
+            ],
+            "why": "استدعاء سابق: die Erfahrung تجربة · die Übung التمرين · die Sicherheit اليقين"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Bereitschaft",
+                "ar": "الاستعداد (الجاهزية)"
+              },
+              {
+                "de": "die Erfahrung",
+                "ar": "تجربة"
+              },
+              {
+                "de": "das Selbstbewusstsein",
+                "ar": "الثقة بالنفس"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "erfahrung",
+          "uebung",
+          "sicherheit"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الاستعداد (الجاهزية)!)",
+            "a": "Bereitschaft",
+            "why": "die Bereitschaft الاستعداد (الجاهزية) (die! die!) — Die Bereitschaft ist wichtig."
+          },
+          {
+            "q": "das ___ ist wichtig. (الثقة بالنفس!)",
+            "a": "Selbstbewusstsein",
+            "why": "das Selbstbewusstsein الثقة بالنفس (das! das!) — Das Selbstbewusstsein ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (العناية (الدقّة)!)",
+            "a": "Sorgfalt",
+            "why": "die Sorgfalt العناية (الدقّة) (die! die!) — Die Sorgfalt ist wichtig."
+          },
+          {
+            "q": "Das war eine gute ___.",
+            "a": "Erfahrung",
+            "why": "الكلمة الناقصة «Erfahrung» تعني «تجربة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Übung",
+            "why": "الكلمة الناقصة «Übung» تعني «التمرين» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Sicherheit",
+            "why": "الكلمة الناقصة «Sicherheit» تعني «اليقين» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "erfahrung",
+          "uebung",
+          "sicherheit"
+        ],
+        "items": [
+          {
+            "q": "~~der Bereitschaft!~~",
+            "a": "Die Bereitschaft ist wichtig.",
+            "why": "الألمانية: die Bereitschaft (die! مركّبة على -schaft!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Selbstbewusstsein!~~",
+            "a": "Das Selbstbewusstsein ist gut.",
+            "why": "الألمانية: das Selbstbewusstsein (محايد! Selbst+Bewusstsein!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Sorgfalt!~~",
+            "a": "Die Sorgfalt ist wichtig.",
+            "why": "العربية: «العناية» مذكّرة! والألمانية: die Sorgfalt (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das war eine gute erfahrung.~~",
+            "a": "Das war eine gute Erfahrung.",
+            "why": "الخطأ في «erfahrung»! الصواب «Erfahrung» — راجع القاعدة (تجربة)."
+          },
+          {
+            "q": "~~Die übung ist wichtig.~~",
+            "a": "Die Übung ist wichtig.",
+            "why": "الخطأ في «übung»! الصواب «Übung» — راجع القاعدة (التمرين)."
+          },
+          {
+            "q": "~~Die sicherheit ist wichtig.~~",
+            "a": "Die Sicherheit ist wichtig.",
+            "why": "الخطأ في «sicherheit»! الصواب «Sicherheit» — راجع القاعدة (اليقين)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "erfahrung",
+          "uebung",
+          "sicherheit"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالاستعداد (الجاهزية)! (جملتان!)",
+            "a": "Die Bereitschaft ist wichtig. Das Selbstbewusstsein ist wichtig.",
+            "why": "الاستعداد (الجاهزية) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الثقة بالنفس! (جملتان!)",
+            "a": "Das Selbstbewusstsein ist wichtig. Das ist gut.",
+            "why": "الثقة بالنفس — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن العناية (الدقّة)! (جملتان!)",
+            "a": "Die Sorgfalt ist wichtig. die Sorgfalt hilft.",
+            "why": "العناية (الدقّة) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Erfahrung» («تجربة») ثم تحدّث بها.",
+            "a": "Das war eine gute Erfahrung.",
+            "why": "استعمل «die Erfahrung» («تجربة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Übung» («التمرين») ثم تحدّث بها.",
+            "a": "Die Übung ist wichtig.",
+            "why": "استعمل «die Übung» («التمرين») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Sicherheit» («اليقين») ثم تحدّث بها.",
+            "a": "Die Sicherheit ist wichtig.",
+            "why": "استعمل «die Sicherheit» («اليقين») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "erfahrung",
+          "uebung",
+          "sicherheit"
+        ],
+        "items": [
+          {
+            "audioId": "word-bereitschaft",
+            "speakText": "die Bereitschaft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاستعداد (الجاهزية)",
+              "الثقة بالنفس",
+              "العناية (الدقّة)"
+            ],
+            "a": "الاستعداد (الجاهزية)",
+            "why": "الصوت يقول «die Bereitschaft» — معناها «الاستعداد (الجاهزية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-selbstbewusstsein",
+            "speakText": "das Selbstbewusstsein.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الثقة بالنفس",
+              "العناية (الدقّة)",
+              "الاستعداد (الجاهزية)"
+            ],
+            "a": "الثقة بالنفس",
+            "why": "الصوت يقول «das Selbstbewusstsein» — معناها «الثقة بالنفس». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sorgfalt",
+            "speakText": "die Sorgfalt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العناية (الدقّة)",
+              "الاستعداد (الجاهزية)",
+              "الثقة بالنفس"
+            ],
+            "a": "العناية (الدقّة)",
+            "why": "الصوت يقول «die Sorgfalt» — معناها «العناية (الدقّة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-erfahrung",
+            "speakText": "die Erfahrung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "تجربة",
+              "التمرين",
+              "الاستعداد (الجاهزية)"
+            ],
+            "a": "تجربة",
+            "why": "الكلمة المسموعة «die Erfahrung» تعني «تجربة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-uebung",
+            "speakText": "die Übung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التمرين",
+              "اليقين",
+              "الثقة بالنفس"
+            ],
+            "a": "التمرين",
+            "why": "الكلمة المسموعة «die Übung» تعني «التمرين». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-sicherheit",
+            "speakText": "die Sicherheit.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "اليقين",
+              "تجربة",
+              "العناية (الدقّة)"
+            ],
+            "a": "اليقين",
+            "why": "الكلمة المسموعة «die Sicherheit» تعني «اليقين». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-erfahrung",
+            "speakText": "die Erfahrung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "تجربة",
+              "التمرين",
+              "الاستعداد (الجاهزية)"
+            ],
+            "a": "تجربة",
+            "why": "الكلمة المسموعة «die Erfahrung» تعني «تجربة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "erfahrung",
+          "uebung"
+        ],
+        "items": [
+          {
+            "audioId": "word-bereitschaft",
+            "speakText": "die Bereitschaft.",
+            "a": "die Bereitschaft",
+            "why": "اكتب ما تسمعه حرفياً: «die Bereitschaft» تعني «الاستعداد (الجاهزية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-selbstbewusstsein",
+            "speakText": "das Selbstbewusstsein.",
+            "a": "das Selbstbewusstsein",
+            "why": "اكتب ما تسمعه حرفياً: «das Selbstbewusstsein» تعني «الثقة بالنفس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-erfahrung",
+            "speakText": "die Erfahrung.",
+            "a": "die Erfahrung",
+            "why": "اكتب ما تسمعه حرفياً: «die Erfahrung» تعني «تجربة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-uebung",
+            "speakText": "die Übung.",
+            "a": "die Übung",
+            "why": "اكتب ما تسمعه حرفياً: «die Übung» تعني «التمرين». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الاستعداد (الجاهزية)»؟",
+            "a": "die Bereitschaft"
+          },
+          {
+            "q": "«الثقة بالنفس»؟",
+            "a": "das Selbstbewusstsein"
+          },
+          {
+            "q": "«العناية (الدقّة)»؟",
+            "a": "die Sorgfalt"
+          },
+          {
+            "q": "«الاستعداد مهم.»؟",
+            "a": "Die Bereitschaft ist wichtig."
+          },
+          {
+            "q": "«الثقة بالنفس مهمة.»؟",
+            "a": "Das Selbstbewusstsein ist wichtig."
+          },
+          {
+            "q": "«العناية مهمة.»؟",
+            "a": "Die Sorgfalt ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Bereitschaft",
+            "a": "الاستعداد (الجاهزية)"
+          },
+          {
+            "q": "das Selbstbewusstsein",
+            "a": "الثقة بالنفس"
+          },
+          {
+            "q": "die Sorgfalt",
+            "a": "العناية (الدقّة)"
+          },
+          {
+            "q": "«العناية مهمة.»؟",
+            "a": "Die Sorgfalt ist wichtig."
+          },
+          {
+            "q": "«الثقة بالنفس مهمة.»؟",
+            "a": "Das Selbstbewusstsein ist wichtig."
+          },
+          {
+            "q": "«الاستعداد مهم.»؟",
+            "a": "Die Bereitschaft ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«العناية (الدقّة)»؟",
+            "a": "die Sorgfalt"
+          },
+          {
+            "q": "«الثقة بالنفس»؟",
+            "a": "das Selbstbewusstsein"
+          },
+          {
+            "q": "«الاستعداد (الجاهزية)»؟",
+            "a": "die Bereitschaft"
+          },
+          {
+            "q": "die Bereitschaft",
+            "a": "الاستعداد (الجاهزية)"
+          },
+          {
+            "q": "das Selbstbewusstsein",
+            "a": "الثقة بالنفس"
+          },
+          {
+            "q": "die Sorgfalt",
+            "a": "العناية (الدقّة)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Bereitschaft ist wichtig. Das Selbstbewusstsein ist wichtig. Die Sorgfalt ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الثالث: الاستعداد والثقة بالنفس والعناية! نتعلّم اليوم: الاستعداد (الجاهزية) والثقة بالنفس والعناية (الدقّة)!"
+    },
+    "srsBundleWordIds": [
+      "bereitschaft",
+      "selbstbewusstsein",
+      "sorgfalt"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Bereitschaft!",
+          "de": "~~der Bereitschaft ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Bereitschaft!",
+          "de": "Die Bereitschaft ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Bereitschaft ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Bereitschaft (die! مركّبة على -schaft!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Selbstbewusstsein!",
+          "de": "~~die Selbstbewusstsein ist gut.~~"
+        },
+        "correct": {
+          "ar": "das Selbstbewusstsein!",
+          "de": "Das Selbstbewusstsein ist gut."
+        },
+        "exercise": {
+          "q": "___ Selbstbewusstsein ist gut.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "الألمانية: das Selbstbewusstsein (محايد! Selbst+Bewusstsein!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Sorgfalt!",
+          "de": "~~der Sorgfalt ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Sorgfalt!",
+          "de": "Die Sorgfalt ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Sorgfalt ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «العناية» مذكّرة! والألمانية: die Sorgfalt (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Bereitschaft",
+      "https://www.duden.de/rechtschreibung/Selbstbewusstsein",
+      "https://www.duden.de/rechtschreibung/Sorgfalt"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-bereitschaft",
+    "word-selbstbewusstsein",
+    "word-sorgfalt"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) الاستعداد",
+    "goetheWordListOverlap": [
+      "bereitschaft",
+      "selbstbewusstsein",
+      "sorgfalt"
+    ]
+  }
+}
