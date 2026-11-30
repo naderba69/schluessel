@@ -69,7 +69,9 @@
       "art",
       "als",
       "wie",
-      "intelligenz"
+      "intelligenz",
+      "mehrere",
+      "fantasie"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Vergleich ist wichtig: besser als oder wie? Die Intelligenz ist wichtig.",
+        "de": "Der Vergleich ist wichtig: besser als oder wie? Die Intelligenz ist wichtig. Ich habe mehrere Fragen, und die Fantasie ist wichtig.",
         "ar": "يجيب في مقابلة دراسية ويقارن مسارين!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "als للفرق! wie للتشبيه!",
         "Vorteile/Nachteile في المقارنة!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -222,6 +224,23 @@
               }
             ],
             "why": "die Intelligenz الذكاء · wie مثل · als من/مما (للفرق) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "عدة (بضع!)",
+                "de": "mehrere"
+              },
+              {
+                "ar": "الخيال",
+                "de": "die Fantasie"
+              },
+              {
+                "ar": "الذكاء",
+                "de": "die Intelligenz"
+              }
+            ],
+            "why": "mehrere عدة (بضع!) · die Fantasie الخيال · die Intelligenz الذكاء (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -287,6 +306,16 @@
             "q": "Die ___ ist wichtig. (الذكاء!)",
             "a": "Intelligenz",
             "why": "die Intelligenz الذكاء (die! تُستعمل عادةً بلا جمع: die Intelligenz.) — Die Intelligenz ist wichtig."
+          },
+          {
+            "q": "Ich habe ___ Fragen. (عدة!)",
+            "a": "mehrere",
+            "why": "mehrere عدة (بضع!) (ظرف/عدد (mehrere) — بلا أداة ولا جمع.) — Ich habe mehrere Fragen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الخيال!)",
+            "a": "Fantasie",
+            "why": "die Fantasie الخيال (die! مؤنثة (die! -e!) وجمعها die Fantasien (علامة -n!) — وتُكتب Phantasie أيضًا.) — Die Fantasie ist wichtig."
           }
         ]
       },
@@ -337,6 +366,16 @@
             "q": "~~der Intelligenz ist wichtig~~",
             "a": "die Intelligenz ist wichtig",
             "why": "الألمانية: die Intelligenz (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich habe mehrere Frage~~",
+            "a": "Ich habe mehrere Fragen",
+            "why": "«mehrere» عدد — يأتي بعده الجمع: mehrere Fragen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Fantasie ist wichtig~~",
+            "a": "die Fantasie ist wichtig",
+            "why": "الألمانية: die Fantasie (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -376,6 +415,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Intelligenz)",
             "a": "Die Intelligenz ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: mehrere · die Fantasie)",
+            "a": "Ich habe mehrere Fragen, und die Fantasie ist wichtig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -482,6 +526,30 @@
             ],
             "a": "الذكاء",
             "why": "الصوت يقول «die Intelligenz» — معناها «الذكاء». ركّز!"
+          },
+          {
+            "audioId": "word-mehrere",
+            "speakText": "mehrere.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عدة (بضع!)",
+              "الخيال",
+              "المقارنة"
+            ],
+            "a": "عدة (بضع!)",
+            "why": "الصوت يقول «mehrere» — معناها «عدة (بضع!)». ركّز!"
+          },
+          {
+            "audioId": "word-fantasie",
+            "speakText": "die Fantasie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الخيال",
+              "عدة (بضع!)",
+              "المقارنة"
+            ],
+            "a": "الخيال",
+            "why": "الصوت يقول «die Fantasie» — معناها «الخيال». ركّز!"
           }
         ]
       },
@@ -521,6 +589,18 @@
             "speakText": "die Intelligenz.",
             "a": "die Intelligenz",
             "why": "اكتب ما تسمعه حرفياً: «die Intelligenz» تعني «الذكاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mehrere",
+            "speakText": "mehrere.",
+            "a": "mehrere",
+            "why": "اكتب ما تسمعه حرفياً: «mehrere» تعني «عدة (بضع!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fantasie",
+            "speakText": "die Fantasie.",
+            "a": "die Fantasie",
+            "why": "اكتب ما تسمعه حرفياً: «die Fantasie» تعني «الخيال». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -564,6 +644,16 @@
             "q": "Die ___ ist wichtig. (الذكاء!)",
             "a": "Intelligenz",
             "why": "die Intelligenz الذكاء (die! تُستعمل عادةً بلا جمع: die Intelligenz.) — Die Intelligenz ist wichtig."
+          },
+          {
+            "q": "Ich habe ___ Fragen. (عدة!)",
+            "a": "mehrere",
+            "why": "mehrere عدة (بضع!) (ظرف/عدد (mehrere) — بلا أداة ولا جمع.) — Ich habe mehrere Fragen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الخيال!)",
+            "a": "Fantasie",
+            "why": "die Fantasie الخيال (die! مؤنثة (die! -e!) وجمعها die Fantasien (علامة -n!) — وتُكتب Phantasie أيضًا.) — Die Fantasie ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -598,6 +688,16 @@
             "q": "Die ___ ist wichtig. (الذكاء!)",
             "a": "Intelligenz",
             "why": "die Intelligenz الذكاء (die! تُستعمل عادةً بلا جمع: die Intelligenz.) — Die Intelligenz ist wichtig."
+          },
+          {
+            "q": "Ich habe ___ Fragen. (عدة!)",
+            "a": "mehrere",
+            "why": "mehrere عدة (بضع!) (ظرف/عدد (mehrere) — بلا أداة ولا جمع.) — Ich habe mehrere Fragen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الخيال!)",
+            "a": "Fantasie",
+            "why": "die Fantasie الخيال (die! مؤنثة (die! -e!) وجمعها die Fantasien (علامة -n!) — وتُكتب Phantasie أيضًا.) — Die Fantasie ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -632,6 +732,16 @@
             "q": "Die ___ ist wichtig. (الذكاء!)",
             "a": "Intelligenz",
             "why": "die Intelligenz الذكاء (die! تُستعمل عادةً بلا جمع: die Intelligenz.) — Die Intelligenz ist wichtig."
+          },
+          {
+            "q": "Ich habe ___ Fragen. (عدة!)",
+            "a": "mehrere",
+            "why": "mehrere عدة (بضع!) (ظرف/عدد (mehrere) — بلا أداة ولا جمع.) — Ich habe mehrere Fragen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الخيال!)",
+            "a": "Fantasie",
+            "why": "die Fantasie الخيال (die! مؤنثة (die! -e!) وجمعها die Fantasien (علامة -n!) — وتُكتب Phantasie أيضًا.) — Die Fantasie ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -640,8 +750,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Vergleich ist wichtig. Dieser Weg ist besser als der andere. Die Vorteile sind klar. Die Nachteile sind klein. Die Wege sind ähnlich. Die Entwicklung ist gut. Der Fortschritt ist wichtig. Mit freundlichen Grüßen Die Intelligenz ist wichtig.",
-      "ar": "المقارنة مهمة. هذا الطريق أفضل من الآخر. المزايا واضحة. العيوب صغيرة. الطرق متشابهة. التطور جيد. التقدّم مهم. مع تحياتي الخالصة. الذكاء مهم."
+      "de": "Der Vergleich ist wichtig. Dieser Weg ist besser als der andere. Die Vorteile sind klar. Die Nachteile sind klein. Die Wege sind ähnlich. Die Entwicklung ist gut. Der Fortschritt ist wichtig. Mit freundlichen Grüßen Die Intelligenz ist wichtig. Ich habe mehrere Fragen. Die Fantasie ist wichtig.",
+      "ar": "المقارنة مهمة. هذا الطريق أفضل من الآخر. المزايا واضحة. العيوب صغيرة. الطرق متشابهة. التطور جيد. التقدّم مهم. مع تحياتي الخالصة. الذكاء مهم. عندي عدة أسئلة. الخيال مهم."
     },
     "srsBundleWordIds": [
       "vergleich",
@@ -659,7 +769,9 @@
       "art",
       "als",
       "wie",
-      "intelligenz"
+      "intelligenz",
+      "mehrere",
+      "fantasie"
     ],
     "warningCards": [
       {
@@ -748,7 +860,9 @@
     "word-art",
     "word-als",
     "word-wie",
-    "word-intelligenz"
+    "word-intelligenz",
+    "word-mehrere",
+    "word-fantasie"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -769,7 +883,9 @@
       "art",
       "als",
       "wie",
-      "intelligenz"
+      "intelligenz",
+      "mehrere",
+      "fantasie"
     ]
   }
 }

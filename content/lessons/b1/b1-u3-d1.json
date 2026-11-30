@@ -68,7 +68,10 @@
       "therapie",
       "beratung",
       "schmerzmittel",
-      "krankenpfleger"
+      "krankenpfleger",
+      "kranke",
+      "pfleger",
+      "frieren"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Patient wird behandelt: die Medizin wird verschrieben! Das Schmerzmittel hilft. Der Krankenpfleger hilft mir.",
+        "de": "Der Patient wird behandelt: die Medizin wird verschrieben! Das Schmerzmittel hilft. Der Krankenpfleger hilft mir. Der Kranke ist hier. Der Pfleger hilft, und wir frieren.",
         "ar": "يصف يوماً في العيادة بالمجهول التجريبي!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "المجهول: werden + التصريف الثاني!",
         "von + م.غ للفاعل!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -208,6 +211,23 @@
               }
             ],
             "why": "das Schmerzmittel مسكّن الألم · der Krankenpfleger الممرض · die Beratung الاستشارة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المريض",
+                "de": "der Kranke"
+              },
+              {
+                "ar": "الممرض (المؤطّر!)",
+                "de": "der Pfleger"
+              },
+              {
+                "ar": "يَشعر بالبرد (يتجمّد!)",
+                "de": "frieren"
+              }
+            ],
+            "why": "der Kranke المريض · der Pfleger الممرض (المؤطّر!) · frieren يَشعر بالبرد (يتجمّد!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -278,6 +298,21 @@
             "q": "Der ___ hilft mir. (الممرض!)",
             "a": "Krankenpfleger",
             "why": "der Krankenpfleger الممرض (der! مركّب (Kranken+Pfleger) مذكّر (der!) وجمعه die Krankenpfleger — والمؤنث die Krankenpflegerin.) — Der Krankenpfleger hilft mir."
+          },
+          {
+            "q": "Der ___ ist hier. (المريض!)",
+            "a": "Kranke",
+            "why": "der Kranke المريض (der! اسم من صفة (der/die Kranke!) — n-dekl: المذكّر der Kranke والمؤنث die Kranke، والجمع die Kranken (بلا -n!).) — Der Kranke ist hier."
+          },
+          {
+            "q": "Der ___ hilft. (الممرض!)",
+            "a": "Pfleger",
+            "why": "der Pfleger الممرض (المؤطّر!) (der! مذكّر (der!) وجمعه die Pfleger (علامة «-» = مطابق!) — والمؤنث die Pflegerin.) — Der Pfleger hilft."
+          },
+          {
+            "q": "Wir ___. (نشعر بالبرد!)",
+            "a": "frieren",
+            "why": "frieren يَشعر بالبرد (يتجمّد!) (فعل شاذ (friert, fror, hat gefroren) — بلا جمع.) — Wir frieren."
           }
         ]
       },
@@ -333,6 +368,21 @@
             "q": "~~die Krankenpfleger hilft mir~~",
             "a": "der Krankenpfleger hilft mir",
             "why": "الألمانية: der Krankenpfleger (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Kranke ist hier~~",
+            "a": "der Kranke ist hier",
+            "why": "الألمانية: der Kranke (der! اسم من صفة!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Pfleger hilft~~",
+            "a": "der Pfleger hilft",
+            "why": "الألمانية: der Pfleger (der! -er مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir frierst~~",
+            "a": "Wir frieren",
+            "why": "الفعل frieren: ich friere · du frierst · er/sie friert — مع wir يبقى frieren! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -372,6 +422,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Schmerzmittel · der Krankenpfleger)",
             "a": "Das Schmerzmittel hilft. Der Krankenpfleger hilft mir.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Kranke · der Pfleger · frieren)",
+            "a": "Der Kranke ist hier. Der Pfleger hilft, und wir frieren.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -490,6 +545,42 @@
             ],
             "a": "الممرض",
             "why": "الصوت يقول «der Krankenpfleger» — معناها «الممرض». ركّز!"
+          },
+          {
+            "audioId": "word-kranke",
+            "speakText": "der Kranke.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المريض",
+              "الممرض (المؤطّر!)",
+              "يَشعر بالبرد (يتجمّد!)"
+            ],
+            "a": "المريض",
+            "why": "الصوت يقول «der Kranke» — معناها «المريض». ركّز!"
+          },
+          {
+            "audioId": "word-pfleger",
+            "speakText": "der Pfleger.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الممرض (المؤطّر!)",
+              "المريض",
+              "يَشعر بالبرد (يتجمّد!)"
+            ],
+            "a": "الممرض (المؤطّر!)",
+            "why": "الصوت يقول «der Pfleger» — معناها «الممرض (المؤطّر!)». ركّز!"
+          },
+          {
+            "audioId": "word-frieren",
+            "speakText": "frieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يَشعر بالبرد (يتجمّد!)",
+              "المريض",
+              "الممرض (المؤطّر!)"
+            ],
+            "a": "يَشعر بالبرد (يتجمّد!)",
+            "why": "الصوت يقول «frieren» — معناها «يَشعر بالبرد (يتجمّد!)». ركّز!"
           }
         ]
       },
@@ -535,6 +626,24 @@
             "speakText": "der Krankenpfleger.",
             "a": "der Krankenpfleger",
             "why": "اكتب ما تسمعه حرفياً: «der Krankenpfleger» تعني «الممرض». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kranke",
+            "speakText": "der Kranke.",
+            "a": "der Kranke",
+            "why": "اكتب ما تسمعه حرفياً: «der Kranke» تعني «المريض». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-pfleger",
+            "speakText": "der Pfleger.",
+            "a": "der Pfleger",
+            "why": "اكتب ما تسمعه حرفياً: «der Pfleger» تعني «الممرض (المؤطّر!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-frieren",
+            "speakText": "frieren.",
+            "a": "frieren",
+            "why": "اكتب ما تسمعه حرفياً: «frieren» تعني «يَشعر بالبرد (يتجمّد!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -583,6 +692,21 @@
             "q": "Der ___ hilft mir. (الممرض!)",
             "a": "Krankenpfleger",
             "why": "der Krankenpfleger الممرض (der! مركّب (Kranken+Pfleger) مذكّر (der!) وجمعه die Krankenpfleger — والمؤنث die Krankenpflegerin.) — Der Krankenpfleger hilft mir."
+          },
+          {
+            "q": "Der ___ ist hier. (المريض!)",
+            "a": "Kranke",
+            "why": "der Kranke المريض (der! اسم من صفة (der/die Kranke!) — n-dekl: المذكّر der Kranke والمؤنث die Kranke، والجمع die Kranken (بلا -n!).) — Der Kranke ist hier."
+          },
+          {
+            "q": "Der ___ hilft. (الممرض!)",
+            "a": "Pfleger",
+            "why": "der Pfleger الممرض (المؤطّر!) (der! مذكّر (der!) وجمعه die Pfleger (علامة «-» = مطابق!) — والمؤنث die Pflegerin.) — Der Pfleger hilft."
+          },
+          {
+            "q": "Wir ___. (نشعر بالبرد!)",
+            "a": "frieren",
+            "why": "frieren يَشعر بالبرد (يتجمّد!) (فعل شاذ (friert, fror, hat gefroren) — بلا جمع.) — Wir frieren."
           }
         ],
         "passingScore": 0.75
@@ -622,6 +746,21 @@
             "q": "Der ___ hilft mir. (الممرض!)",
             "a": "Krankenpfleger",
             "why": "der Krankenpfleger الممرض (der! مركّب (Kranken+Pfleger) مذكّر (der!) وجمعه die Krankenpfleger — والمؤنث die Krankenpflegerin.) — Der Krankenpfleger hilft mir."
+          },
+          {
+            "q": "Der ___ ist hier. (المريض!)",
+            "a": "Kranke",
+            "why": "der Kranke المريض (der! اسم من صفة (der/die Kranke!) — n-dekl: المذكّر der Kranke والمؤنث die Kranke، والجمع die Kranken (بلا -n!).) — Der Kranke ist hier."
+          },
+          {
+            "q": "Der ___ hilft. (الممرض!)",
+            "a": "Pfleger",
+            "why": "der Pfleger الممرض (المؤطّر!) (der! مذكّر (der!) وجمعه die Pfleger (علامة «-» = مطابق!) — والمؤنث die Pflegerin.) — Der Pfleger hilft."
+          },
+          {
+            "q": "Wir ___. (نشعر بالبرد!)",
+            "a": "frieren",
+            "why": "frieren يَشعر بالبرد (يتجمّد!) (فعل شاذ (friert, fror, hat gefroren) — بلا جمع.) — Wir frieren."
           }
         ],
         "passingScore": 0.75
@@ -661,6 +800,21 @@
             "q": "Der ___ hilft mir. (الممرض!)",
             "a": "Krankenpfleger",
             "why": "der Krankenpfleger الممرض (der! مركّب (Kranken+Pfleger) مذكّر (der!) وجمعه die Krankenpfleger — والمؤنث die Krankenpflegerin.) — Der Krankenpfleger hilft mir."
+          },
+          {
+            "q": "Der ___ ist hier. (المريض!)",
+            "a": "Kranke",
+            "why": "der Kranke المريض (der! اسم من صفة (der/die Kranke!) — n-dekl: المذكّر der Kranke والمؤنث die Kranke، والجمع die Kranken (بلا -n!).) — Der Kranke ist hier."
+          },
+          {
+            "q": "Der ___ hilft. (الممرض!)",
+            "a": "Pfleger",
+            "why": "der Pfleger الممرض (المؤطّر!) (der! مذكّر (der!) وجمعه die Pfleger (علامة «-» = مطابق!) — والمؤنث die Pflegerin.) — Der Pfleger hilft."
+          },
+          {
+            "q": "Wir ___. (نشعر بالبرد!)",
+            "a": "frieren",
+            "why": "frieren يَشعر بالبرد (يتجمّد!) (فعل شاذ (friert, fror, hat gefroren) — بلا جمع.) — Wir frieren."
           }
         ],
         "passingScore": 0.75
@@ -669,8 +823,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Patient wird in der Klinik behandelt. Die Untersuchung wird gemacht. Das Medikament wird verschrieben. Die Versicherung wird bezahlt. Die Beratung ist kostenlos. Die Therapie ist lang. Die Überweisung kommt vom Arzt. Die Leistung ist gut. Das Schmerzmittel hilft. Der Krankenpfleger hilft mir.",
-      "ar": "المريض يُعالَج في العيادة. الفحص يُجرى. الدواء يُوصف. التأمين يُدفع. الاستشارة مجانية. العلاج طويل. التحويل يأتي من الطبيب. الخدمة جيدة. مسكّن الألم يساعد. الممرض يساعدني."
+      "de": "Der Patient wird in der Klinik behandelt. Die Untersuchung wird gemacht. Das Medikament wird verschrieben. Die Versicherung wird bezahlt. Die Beratung ist kostenlos. Die Therapie ist lang. Die Überweisung kommt vom Arzt. Die Leistung ist gut. Das Schmerzmittel hilft. Der Krankenpfleger hilft mir. Der Kranke ist hier. Der Pfleger hilft. Wir frieren.",
+      "ar": "المريض يُعالَج في العيادة. الفحص يُجرى. الدواء يُوصف. التأمين يُدفع. الاستشارة مجانية. العلاج طويل. التحويل يأتي من الطبيب. الخدمة جيدة. مسكّن الألم يساعد. الممرض يساعدني. المريض هنا. الممرض يساعد. نشعر بالبرد."
     },
     "srsBundleWordIds": [
       "behandeln",
@@ -687,7 +841,10 @@
       "therapie",
       "beratung",
       "schmerzmittel",
-      "krankenpfleger"
+      "krankenpfleger",
+      "kranke",
+      "pfleger",
+      "frieren"
     ],
     "warningCards": [
       {
@@ -773,7 +930,10 @@
     "word-therapie",
     "word-beratung",
     "word-schmerzmittel",
-    "word-krankenpfleger"
+    "word-krankenpfleger",
+    "word-kranke",
+    "word-pfleger",
+    "word-frieren"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -793,7 +953,10 @@
       "therapie",
       "beratung",
       "schmerzmittel",
-      "krankenpfleger"
+      "krankenpfleger",
+      "kranke",
+      "pfleger",
+      "frieren"
     ]
   }
 }

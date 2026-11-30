@@ -69,7 +69,9 @@
       "folge",
       "blass",
       "nicken",
-      "tasten"
+      "tasten",
+      "ernaehren",
+      "mager"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Zuerst misst der Arzt: der Schritt für Schritt!",
+        "de": "Zuerst misst der Arzt: der Schritt für Schritt! Wir ernähren uns gut, und der Mann ist mager.",
         "ar": "يصف زيارة عيادة كإجراء متسلسل!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "أدوات الترتيب الأربع!",
         "المراحل بالمجهول!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -217,6 +219,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: das Gewicht = «الوزن» · messen = «يقيس» · wiegen = «يزن»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُغذّي",
+                "de": "ernähren"
+              },
+              {
+                "ar": "نحيل (هزيل!)",
+                "de": "mager"
+              },
+              {
+                "ar": "يتحسّس",
+                "de": "tasten"
+              }
+            ],
+            "why": "ernähren يُغذّي · mager نحيل (هزيل!) · tasten يتحسّس (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -277,6 +296,16 @@
             "q": "Ich ___ Zeit.",
             "a": "brauche",
             "why": "الكلمة الناقصة «brauche» تعني «يحتاج» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wir ___ uns gut. (نُغذّي!)",
+            "a": "ernähren",
+            "why": "ernähren يُغذّي (فعل (ernährt, ernährte, hat ernährt) — بلا جمع.) — Wir ernähren uns gut."
+          },
+          {
+            "q": "Der Mann ist ___. (نحيل!)",
+            "a": "mager",
+            "why": "mager نحيل (هزيل!) (صفة (mager) — تُنوَّن مثل كل الصفات.) — Der Mann ist mager."
           }
         ]
       },
@@ -322,6 +351,16 @@
             "q": "~~Meine Tante ist Freundlich.~~",
             "a": "Meine Tante ist freundlich.",
             "why": "الخطأ في «Freundlich»! الصواب «freundlich» — راجع القاعدة (ودود/لطيف)."
+          },
+          {
+            "q": "~~Wir ernährst uns gut~~",
+            "a": "Wir ernähren uns gut",
+            "why": "الفعل ernähren: ich ernähre · du ernährst · er/sie ernährt — مع wir يبقى ernähren! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der mager Mann~~",
+            "a": "der magere Mann",
+            "why": "«mager» صفة — تتغيّن قبل الاسم: der magere Mann! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -357,6 +396,11 @@
             "q": "كوّن جملة فيها «die Zeit» («الوقت») ثم تحدّث بها.",
             "a": "Ich habe Zeit.",
             "why": "استعمل «die Zeit» («الوقت») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: ernähren · mager)",
+            "a": "Wir ernähren uns gut, und der Mann ist mager.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -450,6 +494,30 @@
             ],
             "a": "Mache ich. Auf Wiedersehen!",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-ernaehren",
+            "speakText": "ernähren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُغذّي",
+              "نحيل (هزيل!)",
+              "يقيس"
+            ],
+            "a": "يُغذّي",
+            "why": "الصوت يقول «ernähren» — معناها «يُغذّي». ركّز!"
+          },
+          {
+            "audioId": "word-mager",
+            "speakText": "mager.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "نحيل (هزيل!)",
+              "يُغذّي",
+              "يقيس"
+            ],
+            "a": "نحيل (هزيل!)",
+            "why": "الصوت يقول «mager» — معناها «نحيل (هزيل!)». ركّز!"
           }
         ]
       },
@@ -483,6 +551,18 @@
             "speakText": "die Haut.",
             "a": "die Haut",
             "why": "اكتب ما تسمعه حرفياً: «die Haut» تعني «الجلد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ernaehren",
+            "speakText": "ernähren.",
+            "a": "ernähren",
+            "why": "اكتب ما تسمعه حرفياً: «ernähren» تعني «يُغذّي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mager",
+            "speakText": "mager.",
+            "a": "mager",
+            "why": "اكتب ما تسمعه حرفياً: «mager» تعني «نحيل (هزيل!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -521,6 +601,16 @@
           {
             "q": "«يختبر»؟",
             "a": "testen"
+          },
+          {
+            "q": "Wir ___ uns gut. (نُغذّي!)",
+            "a": "ernähren",
+            "why": "ernähren يُغذّي (فعل (ernährt, ernährte, hat ernährt) — بلا جمع.) — Wir ernähren uns gut."
+          },
+          {
+            "q": "Der Mann ist ___. (نحيل!)",
+            "a": "mager",
+            "why": "mager نحيل (هزيل!) (صفة (mager) — تُنوَّن مثل كل الصفات.) — Der Mann ist mager."
           }
         ],
         "passingScore": 0.75
@@ -550,6 +640,16 @@
           {
             "q": "«يختبر»؟",
             "a": "testen"
+          },
+          {
+            "q": "Wir ___ uns gut. (نُغذّي!)",
+            "a": "ernähren",
+            "why": "ernähren يُغذّي (فعل (ernährt, ernährte, hat ernährt) — بلا جمع.) — Wir ernähren uns gut."
+          },
+          {
+            "q": "Der Mann ist ___. (نحيل!)",
+            "a": "mager",
+            "why": "mager نحيل (هزيل!) (صفة (mager) — تُنوَّن مثل كل الصفات.) — Der Mann ist mager."
           }
         ],
         "passingScore": 0.75
@@ -579,6 +679,16 @@
           {
             "q": "«يزن»؟",
             "a": "wiegen"
+          },
+          {
+            "q": "Wir ___ uns gut. (نُغذّي!)",
+            "a": "ernähren",
+            "why": "ernähren يُغذّي (فعل (ernährt, ernährte, hat ernährt) — بلا جمع.) — Wir ernähren uns gut."
+          },
+          {
+            "q": "Der Mann ist ___. (نحيل!)",
+            "a": "mager",
+            "why": "mager نحيل (هزيل!) (صفة (mager) — تُنوَّن مثل كل الصفات.) — Der Mann ist mager."
           }
         ],
         "passingScore": 0.75
@@ -587,8 +697,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Zuerst kommt der Patient in die Klinik. Dann wird er gewogen. Danach misst der Arzt das Gewicht. Der Patient ist blass. Die Folge ist wichtig: Schritt für Schritt. Die Übung und die Bewegung sind gut. Die Luft und der Schlaf helfen. Schließlich erholt sich der Patient.",
-      "ar": "أولاً يأتي المريض إلى العيادة. ثم يُوزن. بعد ذلك يقيس الطبيب الوزن. المريض شاحب. التسلسل مهم: خطوة بخطوة. التمرين والحركة جيدان. الهواء والنوم يساعدان. وأخيراً يتعافى المريض."
+      "de": "Zuerst kommt der Patient in die Klinik. Dann wird er gewogen. Danach misst der Arzt das Gewicht. Der Patient ist blass. Die Folge ist wichtig: Schritt für Schritt. Die Übung und die Bewegung sind gut. Die Luft und der Schlaf helfen. Schließlich erholt sich der Patient. Wir ernähren uns gut. Der Mann ist mager.",
+      "ar": "أولاً يأتي المريض إلى العيادة. ثم يُوزن. بعد ذلك يقيس الطبيب الوزن. المريض شاحب. التسلسل مهم: خطوة بخطوة. التمرين والحركة جيدان. الهواء والنوم يساعدان. وأخيراً يتعافى المريض. نُغذّي أنفسنا جيدًا. الرجل نحيل."
     },
     "srsBundleWordIds": [
       "messen",
@@ -606,7 +716,9 @@
       "folge",
       "blass",
       "nicken",
-      "tasten"
+      "tasten",
+      "ernaehren",
+      "mager"
     ],
     "warningCards": [
       {
@@ -697,7 +809,9 @@
     "word-folge",
     "word-blass",
     "word-nicken",
-    "word-tasten"
+    "word-tasten",
+    "word-ernaehren",
+    "word-mager"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -718,7 +832,9 @@
       "folge",
       "blass",
       "nicken",
-      "tasten"
+      "tasten",
+      "ernaehren",
+      "mager"
     ]
   }
 }

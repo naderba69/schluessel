@@ -68,7 +68,10 @@
       "bedeutung",
       "vertrauen",
       "intensivkurs",
-      "wissenschaftler"
+      "wissenschaftler",
+      "gratulation",
+      "konkurrenz",
+      "loben"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich sorge mich um die Familie: der Sinn ist klar! Der Intensivkurs beginnt morgen. Der Wissenschaftler arbeitet hier.",
+        "de": "Ich sorge mich um die Familie: der Sinn ist klar! Der Intensivkurs beginnt morgen. Der Wissenschaftler arbeitet hier. Die Gratulation kommt. Die Konkurrenz ist groß, und wir loben das Kind.",
         "ar": "يصف حياته بالجُمدة الجديدة!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "الجُمدة: sorgen um! konzentrieren auf! entschließen zu! verabreden mit!",
         "sich إلزامي! zum = zu + dem!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -225,6 +228,23 @@
               }
             ],
             "why": "der Intensivkurs الدورة المكثّفة · der Wissenschaftler العالم (الباحث) · das Vertrauen الثقة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التهنئة",
+                "de": "die Gratulation"
+              },
+              {
+                "ar": "المنافسة",
+                "de": "die Konkurrenz"
+              },
+              {
+                "ar": "يمدح",
+                "de": "loben"
+              }
+            ],
+            "why": "die Gratulation التهنئة · die Konkurrenz المنافسة · loben يمدح (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +315,21 @@
             "q": "Der ___ arbeitet hier. (العالم!)",
             "a": "Wissenschaftler",
             "why": "der Wissenschaftler العالم (الباحث) (der! مذكّر (der!) وجمعه die Wissenschaftler (بلا تغيير!) — والمؤنث die Wissenschaftlerin.) — Der Wissenschaftler arbeitet hier."
+          },
+          {
+            "q": "Die ___ kommt. (التهنئة!)",
+            "a": "Gratulation",
+            "why": "die Gratulation التهنئة (die! مؤنثة (die! -ung!) وجمعها die Gratulationen (علامة -n!).) — Die Gratulation kommt."
+          },
+          {
+            "q": "Die ___ ist groß. (المنافسة!)",
+            "a": "Konkurrenz",
+            "why": "die Konkurrenz المنافسة (die! مؤنثة (die!) وجمعها die Konkurrenzen (علامة -n!) — قرض إيطالي/فرنسي.) — Die Konkurrenz ist groß."
+          },
+          {
+            "q": "Wir ___ das Kind. (نمدح!)",
+            "a": "loben",
+            "why": "loben يمدح (فعل (lobt, lobte, hat gelobt) — بلا جمع.) — Wir loben das Kind."
           }
         ]
       },
@@ -350,6 +385,21 @@
             "q": "~~die Wissenschaftler arbeitet hier~~",
             "a": "der Wissenschaftler arbeitet hier",
             "why": "الألمانية: der Wissenschaftler (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gratulation kommt~~",
+            "a": "die Gratulation kommt",
+            "why": "الألمانية: die Gratulation (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Konkurrenz ist groß~~",
+            "a": "die Konkurrenz ist groß",
+            "why": "الألمانية: die Konkurrenz (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir lobst das Kind~~",
+            "a": "Wir loben das Kind",
+            "why": "الفعل loben: ich lobe · du lobst · er/sie lobt — مع wir يبقى loben! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -388,6 +438,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Intensivkurs · der Wissenschaftler)",
             "a": "Der Intensivkurs beginnt morgen. Der Wissenschaftler arbeitet hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Gratulation · die Konkurrenz · loben)",
+            "a": "Die Gratulation kommt. Die Konkurrenz ist groß, und wir loben das Kind.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -506,6 +561,42 @@
             ],
             "a": "العالم (الباحث)",
             "why": "الصوت يقول «der Wissenschaftler» — معناها «العالم (الباحث)». ركّز!"
+          },
+          {
+            "audioId": "word-gratulation",
+            "speakText": "die Gratulation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التهنئة",
+              "المنافسة",
+              "يمدح"
+            ],
+            "a": "التهنئة",
+            "why": "الصوت يقول «die Gratulation» — معناها «التهنئة». ركّز!"
+          },
+          {
+            "audioId": "word-konkurrenz",
+            "speakText": "die Konkurrenz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المنافسة",
+              "التهنئة",
+              "يمدح"
+            ],
+            "a": "المنافسة",
+            "why": "الصوت يقول «die Konkurrenz» — معناها «المنافسة». ركّز!"
+          },
+          {
+            "audioId": "word-loben",
+            "speakText": "loben.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يمدح",
+              "التهنئة",
+              "المنافسة"
+            ],
+            "a": "يمدح",
+            "why": "الصوت يقول «loben» — معناها «يمدح». ركّز!"
           }
         ]
       },
@@ -551,6 +642,24 @@
             "speakText": "der Wissenschaftler.",
             "a": "der Wissenschaftler",
             "why": "اكتب ما تسمعه حرفياً: «der Wissenschaftler» تعني «العالم (الباحث)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gratulation",
+            "speakText": "die Gratulation.",
+            "a": "die Gratulation",
+            "why": "اكتب ما تسمعه حرفياً: «die Gratulation» تعني «التهنئة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-konkurrenz",
+            "speakText": "die Konkurrenz.",
+            "a": "die Konkurrenz",
+            "why": "اكتب ما تسمعه حرفياً: «die Konkurrenz» تعني «المنافسة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-loben",
+            "speakText": "loben.",
+            "a": "loben",
+            "why": "اكتب ما تسمعه حرفياً: «loben» تعني «يمدح». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -599,6 +708,21 @@
             "q": "Der ___ arbeitet hier. (العالم!)",
             "a": "Wissenschaftler",
             "why": "der Wissenschaftler العالم (الباحث) (der! مذكّر (der!) وجمعه die Wissenschaftler (بلا تغيير!) — والمؤنث die Wissenschaftlerin.) — Der Wissenschaftler arbeitet hier."
+          },
+          {
+            "q": "Die ___ kommt. (التهنئة!)",
+            "a": "Gratulation",
+            "why": "die Gratulation التهنئة (die! مؤنثة (die! -ung!) وجمعها die Gratulationen (علامة -n!).) — Die Gratulation kommt."
+          },
+          {
+            "q": "Die ___ ist groß. (المنافسة!)",
+            "a": "Konkurrenz",
+            "why": "die Konkurrenz المنافسة (die! مؤنثة (die!) وجمعها die Konkurrenzen (علامة -n!) — قرض إيطالي/فرنسي.) — Die Konkurrenz ist groß."
+          },
+          {
+            "q": "Wir ___ das Kind. (نمدح!)",
+            "a": "loben",
+            "why": "loben يمدح (فعل (lobt, lobte, hat gelobt) — بلا جمع.) — Wir loben das Kind."
           }
         ],
         "passingScore": 0.75
@@ -638,6 +762,21 @@
             "q": "Der ___ arbeitet hier. (العالم!)",
             "a": "Wissenschaftler",
             "why": "der Wissenschaftler العالم (الباحث) (der! مذكّر (der!) وجمعه die Wissenschaftler (بلا تغيير!) — والمؤنث die Wissenschaftlerin.) — Der Wissenschaftler arbeitet hier."
+          },
+          {
+            "q": "Die ___ kommt. (التهنئة!)",
+            "a": "Gratulation",
+            "why": "die Gratulation التهنئة (die! مؤنثة (die! -ung!) وجمعها die Gratulationen (علامة -n!).) — Die Gratulation kommt."
+          },
+          {
+            "q": "Die ___ ist groß. (المنافسة!)",
+            "a": "Konkurrenz",
+            "why": "die Konkurrenz المنافسة (die! مؤنثة (die!) وجمعها die Konkurrenzen (علامة -n!) — قرض إيطالي/فرنسي.) — Die Konkurrenz ist groß."
+          },
+          {
+            "q": "Wir ___ das Kind. (نمدح!)",
+            "a": "loben",
+            "why": "loben يمدح (فعل (lobt, lobte, hat gelobt) — بلا جمع.) — Wir loben das Kind."
           }
         ],
         "passingScore": 0.75
@@ -677,6 +816,21 @@
             "q": "Der ___ arbeitet hier. (العالم!)",
             "a": "Wissenschaftler",
             "why": "der Wissenschaftler العالم (الباحث) (der! مذكّر (der!) وجمعه die Wissenschaftler (بلا تغيير!) — والمؤنث die Wissenschaftlerin.) — Der Wissenschaftler arbeitet hier."
+          },
+          {
+            "q": "Die ___ kommt. (التهنئة!)",
+            "a": "Gratulation",
+            "why": "die Gratulation التهنئة (die! مؤنثة (die! -ung!) وجمعها die Gratulationen (علامة -n!).) — Die Gratulation kommt."
+          },
+          {
+            "q": "Die ___ ist groß. (المنافسة!)",
+            "a": "Konkurrenz",
+            "why": "die Konkurrenz المنافسة (die! مؤنثة (die!) وجمعها die Konkurrenzen (علامة -n!) — قرض إيطالي/فرنسي.) — Die Konkurrenz ist groß."
+          },
+          {
+            "q": "Wir ___ das Kind. (نمدح!)",
+            "a": "loben",
+            "why": "loben يمدح (فعل (lobt, lobte, hat gelobt) — بلا جمع.) — Wir loben das Kind."
           }
         ],
         "passingScore": 0.75
@@ -685,8 +839,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ich sorge mich um die Familie. Ich konzentriere mich auf die Arbeit. Ich entschließe mich zum Studium. Ich verabrede mich mit dem Professor. Die Karriere ist wichtig. Das Diplom ist fertig. Das Vertrauen ist klar. Mit freundlichen Grüßen Der Intensivkurs beginnt morgen. Der Wissenschaftler arbeitet hier.",
-      "ar": "أهتم بالعائلة. أركّز على العمل. أُقرّر الدراسة. أتواعد مع الأستاذ. المسار المهني مهم. الشهادة جاهزة. الثقة واضحة. مع تحياتي الخالصة. الدورة المكثّفة تبدأ غداً. العالم يعمل هنا."
+      "de": "Ich sorge mich um die Familie. Ich konzentriere mich auf die Arbeit. Ich entschließe mich zum Studium. Ich verabrede mich mit dem Professor. Die Karriere ist wichtig. Das Diplom ist fertig. Das Vertrauen ist klar. Mit freundlichen Grüßen Der Intensivkurs beginnt morgen. Der Wissenschaftler arbeitet hier. Die Gratulation kommt. Die Konkurrenz ist groß. Wir loben das Kind.",
+      "ar": "أهتم بالعائلة. أركّز على العمل. أُقرّر الدراسة. أتواعد مع الأستاذ. المسار المهني مهم. الشهادة جاهزة. الثقة واضحة. مع تحياتي الخالصة. الدورة المكثّفة تبدأ غداً. العالم يعمل هنا. التهنئة تأتي. المنافسة كبيرة. نمدح الطفل."
     },
     "srsBundleWordIds": [
       "sorgen",
@@ -703,7 +857,10 @@
       "bedeutung",
       "vertrauen",
       "intensivkurs",
-      "wissenschaftler"
+      "wissenschaftler",
+      "gratulation",
+      "konkurrenz",
+      "loben"
     ],
     "warningCards": [
       {
@@ -790,7 +947,10 @@
     "word-bedeutung",
     "word-vertrauen",
     "word-intensivkurs",
-    "word-wissenschaftler"
+    "word-wissenschaftler",
+    "word-gratulation",
+    "word-konkurrenz",
+    "word-loben"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -810,7 +970,10 @@
       "bedeutung",
       "vertrauen",
       "intensivkurs",
-      "wissenschaftler"
+      "wissenschaftler",
+      "gratulation",
+      "konkurrenz",
+      "loben"
     ]
   }
 }

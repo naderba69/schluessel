@@ -68,7 +68,10 @@
       "absicht",
       "chance",
       "kandidat",
-      "nachhilfe"
+      "nachhilfe",
+      "ingenieur",
+      "fotograf",
+      "maler"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich bin geeignet: die Hoffnung ist klar! Der Kandidat lernt viel. Die Nachhilfe hilft mir.",
+        "de": "Ich bin geeignet: die Hoffnung ist klar! Der Kandidat lernt viel. Die Nachhilfe hilft mir. Der Ingenieur arbeitet. Der Fotograf ist hier, und der Maler ist hier.",
         "ar": "يكتب خطاباً دافعاً للدراسة!"
       },
       "situation": {
@@ -225,6 +228,23 @@
               }
             ],
             "why": "der Kandidat المرشّح (للامتحان) · die Nachhilfe الدروس الخصوصية · die Chance الفرصة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المهندس",
+                "de": "der Ingenieur"
+              },
+              {
+                "ar": "المصوّر",
+                "de": "der Fotograf"
+              },
+              {
+                "ar": "الرسّام",
+                "de": "der Maler"
+              }
+            ],
+            "why": "der Ingenieur المهندس · der Fotograf المصوّر · der Maler الرسّام (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -290,6 +310,21 @@
             "q": "Die ___ hilft mir. (الدروس الخصوصية!)",
             "a": "Nachhilfe",
             "why": "die Nachhilfe الدروس الخصوصية (die! تُستعمل عادةً بلا جمع: die Nachhilfe (الدروس الخصوصية!).) — Die Nachhilfe hilft mir."
+          },
+          {
+            "q": "Der ___ arbeitet. (المهندس!)",
+            "a": "Ingenieur",
+            "why": "der Ingenieur المهندس (der! مذكّر (der!) وجمعه die Ingenieure — قرض فرنسي (لا -n في الجمع!).) — Der Ingenieur arbeitet."
+          },
+          {
+            "q": "Der ___ ist hier. (المصوّر!)",
+            "a": "Fotograf",
+            "why": "der Fotograf المصوّر (der! مذكّر (der!) وجمعه die Fotografen (علامة -en!) — والمؤنث die Fotografin.) — Der Fotograf ist hier."
+          },
+          {
+            "q": "Der ___ ist hier. (الرسّام!)",
+            "a": "Maler",
+            "why": "der Maler الرسّام (der! مذكّر (der!) وجمعه die Maler (علامة «-» = مطابق!) — والمؤنث die Malerin.) — Der Maler ist hier."
           }
         ]
       },
@@ -345,6 +380,21 @@
             "q": "~~der Nachhilfe hilft mir~~",
             "a": "die Nachhilfe hilft mir",
             "why": "الألمانية: die Nachhilfe (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Ingenieur arbeitet~~",
+            "a": "der Ingenieur arbeitet",
+            "why": "الألمانية: der Ingenieur (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Fotograf ist hier~~",
+            "a": "der Fotograf ist hier",
+            "why": "الألمانية: der Fotograf (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Maler ist hier~~",
+            "a": "der Maler ist hier",
+            "why": "الألمانية: der Maler (der! -er مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -383,6 +433,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Kandidat · die Nachhilfe)",
             "a": "Der Kandidat lernt viel. Die Nachhilfe hilft mir.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Ingenieur · der Fotograf · der Maler)",
+            "a": "Der Ingenieur arbeitet. Der Fotograf ist hier, und der Maler ist hier.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -501,6 +556,42 @@
             ],
             "a": "الدروس الخصوصية",
             "why": "الصوت يقول «die Nachhilfe» — معناها «الدروس الخصوصية». ركّز!"
+          },
+          {
+            "audioId": "word-ingenieur",
+            "speakText": "der Ingenieur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المهندس",
+              "المصوّر",
+              "الرسّام"
+            ],
+            "a": "المهندس",
+            "why": "الصوت يقول «der Ingenieur» — معناها «المهندس». ركّز!"
+          },
+          {
+            "audioId": "word-fotograf",
+            "speakText": "der Fotograf.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المصوّر",
+              "المهندس",
+              "الرسّام"
+            ],
+            "a": "المصوّر",
+            "why": "الصوت يقول «der Fotograf» — معناها «المصوّر». ركّز!"
+          },
+          {
+            "audioId": "word-maler",
+            "speakText": "der Maler.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرسّام",
+              "المهندس",
+              "المصوّر"
+            ],
+            "a": "الرسّام",
+            "why": "الصوت يقول «der Maler» — معناها «الرسّام». ركّز!"
           }
         ]
       },
@@ -546,6 +637,24 @@
             "speakText": "die Nachhilfe.",
             "a": "die Nachhilfe",
             "why": "اكتب ما تسمعه حرفياً: «die Nachhilfe» تعني «الدروس الخصوصية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ingenieur",
+            "speakText": "der Ingenieur.",
+            "a": "der Ingenieur",
+            "why": "اكتب ما تسمعه حرفياً: «der Ingenieur» تعني «المهندس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fotograf",
+            "speakText": "der Fotograf.",
+            "a": "der Fotograf",
+            "why": "اكتب ما تسمعه حرفياً: «der Fotograf» تعني «المصوّر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-maler",
+            "speakText": "der Maler.",
+            "a": "der Maler",
+            "why": "اكتب ما تسمعه حرفياً: «der Maler» تعني «الرسّام». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -594,6 +703,21 @@
             "q": "Die ___ hilft mir. (الدروس الخصوصية!)",
             "a": "Nachhilfe",
             "why": "die Nachhilfe الدروس الخصوصية (die! تُستعمل عادةً بلا جمع: die Nachhilfe (الدروس الخصوصية!).) — Die Nachhilfe hilft mir."
+          },
+          {
+            "q": "Der ___ arbeitet. (المهندس!)",
+            "a": "Ingenieur",
+            "why": "der Ingenieur المهندس (der! مذكّر (der!) وجمعه die Ingenieure — قرض فرنسي (لا -n في الجمع!).) — Der Ingenieur arbeitet."
+          },
+          {
+            "q": "Der ___ ist hier. (المصوّر!)",
+            "a": "Fotograf",
+            "why": "der Fotograf المصوّر (der! مذكّر (der!) وجمعه die Fotografen (علامة -en!) — والمؤنث die Fotografin.) — Der Fotograf ist hier."
+          },
+          {
+            "q": "Der ___ ist hier. (الرسّام!)",
+            "a": "Maler",
+            "why": "der Maler الرسّام (der! مذكّر (der!) وجمعه die Maler (علامة «-» = مطابق!) — والمؤنث die Malerin.) — Der Maler ist hier."
           }
         ],
         "passingScore": 0.75
@@ -633,6 +757,21 @@
             "q": "Die ___ hilft mir. (الدروس الخصوصية!)",
             "a": "Nachhilfe",
             "why": "die Nachhilfe الدروس الخصوصية (die! تُستعمل عادةً بلا جمع: die Nachhilfe (الدروس الخصوصية!).) — Die Nachhilfe hilft mir."
+          },
+          {
+            "q": "Der ___ arbeitet. (المهندس!)",
+            "a": "Ingenieur",
+            "why": "der Ingenieur المهندس (der! مذكّر (der!) وجمعه die Ingenieure — قرض فرنسي (لا -n في الجمع!).) — Der Ingenieur arbeitet."
+          },
+          {
+            "q": "Der ___ ist hier. (المصوّر!)",
+            "a": "Fotograf",
+            "why": "der Fotograf المصوّر (der! مذكّر (der!) وجمعه die Fotografen (علامة -en!) — والمؤنث die Fotografin.) — Der Fotograf ist hier."
+          },
+          {
+            "q": "Der ___ ist hier. (الرسّام!)",
+            "a": "Maler",
+            "why": "der Maler الرسّام (der! مذكّر (der!) وجمعه die Maler (علامة «-» = مطابق!) — والمؤنث die Malerin.) — Der Maler ist hier."
           }
         ],
         "passingScore": 0.75
@@ -672,6 +811,21 @@
             "q": "Die ___ hilft mir. (الدروس الخصوصية!)",
             "a": "Nachhilfe",
             "why": "die Nachhilfe الدروس الخصوصية (die! تُستعمل عادةً بلا جمع: die Nachhilfe (الدروس الخصوصية!).) — Die Nachhilfe hilft mir."
+          },
+          {
+            "q": "Der ___ arbeitet. (المهندس!)",
+            "a": "Ingenieur",
+            "why": "der Ingenieur المهندس (der! مذكّر (der!) وجمعه die Ingenieure — قرض فرنسي (لا -n في الجمع!).) — Der Ingenieur arbeitet."
+          },
+          {
+            "q": "Der ___ ist hier. (المصوّر!)",
+            "a": "Fotograf",
+            "why": "der Fotograf المصوّر (der! مذكّر (der!) وجمعه die Fotografen (علامة -en!) — والمؤنث die Fotografin.) — Der Fotograf ist hier."
+          },
+          {
+            "q": "Der ___ ist hier. (الرسّام!)",
+            "a": "Maler",
+            "why": "der Maler الرسّام (der! مذكّر (der!) وجمعه die Maler (علامة «-» = مطابق!) — والمؤنث die Malerin.) — Der Maler ist hier."
           }
         ],
         "passingScore": 0.75
@@ -680,8 +834,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, ich bin geeignet für das Studium. Ich bin begeistert und verantwortlich. Ich bin flexibel und kreativ. Die Hoffnung ist klar. Die Chance ist gut. Der Lebenslauf ist dabei. Die Absicht ist klar. Mit freundlichen Grüßen Der Kandidat lernt viel. Die Nachhilfe hilft mir.",
-      "ar": "سادة أعزاء، أنا مؤهل للدراسة. أنا متحمّس ومسؤول. أنا مرن ومبدع. الأمل واضح. الفرصة جيدة. السيرة الذاتية مرفقة. النية واضحة. مع تحياتي الخالصة. المرشّح يتعلّم كثيراً. الدروس الخصوصية تساعدني."
+      "de": "Sehr geehrte Damen und Herren, ich bin geeignet für das Studium. Ich bin begeistert und verantwortlich. Ich bin flexibel und kreativ. Die Hoffnung ist klar. Die Chance ist gut. Der Lebenslauf ist dabei. Die Absicht ist klar. Mit freundlichen Grüßen Der Kandidat lernt viel. Die Nachhilfe hilft mir. Der Ingenieur arbeitet. Der Fotograf ist hier. Der Maler ist hier.",
+      "ar": "سادة أعزاء، أنا مؤهل للدراسة. أنا متحمّس ومسؤول. أنا مرن ومبدع. الأمل واضح. الفرصة جيدة. السيرة الذاتية مرفقة. النية واضحة. مع تحياتي الخالصة. المرشّح يتعلّم كثيراً. الدروس الخصوصية تساعدني. المهندس يعمل. المصوّر هنا. الرسّام هنا."
     },
     "srsBundleWordIds": [
       "ueberzeugen",
@@ -698,7 +852,10 @@
       "absicht",
       "chance",
       "kandidat",
-      "nachhilfe"
+      "nachhilfe",
+      "ingenieur",
+      "fotograf",
+      "maler"
     ],
     "warningCards": [
       {
@@ -784,7 +941,10 @@
     "word-absicht",
     "word-chance",
     "word-kandidat",
-    "word-nachhilfe"
+    "word-nachhilfe",
+    "word-ingenieur",
+    "word-fotograf",
+    "word-maler"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -804,7 +964,10 @@
       "absicht",
       "chance",
       "kandidat",
-      "nachhilfe"
+      "nachhilfe",
+      "ingenieur",
+      "fotograf",
+      "maler"
     ]
   }
 }

@@ -69,7 +69,9 @@
       "kittel",
       "knopf",
       "fleck",
-      "waerme"
+      "waerme",
+      "genehmigen",
+      "festsetzen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Das Gesetz ist wichtig: die Krankenkasse ist Pflicht! Die Wärme ist gut.",
+        "de": "Das Gesetz ist wichtig: die Krankenkasse ist Pflicht! Die Wärme ist gut. Das Amt genehmigt den Antrag, und das Amt setzt die Steuer fest.",
         "ar": "يشرح نظام التأمين الصحي لصديق!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "النظام: das Gesetz! die Pflicht! der Schutz!",
         "الاشتراك: der Beitrag + Prozent!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -230,6 +232,23 @@
               }
             ],
             "why": "die Wärme الدفء · der Fleck البقعة · der Knopf الزر (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُصادِق على (يُجيز!)",
+                "de": "genehmigen"
+              },
+              {
+                "ar": "يُحدّد (يرسي!)",
+                "de": "festsetzen"
+              },
+              {
+                "ar": "الدفء",
+                "de": "die Wärme"
+              }
+            ],
+            "why": "genehmigen يُصادِق على (يُجيز!) · festsetzen يُحدّد (يرسي!) · die Wärme الدفء (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +314,16 @@
             "q": "Die ___ ist gut. (الدفء!)",
             "a": "Wärme",
             "why": "die Wärme الدفء (die! تُستعمل عادةً بلا جمع: die Wärme.) — Die Wärme ist gut."
+          },
+          {
+            "q": "Das Amt ___ den Antrag. (تُصادق!)",
+            "a": "genehmigt",
+            "why": "genehmigen يُصادِق على (يُجيز!) (فعل (genehmigt, genehmigte, hat genehmigt) — بلا جمع.) — Das Amt genehmigt den Antrag."
+          },
+          {
+            "q": "Das Amt ___ die Steuer ___. (تُحدّد!)",
+            "a": "setzt … fest",
+            "why": "festsetzen يُحدّد (يرسي!) (فعل منفصل (setzt fest, setzte fest, hat festgesetzt) — بلا جمع.) — Das Amt setzt die Steuer fest."
           }
         ]
       },
@@ -345,6 +374,16 @@
             "q": "~~der Wärme ist gut~~",
             "a": "die Wärme ist gut",
             "why": "الألمانية: die Wärme (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Amt genehmigen den Antrag~~",
+            "a": "Das Amt genehmigt den Antrag",
+            "why": "الفعل genehmigen: ich genehmige · du genehmigst · er/sie genehmigt — مع er/sie يصبح genehmigt! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Amt festsetzt die Steuer~~",
+            "a": "Das Amt setzt die Steuer fest",
+            "why": "الفعل festsetzen منفصل — ينفصل: setzt ... fest! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -383,6 +422,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Wärme)",
             "a": "Die Wärme ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: genehmigen · festsetzen)",
+            "a": "Das Amt genehmigt den Antrag, und das Amt setzt die Steuer fest.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -489,6 +533,30 @@
             ],
             "a": "الدفء",
             "why": "الصوت يقول «die Wärme» — معناها «الدفء». ركّز!"
+          },
+          {
+            "audioId": "word-genehmigen",
+            "speakText": "genehmigen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُصادِق على (يُجيز!)",
+              "يُحدّد (يرسي!)",
+              "الحد"
+            ],
+            "a": "يُصادِق على (يُجيز!)",
+            "why": "الصوت يقول «genehmigen» — معناها «يُصادِق على (يُجيز!)». ركّز!"
+          },
+          {
+            "audioId": "word-festsetzen",
+            "speakText": "festsetzen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُحدّد (يرسي!)",
+              "يُصادِق على (يُجيز!)",
+              "الحد"
+            ],
+            "a": "يُحدّد (يرسي!)",
+            "why": "الصوت يقول «festsetzen» — معناها «يُحدّد (يرسي!)». ركّز!"
           }
         ]
       },
@@ -528,6 +596,18 @@
             "speakText": "die Wärme.",
             "a": "die Wärme",
             "why": "اكتب ما تسمعه حرفياً: «die Wärme» تعني «الدفء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-genehmigen",
+            "speakText": "genehmigen.",
+            "a": "genehmigen",
+            "why": "اكتب ما تسمعه حرفياً: «genehmigen» تعني «يُصادِق على (يُجيز!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-festsetzen",
+            "speakText": "festsetzen.",
+            "a": "festsetzen",
+            "why": "اكتب ما تسمعه حرفياً: «festsetzen» تعني «يُحدّد (يرسي!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -571,6 +651,16 @@
             "q": "Die ___ ist gut. (الدفء!)",
             "a": "Wärme",
             "why": "die Wärme الدفء (die! تُستعمل عادةً بلا جمع: die Wärme.) — Die Wärme ist gut."
+          },
+          {
+            "q": "Das Amt ___ den Antrag. (تُصادق!)",
+            "a": "genehmigt",
+            "why": "genehmigen يُصادِق على (يُجيز!) (فعل (genehmigt, genehmigte, hat genehmigt) — بلا جمع.) — Das Amt genehmigt den Antrag."
+          },
+          {
+            "q": "Das Amt ___ die Steuer ___. (تُحدّد!)",
+            "a": "setzt … fest",
+            "why": "festsetzen يُحدّد (يرسي!) (فعل منفصل (setzt fest, setzte fest, hat festgesetzt) — بلا جمع.) — Das Amt setzt die Steuer fest."
           }
         ],
         "passingScore": 0.75
@@ -605,6 +695,16 @@
             "q": "Die ___ ist gut. (الدفء!)",
             "a": "Wärme",
             "why": "die Wärme الدفء (die! تُستعمل عادةً بلا جمع: die Wärme.) — Die Wärme ist gut."
+          },
+          {
+            "q": "Das Amt ___ den Antrag. (تُصادق!)",
+            "a": "genehmigt",
+            "why": "genehmigen يُصادِق على (يُجيز!) (فعل (genehmigt, genehmigte, hat genehmigt) — بلا جمع.) — Das Amt genehmigt den Antrag."
+          },
+          {
+            "q": "Das Amt ___ die Steuer ___. (تُحدّد!)",
+            "a": "setzt … fest",
+            "why": "festsetzen يُحدّد (يرسي!) (فعل منفصل (setzt fest, setzte fest, hat festgesetzt) — بلا جمع.) — Das Amt setzt die Steuer fest."
           }
         ],
         "passingScore": 0.75
@@ -639,6 +739,16 @@
             "q": "Die ___ ist gut. (الدفء!)",
             "a": "Wärme",
             "why": "die Wärme الدفء (die! تُستعمل عادةً بلا جمع: die Wärme.) — Die Wärme ist gut."
+          },
+          {
+            "q": "Das Amt ___ den Antrag. (تُصادق!)",
+            "a": "genehmigt",
+            "why": "genehmigen يُصادِق على (يُجيز!) (فعل (genehmigt, genehmigte, hat genehmigt) — بلا جمع.) — Das Amt genehmigt den Antrag."
+          },
+          {
+            "q": "Das Amt ___ die Steuer ___. (تُحدّد!)",
+            "a": "setzt … fest",
+            "why": "festsetzen يُحدّد (يرسي!) (فعل منفصل (setzt fest, setzte fest, hat festgesetzt) — بلا جمع.) — Das Amt setzt die Steuer fest."
           }
         ],
         "passingScore": 0.75
@@ -647,8 +757,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Das Gesetz ist wichtig. Die Krankenkasse ist Pflicht. Der Schutz ist staatlich. Der Beitrag ist acht Prozent. Jeder zahlt jeden Monat ein. Die Wahl ist frei. Die Liste der Anbieter ist lang. Die Kasse bezahlt die Medizin. Die Wärme ist gut.",
-      "ar": "القانون مهم. الصندوق الصحي واجب. الحماية حكومية. الاشتراك ثمانية بالمئة. الجميع يدفع كل شهر. الاختيار حر. قائمة المزوّدين طويلة. الصندوق يدفع للطب. الدفء جيد."
+      "de": "Das Gesetz ist wichtig. Die Krankenkasse ist Pflicht. Der Schutz ist staatlich. Der Beitrag ist acht Prozent. Jeder zahlt jeden Monat ein. Die Wahl ist frei. Die Liste der Anbieter ist lang. Die Kasse bezahlt die Medizin. Die Wärme ist gut. Das Amt genehmigt den Antrag. Das Amt setzt die Steuer fest.",
+      "ar": "القانون مهم. الصندوق الصحي واجب. الحماية حكومية. الاشتراك ثمانية بالمئة. الجميع يدفع كل شهر. الاختيار حر. قائمة المزوّدين طويلة. الصندوق يدفع للطب. الدفء جيد. الدائرة تُصادق على الطلب. الدائرة تُحدّد الضريبة."
     },
     "srsBundleWordIds": [
       "grenze",
@@ -666,7 +776,9 @@
       "kittel",
       "knopf",
       "fleck",
-      "waerme"
+      "waerme",
+      "genehmigen",
+      "festsetzen"
     ],
     "warningCards": [
       {
@@ -755,7 +867,9 @@
     "word-kittel",
     "word-knopf",
     "word-fleck",
-    "word-waerme"
+    "word-waerme",
+    "word-genehmigen",
+    "word-festsetzen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -776,7 +890,9 @@
       "kittel",
       "knopf",
       "fleck",
-      "waerme"
+      "waerme",
+      "genehmigen",
+      "festsetzen"
     ]
   }
 }

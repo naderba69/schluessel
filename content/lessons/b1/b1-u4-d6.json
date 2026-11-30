@@ -58,7 +58,8 @@
       "herausforderung",
       "mensa",
       "gymnastik",
-      "orchester"
+      "orchester",
+      "musikalisch"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -75,7 +76,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Studium oder Ausbildung: die Herausforderung ist groß! Die Mensa ist groß. Die Gymnastik macht Spaß, und das Orchester spielt heute.",
+        "de": "Studium oder Ausbildung: die Herausforderung ist groß! Die Mensa ist groß. Die Gymnastik macht Spaß, und das Orchester spielt heute. Das Orchester ist musikalisch!",
         "ar": "يلخّص قصة أسبوع التكوين في 8 جمل!"
       },
       "situation": {
@@ -186,6 +187,23 @@
               }
             ],
             "why": "die Mensa المطعم الجامعي · die Gymnastik الجمباز · التمارين الرياضية · das Orchester الأوركسترا (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "موسيقي (مُحبّ للموسيقى!)",
+                "de": "musikalisch"
+              },
+              {
+                "ar": "الأوركسترا",
+                "de": "das Orchester"
+              },
+              {
+                "ar": "الجمباز · التمارين الرياضية",
+                "de": "die Gymnastik"
+              }
+            ],
+            "why": "musikalisch موسيقي (مُحبّ للموسيقى!) · das Orchester الأوركسترا · die Gymnastik الجمباز · التمارين الرياضية (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -251,6 +269,11 @@
             "q": "Das ___ spielt heute. (الأوركسترا!)",
             "a": "Orchester",
             "why": "das Orchester الأوركسترا (das! محايد (das!) وجمعه die Orchester (بلا تغيير!) — قرض لاتيني.) — Das Orchester spielt heute."
+          },
+          {
+            "q": "Das Orchester ist ___. (موسيقية!)",
+            "a": "musikalisch",
+            "why": "musikalisch موسيقي (مُحبّ للموسيقى!) (صفة (musikalisch) — تُنوَّن مثل كل الصفات.) — Das Orchester ist musikalisch."
           }
         ]
       },
@@ -311,6 +334,11 @@
             "q": "~~der Orchester spielt heute~~",
             "a": "das Orchester spielt heute",
             "why": "الألمانية: das Orchester (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das musikalisch Orchester~~",
+            "a": "das musikalische Orchester",
+            "why": "«musikalisch» صفة — تتغيّن قبل الاسم: das musikalische Orchester! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -350,6 +378,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Mensa · die Gymnastik · das Orchester)",
             "a": "Die Mensa ist groß. Die Gymnastik macht Spaß, und das Orchester spielt heute.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: musikalisch)",
+            "a": "Das Orchester ist musikalisch!",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -466,6 +499,18 @@
             ],
             "a": "الأوركسترا",
             "why": "الصوت يقول «das Orchester» — معناها «الأوركسترا». ركّز!"
+          },
+          {
+            "audioId": "word-musikalisch",
+            "speakText": "musikalisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "موسيقي (مُحبّ للموسيقى!)",
+              "المؤسسة",
+              "التحدي"
+            ],
+            "a": "موسيقي (مُحبّ للموسيقى!)",
+            "why": "الصوت يقول «musikalisch» — معناها «موسيقي (مُحبّ للموسيقى!)». ركّز!"
           }
         ]
       },
@@ -511,6 +556,12 @@
             "speakText": "das Orchester.",
             "a": "das Orchester",
             "why": "اكتب ما تسمعه حرفياً: «das Orchester» تعني «الأوركسترا». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-musikalisch",
+            "speakText": "musikalisch.",
+            "a": "musikalisch",
+            "why": "اكتب ما تسمعه حرفياً: «musikalisch» تعني «موسيقي (مُحبّ للموسيقى!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -564,6 +615,11 @@
             "q": "Das ___ spielt heute. (الأوركسترا!)",
             "a": "Orchester",
             "why": "das Orchester الأوركسترا (das! محايد (das!) وجمعه die Orchester (بلا تغيير!) — قرض لاتيني.) — Das Orchester spielt heute."
+          },
+          {
+            "q": "Das Orchester ist ___. (موسيقية!)",
+            "a": "musikalisch",
+            "why": "musikalisch موسيقي (مُحبّ للموسيقى!) (صفة (musikalisch) — تُنوَّن مثل كل الصفات.) — Das Orchester ist musikalisch."
           }
         ],
         "passingScore": 0.75
@@ -608,6 +664,11 @@
             "q": "Das ___ spielt heute. (الأوركسترا!)",
             "a": "Orchester",
             "why": "das Orchester الأوركسترا (das! محايد (das!) وجمعه die Orchester (بلا تغيير!) — قرض لاتيني.) — Das Orchester spielt heute."
+          },
+          {
+            "q": "Das Orchester ist ___. (موسيقية!)",
+            "a": "musikalisch",
+            "why": "musikalisch موسيقي (مُحبّ للموسيقى!) (صفة (musikalisch) — تُنوَّن مثل كل الصفات.) — Das Orchester ist musikalisch."
           }
         ],
         "passingScore": 0.75
@@ -652,6 +713,11 @@
             "q": "Das ___ spielt heute. (الأوركسترا!)",
             "a": "Orchester",
             "why": "das Orchester الأوركسترا (das! محايد (das!) وجمعه die Orchester (بلا تغيير!) — قرض لاتيني.) — Das Orchester spielt heute."
+          },
+          {
+            "q": "Das Orchester ist ___. (موسيقية!)",
+            "a": "musikalisch",
+            "why": "musikalisch موسيقي (مُحبّ للموسيقى!) (صفة (musikalisch) — تُنوَّن مثل كل الصفات.) — Das Orchester ist musikalisch."
           }
         ],
         "passingScore": 0.75
@@ -660,15 +726,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, ich lerne, um erfolgreich zu sein. Die Dauer des Studiums ist lang. Die Ausbildung im Betrieb ist besser als das Studium. Ich bin geeignet für die Arbeit. Ich sorge mich um die Familie. Die Herausforderung ist groß. Mit freundlichen Grüßen Die Mensa ist groß. Die Gymnastik macht Spaß. Das Orchester spielt heute.",
-      "ar": "سادة أعزاء، أتعلّم لأنجح. مدة الدراسة طويلة. التكوين في المؤسسة أفضل من الدراسة. أنا مناسب للعمل. أهتمّ بالعائلة. التحدي كبير. مع تحياتي الخالصة. المطعم الجامعي كبير. الجمباز ممتع. الأوركسترا تعزف اليوم."
+      "de": "Sehr geehrte Damen und Herren, ich lerne, um erfolgreich zu sein. Die Dauer des Studiums ist lang. Die Ausbildung im Betrieb ist besser als das Studium. Ich bin geeignet für die Arbeit. Ich sorge mich um die Familie. Die Herausforderung ist groß. Mit freundlichen Grüßen Die Mensa ist groß. Die Gymnastik macht Spaß. Das Orchester spielt heute. Das Orchester ist musikalisch.",
+      "ar": "سادة أعزاء، أتعلّم لأنجح. مدة الدراسة طويلة. التكوين في المؤسسة أفضل من الدراسة. أنا مناسب للعمل. أهتمّ بالعائلة. التحدي كبير. مع تحياتي الخالصة. المطعم الجامعي كبير. الجمباز ممتع. الأوركسترا تعزف اليوم. الأوركسترا موسيقية."
     },
     "srsBundleWordIds": [
       "betrieb",
       "herausforderung",
       "mensa",
       "gymnastik",
-      "orchester"
+      "orchester",
+      "musikalisch"
     ],
     "warningCards": [
       {
@@ -737,7 +804,8 @@
     "word-herausforderung",
     "word-mensa",
     "word-gymnastik",
-    "word-orchester"
+    "word-orchester",
+    "word-musikalisch"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -747,7 +815,8 @@
       "herausforderung",
       "mensa",
       "gymnastik",
-      "orchester"
+      "orchester",
+      "musikalisch"
     ]
   }
 }

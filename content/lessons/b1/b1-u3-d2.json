@@ -69,7 +69,9 @@
       "schlaf",
       "haut",
       "muskel",
-      "brust"
+      "brust",
+      "knie",
+      "lippe"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich achte auf die Gesundheit: der Schlaf und die Bewegung! Die Brust tut weh. Das ist nicht schön.",
+        "de": "Ich achte auf die Gesundheit: der Schlaf und die Bewegung! Die Brust tut weh. Das ist nicht schön. Das Knie ist kaputt, und die Lippe ist rot.",
         "ar": "يصف عادات صحّية بأفعال جامدة!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "الحرف المحفوظ: auf! an! um! zu!",
         "الحالة: المفعول به/غير المباشر محفوظة!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -217,6 +219,23 @@
               }
             ],
             "why": "die Brust الصدر · der Muskel العضلة · die Haut الجلد (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الركبة",
+                "de": "das Knie"
+              },
+              {
+                "ar": "الشفة",
+                "de": "die Lippe"
+              },
+              {
+                "ar": "الصدر",
+                "de": "die Brust"
+              }
+            ],
+            "why": "das Knie الركبة · die Lippe الشفة · die Brust الصدر (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +301,16 @@
             "q": "Die ___ tut weh. (الصدر!)",
             "a": "Brust",
             "why": "die Brust الصدر (die! مؤنثة (die!) وجمعها die Brüste (تقلب u→ü!).) — Die Brust tut weh."
+          },
+          {
+            "q": "Das ___ ist kaputt. (الركبة!)",
+            "a": "Knie",
+            "why": "das Knie الركبة (das! محايد (das!) وجمعه die Knie (علامة «-» = مطابق!).) — Das Knie ist kaputt."
+          },
+          {
+            "q": "Die ___ ist rot. (الشفة!)",
+            "a": "Lippe",
+            "why": "die Lippe الشفة (die! مؤنثة (die! -e!) وجمعها die Lippen (علامة -n!).) — Die Lippe ist rot."
           }
         ]
       },
@@ -332,6 +361,16 @@
             "q": "~~der Brust tut weh~~",
             "a": "die Brust tut weh",
             "why": "الألمانية: die Brust (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Knie ist kaputt~~",
+            "a": "das Knie ist kaputt",
+            "why": "الألمانية: das Knie (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Lippe ist rot~~",
+            "a": "die Lippe ist rot",
+            "why": "الألمانية: die Lippe (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -371,6 +410,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Brust)",
             "a": "Die Brust tut weh. Das ist nicht schön.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Knie · die Lippe)",
+            "a": "Das Knie ist kaputt, und die Lippe ist rot.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -477,6 +521,30 @@
             ],
             "a": "الصدر",
             "why": "الصوت يقول «die Brust» — معناها «الصدر». ركّز!"
+          },
+          {
+            "audioId": "word-knie",
+            "speakText": "das Knie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الركبة",
+              "الشفة",
+              "يتخلى (عن)"
+            ],
+            "a": "الركبة",
+            "why": "الصوت يقول «das Knie» — معناها «الركبة». ركّز!"
+          },
+          {
+            "audioId": "word-lippe",
+            "speakText": "die Lippe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الشفة",
+              "الركبة",
+              "يتخلى (عن)"
+            ],
+            "a": "الشفة",
+            "why": "الصوت يقول «die Lippe» — معناها «الشفة». ركّز!"
           }
         ]
       },
@@ -516,6 +584,18 @@
             "speakText": "die Brust.",
             "a": "die Brust",
             "why": "اكتب ما تسمعه حرفياً: «die Brust» تعني «الصدر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-knie",
+            "speakText": "das Knie.",
+            "a": "das Knie",
+            "why": "اكتب ما تسمعه حرفياً: «das Knie» تعني «الركبة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lippe",
+            "speakText": "die Lippe.",
+            "a": "die Lippe",
+            "why": "اكتب ما تسمعه حرفياً: «die Lippe» تعني «الشفة». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -559,6 +639,16 @@
             "q": "Die ___ tut weh. (الصدر!)",
             "a": "Brust",
             "why": "die Brust الصدر (die! مؤنثة (die!) وجمعها die Brüste (تقلب u→ü!).) — Die Brust tut weh."
+          },
+          {
+            "q": "Das ___ ist kaputt. (الركبة!)",
+            "a": "Knie",
+            "why": "das Knie الركبة (das! محايد (das!) وجمعه die Knie (علامة «-» = مطابق!).) — Das Knie ist kaputt."
+          },
+          {
+            "q": "Die ___ ist rot. (الشفة!)",
+            "a": "Lippe",
+            "why": "die Lippe الشفة (die! مؤنثة (die! -e!) وجمعها die Lippen (علامة -n!).) — Die Lippe ist rot."
           }
         ],
         "passingScore": 0.75
@@ -593,6 +683,16 @@
             "q": "Die ___ tut weh. (الصدر!)",
             "a": "Brust",
             "why": "die Brust الصدر (die! مؤنثة (die!) وجمعها die Brüste (تقلب u→ü!).) — Die Brust tut weh."
+          },
+          {
+            "q": "Das ___ ist kaputt. (الركبة!)",
+            "a": "Knie",
+            "why": "das Knie الركبة (das! محايد (das!) وجمعه die Knie (علامة «-» = مطابق!).) — Das Knie ist kaputt."
+          },
+          {
+            "q": "Die ___ ist rot. (الشفة!)",
+            "a": "Lippe",
+            "why": "die Lippe الشفة (die! مؤنثة (die! -e!) وجمعها die Lippen (علامة -n!).) — Die Lippe ist rot."
           }
         ],
         "passingScore": 0.75
@@ -627,6 +727,16 @@
             "q": "Die ___ tut weh. (الصدر!)",
             "a": "Brust",
             "why": "die Brust الصدر (die! مؤنثة (die!) وجمعها die Brüste (تقلب u→ü!).) — Die Brust tut weh."
+          },
+          {
+            "q": "Das ___ ist kaputt. (الركبة!)",
+            "a": "Knie",
+            "why": "das Knie الركبة (das! محايد (das!) وجمعه die Knie (علامة «-» = مطابق!).) — Das Knie ist kaputt."
+          },
+          {
+            "q": "Die ___ ist rot. (الشفة!)",
+            "a": "Lippe",
+            "why": "die Lippe الشفة (die! مؤنثة (die! -e!) وجمعها die Lippen (علامة -n!).) — Die Lippe ist rot."
           }
         ],
         "passingScore": 0.75
@@ -635,8 +745,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ich verzichte auf den Kuchen. Ich achte auf die Gesundheit. Ich leide an Schmerzen. Ich gewöhne mich an die Bewegung. Der Schlaf ist wichtig. Die Übung ist gut. Die Haut und der Muskel sind gesund. Mit freundlichen Grüßen Die Brust tut weh.",
-      "ar": "أتخلى عن الكعكة. أنتبه إلى الصحة. أعاني من الألم. أتعوّد على الحركة. النوم مهم. التمرين جيد. الجلد والعضلة سليمان. مع تحياتي الخالصة. الصدر يألمن."
+      "de": "Ich verzichte auf den Kuchen. Ich achte auf die Gesundheit. Ich leide an Schmerzen. Ich gewöhne mich an die Bewegung. Der Schlaf ist wichtig. Die Übung ist gut. Die Haut und der Muskel sind gesund. Mit freundlichen Grüßen Die Brust tut weh. Das Knie ist kaputt. Die Lippe ist rot.",
+      "ar": "أتخلى عن الكعكة. أنتبه إلى الصحة. أعاني من الألم. أتعوّد على الحركة. النوم مهم. التمرين جيد. الجلد والعضلة سليمان. مع تحياتي الخالصة. الصدر يألمن. الركبة معطّلة. الشفة حمراء."
     },
     "srsBundleWordIds": [
       "verzichten",
@@ -654,7 +764,9 @@
       "schlaf",
       "haut",
       "muskel",
-      "brust"
+      "brust",
+      "knie",
+      "lippe"
     ],
     "warningCards": [
       {
@@ -744,7 +856,9 @@
     "word-schlaf",
     "word-haut",
     "word-muskel",
-    "word-brust"
+    "word-brust",
+    "word-knie",
+    "word-lippe"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -765,7 +879,9 @@
       "schlaf",
       "haut",
       "muskel",
-      "brust"
+      "brust",
+      "knie",
+      "lippe"
     ]
   }
 }

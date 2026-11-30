@@ -68,7 +68,10 @@
       "system",
       "organisation",
       "lexikon",
-      "kuli"
+      "kuli",
+      "nachschlagen",
+      "fachleute",
+      "gebrauchsanweisung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Dauer des Studiums ist lang. Das Lexikon ist dick. Der Kuli ist blau.",
+        "de": "Die Dauer des Studiums ist lang. Das Lexikon ist dick. Der Kuli ist blau. Wir möchten im Lexikon nachschlagen. Die Fachleute helfen, und die Gebrauchsanweisung ist wichtig.",
         "ar": "يصف الدراسة والأنظمة بالإضافات!"
       },
       "situation": {
@@ -96,7 +99,7 @@
         "des + s للمذكر/المحايد!",
         "der بلا s للمؤنث!",
         "von + م.غ البديل المنطوق!",
-        "كلمات اليوم الخمس عشرة كلها!"
+        "كلمات اليوم الثمانية عشرة كلها!"
       ]
     },
     "stations": [
@@ -221,6 +224,23 @@
               }
             ],
             "why": "das Lexikon المعجم · der Kuli القلم (الجرافيتي) · die Organisation التنظيم (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يبحث في (المعجم!)",
+                "de": "nachschlagen"
+              },
+              {
+                "ar": "الخبراء",
+                "de": "die Fachleute"
+              },
+              {
+                "ar": "دليل الاستخدام",
+                "de": "die Gebrauchsanweisung"
+              }
+            ],
+            "why": "nachschlagen يبحث في (المعجم!) · die Fachleute الخبراء · die Gebrauchsanweisung دليل الاستخدام (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -291,6 +311,21 @@
             "q": "Der ___ ist blau. (القلم!)",
             "a": "Kuli",
             "why": "der Kuli القلم (الجرافيتي) (der! مذكّر (der!) وجمعه die Kulis (-s!) — اختصار Kugelschreiber.) — Der Kuli ist blau."
+          },
+          {
+            "q": "Wir möchten im Lexikon ___. (نبحث!)",
+            "a": "nachschlagen",
+            "why": "nachschlagen يبحث في (المعجم!) (فعل منفصل (schlägt nach, schlug nach, hat nachgeschlagen) — بلا جمع.) — Wir möchten im Lexikon nachschlagen."
+          },
+          {
+            "q": "Die ___ helfen. (الخبراء!)",
+            "a": "Fachleute",
+            "why": "die Fachleute الخبراء (die! كلمة جمع فقط (die Fachleute!) — والمفرد der Fachmann/die Fachfrau.) — Die Fachleute helfen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (دليل الاستخدام!)",
+            "a": "Gebrauchsanweisung",
+            "why": "die Gebrauchsanweisung دليل الاستخدام (die! مركّبة (Gebrauch+Anweisung) مؤنثة (die! -ung!) وجمعها die Gebrauchsanweisungen (علامة -n!).) — Die Gebrauchsanweisung ist wichtig."
           }
         ]
       },
@@ -346,6 +381,21 @@
             "q": "~~die Kuli ist blau~~",
             "a": "der Kuli ist blau",
             "why": "الألمانية: der Kuli (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir möchten im Lexikon nachschlagen nach~~",
+            "a": "Wir möchten im Lexikon nachschlagen",
+            "why": "الفعل nachschlagen منفصل — مع möchte يبقى في آخر الجملة: möchte ... nachschlagen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Fachleute helfen~~",
+            "a": "die Fachleute helfen",
+            "why": "الألمانية: die Fachleute (die! كلمة جمع فقط!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gebrauchsanweisung ist wichtig~~",
+            "a": "die Gebrauchsanweisung ist wichtig",
+            "why": "الألمانية: die Gebrauchsanweisung (die! مركّبة -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -385,6 +435,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Lexikon · der Kuli)",
             "a": "Das Lexikon ist dick. Der Kuli ist blau.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: nachschlagen · die Fachleute · die Gebrauchsanweisung)",
+            "a": "Wir möchten im Lexikon nachschlagen. Die Fachleute helfen, und die Gebrauchsanweisung ist wichtig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -503,6 +558,42 @@
             ],
             "a": "القلم (الجرافيتي)",
             "why": "الصوت يقول «der Kuli» — معناها «القلم (الجرافيتي)». ركّز!"
+          },
+          {
+            "audioId": "word-nachschlagen",
+            "speakText": "nachschlagen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يبحث في (المعجم!)",
+              "الخبراء",
+              "دليل الاستخدام"
+            ],
+            "a": "يبحث في (المعجم!)",
+            "why": "الصوت يقول «nachschlagen» — معناها «يبحث في (المعجم!)». ركّز!"
+          },
+          {
+            "audioId": "word-fachleute",
+            "speakText": "die Fachleute.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الخبراء",
+              "يبحث في (المعجم!)",
+              "دليل الاستخدام"
+            ],
+            "a": "الخبراء",
+            "why": "الصوت يقول «die Fachleute» — معناها «الخبراء». ركّز!"
+          },
+          {
+            "audioId": "word-gebrauchsanweisung",
+            "speakText": "die Gebrauchsanweisung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "دليل الاستخدام",
+              "يبحث في (المعجم!)",
+              "الخبراء"
+            ],
+            "a": "دليل الاستخدام",
+            "why": "الصوت يقول «die Gebrauchsanweisung» — معناها «دليل الاستخدام». ركّز!"
           }
         ]
       },
@@ -548,6 +639,24 @@
             "speakText": "der Kuli.",
             "a": "der Kuli",
             "why": "اكتب ما تسمعه حرفياً: «der Kuli» تعني «القلم (الجرافيتي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-nachschlagen",
+            "speakText": "nachschlagen.",
+            "a": "nachschlagen",
+            "why": "اكتب ما تسمعه حرفياً: «nachschlagen» تعني «يبحث في (المعجم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fachleute",
+            "speakText": "die Fachleute.",
+            "a": "die Fachleute",
+            "why": "اكتب ما تسمعه حرفياً: «die Fachleute» تعني «الخبراء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gebrauchsanweisung",
+            "speakText": "die Gebrauchsanweisung.",
+            "a": "die Gebrauchsanweisung",
+            "why": "اكتب ما تسمعه حرفياً: «die Gebrauchsanweisung» تعني «دليل الاستخدام». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -596,6 +705,21 @@
             "q": "Der ___ ist blau. (القلم!)",
             "a": "Kuli",
             "why": "der Kuli القلم (الجرافيتي) (der! مذكّر (der!) وجمعه die Kulis (-s!) — اختصار Kugelschreiber.) — Der Kuli ist blau."
+          },
+          {
+            "q": "Wir möchten im Lexikon ___. (نبحث!)",
+            "a": "nachschlagen",
+            "why": "nachschlagen يبحث في (المعجم!) (فعل منفصل (schlägt nach, schlug nach, hat nachgeschlagen) — بلا جمع.) — Wir möchten im Lexikon nachschlagen."
+          },
+          {
+            "q": "Die ___ helfen. (الخبراء!)",
+            "a": "Fachleute",
+            "why": "die Fachleute الخبراء (die! كلمة جمع فقط (die Fachleute!) — والمفرد der Fachmann/die Fachfrau.) — Die Fachleute helfen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (دليل الاستخدام!)",
+            "a": "Gebrauchsanweisung",
+            "why": "die Gebrauchsanweisung دليل الاستخدام (die! مركّبة (Gebrauch+Anweisung) مؤنثة (die! -ung!) وجمعها die Gebrauchsanweisungen (علامة -n!).) — Die Gebrauchsanweisung ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -635,6 +759,21 @@
             "q": "Der ___ ist blau. (القلم!)",
             "a": "Kuli",
             "why": "der Kuli القلم (الجرافيتي) (der! مذكّر (der!) وجمعه die Kulis (-s!) — اختصار Kugelschreiber.) — Der Kuli ist blau."
+          },
+          {
+            "q": "Wir möchten im Lexikon ___. (نبحث!)",
+            "a": "nachschlagen",
+            "why": "nachschlagen يبحث في (المعجم!) (فعل منفصل (schlägt nach, schlug nach, hat nachgeschlagen) — بلا جمع.) — Wir möchten im Lexikon nachschlagen."
+          },
+          {
+            "q": "Die ___ helfen. (الخبراء!)",
+            "a": "Fachleute",
+            "why": "die Fachleute الخبراء (die! كلمة جمع فقط (die Fachleute!) — والمفرد der Fachmann/die Fachfrau.) — Die Fachleute helfen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (دليل الاستخدام!)",
+            "a": "Gebrauchsanweisung",
+            "why": "die Gebrauchsanweisung دليل الاستخدام (die! مركّبة (Gebrauch+Anweisung) مؤنثة (die! -ung!) وجمعها die Gebrauchsanweisungen (علامة -n!).) — Die Gebrauchsanweisung ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -674,6 +813,21 @@
             "q": "Der ___ ist blau. (القلم!)",
             "a": "Kuli",
             "why": "der Kuli القلم (الجرافيتي) (der! مذكّر (der!) وجمعه die Kulis (-s!) — اختصار Kugelschreiber.) — Der Kuli ist blau."
+          },
+          {
+            "q": "Wir möchten im Lexikon ___. (نبحث!)",
+            "a": "nachschlagen",
+            "why": "nachschlagen يبحث في (المعجم!) (فعل منفصل (schlägt nach, schlug nach, hat nachgeschlagen) — بلا جمع.) — Wir möchten im Lexikon nachschlagen."
+          },
+          {
+            "q": "Die ___ helfen. (الخبراء!)",
+            "a": "Fachleute",
+            "why": "die Fachleute الخبراء (die! كلمة جمع فقط (die Fachleute!) — والمفرد der Fachmann/die Fachfrau.) — Die Fachleute helfen."
+          },
+          {
+            "q": "Die ___ ist wichtig. (دليل الاستخدام!)",
+            "a": "Gebrauchsanweisung",
+            "why": "die Gebrauchsanweisung دليل الاستخدام (die! مركّبة (Gebrauch+Anweisung) مؤنثة (die! -ung!) وجمعها die Gebrauchsanweisungen (علامة -n!).) — Die Gebrauchsanweisung ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -682,8 +836,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Dauer des Studiums ist lang. Das Semester ist kurz. Das System der Hochschule ist klar. Die Methode der Professoren ist gut. Die Generation der Studenten lernt viel. Der Bereich der Theorie ist wichtig. Die Höhe und die Breite sind klar. Mit freundlichen Grüßen Das Lexikon ist dick. Der Kuli ist blau.",
-      "ar": "مدة الدراسة طويلة. الفصل الدراسي قصير. نظام الجامعة واضح. منهجية الأساتذة جيدة. جيل الطلاب يتعلم كثيراً. مجال النظرية مهم. الارتفاع والعرض واضحان. مع تحياتي الخالصة. المعجم سميك. القلم أزرق."
+      "de": "Die Dauer des Studiums ist lang. Das Semester ist kurz. Das System der Hochschule ist klar. Die Methode der Professoren ist gut. Die Generation der Studenten lernt viel. Der Bereich der Theorie ist wichtig. Die Höhe und die Breite sind klar. Mit freundlichen Grüßen Das Lexikon ist dick. Der Kuli ist blau. Wir möchten im Lexikon nachschlagen. Die Fachleute helfen. Die Gebrauchsanweisung ist wichtig.",
+      "ar": "مدة الدراسة طويلة. الفصل الدراسي قصير. نظام الجامعة واضح. منهجية الأساتذة جيدة. جيل الطلاب يتعلم كثيراً. مجال النظرية مهم. الارتفاع والعرض واضحان. مع تحياتي الخالصة. المعجم سميك. القلم أزرق. نريد البحث في المعجم. الخبراء يساعدون. دليل الاستخدام مهم."
     },
     "srsBundleWordIds": [
       "hoehe",
@@ -700,7 +854,10 @@
       "system",
       "organisation",
       "lexikon",
-      "kuli"
+      "kuli",
+      "nachschlagen",
+      "fachleute",
+      "gebrauchsanweisung"
     ],
     "warningCards": [
       {
@@ -786,7 +943,10 @@
     "word-system",
     "word-organisation",
     "word-lexikon",
-    "word-kuli"
+    "word-kuli",
+    "word-nachschlagen",
+    "word-fachleute",
+    "word-gebrauchsanweisung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -806,7 +966,10 @@
       "system",
       "organisation",
       "lexikon",
-      "kuli"
+      "kuli",
+      "nachschlagen",
+      "fachleute",
+      "gebrauchsanweisung"
     ]
   }
 }

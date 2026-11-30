@@ -69,7 +69,9 @@
       "voraussetzung",
       "kasten",
       "spalte",
-      "schwangerschaft"
+      "schwangerschaft",
+      "chipkarte",
+      "korrekt"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Angabe ist erforderlich: das Feld und die Zeile! Die Schwangerschaft ist neun Monate lang.",
+        "de": "Die Angabe ist erforderlich: das Feld und die Zeile! Die Schwangerschaft ist neun Monate lang. Die Chipkarte ist neu, und die Angabe ist korrekt.",
         "ar": "يملأ استمارة تأمين ويشرح حقولها!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "الحقول: das Feld + die Zeile + die Spalte!",
         "اللفظ الحاسم: erforderlich! nötig! Pflicht!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -217,6 +219,23 @@
               }
             ],
             "why": "die Schwangerschaft الحمل (الإنجابي) · die Spalte العمود (في الاستمارة) · der Kasten الصندوق (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "البطاقة الذكية",
+                "de": "die Chipkarte"
+              },
+              {
+                "ar": "صحيح (مضبوط!)",
+                "de": "korrekt"
+              },
+              {
+                "ar": "الحمل (الإنجابي)",
+                "de": "die Schwangerschaft"
+              }
+            ],
+            "why": "die Chipkarte البطاقة الذكية · korrekt صحيح (مضبوط!) · die Schwangerschaft الحمل (الإنجابي) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +301,16 @@
             "q": "Die ___ ist wichtig. (الحمل!)",
             "a": "Schwangerschaft",
             "why": "die Schwangerschaft الحمل (الإنجابي) (die! مؤنثة (die!) وجمعها die Schwangerschaften.) — Die Schwangerschaft ist neun Monate lang."
+          },
+          {
+            "q": "Die ___ ist neu. (البطاقة الذكية!)",
+            "a": "Chipkarte",
+            "why": "die Chipkarte البطاقة الذكية (die! مركّبة (Chip+Karte) مؤنثة (die! -e!) وجمعها die Chipkarten (علامة -n!).) — Die Chipkarte ist neu."
+          },
+          {
+            "q": "Die Angabe ist ___. (صحيحة!)",
+            "a": "korrekt",
+            "why": "korrekt صحيح (مضبوط!) (صفة (korrekt) — تُنوَّن مثل كل الصفات.) — Die Angabe ist korrekt."
           }
         ]
       },
@@ -332,6 +361,16 @@
             "q": "~~der Schwangerschaft ist wichtig~~",
             "a": "die Schwangerschaft ist wichtig",
             "why": "الألمانية: die Schwangerschaft (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Chipkarte ist neu~~",
+            "a": "die Chipkarte ist neu",
+            "why": "الألمانية: die Chipkarte (die! مركّبة مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die korrekt Angabe~~",
+            "a": "die korrekte Angabe",
+            "why": "«korrekt» صفة — تتغيّن قبل الاسم: die korrekte Angabe! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -371,6 +410,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Schwangerschaft)",
             "a": "Die Schwangerschaft ist neun Monate lang.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Chipkarte · korrekt)",
+            "a": "Die Chipkarte ist neu, und die Angabe ist korrekt.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -477,6 +521,30 @@
             ],
             "a": "الحمل (الإنجابي)",
             "why": "الصوت يقول «die Schwangerschaft» — معناها «الحمل (الإنجابي)». ركّز!"
+          },
+          {
+            "audioId": "word-chipkarte",
+            "speakText": "die Chipkarte.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البطاقة الذكية",
+              "صحيح (مضبوط!)",
+              "البيان"
+            ],
+            "a": "البطاقة الذكية",
+            "why": "الصوت يقول «die Chipkarte» — معناها «البطاقة الذكية». ركّز!"
+          },
+          {
+            "audioId": "word-korrekt",
+            "speakText": "korrekt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "صحيح (مضبوط!)",
+              "البطاقة الذكية",
+              "البيان"
+            ],
+            "a": "صحيح (مضبوط!)",
+            "why": "الصوت يقول «korrekt» — معناها «صحيح (مضبوط!)». ركّز!"
           }
         ]
       },
@@ -516,6 +584,18 @@
             "speakText": "die Schwangerschaft.",
             "a": "die Schwangerschaft",
             "why": "اكتب ما تسمعه حرفياً: «die Schwangerschaft» تعني «الحمل (الإنجابي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-chipkarte",
+            "speakText": "die Chipkarte.",
+            "a": "die Chipkarte",
+            "why": "اكتب ما تسمعه حرفياً: «die Chipkarte» تعني «البطاقة الذكية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-korrekt",
+            "speakText": "korrekt.",
+            "a": "korrekt",
+            "why": "اكتب ما تسمعه حرفياً: «korrekt» تعني «صحيح (مضبوط!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -559,6 +639,16 @@
             "q": "Die ___ ist wichtig. (الحمل!)",
             "a": "Schwangerschaft",
             "why": "die Schwangerschaft الحمل (الإنجابي) (die! مؤنثة (die!) وجمعها die Schwangerschaften.) — Die Schwangerschaft ist neun Monate lang."
+          },
+          {
+            "q": "Die ___ ist neu. (البطاقة الذكية!)",
+            "a": "Chipkarte",
+            "why": "die Chipkarte البطاقة الذكية (die! مركّبة (Chip+Karte) مؤنثة (die! -e!) وجمعها die Chipkarten (علامة -n!).) — Die Chipkarte ist neu."
+          },
+          {
+            "q": "Die Angabe ist ___. (صحيحة!)",
+            "a": "korrekt",
+            "why": "korrekt صحيح (مضبوط!) (صفة (korrekt) — تُنوَّن مثل كل الصفات.) — Die Angabe ist korrekt."
           }
         ],
         "passingScore": 0.75
@@ -593,6 +683,16 @@
             "q": "Die ___ ist wichtig. (الحمل!)",
             "a": "Schwangerschaft",
             "why": "die Schwangerschaft الحمل (الإنجابي) (die! مؤنثة (die!) وجمعها die Schwangerschaften.) — Die Schwangerschaft ist neun Monate lang."
+          },
+          {
+            "q": "Die ___ ist neu. (البطاقة الذكية!)",
+            "a": "Chipkarte",
+            "why": "die Chipkarte البطاقة الذكية (die! مركّبة (Chip+Karte) مؤنثة (die! -e!) وجمعها die Chipkarten (علامة -n!).) — Die Chipkarte ist neu."
+          },
+          {
+            "q": "Die Angabe ist ___. (صحيحة!)",
+            "a": "korrekt",
+            "why": "korrekt صحيح (مضبوط!) (صفة (korrekt) — تُنوَّن مثل كل الصفات.) — Die Angabe ist korrekt."
           }
         ],
         "passingScore": 0.75
@@ -627,6 +727,16 @@
             "q": "Die ___ ist wichtig. (الحمل!)",
             "a": "Schwangerschaft",
             "why": "die Schwangerschaft الحمل (الإنجابي) (die! مؤنثة (die!) وجمعها die Schwangerschaften.) — Die Schwangerschaft ist neun Monate lang."
+          },
+          {
+            "q": "Die ___ ist neu. (البطاقة الذكية!)",
+            "a": "Chipkarte",
+            "why": "die Chipkarte البطاقة الذكية (die! مركّبة (Chip+Karte) مؤنثة (die! -e!) وجمعها die Chipkarten (علامة -n!).) — Die Chipkarte ist neu."
+          },
+          {
+            "q": "Die Angabe ist ___. (صحيحة!)",
+            "a": "korrekt",
+            "why": "korrekt صحيح (مضبوط!) (صفة (korrekt) — تُنوَّن مثل كل الصفات.) — Die Angabe ist korrekt."
           }
         ],
         "passingScore": 0.75
@@ -635,8 +745,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Angabe ist erforderlich. Das Feld ist klein. Die Zeile ist lang. Die Geburt ist wichtig. Das Geschlecht ist klar. Der Beleg ist nötig. Die Versichertenkarte ist dabei. Die Pflicht ist nicht schwer. Die Schwangerschaft ist neun Monate lang.",
-      "ar": "البيان مطلوب. الحقل صغير. السطر طويل. الميلاد مهم. الجنس واضح. الإثبات لازم. بطاقة التأمين مرفقة. الواجب ليس صعباً. الحمل تسعة أشهر."
+      "de": "Die Angabe ist erforderlich. Das Feld ist klein. Die Zeile ist lang. Die Geburt ist wichtig. Das Geschlecht ist klar. Der Beleg ist nötig. Die Versichertenkarte ist dabei. Die Pflicht ist nicht schwer. Die Schwangerschaft ist neun Monate lang. Die Chipkarte ist neu. Die Angabe ist korrekt.",
+      "ar": "البيان مطلوب. الحقل صغير. السطر طويل. الميلاد مهم. الجنس واضح. الإثبات لازم. بطاقة التأمين مرفقة. الواجب ليس صعباً. الحمل تسعة أشهر. البطاقة الذكية جديدة. المعلومة صحيحة."
     },
     "srsBundleWordIds": [
       "angabe",
@@ -654,7 +764,9 @@
       "voraussetzung",
       "kasten",
       "spalte",
-      "schwangerschaft"
+      "schwangerschaft",
+      "chipkarte",
+      "korrekt"
     ],
     "warningCards": [
       {
@@ -743,7 +855,9 @@
     "word-voraussetzung",
     "word-kasten",
     "word-spalte",
-    "word-schwangerschaft"
+    "word-schwangerschaft",
+    "word-chipkarte",
+    "word-korrekt"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -764,7 +878,9 @@
       "voraussetzung",
       "kasten",
       "spalte",
-      "schwangerschaft"
+      "schwangerschaft",
+      "chipkarte",
+      "korrekt"
     ]
   }
 }
