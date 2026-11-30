@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d6",
+  "level": "B1",
+  "unit": 15,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Straße geht abwärts: der Weg geht aufwärts und wir atmen tief!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم السادس (الأخير!): النزول والصعود والتنفس!"
+  },
+  "canDoDaily": [
+    "يصف الاتجاهين! (abwärts! aufwärts!)",
+    "يصف التنفس! (atmen!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "hoch",
+      "strasse",
+      "kopf"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الشارع ينزل.»؟"
+        },
+        "choices": [
+          "Die Straße geht abwärts.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Die Straße geht abwärts.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«يتنفس بسرعة.»؟"
+        },
+        "choices": [
+          "Er atmet schnell.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Er atmet schnell.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "abwaerts",
+      "aufwaerts",
+      "atmen"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "abwärts, aufwärts, atmen: Wir gehen zusammen!",
+        "ar": "اليوم السادس (الأخير!) من الوحدة 15! (نزول! صعود! تنفس!)"
+      },
+      "situation": {
+        "de": "abwärts, aufwärts, atmen — zusammen gehen.",
+        "ar": "نزول! صعود! تنفس! — نذهب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "abwärts وaufwärts (ظرفان! بلا أداة ولا جمع!) وatmen (فعل!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: abwärts gehen! aufwärts gehen! schnell atmen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hoch",
+          "strasse",
+          "kopf"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "abwärts",
+                "ar": "إلى الأسفل"
+              },
+              {
+                "de": "aufwärts",
+                "ar": "إلى الأعلى"
+              },
+              {
+                "de": "atmen",
+                "ar": "يتنفس"
+              }
+            ],
+            "why": "abwärts إلى الأسفل (—! None!) · aufwärts إلى الأعلى (—! None!) · atmen يتنفس (—! None!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "hoch",
+                "ar": "عالٍ"
+              },
+              {
+                "de": "die Straße",
+                "ar": "الشارع"
+              },
+              {
+                "de": "der Kopf",
+                "ar": "الرأس"
+              }
+            ],
+            "why": "استدعاء سابق: hoch عالٍ · die Straße الشارع · der Kopf الرأس"
+          },
+          {
+            "pairs": [
+              {
+                "de": "abwärts",
+                "ar": "إلى الأسفل"
+              },
+              {
+                "de": "hoch",
+                "ar": "عالٍ"
+              },
+              {
+                "de": "aufwärts",
+                "ar": "إلى الأعلى"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hoch",
+          "strasse",
+          "kopf"
+        ],
+        "items": [
+          {
+            "q": "Das Haus ist sehr ___.",
+            "a": "hoch",
+            "why": "الكلمة الناقصة «hoch» تعني «عالٍ» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich wohne in einer ___.",
+            "a": "Straße",
+            "why": "الكلمة الناقصة «Straße» تعني «الشارع» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Mir tut der ___ weh.",
+            "a": "Kopf",
+            "why": "الكلمة الناقصة «Kopf» تعني «الرأس» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hoch",
+          "strasse",
+          "kopf"
+        ],
+        "items": [
+          {
+            "q": "~~das abwärts!~~",
+            "a": "Die Straße geht abwärts.",
+            "why": "«abwärts» ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~die aufwärts!~~",
+            "a": "Der Weg geht aufwärts.",
+            "why": "«aufwärts» ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Straße!~~",
+            "a": "Die Straße ist lang.",
+            "why": "العربية: «الطريق/الشارع» محايد! والألمانية: die Straße (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Das Haus ist sehr hoch.~~",
+            "a": "Das Haus ist sehr hoch.",
+            "why": "الخطأ في «hoch»! الصواب «hoch» — راجع القاعدة (عالٍ)."
+          },
+          {
+            "q": "~~Ich wohne in einer straße.~~",
+            "a": "Ich wohne in einer Straße.",
+            "why": "الخطأ في «straße»! الصواب «Straße» — راجع القاعدة (الشارع)."
+          },
+          {
+            "q": "~~Mir tut der kopf weh.~~",
+            "a": "Mir tut der Kopf weh.",
+            "why": "الخطأ في «kopf»! الصواب «Kopf» — راجع القاعدة (الرأس)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hoch",
+          "strasse",
+          "kopf"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـإلى الأسفل! (جملتان!)",
+            "a": "Die Straße geht abwärts. Der Weg geht aufwärts.",
+            "why": "إلى الأسفل أولًا!"
+          },
+          {
+            "q": "تحدّث عن إلى الأعلى! (جملتان!)",
+            "a": "Der Weg geht aufwärts. Das ist gut.",
+            "why": "إلى الأعلى — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن يتنفس! (جملتان!)",
+            "a": "Er atmet schnell. atmen hilft.",
+            "why": "يتنفس — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «hoch» («عالٍ») ثم تحدّث بها.",
+            "a": "Das Haus ist sehr hoch.",
+            "why": "استعمل «hoch» («عالٍ») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Straße» («الشارع») ثم تحدّث بها.",
+            "a": "Ich wohne in einer Straße.",
+            "why": "استعمل «die Straße» («الشارع») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Kopf» («الرأس») ثم تحدّث بها.",
+            "a": "Mir tut der Kopf weh.",
+            "why": "استعمل «der Kopf» («الرأس») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hoch",
+          "strasse",
+          "kopf"
+        ],
+        "items": [
+          {
+            "audioId": "word-abwaerts",
+            "speakText": "abwärts.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إلى الأسفل",
+              "إلى الأعلى",
+              "يتنفس"
+            ],
+            "a": "إلى الأسفل",
+            "why": "الصوت يقول «abwärts» — معناها «إلى الأسفل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-aufwaerts",
+            "speakText": "aufwärts.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إلى الأعلى",
+              "يتنفس",
+              "إلى الأسفل"
+            ],
+            "a": "إلى الأعلى",
+            "why": "الصوت يقول «aufwärts» — معناها «إلى الأعلى». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-atmen",
+            "speakText": "atmen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يتنفس",
+              "إلى الأسفل",
+              "إلى الأعلى"
+            ],
+            "a": "يتنفس",
+            "why": "الصوت يقول «atmen» — معناها «يتنفس». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-hoch",
+            "speakText": "hoch.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "عالٍ",
+              "الشارع",
+              "إلى الأسفل"
+            ],
+            "a": "عالٍ",
+            "why": "الكلمة المسموعة «hoch» تعني «عالٍ». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-strasse",
+            "speakText": "die Straße.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الشارع",
+              "الرأس",
+              "إلى الأعلى"
+            ],
+            "a": "الشارع",
+            "why": "الكلمة المسموعة «die Straße» تعني «الشارع». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-kopf",
+            "speakText": "der Kopf.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الرأس",
+              "عالٍ",
+              "يتنفس"
+            ],
+            "a": "الرأس",
+            "why": "الكلمة المسموعة «der Kopf» تعني «الرأس». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-hoch",
+            "speakText": "hoch.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "عالٍ",
+              "الشارع",
+              "إلى الأسفل"
+            ],
+            "a": "عالٍ",
+            "why": "الكلمة المسموعة «hoch» تعني «عالٍ». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hoch",
+          "strasse"
+        ],
+        "items": [
+          {
+            "audioId": "word-abwaerts",
+            "speakText": "abwärts.",
+            "a": "abwärts",
+            "why": "اكتب ما تسمعه حرفياً: «abwärts» تعني «إلى الأسفل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-aufwaerts",
+            "speakText": "aufwärts.",
+            "a": "aufwärts",
+            "why": "اكتب ما تسمعه حرفياً: «aufwärts» تعني «إلى الأعلى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hoch",
+            "speakText": "hoch.",
+            "a": "hoch",
+            "why": "اكتب ما تسمعه حرفياً: «hoch» تعني «عالٍ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-strasse",
+            "speakText": "die Straße.",
+            "a": "die Straße",
+            "why": "اكتب ما تسمعه حرفياً: «die Straße» تعني «الشارع». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«إلى الأسفل»؟",
+            "a": "abwärts"
+          },
+          {
+            "q": "«إلى الأعلى»؟",
+            "a": "aufwärts"
+          },
+          {
+            "q": "«يتنفس»؟",
+            "a": "atmen"
+          },
+          {
+            "q": "«الشارع ينزل.»؟",
+            "a": "Die Straße geht abwärts."
+          },
+          {
+            "q": "«الطريق يصعد.»؟",
+            "a": "Der Weg geht aufwärts."
+          },
+          {
+            "q": "«يتنفس بسرعة.»؟",
+            "a": "Er atmet schnell."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "abwärts",
+            "a": "إلى الأسفل"
+          },
+          {
+            "q": "aufwärts",
+            "a": "إلى الأعلى"
+          },
+          {
+            "q": "atmen",
+            "a": "يتنفس"
+          },
+          {
+            "q": "«يتنفس بسرعة.»؟",
+            "a": "Er atmet schnell."
+          },
+          {
+            "q": "«الطريق يصعد.»؟",
+            "a": "Der Weg geht aufwärts."
+          },
+          {
+            "q": "«الشارع ينزل.»؟",
+            "a": "Die Straße geht abwärts."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«يتنفس»؟",
+            "a": "atmen"
+          },
+          {
+            "q": "«إلى الأعلى»؟",
+            "a": "aufwärts"
+          },
+          {
+            "q": "«إلى الأسفل»؟",
+            "a": "abwärts"
+          },
+          {
+            "q": "abwärts",
+            "a": "إلى الأسفل"
+          },
+          {
+            "q": "aufwärts",
+            "a": "إلى الأعلى"
+          },
+          {
+            "q": "atmen",
+            "a": "يتنفس"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Straße geht abwärts. Der Weg geht aufwärts. Er atmet schnell. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم السادس (الأخير!): النزول والصعود والتنفس! نتعلّم اليوم: إلى الأسفل وإلى الأعلى ويتنفس!"
+    },
+    "srsBundleWordIds": [
+      "abwaerts",
+      "aufwaerts",
+      "atmen"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das abwärts!",
+          "de": "~~das abwärts geht.~~"
+        },
+        "correct": {
+          "ar": "abwärts!",
+          "de": "Die Straße geht abwärts."
+        },
+        "exercise": {
+          "q": "Die Straße geht ___.",
+          "a": "بلا أداة!"
+        },
+        "whyArabicSpeakerFails": "«abwärts» ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die aufwärts!",
+          "de": "~~die aufwärts geht.~~"
+        },
+        "correct": {
+          "ar": "aufwärts!",
+          "de": "Der Weg geht aufwärts."
+        },
+        "exercise": {
+          "q": "Der Weg geht ___.",
+          "a": "بلا أداة!"
+        },
+        "whyArabicSpeakerFails": "«aufwärts» ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Straße!",
+          "de": "~~das Straße ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Straße!",
+          "de": "Die Straße ist lang."
+        },
+        "exercise": {
+          "q": "___ Straße ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الطريق/الشارع» محايد! والألمانية: die Straße (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/abwaerts",
+      "https://www.duden.de/rechtschreibung/aufwaerts",
+      "https://www.duden.de/rechtschreibung/atmen"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-abwaerts",
+    "word-aufwaerts",
+    "word-atmen"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) إلى الأسفل",
+    "goetheWordListOverlap": [
+      "abwaerts",
+      "aufwaerts",
+      "atmen"
+    ]
+  }
+}

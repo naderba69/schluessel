@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d3",
+  "level": "B1",
+  "unit": 15,
+  "day": 3,
+  "kind": "content",
+  "ziel": {
+    "de": "Der Arbeiter arbeitet: die Arbeitslosigkeit ist hoch und ich zahle mit Bargeld!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الثالث: العامل والبطالة والنقد!"
+  },
+  "canDoDaily": [
+    "يصف العامل والعمل! (der Arbeiter! die Arbeitslosigkeit!)",
+    "يصف الدفع النقدي! (das Bargeld!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "arbeit",
+      "geld",
+      "bezahlen"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«العامل يعمل كثيرًا.»؟"
+        },
+        "choices": [
+          "Der Arbeiter arbeitet viel.",
+          "Das Arbeiter arbeitet viel.",
+          "Die Arbeiter arbeitet viel."
+        ],
+        "answer": "Der Arbeiter arbeitet viel.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«أدفع نقدًا.»؟"
+        },
+        "choices": [
+          "Ich zahle mit Bargeld.",
+          "Die zahle mit Bargeld.",
+          "Der zahle mit Bargeld."
+        ],
+        "answer": "Ich zahle mit Bargeld.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "arbeiter",
+      "arbeitslosigkeit",
+      "bargeld"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s3"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Arbeiter, Arbeitslosigkeit, Bargeld: Wir arbeiten zusammen!",
+        "ar": "اليوم الثالث من الوحدة 15! (عامل! بطالة! نقد!)"
+      },
+      "situation": {
+        "de": "Arbeiter, Arbeitslosigkeit, Bargeld — zusammen arbeiten.",
+        "ar": "عامل! بطالة! نقد! — نعمل معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "der Arbeiter (مذكّر! والجمع Arbeiter!) وdie Arbeitslosigkeit (مؤنثة على -keit!) وdas Bargeld (محايد! مركّب على Geld!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: der Arbeiter arbeitet! mit Bargeld zahlen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeit",
+          "geld",
+          "bezahlen"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "der Arbeiter",
+                "ar": "العامل"
+              },
+              {
+                "de": "die Arbeitslosigkeit",
+                "ar": "البطالة (الحالة!)"
+              },
+              {
+                "de": "das Bargeld",
+                "ar": "النقد (المال النقدي!)"
+              }
+            ],
+            "why": "der Arbeiter العامل (der! der!) · die Arbeitslosigkeit البطالة (الحالة!) (die! -keit مؤنثة!) · das Bargeld النقد (المال النقدي!) (das! das!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Arbeit",
+                "ar": "العمل"
+              },
+              {
+                "de": "das Geld",
+                "ar": "المال"
+              },
+              {
+                "de": "bezahlen",
+                "ar": "يَدفع (الثمن)"
+              }
+            ],
+            "why": "استدعاء سابق: die Arbeit العمل · das Geld المال · bezahlen يَدفع (الثمن)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Arbeiter",
+                "ar": "العامل"
+              },
+              {
+                "de": "die Arbeit",
+                "ar": "العمل"
+              },
+              {
+                "de": "die Arbeitslosigkeit",
+                "ar": "البطالة (الحالة!)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeit",
+          "geld",
+          "bezahlen"
+        ],
+        "items": [
+          {
+            "q": "der ___ ist wichtig. (العامل!)",
+            "a": "Arbeiter",
+            "why": "der Arbeiter العامل (der! der!) — Der Arbeiter arbeitet viel."
+          },
+          {
+            "q": "die ___ ist wichtig. (البطالة (الحالة!)!)",
+            "a": "Arbeitslosigkeit",
+            "why": "die Arbeitslosigkeit البطالة (الحالة!) (die! -keit مؤنثة!) — Die Arbeitslosigkeit ist ein Problem."
+          },
+          {
+            "q": "das ___ ist wichtig. (النقد (المال النقدي!)!)",
+            "a": "Bargeld",
+            "why": "das Bargeld النقد (المال النقدي!) (das! das!) — Ich zahle mit Bargeld."
+          },
+          {
+            "q": "Sie liebt ihre ___.",
+            "a": "Arbeit",
+            "why": "الكلمة الناقصة «Arbeit» تعني «العمل» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wie viel ___ hast du?",
+            "a": "Geld",
+            "why": "الكلمة الناقصة «Geld» تعني «المال» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "bezahlen ___",
+            "a": "bezahlen",
+            "why": "الكلمة الناقصة «bezahlen» تعني «يَدفع (الثمن)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeit",
+          "geld",
+          "bezahlen"
+        ],
+        "items": [
+          {
+            "q": "~~die Arbeiter!~~",
+            "a": "Der Arbeiter arbeitet.",
+            "why": "العربية: «العامل» محايد! والألمانية: der Arbeiter (der! مذكّر!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Arbeitslosigkeit!~~",
+            "a": "Die Arbeitslosigkeit ist hoch.",
+            "why": "الألمانية: die Arbeitslosigkeit (die! مؤنثة على -keit!) — لا das أبداً! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~der Bargeld!~~",
+            "a": "Das Bargeld ist grün.",
+            "why": "العربية: «النقود» جمع مذكّر! والألمانية: das Bargeld (محايد! مركّب!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Sie liebt ihre arbeit.~~",
+            "a": "Sie liebt ihre Arbeit.",
+            "why": "الخطأ في «arbeit»! الصواب «Arbeit» — راجع القاعدة (العمل)."
+          },
+          {
+            "q": "~~Wie viel geld hast du?~~",
+            "a": "Wie viel Geld hast du?",
+            "why": "الخطأ في «geld»! الصواب «Geld» — راجع القاعدة (المال)."
+          },
+          {
+            "q": "~~Ich bezahle die Rechnung.~~",
+            "a": "Ich bezahle die Rechnung.",
+            "why": "الخطأ في «bezahlen»! الصواب «bezahlen» — راجع القاعدة (يَدفع (الثمن))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "arbeit",
+          "geld",
+          "bezahlen"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالعامل! (جملتان!)",
+            "a": "Der Arbeiter arbeitet viel. Die Arbeitslosigkeit ist ein Problem.",
+            "why": "العامل أولًا!"
+          },
+          {
+            "q": "تحدّث عن البطالة (الحالة!)! (جملتان!)",
+            "a": "Die Arbeitslosigkeit ist ein Problem. Das ist gut.",
+            "why": "البطالة (الحالة!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن النقد (المال النقدي!)! (جملتان!)",
+            "a": "Ich zahle mit Bargeld. das Bargeld hilft.",
+            "why": "النقد (المال النقدي!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Arbeit» («العمل») ثم تحدّث بها.",
+            "a": "Sie liebt ihre Arbeit.",
+            "why": "استعمل «die Arbeit» («العمل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Geld» («المال») ثم تحدّث بها.",
+            "a": "Wie viel Geld hast du?",
+            "why": "استعمل «das Geld» («المال») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «bezahlen» («يَدفع (الثمن)») ثم تحدّث بها.",
+            "a": "Ich bezahle die Rechnung.",
+            "why": "استعمل «bezahlen» («يَدفع (الثمن)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "arbeit",
+          "geld",
+          "bezahlen"
+        ],
+        "items": [
+          {
+            "audioId": "word-arbeiter",
+            "speakText": "der Arbeiter.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العامل",
+              "البطالة (الحالة!)",
+              "النقد (المال النقدي!)"
+            ],
+            "a": "العامل",
+            "why": "الصوت يقول «der Arbeiter» — معناها «العامل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-arbeitslosigkeit",
+            "speakText": "die Arbeitslosigkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البطالة (الحالة!)",
+              "النقد (المال النقدي!)",
+              "العامل"
+            ],
+            "a": "البطالة (الحالة!)",
+            "why": "الصوت يقول «die Arbeitslosigkeit» — معناها «البطالة (الحالة!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-bargeld",
+            "speakText": "das Bargeld.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النقد (المال النقدي!)",
+              "العامل",
+              "البطالة (الحالة!)"
+            ],
+            "a": "النقد (المال النقدي!)",
+            "why": "الصوت يقول «das Bargeld» — معناها «النقد (المال النقدي!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-arbeit",
+            "speakText": "die Arbeit.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "العمل",
+              "المال",
+              "العامل"
+            ],
+            "a": "العمل",
+            "why": "الكلمة المسموعة «die Arbeit» تعني «العمل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-geld",
+            "speakText": "das Geld.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "المال",
+              "يَدفع (الثمن)",
+              "البطالة (الحالة!)"
+            ],
+            "a": "المال",
+            "why": "الكلمة المسموعة «das Geld» تعني «المال». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-bezahlen",
+            "speakText": "bezahlen.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "يَدفع (الثمن)",
+              "العمل",
+              "النقد (المال النقدي!)"
+            ],
+            "a": "يَدفع (الثمن)",
+            "why": "الكلمة المسموعة «bezahlen» تعني «يَدفع (الثمن)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-arbeit",
+            "speakText": "die Arbeit.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "العمل",
+              "المال",
+              "العامل"
+            ],
+            "a": "العمل",
+            "why": "الكلمة المسموعة «die Arbeit» تعني «العمل». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "arbeit",
+          "geld"
+        ],
+        "items": [
+          {
+            "audioId": "word-arbeiter",
+            "speakText": "der Arbeiter.",
+            "a": "der Arbeiter",
+            "why": "اكتب ما تسمعه حرفياً: «der Arbeiter» تعني «العامل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-arbeitslosigkeit",
+            "speakText": "die Arbeitslosigkeit.",
+            "a": "die Arbeitslosigkeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Arbeitslosigkeit» تعني «البطالة (الحالة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-arbeit",
+            "speakText": "die Arbeit.",
+            "a": "die Arbeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Arbeit» تعني «العمل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geld",
+            "speakText": "das Geld.",
+            "a": "das Geld",
+            "why": "اكتب ما تسمعه حرفياً: «das Geld» تعني «المال». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«العامل»؟",
+            "a": "der Arbeiter"
+          },
+          {
+            "q": "«البطالة (الحالة!)»؟",
+            "a": "die Arbeitslosigkeit"
+          },
+          {
+            "q": "«النقد (المال النقدي!)»؟",
+            "a": "das Bargeld"
+          },
+          {
+            "q": "«العامل يعمل كثيرًا.»؟",
+            "a": "Der Arbeiter arbeitet viel."
+          },
+          {
+            "q": "«البطالة مشكلة.»؟",
+            "a": "Die Arbeitslosigkeit ist ein Problem."
+          },
+          {
+            "q": "«أدفع نقدًا.»؟",
+            "a": "Ich zahle mit Bargeld."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "der Arbeiter",
+            "a": "العامل"
+          },
+          {
+            "q": "die Arbeitslosigkeit",
+            "a": "البطالة (الحالة!)"
+          },
+          {
+            "q": "das Bargeld",
+            "a": "النقد (المال النقدي!)"
+          },
+          {
+            "q": "«أدفع نقدًا.»؟",
+            "a": "Ich zahle mit Bargeld."
+          },
+          {
+            "q": "«البطالة مشكلة.»؟",
+            "a": "Die Arbeitslosigkeit ist ein Problem."
+          },
+          {
+            "q": "«العامل يعمل كثيرًا.»؟",
+            "a": "Der Arbeiter arbeitet viel."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«النقد (المال النقدي!)»؟",
+            "a": "das Bargeld"
+          },
+          {
+            "q": "«البطالة (الحالة!)»؟",
+            "a": "die Arbeitslosigkeit"
+          },
+          {
+            "q": "«العامل»؟",
+            "a": "der Arbeiter"
+          },
+          {
+            "q": "der Arbeiter",
+            "a": "العامل"
+          },
+          {
+            "q": "die Arbeitslosigkeit",
+            "a": "البطالة (الحالة!)"
+          },
+          {
+            "q": "das Bargeld",
+            "a": "النقد (المال النقدي!)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Der Arbeiter arbeitet viel. Die Arbeitslosigkeit ist ein Problem. Ich zahle mit Bargeld. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الثالث: العامل والبطالة والنقد! نتعلّم اليوم: العامل والبطالة (الحالة!) والنقد (المال النقدي!)!"
+    },
+    "srsBundleWordIds": [
+      "arbeiter",
+      "arbeitslosigkeit",
+      "bargeld"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "die Arbeiter!",
+          "de": "~~die Arbeiter arbeitet.~~"
+        },
+        "correct": {
+          "ar": "der Arbeiter!",
+          "de": "Der Arbeiter arbeitet."
+        },
+        "exercise": {
+          "q": "___ Arbeiter arbeitet.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «العامل» محايد! والألمانية: der Arbeiter (der! مذكّر!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Arbeitslosigkeit!",
+          "de": "~~das Arbeitslosigkeit ist hoch.~~"
+        },
+        "correct": {
+          "ar": "die Arbeitslosigkeit!",
+          "de": "Die Arbeitslosigkeit ist hoch."
+        },
+        "exercise": {
+          "q": "___ Arbeitslosigkeit ist hoch.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Arbeitslosigkeit (die! مؤنثة على -keit!) — لا das أبداً! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Bargeld!",
+          "de": "~~der Bargeld ist grün.~~"
+        },
+        "correct": {
+          "ar": "das Bargeld!",
+          "de": "Das Bargeld ist grün."
+        },
+        "exercise": {
+          "q": "___ Bargeld ist grün.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «النقود» جمع مذكّر! والألمانية: das Bargeld (محايد! مركّب!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Arbeiter",
+      "https://www.duden.de/rechtschreibung/Arbeitslosigkeit",
+      "https://www.duden.de/rechtschreibung/Bargeld"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-arbeiter",
+    "word-arbeitslosigkeit",
+    "word-bargeld"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) العامل",
+    "goetheWordListOverlap": [
+      "arbeiter",
+      "arbeitslosigkeit",
+      "bargeld"
+    ]
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d5",
+  "level": "B1",
+  "unit": 15,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Das ist absolut richtig: die Lösung ist allgemein und die Alternative ist einfach!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الخامس: التمام والعموم والبديل!"
+  },
+  "canDoDaily": [
+    "يصف التمام والعموم! (absolut! allgemein!)",
+    "يصف البديل! (alternativ!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "wichtig",
+      "einfach",
+      "richtig"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«هذا صحيح تمامًا.»؟"
+        },
+        "choices": [
+          "Das ist absolut richtig.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Das ist absolut richtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«هذا حل بديل.»؟"
+        },
+        "choices": [
+          "Das ist eine alternative Lösung.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Das ist eine alternative Lösung.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "absolut",
+      "allgemein",
+      "alternativ"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "absolut, allgemein, alternativ: Wir beschreiben zusammen!",
+        "ar": "اليوم الخامس من الوحدة 15! (تمامًا! عام! بديل!)"
+      },
+      "situation": {
+        "de": "absolut, allgemein, alternativ — zusammen beschreiben.",
+        "ar": "تمامًا! عام! بديل! — نصف معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "absolut وallgemein وalternativ (صفات! بلا أداة! وتُنوَّن مثل كل الصفات!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: absolut richtig! allgemein bekannt!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wichtig",
+          "einfach",
+          "richtig"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "absolut",
+                "ar": "مطلق (تمامًا!)"
+              },
+              {
+                "de": "allgemein",
+                "ar": "عام (غير خاص!)"
+              },
+              {
+                "de": "alternativ",
+                "ar": "بديل (آخر!)"
+              }
+            ],
+            "why": "absolut مطلق (تمامًا!) (—! None!) · allgemein عام (غير خاص!) (—! None!) · alternativ بديل (آخر!) (—! None!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "wichtig",
+                "ar": "مهم"
+              },
+              {
+                "de": "einfach",
+                "ar": "سهل"
+              },
+              {
+                "de": "richtig",
+                "ar": "صحيح"
+              }
+            ],
+            "why": "استدعاء سابق: wichtig مهم · einfach سهل · richtig صحيح"
+          },
+          {
+            "pairs": [
+              {
+                "de": "absolut",
+                "ar": "مطلق (تمامًا!)"
+              },
+              {
+                "de": "wichtig",
+                "ar": "مهم"
+              },
+              {
+                "de": "allgemein",
+                "ar": "عام (غير خاص!)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wichtig",
+          "einfach",
+          "richtig"
+        ],
+        "items": [
+          {
+            "q": "Der Termin ist ___.",
+            "a": "wichtig",
+            "why": "الكلمة الناقصة «wichtig» تعني «مهم» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das Spiel ist ___ und lustig.",
+            "a": "einfach",
+            "why": "الكلمة الناقصة «einfach» تعني «سهل» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Deine Antwort ist ___.",
+            "a": "richtig",
+            "why": "الكلمة الناقصة «richtig» تعني «صحيح» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wichtig",
+          "einfach",
+          "richtig"
+        ],
+        "items": [
+          {
+            "q": "~~das absolut!~~",
+            "a": "Das ist absolut richtig.",
+            "why": "«absolut» صفة/ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~die absolut!~~",
+            "a": "Das ist absolut richtig.",
+            "why": "«absolut» لا تتغيّر أبداً مع الأداة — صفة بلا أداة! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~der allgemein!~~",
+            "a": "Der allgemeine Satz.",
+            "why": "«allgemein» صفة — تتغيّن قبل الاسم! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Der Termin ist wichtig.~~",
+            "a": "Der Termin ist wichtig.",
+            "why": "الخطأ في «wichtig»! الصواب «wichtig» — راجع القاعدة (مهم)."
+          },
+          {
+            "q": "~~Das Spiel ist einfach und lustig.~~",
+            "a": "Das Spiel ist einfach und lustig.",
+            "why": "الخطأ في «einfach»! الصواب «einfach» — راجع القاعدة (سهل)."
+          },
+          {
+            "q": "~~Deine Antwort ist richtig.~~",
+            "a": "Deine Antwort ist richtig.",
+            "why": "الخطأ في «richtig»! الصواب «richtig» — راجع القاعدة (صحيح)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wichtig",
+          "einfach",
+          "richtig"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـمطلق (تمامًا!)! (جملتان!)",
+            "a": "Das ist absolut richtig. Das ist allgemein bekannt.",
+            "why": "مطلق (تمامًا!) أولًا!"
+          },
+          {
+            "q": "تحدّث عن عام (غير خاص!)! (جملتان!)",
+            "a": "Das ist allgemein bekannt. Das ist gut.",
+            "why": "عام (غير خاص!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن بديل (آخر!)! (جملتان!)",
+            "a": "Das ist eine alternative Lösung. alternativ hilft.",
+            "why": "بديل (آخر!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «wichtig» («مهم») ثم تحدّث بها.",
+            "a": "Der Termin ist wichtig.",
+            "why": "استعمل «wichtig» («مهم») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «einfach» («سهل») ثم تحدّث بها.",
+            "a": "Das Spiel ist einfach und lustig.",
+            "why": "استعمل «einfach» («سهل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «richtig» («صحيح») ثم تحدّث بها.",
+            "a": "Deine Antwort ist richtig.",
+            "why": "استعمل «richtig» («صحيح») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "wichtig",
+          "einfach",
+          "richtig"
+        ],
+        "items": [
+          {
+            "audioId": "word-absolut",
+            "speakText": "absolut.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مطلق (تمامًا!)",
+              "عام (غير خاص!)",
+              "بديل (آخر!)"
+            ],
+            "a": "مطلق (تمامًا!)",
+            "why": "الصوت يقول «absolut» — معناها «مطلق (تمامًا!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-allgemein",
+            "speakText": "allgemein.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عام (غير خاص!)",
+              "بديل (آخر!)",
+              "مطلق (تمامًا!)"
+            ],
+            "a": "عام (غير خاص!)",
+            "why": "الصوت يقول «allgemein» — معناها «عام (غير خاص!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-alternativ",
+            "speakText": "alternativ.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "بديل (آخر!)",
+              "مطلق (تمامًا!)",
+              "عام (غير خاص!)"
+            ],
+            "a": "بديل (آخر!)",
+            "why": "الصوت يقول «alternativ» — معناها «بديل (آخر!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-wichtig",
+            "speakText": "wichtig.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "مهم",
+              "سهل",
+              "مطلق (تمامًا!)"
+            ],
+            "a": "مهم",
+            "why": "الكلمة المسموعة «wichtig» تعني «مهم». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-einfach",
+            "speakText": "einfach.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "سهل",
+              "صحيح",
+              "عام (غير خاص!)"
+            ],
+            "a": "سهل",
+            "why": "الكلمة المسموعة «einfach» تعني «سهل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-richtig",
+            "speakText": "richtig.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "صحيح",
+              "مهم",
+              "بديل (آخر!)"
+            ],
+            "a": "صحيح",
+            "why": "الكلمة المسموعة «richtig» تعني «صحيح». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-wichtig",
+            "speakText": "wichtig.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "مهم",
+              "سهل",
+              "مطلق (تمامًا!)"
+            ],
+            "a": "مهم",
+            "why": "الكلمة المسموعة «wichtig» تعني «مهم». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "wichtig",
+          "einfach"
+        ],
+        "items": [
+          {
+            "audioId": "word-absolut",
+            "speakText": "absolut.",
+            "a": "absolut",
+            "why": "اكتب ما تسمعه حرفياً: «absolut» تعني «مطلق (تمامًا!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-allgemein",
+            "speakText": "allgemein.",
+            "a": "allgemein",
+            "why": "اكتب ما تسمعه حرفياً: «allgemein» تعني «عام (غير خاص!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wichtig",
+            "speakText": "wichtig.",
+            "a": "wichtig",
+            "why": "اكتب ما تسمعه حرفياً: «wichtig» تعني «مهم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einfach",
+            "speakText": "einfach.",
+            "a": "einfach",
+            "why": "اكتب ما تسمعه حرفياً: «einfach» تعني «سهل». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«مطلق (تمامًا!)»؟",
+            "a": "absolut"
+          },
+          {
+            "q": "«عام (غير خاص!)»؟",
+            "a": "allgemein"
+          },
+          {
+            "q": "«بديل (آخر!)»؟",
+            "a": "alternativ"
+          },
+          {
+            "q": "«هذا صحيح تمامًا.»؟",
+            "a": "Das ist absolut richtig."
+          },
+          {
+            "q": "«هذا معروف عمومًا.»؟",
+            "a": "Das ist allgemein bekannt."
+          },
+          {
+            "q": "«هذا حل بديل.»؟",
+            "a": "Das ist eine alternative Lösung."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "absolut",
+            "a": "مطلق (تمامًا!)"
+          },
+          {
+            "q": "allgemein",
+            "a": "عام (غير خاص!)"
+          },
+          {
+            "q": "alternativ",
+            "a": "بديل (آخر!)"
+          },
+          {
+            "q": "«هذا حل بديل.»؟",
+            "a": "Das ist eine alternative Lösung."
+          },
+          {
+            "q": "«هذا معروف عمومًا.»؟",
+            "a": "Das ist allgemein bekannt."
+          },
+          {
+            "q": "«هذا صحيح تمامًا.»؟",
+            "a": "Das ist absolut richtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«بديل (آخر!)»؟",
+            "a": "alternativ"
+          },
+          {
+            "q": "«عام (غير خاص!)»؟",
+            "a": "allgemein"
+          },
+          {
+            "q": "«مطلق (تمامًا!)»؟",
+            "a": "absolut"
+          },
+          {
+            "q": "absolut",
+            "a": "مطلق (تمامًا!)"
+          },
+          {
+            "q": "allgemein",
+            "a": "عام (غير خاص!)"
+          },
+          {
+            "q": "alternativ",
+            "a": "بديل (آخر!)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das ist absolut richtig. Das ist allgemein bekannt. Das ist eine alternative Lösung. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الخامس: التمام والعموم والبديل! نتعلّم اليوم: مطلق (تمامًا!) وعام (غير خاص!) وبديل (آخر!)!"
+    },
+    "srsBundleWordIds": [
+      "absolut",
+      "allgemein",
+      "alternativ"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das absolut!",
+          "de": "~~das absolut ist richtig.~~"
+        },
+        "correct": {
+          "ar": "absolut!",
+          "de": "Das ist absolut richtig."
+        },
+        "exercise": {
+          "q": "Das ist ___ richtig.",
+          "a": "بلا أداة!"
+        },
+        "whyArabicSpeakerFails": "«absolut» صفة/ظرف — لا أداة ولا جمع! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die absolut!",
+          "de": "~~die absolut ist richtig.~~"
+        },
+        "correct": {
+          "ar": "absolut!",
+          "de": "Das ist absolut richtig."
+        },
+        "exercise": {
+          "q": "Das ist ___ richtig.",
+          "a": "بلا أداة!"
+        },
+        "whyArabicSpeakerFails": "«absolut» لا تتغيّر أبداً مع الأداة — صفة بلا أداة! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der allgemein!",
+          "de": "~~der allgemein Satz.~~"
+        },
+        "correct": {
+          "ar": "allgemein!",
+          "de": "Der allgemeine Satz."
+        },
+        "exercise": {
+          "q": "Der ___ Satz.",
+          "a": "allgemeine"
+        },
+        "whyArabicSpeakerFails": "«allgemein» صفة — تتغيّن قبل الاسم! (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/absolut",
+      "https://www.duden.de/rechtschreibung/allgemein",
+      "https://www.duden.de/rechtschreibung/alternativ"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-absolut",
+    "word-allgemein",
+    "word-alternativ"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) تمامًا",
+    "goetheWordListOverlap": [
+      "absolut",
+      "allgemein",
+      "alternativ"
+    ]
+  }
+}

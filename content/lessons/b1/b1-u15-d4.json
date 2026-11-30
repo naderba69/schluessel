@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d4",
+  "level": "B1",
+  "unit": 15,
+  "day": 4,
+  "kind": "content",
+  "ziel": {
+    "de": "Das Kind ist ängstlich: wir amüsieren uns und strengen uns an!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الرابع: القلق والاستمتاع والجهد!"
+  },
+  "canDoDaily": [
+    "يصف الاستمتاع والجهد! (sich amüsieren! sich anstrengen!)",
+    "يصف القلق! (ängstlich!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "angst",
+      "kind",
+      "glueck"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«نستمتع جيدًا.»؟"
+        },
+        "choices": [
+          "Wir amüsieren uns gut.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Wir amüsieren uns gut.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الطفل قلق.»؟"
+        },
+        "choices": [
+          "Das Kind ist ängstlich.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Das Kind ist ängstlich.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "aengstlich",
+      "sich-amuesieren",
+      "sich-anstrengen"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s4"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "ängstlich, sich amüsieren, sich anstrengen: Wir machen zusammen!",
+        "ar": "اليوم الرابع من الوحدة 15! (قلق! استمتع! ابذل!)"
+      },
+      "situation": {
+        "de": "ängstlich, sich amüsieren, sich anstrengen — zusammen machen.",
+        "ar": "قلق! استمتاع! جهد! — نفعل معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "ängstlich (صفة!) وsich amüsieren وsich anstrengen (فعلان انعكاسيان! sich دائمًا!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: sich amüsieren! sich anstrengen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "angst",
+          "kind",
+          "glueck"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "ängstlich",
+                "ar": "قلق (خائف!)"
+              },
+              {
+                "de": "sich amüsieren",
+                "ar": "يستمتع (وقتًا ممتعًا!)"
+              },
+              {
+                "de": "sich anstrengen",
+                "ar": "يبذل جهدًا"
+              }
+            ],
+            "why": "ängstlich قلق (خائف!) (—! None!) · sich amüsieren يستمتع (وقتًا ممتعًا!) (—! None!) · sich anstrengen يبذل جهدًا (—! None!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Angst",
+                "ar": "خوف"
+              },
+              {
+                "de": "das Kind",
+                "ar": "الطفل"
+              },
+              {
+                "de": "das Glück",
+                "ar": "الحظ / السعادة"
+              }
+            ],
+            "why": "استدعاء سابق: die Angst خوف · das Kind الطفل · das Glück الحظ / السعادة"
+          },
+          {
+            "pairs": [
+              {
+                "de": "ängstlich",
+                "ar": "قلق (خائف!)"
+              },
+              {
+                "de": "die Angst",
+                "ar": "خوف"
+              },
+              {
+                "de": "sich amüsieren",
+                "ar": "يستمتع (وقتًا ممتعًا!)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "angst",
+          "kind",
+          "glueck"
+        ],
+        "items": [
+          {
+            "q": "Ich hatte ___.",
+            "a": "Angst",
+            "why": "الكلمة الناقصة «Angst» تعني «خوف» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist das ___.",
+            "a": "Kind",
+            "why": "الكلمة الناقصة «Kind» تعني «الطفل» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Du hast ___!",
+            "a": "Glück",
+            "why": "الكلمة الناقصة «Glück» تعني «الحظ / السعادة» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "angst",
+          "kind",
+          "glueck"
+        ],
+        "items": [
+          {
+            "q": "~~ohne sich!~~",
+            "a": "Wir amüsieren uns gut.",
+            "why": "«sich amüsieren» انعكاسي — sich ضرورية! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Angst!~~",
+            "a": "Die Angst ist klein.",
+            "why": "العربية: «الخوف» محايد! والألمانية: die Angst (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~der Kind!~~",
+            "a": "Das Kind ist jung.",
+            "why": "العربية: «الطفل» مذكّر! والألمانية: das Kind (محايد!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Ich hatte angst.~~",
+            "a": "Ich hatte Angst.",
+            "why": "الخطأ في «angst»! الصواب «Angst» — راجع القاعدة (خوف)."
+          },
+          {
+            "q": "~~Das ist das kind.~~",
+            "a": "Das ist das Kind.",
+            "why": "الخطأ في «kind»! الصواب «Kind» — راجع القاعدة (الطفل)."
+          },
+          {
+            "q": "~~Du hast glück!~~",
+            "a": "Du hast Glück!",
+            "why": "الخطأ في «glück»! الصواب «Glück» — راجع القاعدة (الحظ / السعادة)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "angst",
+          "kind",
+          "glueck"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـقلق (خائف!)! (جملتان!)",
+            "a": "Das Kind ist ängstlich. Wir amüsieren uns gut.",
+            "why": "قلق (خائف!) أولًا!"
+          },
+          {
+            "q": "تحدّث عن يستمتع (وقتًا ممتعًا!)! (جملتان!)",
+            "a": "Wir amüsieren uns gut. Das ist gut.",
+            "why": "يستمتع (وقتًا ممتعًا!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن يبذل جهدًا! (جملتان!)",
+            "a": "Ich streng mich an. sich anstrengen hilft.",
+            "why": "يبذل جهدًا — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Angst» («خوف») ثم تحدّث بها.",
+            "a": "Ich hatte Angst.",
+            "why": "استعمل «die Angst» («خوف») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Kind» («الطفل») ثم تحدّث بها.",
+            "a": "Das ist das Kind.",
+            "why": "استعمل «das Kind» («الطفل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Glück» («الحظ / السعادة») ثم تحدّث بها.",
+            "a": "Du hast Glück!",
+            "why": "استعمل «das Glück» («الحظ / السعادة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "angst",
+          "kind",
+          "glueck"
+        ],
+        "items": [
+          {
+            "audioId": "word-aengstlich",
+            "speakText": "ängstlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "قلق (خائف!)",
+              "يستمتع (وقتًا ممتعًا!)",
+              "يبذل جهدًا"
+            ],
+            "a": "قلق (خائف!)",
+            "why": "الصوت يقول «ängstlich» — معناها «قلق (خائف!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sich-amuesieren",
+            "speakText": "sich amüsieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يستمتع (وقتًا ممتعًا!)",
+              "يبذل جهدًا",
+              "قلق (خائف!)"
+            ],
+            "a": "يستمتع (وقتًا ممتعًا!)",
+            "why": "الصوت يقول «sich amüsieren» — معناها «يستمتع (وقتًا ممتعًا!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-sich-anstrengen",
+            "speakText": "sich anstrengen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يبذل جهدًا",
+              "قلق (خائف!)",
+              "يستمتع (وقتًا ممتعًا!)"
+            ],
+            "a": "يبذل جهدًا",
+            "why": "الصوت يقول «sich anstrengen» — معناها «يبذل جهدًا». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-angst",
+            "speakText": "die Angst.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "خوف",
+              "الطفل",
+              "قلق (خائف!)"
+            ],
+            "a": "خوف",
+            "why": "الكلمة المسموعة «die Angst» تعني «خوف». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-kind",
+            "speakText": "das Kind.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الطفل",
+              "الحظ / السعادة",
+              "يستمتع (وقتًا ممتعًا!)"
+            ],
+            "a": "الطفل",
+            "why": "الكلمة المسموعة «das Kind» تعني «الطفل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-glueck",
+            "speakText": "das Glück.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الحظ / السعادة",
+              "خوف",
+              "يبذل جهدًا"
+            ],
+            "a": "الحظ / السعادة",
+            "why": "الكلمة المسموعة «das Glück» تعني «الحظ / السعادة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-angst",
+            "speakText": "die Angst.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "خوف",
+              "الطفل",
+              "قلق (خائف!)"
+            ],
+            "a": "خوف",
+            "why": "الكلمة المسموعة «die Angst» تعني «خوف». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "angst",
+          "kind"
+        ],
+        "items": [
+          {
+            "audioId": "word-aengstlich",
+            "speakText": "ängstlich.",
+            "a": "ängstlich",
+            "why": "اكتب ما تسمعه حرفياً: «ängstlich» تعني «قلق (خائف!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sich-amuesieren",
+            "speakText": "sich amüsieren.",
+            "a": "sich amüsieren",
+            "why": "اكتب ما تسمعه حرفياً: «sich amüsieren» تعني «يستمتع (وقتًا ممتعًا!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-angst",
+            "speakText": "die Angst.",
+            "a": "die Angst",
+            "why": "اكتب ما تسمعه حرفياً: «die Angst» تعني «خوف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kind",
+            "speakText": "das Kind.",
+            "a": "das Kind",
+            "why": "اكتب ما تسمعه حرفياً: «das Kind» تعني «الطفل». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«قلق (خائف!)»؟",
+            "a": "ängstlich"
+          },
+          {
+            "q": "«يستمتع (وقتًا ممتعًا!)»؟",
+            "a": "sich amüsieren"
+          },
+          {
+            "q": "«يبذل جهدًا»؟",
+            "a": "sich anstrengen"
+          },
+          {
+            "q": "«الطفل قلق.»؟",
+            "a": "Das Kind ist ängstlich."
+          },
+          {
+            "q": "«نستمتع جيدًا.»؟",
+            "a": "Wir amüsieren uns gut."
+          },
+          {
+            "q": "«أبذل جهدًا.»؟",
+            "a": "Ich streng mich an."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "ängstlich",
+            "a": "قلق (خائف!)"
+          },
+          {
+            "q": "sich amüsieren",
+            "a": "يستمتع (وقتًا ممتعًا!)"
+          },
+          {
+            "q": "sich anstrengen",
+            "a": "يبذل جهدًا"
+          },
+          {
+            "q": "«أبذل جهدًا.»؟",
+            "a": "Ich streng mich an."
+          },
+          {
+            "q": "«نستمتع جيدًا.»؟",
+            "a": "Wir amüsieren uns gut."
+          },
+          {
+            "q": "«الطفل قلق.»؟",
+            "a": "Das Kind ist ängstlich."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«يبذل جهدًا»؟",
+            "a": "sich anstrengen"
+          },
+          {
+            "q": "«يستمتع (وقتًا ممتعًا!)»؟",
+            "a": "sich amüsieren"
+          },
+          {
+            "q": "«قلق (خائف!)»؟",
+            "a": "ängstlich"
+          },
+          {
+            "q": "ängstlich",
+            "a": "قلق (خائف!)"
+          },
+          {
+            "q": "sich amüsieren",
+            "a": "يستمتع (وقتًا ممتعًا!)"
+          },
+          {
+            "q": "sich anstrengen",
+            "a": "يبذل جهدًا"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das Kind ist ängstlich. Wir amüsieren uns gut. Ich streng mich an. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الرابع: القلق والاستمتاع والجهد! نتعلّم اليوم: قلق (خائف!) ويستمتع (وقتًا ممتعًا!) ويبذل جهدًا!"
+    },
+    "srsBundleWordIds": [
+      "aengstlich",
+      "sich-amuesieren",
+      "sich-anstrengen"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "ohne sich!",
+          "de": "~~Wir amüsieren gut.~~"
+        },
+        "correct": {
+          "ar": "sich amüsieren!",
+          "de": "Wir amüsieren uns gut."
+        },
+        "exercise": {
+          "q": "Wir ___ uns gut.",
+          "a": "amüsieren"
+        },
+        "whyArabicSpeakerFails": "«sich amüsieren» انعكاسي — sich ضرورية! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Angst!",
+          "de": "~~das Angst ist klein.~~"
+        },
+        "correct": {
+          "ar": "die Angst!",
+          "de": "Die Angst ist klein."
+        },
+        "exercise": {
+          "q": "___ Angst ist klein.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الخوف» محايد! والألمانية: die Angst (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Kind!",
+          "de": "~~der Kind ist jung.~~"
+        },
+        "correct": {
+          "ar": "das Kind!",
+          "de": "Das Kind ist jung."
+        },
+        "exercise": {
+          "q": "___ Kind ist jung.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الطفل» مذكّر! والألمانية: das Kind (محايد!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/aengstlich",
+      "https://www.duden.de/rechtschreibung/amuesieren",
+      "https://www.duden.de/rechtschreibung/anstrengen"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-aengstlich",
+    "word-sich-amuesieren",
+    "word-sich-anstrengen"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) الاستمتاع",
+    "goetheWordListOverlap": [
+      "aengstlich",
+      "sich-amuesieren",
+      "sich-anstrengen"
+    ]
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d1",
+  "level": "B1",
+  "unit": 15,
+  "day": 1,
+  "kind": "content",
+  "ziel": {
+    "de": "Ich abonniere eine Zeitung: das Abonnement ist neu und wir kündigen das Fest an!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الأول: الاشتراك والإعلان!"
+  },
+  "canDoDaily": [
+    "يصف الاشتراك! (das Abonnement! abonnieren!)",
+    "يعلن خبرًا! (ankündigen!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "telefon",
+      "zeitung",
+      "schreiben"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الاشتراك جديد.»؟"
+        },
+        "choices": [
+          "Das Abonnement ist neu.",
+          "Die Abonnement ist neu.",
+          "Der Abonnement ist neu."
+        ],
+        "answer": "Das Abonnement ist neu.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«نعلن العيد.»؟"
+        },
+        "choices": [
+          "Wir kündigen das Fest an.",
+          "Der Stift ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Wir kündigen das Fest an.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "abonnieren",
+      "abonnement",
+      "ankuendigen"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Abonnieren, Abonnement, ankündigen: Wir abonnieren zusammen!",
+        "ar": "اليوم الأول من الوحدة 15 (الكلمات الرسمية B1!)! (اشترك! عقد! أعلِن!)"
+      },
+      "situation": {
+        "de": "Abonnieren, Abonnement, ankündigen — zusammen abonnieren.",
+        "ar": "اشتراك! عقد! إعلان! — نشترك معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "abonnieren (فعل منفصل! abonniert ab!) وdas Abonnement (محايد! والجمع Abonnements!) وankündigen (فعل منفصل! kündigt an!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Zeitung abonnieren! ein Abonnement haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "telefon",
+          "zeitung",
+          "schreiben"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "abonnieren",
+                "ar": "يشترك (في خدمة!)"
+              },
+              {
+                "de": "das Abonnement",
+                "ar": "الاشتراك"
+              },
+              {
+                "de": "ankündigen",
+                "ar": "يعلن (خبرًا!)"
+              }
+            ],
+            "why": "abonnieren يشترك (في خدمة!) (—! None!) · das Abonnement الاشتراك (das! das!) · ankündigen يعلن (خبرًا!) (—! None!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Telefon",
+                "ar": "الهاتف"
+              },
+              {
+                "de": "die Zeitung",
+                "ar": "الجريدة"
+              },
+              {
+                "de": "schreiben",
+                "ar": "يكتب"
+              }
+            ],
+            "why": "استدعاء سابق: das Telefon الهاتف · die Zeitung الجريدة · schreiben يكتب"
+          },
+          {
+            "pairs": [
+              {
+                "de": "abonnieren",
+                "ar": "يشترك (في خدمة!)"
+              },
+              {
+                "de": "das Telefon",
+                "ar": "الهاتف"
+              },
+              {
+                "de": "das Abonnement",
+                "ar": "الاشتراك"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "telefon",
+          "zeitung",
+          "schreiben"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (الاشتراك!)",
+            "a": "Abonnement",
+            "why": "das Abonnement الاشتراك (das! das!) — Das Abonnement ist neu."
+          },
+          {
+            "q": "Wo ist das ___?",
+            "a": "Telefon",
+            "why": "الكلمة الناقصة «Telefon» تعني «الهاتف» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist eine ___ vom Arzt.",
+            "a": "Zeitung",
+            "why": "الكلمة الناقصة «Zeitung» تعني «الجريدة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "schreiben ___",
+            "a": "schreiben",
+            "why": "الكلمة الناقصة «schreiben» تعني «يكتب» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "telefon",
+          "zeitung",
+          "schreiben"
+        ],
+        "items": [
+          {
+            "q": "~~der Abonnement!~~",
+            "a": "Das Abonnement ist neu.",
+            "why": "العربية: «العقد/الاشتراك» مذكّر! والألمانية: das Abonnement (محايد! قرض فرنسي!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~die Abonnement!~~",
+            "a": "Das Abonnement ist neu.",
+            "why": "الألمانية: das Abonnement (محايد!) — لا die أبداً! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Zeitung!~~",
+            "a": "Die Zeitung ist alt.",
+            "why": "العربية: «الجريدة» محايدة! والألمانية: die Zeitung (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Wo ist das telefon?~~",
+            "a": "Wo ist das Telefon?",
+            "why": "الخطأ في «telefon»! الصواب «Telefon» — راجع القاعدة (الهاتف)."
+          },
+          {
+            "q": "~~Das ist eine zeitung vom Arzt.~~",
+            "a": "Das ist eine Zeitung vom Arzt.",
+            "why": "الخطأ في «zeitung»! الصواب «Zeitung» — راجع القاعدة (الجريدة)."
+          },
+          {
+            "q": "~~Ich schreibe meinen Namen.~~",
+            "a": "Ich schreibe meinen Namen.",
+            "why": "الخطأ في «schreiben»! الصواب «schreiben» — راجع القاعدة (يكتب)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "telefon",
+          "zeitung",
+          "schreiben"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـيشترك (في خدمة!)! (جملتان!)",
+            "a": "Ich abonniere eine Zeitung. Das Abonnement ist neu.",
+            "why": "يشترك (في خدمة!) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الاشتراك! (جملتان!)",
+            "a": "Das Abonnement ist neu. Das ist gut.",
+            "why": "الاشتراك — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن يعلن (خبرًا!)! (جملتان!)",
+            "a": "Wir kündigen das Fest an. ankündigen hilft.",
+            "why": "يعلن (خبرًا!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «das Telefon» («الهاتف») ثم تحدّث بها.",
+            "a": "Wo ist das Telefon?",
+            "why": "استعمل «das Telefon» («الهاتف») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Zeitung» («الجريدة») ثم تحدّث بها.",
+            "a": "Das ist eine Zeitung vom Arzt.",
+            "why": "استعمل «die Zeitung» («الجريدة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «schreiben» («يكتب») ثم تحدّث بها.",
+            "a": "Ich schreibe meinen Namen.",
+            "why": "استعمل «schreiben» («يكتب») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "telefon",
+          "zeitung",
+          "schreiben"
+        ],
+        "items": [
+          {
+            "audioId": "word-abonnieren",
+            "speakText": "abonnieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يشترك (في خدمة!)",
+              "الاشتراك",
+              "يعلن (خبرًا!)"
+            ],
+            "a": "يشترك (في خدمة!)",
+            "why": "الصوت يقول «abonnieren» — معناها «يشترك (في خدمة!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-abonnement",
+            "speakText": "das Abonnement.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاشتراك",
+              "يعلن (خبرًا!)",
+              "يشترك (في خدمة!)"
+            ],
+            "a": "الاشتراك",
+            "why": "الصوت يقول «das Abonnement» — معناها «الاشتراك». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-ankuendigen",
+            "speakText": "ankündigen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يعلن (خبرًا!)",
+              "يشترك (في خدمة!)",
+              "الاشتراك"
+            ],
+            "a": "يعلن (خبرًا!)",
+            "why": "الصوت يقول «ankündigen» — معناها «يعلن (خبرًا!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-telefon",
+            "speakText": "das Telefon.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الهاتف",
+              "الجريدة",
+              "يشترك (في خدمة!)"
+            ],
+            "a": "الهاتف",
+            "why": "الكلمة المسموعة «das Telefon» تعني «الهاتف». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeitung",
+            "speakText": "die Zeitung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الجريدة",
+              "يكتب",
+              "الاشتراك"
+            ],
+            "a": "الجريدة",
+            "why": "الكلمة المسموعة «die Zeitung» تعني «الجريدة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-schreiben",
+            "speakText": "schreiben.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "يكتب",
+              "الهاتف",
+              "يعلن (خبرًا!)"
+            ],
+            "a": "يكتب",
+            "why": "الكلمة المسموعة «schreiben» تعني «يكتب». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-telefon",
+            "speakText": "das Telefon.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الهاتف",
+              "الجريدة",
+              "يشترك (في خدمة!)"
+            ],
+            "a": "الهاتف",
+            "why": "الكلمة المسموعة «das Telefon» تعني «الهاتف». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "telefon",
+          "zeitung"
+        ],
+        "items": [
+          {
+            "audioId": "word-abonnieren",
+            "speakText": "abonnieren.",
+            "a": "abonnieren",
+            "why": "اكتب ما تسمعه حرفياً: «abonnieren» تعني «يشترك (في خدمة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-abonnement",
+            "speakText": "das Abonnement.",
+            "a": "das Abonnement",
+            "why": "اكتب ما تسمعه حرفياً: «das Abonnement» تعني «الاشتراك». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-telefon",
+            "speakText": "das Telefon.",
+            "a": "das Telefon",
+            "why": "اكتب ما تسمعه حرفياً: «das Telefon» تعني «الهاتف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeitung",
+            "speakText": "die Zeitung.",
+            "a": "die Zeitung",
+            "why": "اكتب ما تسمعه حرفياً: «die Zeitung» تعني «الجريدة». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«يشترك (في خدمة!)»؟",
+            "a": "abonnieren"
+          },
+          {
+            "q": "«الاشتراك»؟",
+            "a": "das Abonnement"
+          },
+          {
+            "q": "«يعلن (خبرًا!)»؟",
+            "a": "ankündigen"
+          },
+          {
+            "q": "«أشترك في جريدة.»؟",
+            "a": "Ich abonniere eine Zeitung."
+          },
+          {
+            "q": "«الاشتراك جديد.»؟",
+            "a": "Das Abonnement ist neu."
+          },
+          {
+            "q": "«نعلن العيد.»؟",
+            "a": "Wir kündigen das Fest an."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "abonnieren",
+            "a": "يشترك (في خدمة!)"
+          },
+          {
+            "q": "das Abonnement",
+            "a": "الاشتراك"
+          },
+          {
+            "q": "ankündigen",
+            "a": "يعلن (خبرًا!)"
+          },
+          {
+            "q": "«نعلن العيد.»؟",
+            "a": "Wir kündigen das Fest an."
+          },
+          {
+            "q": "«الاشتراك جديد.»؟",
+            "a": "Das Abonnement ist neu."
+          },
+          {
+            "q": "«أشترك في جريدة.»؟",
+            "a": "Ich abonniere eine Zeitung."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«يعلن (خبرًا!)»؟",
+            "a": "ankündigen"
+          },
+          {
+            "q": "«الاشتراك»؟",
+            "a": "das Abonnement"
+          },
+          {
+            "q": "«يشترك (في خدمة!)»؟",
+            "a": "abonnieren"
+          },
+          {
+            "q": "abonnieren",
+            "a": "يشترك (في خدمة!)"
+          },
+          {
+            "q": "das Abonnement",
+            "a": "الاشتراك"
+          },
+          {
+            "q": "ankündigen",
+            "a": "يعلن (خبرًا!)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Ich abonniere eine Zeitung. Das Abonnement ist neu. Wir kündigen das Fest an. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الأول: الاشتراك والإعلان! نتعلّم اليوم: يشترك (في خدمة!) والاشتراك ويعلن (خبرًا!)!"
+    },
+    "srsBundleWordIds": [
+      "abonnieren",
+      "abonnement",
+      "ankuendigen"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Abonnement!",
+          "de": "~~der Abonnement ist neu.~~"
+        },
+        "correct": {
+          "ar": "das Abonnement!",
+          "de": "Das Abonnement ist neu."
+        },
+        "exercise": {
+          "q": "___ Abonnement ist neu.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «العقد/الاشتراك» مذكّر! والألمانية: das Abonnement (محايد! قرض فرنسي!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Abonnement!",
+          "de": "~~die Abonnement ist neu.~~"
+        },
+        "correct": {
+          "ar": "das Abonnement!",
+          "de": "Das Abonnement ist neu."
+        },
+        "exercise": {
+          "q": "___ Abonnement ist neu.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "الألمانية: das Abonnement (محايد!) — لا die أبداً! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Zeitung!",
+          "de": "~~das Zeitung ist alt.~~"
+        },
+        "correct": {
+          "ar": "die Zeitung!",
+          "de": "Die Zeitung ist alt."
+        },
+        "exercise": {
+          "q": "___ Zeitung ist alt.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الجريدة» محايدة! والألمانية: die Zeitung (die! مؤنثة!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/abonnieren",
+      "https://www.duden.de/rechtschreibung/Abonnement",
+      "https://www.duden.de/rechtschreibung/ankuendigen"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-abonnieren",
+    "word-abonnement",
+    "word-ankuendigen"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) الاشتراك",
+    "goetheWordListOverlap": [
+      "abonnieren",
+      "abonnement",
+      "ankuendigen"
+    ]
+  }
+}

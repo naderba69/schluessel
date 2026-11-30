@@ -1,0 +1,590 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b1-u15-d2",
+  "level": "B1",
+  "unit": 15,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Mein Opa ist im Altenheim: die Angehörigen sind anwesend und die Familie ist groß!",
+    "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الثاني: الدار والأقارب والحضور!"
+  },
+  "canDoDaily": [
+    "يصف الدار والعائلة! (das Altenheim! die Angehörige!)",
+    "يصف الحضور! (anwesend!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "familie",
+      "mutter",
+      "vater"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«جدي في دار المسنين.»؟"
+        },
+        "choices": [
+          "Mein Opa ist im Altenheim.",
+          "Die Opa ist im Altenheim.",
+          "Der Opa ist im Altenheim."
+        ],
+        "answer": "Mein Opa ist im Altenheim.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الجميع حاضر.»؟"
+        },
+        "choices": [
+          "Alle sind anwesend.",
+          "Der Haus ist neu.",
+          "Die Klassenarbeit ist morgen."
+        ],
+        "answer": "Alle sind anwesend.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "altenheim",
+      "angehoerige",
+      "anwesend"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b1-u15-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Altenheim, Angehörige, anwesend: Wir sind zusammen!",
+        "ar": "اليوم الثاني من الوحدة 15! (الدار! القريب! الحضور!)"
+      },
+      "situation": {
+        "de": "Altenheim, Angehörige, anwesend — zusammen sein.",
+        "ar": "دار! قريب! حاضر! — نكون معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "das Altenheim (محايد! والجمع Altenheime!) وdie Angehörige (مؤنثة! والجمع Angehörigen!) وanwesend (صفة بلا أداة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: in das Altenheim gehen! anwesend sein!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "familie",
+          "mutter",
+          "vater"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "das Altenheim",
+                "ar": "دار المسنين (الرعاية!)"
+              },
+              {
+                "de": "der Angehörige",
+                "ar": "القريب (من العائلة!)"
+              },
+              {
+                "de": "anwesend",
+                "ar": "حاضر (في المكان!)"
+              }
+            ],
+            "why": "das Altenheim دار المسنين (الرعاية!) (das! das!) · der Angehörige القريب (من العائلة!) (der! der!) · anwesend حاضر (في المكان!) (—! None!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Familie",
+                "ar": "العائلة"
+              },
+              {
+                "de": "die Mutter",
+                "ar": "الأم"
+              },
+              {
+                "de": "der Vater",
+                "ar": "الأب"
+              }
+            ],
+            "why": "استدعاء سابق: die Familie العائلة · die Mutter الأم · der Vater الأب"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Altenheim",
+                "ar": "دار المسنين (الرعاية!)"
+              },
+              {
+                "de": "die Familie",
+                "ar": "العائلة"
+              },
+              {
+                "de": "der Angehörige",
+                "ar": "القريب (من العائلة!)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "familie",
+          "mutter",
+          "vater"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (دار المسنين (الرعاية!)!)",
+            "a": "Altenheim",
+            "why": "das Altenheim دار المسنين (الرعاية!) (das! das!) — Mein Opa ist im Altenheim."
+          },
+          {
+            "q": "der ___ ist wichtig. (القريب (من العائلة!)!)",
+            "a": "Angehörige",
+            "why": "der Angehörige القريب (من العائلة!) (der! der!) — Der Angehörige besucht uns."
+          },
+          {
+            "q": "Meine ___ ist groß.",
+            "a": "Familie",
+            "why": "الكلمة الناقصة «Familie» تعني «العائلة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist die ___.",
+            "a": "Mutter",
+            "why": "الكلمة الناقصة «Mutter» تعني «الأم» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist der ___.",
+            "a": "Vater",
+            "why": "الكلمة الناقصة «Vater» تعني «الأب» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "familie",
+          "mutter",
+          "vater"
+        ],
+        "items": [
+          {
+            "q": "~~der Altenheim!~~",
+            "a": "Das Altenheim ist groß.",
+            "why": "العربية: «الدار» مؤنثة! والألمانية: das Altenheim (محايد! مركّب!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Angehörige!~~",
+            "a": "Die Angehörige kommt.",
+            "why": "العربية: «القريب» محايد! والألمانية: die Angehörige (مذكّر! اسم من صفة!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~der Familie!~~",
+            "a": "Die Familie ist groß.",
+            "why": "الألمانية: die Familie (die! مؤنثة على -ie!) — لا der أبداً! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Meine familie ist groß.~~",
+            "a": "Meine Familie ist groß.",
+            "why": "الخطأ في «familie»! الصواب «Familie» — راجع القاعدة (العائلة)."
+          },
+          {
+            "q": "~~Das ist die mutter.~~",
+            "a": "Das ist die Mutter.",
+            "why": "الخطأ في «mutter»! الصواب «Mutter» — راجع القاعدة (الأم)."
+          },
+          {
+            "q": "~~Das ist der vater.~~",
+            "a": "Das ist der Vater.",
+            "why": "الخطأ في «vater»! الصواب «Vater» — راجع القاعدة (الأب)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "familie",
+          "mutter",
+          "vater"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـدار المسنين (الرعاية!)! (جملتان!)",
+            "a": "Mein Opa ist im Altenheim. Der Angehörige besucht uns.",
+            "why": "دار المسنين (الرعاية!) أولًا!"
+          },
+          {
+            "q": "تحدّث عن القريب (من العائلة!)! (جملتان!)",
+            "a": "Der Angehörige besucht uns. Das ist gut.",
+            "why": "القريب (من العائلة!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن حاضر (في المكان!)! (جملتان!)",
+            "a": "Alle sind anwesend. anwesend hilft.",
+            "why": "حاضر (في المكان!) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Familie» («العائلة») ثم تحدّث بها.",
+            "a": "Meine Familie ist groß.",
+            "why": "استعمل «die Familie» («العائلة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Mutter» («الأم») ثم تحدّث بها.",
+            "a": "Das ist die Mutter.",
+            "why": "استعمل «die Mutter» («الأم») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Vater» («الأب») ثم تحدّث بها.",
+            "a": "Das ist der Vater.",
+            "why": "استعمل «der Vater» («الأب») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "familie",
+          "mutter",
+          "vater"
+        ],
+        "items": [
+          {
+            "audioId": "word-altenheim",
+            "speakText": "das Altenheim.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "دار المسنين (الرعاية!)",
+              "القريب (من العائلة!)",
+              "حاضر (في المكان!)"
+            ],
+            "a": "دار المسنين (الرعاية!)",
+            "why": "الصوت يقول «das Altenheim» — معناها «دار المسنين (الرعاية!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-angehoerige",
+            "speakText": "die Angehörige.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القريب (من العائلة!)",
+              "حاضر (في المكان!)",
+              "دار المسنين (الرعاية!)"
+            ],
+            "a": "القريب (من العائلة!)",
+            "why": "الصوت يقول «die Angehörige» — معناها «القريب (من العائلة!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-anwesend",
+            "speakText": "anwesend.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "حاضر (في المكان!)",
+              "دار المسنين (الرعاية!)",
+              "القريب (من العائلة!)"
+            ],
+            "a": "حاضر (في المكان!)",
+            "why": "الصوت يقول «anwesend» — معناها «حاضر (في المكان!)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-familie",
+            "speakText": "die Familie.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "العائلة",
+              "الأم",
+              "دار المسنين (الرعاية!)"
+            ],
+            "a": "العائلة",
+            "why": "الكلمة المسموعة «die Familie» تعني «العائلة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-mutter",
+            "speakText": "die Mutter.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الأم",
+              "الأب",
+              "القريب (من العائلة!)"
+            ],
+            "a": "الأم",
+            "why": "الكلمة المسموعة «die Mutter» تعني «الأم». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-vater",
+            "speakText": "der Vater.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الأب",
+              "العائلة",
+              "حاضر (في المكان!)"
+            ],
+            "a": "الأب",
+            "why": "الكلمة المسموعة «der Vater» تعني «الأب». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-familie",
+            "speakText": "die Familie.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "العائلة",
+              "الأم",
+              "دار المسنين (الرعاية!)"
+            ],
+            "a": "العائلة",
+            "why": "الكلمة المسموعة «die Familie» تعني «العائلة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "familie",
+          "mutter"
+        ],
+        "items": [
+          {
+            "audioId": "word-altenheim",
+            "speakText": "das Altenheim.",
+            "a": "das Altenheim",
+            "why": "اكتب ما تسمعه حرفياً: «das Altenheim» تعني «دار المسنين (الرعاية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-angehoerige",
+            "speakText": "die Angehörige.",
+            "a": "die Angehörige",
+            "why": "اكتب ما تسمعه حرفياً: «die Angehörige» تعني «القريب (من العائلة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-familie",
+            "speakText": "die Familie.",
+            "a": "die Familie",
+            "why": "اكتب ما تسمعه حرفياً: «die Familie» تعني «العائلة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mutter",
+            "speakText": "die Mutter.",
+            "a": "die Mutter",
+            "why": "اكتب ما تسمعه حرفياً: «die Mutter» تعني «الأم». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«دار المسنين (الرعاية!)»؟",
+            "a": "das Altenheim"
+          },
+          {
+            "q": "«القريب (من العائلة!)»؟",
+            "a": "der Angehörige"
+          },
+          {
+            "q": "«حاضر (في المكان!)»؟",
+            "a": "anwesend"
+          },
+          {
+            "q": "«جدي في دار المسنين.»؟",
+            "a": "Mein Opa ist im Altenheim."
+          },
+          {
+            "q": "«يزورنا القريب.»؟",
+            "a": "Der Angehörige besucht uns."
+          },
+          {
+            "q": "«الجميع حاضر.»؟",
+            "a": "Alle sind anwesend."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "das Altenheim",
+            "a": "دار المسنين (الرعاية!)"
+          },
+          {
+            "q": "der Angehörige",
+            "a": "القريب (من العائلة!)"
+          },
+          {
+            "q": "anwesend",
+            "a": "حاضر (في المكان!)"
+          },
+          {
+            "q": "«الجميع حاضر.»؟",
+            "a": "Alle sind anwesend."
+          },
+          {
+            "q": "«يزورنا القريب.»؟",
+            "a": "Der Angehörige besucht uns."
+          },
+          {
+            "q": "«جدي في دار المسنين.»؟",
+            "a": "Mein Opa ist im Altenheim."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«حاضر (في المكان!)»؟",
+            "a": "anwesend"
+          },
+          {
+            "q": "«القريب (من العائلة!)»؟",
+            "a": "der Angehörige"
+          },
+          {
+            "q": "«دار المسنين (الرعاية!)»؟",
+            "a": "das Altenheim"
+          },
+          {
+            "q": "das Altenheim",
+            "a": "دار المسنين (الرعاية!)"
+          },
+          {
+            "q": "der Angehörige",
+            "a": "القريب (من العائلة!)"
+          },
+          {
+            "q": "anwesend",
+            "a": "حاضر (في المكان!)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Mein Opa ist im Altenheim. Der Angehörige besucht uns. Alle sind anwesend. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية B1!) اليوم الثاني: الدار والأقارب والحضور! نتعلّم اليوم: دار المسنين (الرعاية!) والقريب (من العائلة!) وحاضر (في المكان!)!"
+    },
+    "srsBundleWordIds": [
+      "altenheim",
+      "angehoerige",
+      "anwesend"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Altenheim!",
+          "de": "~~der Altenheim ist groß.~~"
+        },
+        "correct": {
+          "ar": "das Altenheim!",
+          "de": "Das Altenheim ist groß."
+        },
+        "exercise": {
+          "q": "___ Altenheim ist groß.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الدار» مؤنثة! والألمانية: das Altenheim (محايد! مركّب!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Angehörige!",
+          "de": "~~das Angehörige kommt.~~"
+        },
+        "correct": {
+          "ar": "die Angehörige!",
+          "de": "Die Angehörige kommt."
+        },
+        "exercise": {
+          "q": "___ Angehörige kommt.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «القريب» محايد! والألمانية: die Angehörige (مذكّر! اسم من صفة!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Familie!",
+          "de": "~~der Familie ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Familie!",
+          "de": "Die Familie ist groß."
+        },
+        "exercise": {
+          "q": "___ Familie ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Familie (die! مؤنثة على -ie!) — لا der أبداً! (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Altenheim",
+      "https://www.duden.de/rechtschreibung/Angehoerige",
+      "https://www.duden.de/rechtschreibung/anwesend"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-altenheim",
+    "word-angehoerige",
+    "word-anwesend"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B1 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية B1!) دار المسنين",
+    "goetheWordListOverlap": [
+      "altenheim",
+      "angehoerige",
+      "anwesend"
+    ]
+  }
+}

@@ -42,6 +42,8 @@ export function auditGoethe(words: WordT[], lists: OfficialWordlist[]): { change
   const hitHeadwords = new Map<string, Set<string>>(lists.map((l) => [l.id, new Set<string>()]));
   // D602: تغطية على مستوى اللِّمَّة — الكلمة المعلَّمة تغطّي كل صفوف لِمَّتها في القائمة (تكرارات الرسمية + انقسام المعاني)
   const hitLemmas = new Map<string, Set<string>>(lists.map((l) => [l.id, new Set<string>()]));
+  // D603: كل لِمَّة معلَّمة (أي مدخل!) تغطّي صفوفها في كل القوائم — «العائلة اللفظية معلَّمة» (die Angehörige ← صفّ der/die Angehörige!)
+  const allLemmas = new Set(words.map((w) => normKey(lemmaFor(w).toLowerCase())));
   const byKind: Record<string, number> = {};
   const entryAt = new Map<string, WordlistEntry>();
   for (const l of lists) for (const e of l.entries) entryAt.set(`${l.id}|${e.page}|${e.headword}`, e);
@@ -75,7 +77,7 @@ export function auditGoethe(words: WordT[], lists: OfficialWordlist[]): { change
     const lem = hitLemmas.get(l.id)!;
     const isHit = (e: WordlistEntry) =>
       hit.has(`${e.page}|${e.headword}`) || hit.has(`*|${e.headword}`) ||
-      e.lemmas.some((x) => lem.has(normKey(x.toLowerCase())));
+      e.lemmas.flatMap((x) => x.split(/\s+/)).some((x) => lem.has(normKey(x.toLowerCase())) || allLemmas.has(normKey(x.toLowerCase())));
     const of = (k: WordlistEntry["kind"]) => l.entries.filter((e) => e.kind === k);
     coverage.push({
       id: l.id, level: l.level,
