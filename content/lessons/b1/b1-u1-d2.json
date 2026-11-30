@@ -68,7 +68,10 @@
       "billett",
       "meinetwegen",
       "fahrzeug",
-      "fussgaenger"
+      "fussgaenger",
+      "ueberqueren",
+      "fussgaengerzone",
+      "bremsen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Morgen fahre ich entlang der Straße mit dem Rad zur Arbeit. Das Fahrzeug ist neu. Der Fußgänger geht langsam.",
+        "de": "Morgen fahre ich entlang der Straße mit dem Rad zur Arbeit. Das Fahrzeug ist neu. Der Fußgänger geht langsam. Wir überqueren die Straße. Die Fußgängerzone ist ruhig, und das Auto bremst.",
         "ar": "يصف طريقه إلى العمل بالتفصيل — بالترتيب الألماني المثالي!"
       },
       "situation": {
@@ -195,6 +198,23 @@
               }
             ],
             "why": "das Fahrzeug المركبة · der Fußgänger الراجل (المشاة) · meinetwegen من أجلي (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يَعبُر (الشارع!)",
+                "de": "überqueren"
+              },
+              {
+                "ar": "منطقة المشاة",
+                "de": "die Fußgängerzone"
+              },
+              {
+                "ar": "يُفرمل (يوقف!)",
+                "de": "bremsen"
+              }
+            ],
+            "why": "überqueren يَعبُر (الشارع!) · die Fußgängerzone منطقة المشاة · bremsen يُفرمل (يوقف!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -266,6 +286,21 @@
             "q": "Der ___ geht langsam. (الراجل!)",
             "a": "Fußgänger",
             "why": "der Fußgänger الراجل (المشاة) (der! مذكّر (der!) وجمعه die Fußgänger (بلا تغيير!) — والمؤنث die Fußgängerin.) — Der Fußgänger geht langsam."
+          },
+          {
+            "q": "Wir ___ die Straße. (نعبُر!)",
+            "a": "überqueren",
+            "why": "überqueren يَعبُر (الشارع!) (فعل (überquert, überquerte, hat überquert) — بلا جمع.) — Wir überqueren die Straße."
+          },
+          {
+            "q": "Die ___ ist ruhig. (منطقة المشاة!)",
+            "a": "Fußgängerzone",
+            "why": "die Fußgängerzone منطقة المشاة (die! مركّبة (Fußgänger+Zone) مؤنثة (die! -e!) وجمعها die Fußgängerzonen (علامة -n!).) — Die Fußgängerzone ist ruhig."
+          },
+          {
+            "q": "Das Auto ___. (تُفرمل!)",
+            "a": "bremst",
+            "why": "bremsen يُفرمل (يوقف!) (فعل (bremst, bremste, hat gebremst) — بلا جمع.) — Das Auto bremst."
           }
         ]
       },
@@ -322,6 +357,21 @@
             "q": "~~die Fußgänger geht langsam~~",
             "a": "der Fußgänger geht langsam",
             "why": "الألمانية: der Fußgänger (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir überquerst die Straße~~",
+            "a": "Wir überqueren die Straße",
+            "why": "الفعل überqueren: ich überquere · du überquerst · er/sie überquert — مع wir يبقى überqueren! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Fußgängerzone ist ruhig~~",
+            "a": "die Fußgängerzone ist ruhig",
+            "why": "الألمانية: die Fußgängerzone (die! مركّبة مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Auto bremse~~",
+            "a": "Das Auto bremst",
+            "why": "الفعل bremsen: ich bremse · du bremst · er/sie bremst — مع er/sie يصبح bremst! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -356,6 +406,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Fahrzeug · der Fußgänger)",
             "a": "Das Fahrzeug ist neu. Der Fußgänger geht langsam.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: überqueren · die Fußgängerzone · bremsen)",
+            "a": "Wir überqueren die Straße. Die Fußgängerzone ist ruhig, und das Auto bremst.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -474,6 +529,42 @@
             ],
             "a": "الراجل (المشاة)",
             "why": "الصوت يقول «der Fußgänger» — معناها «الراجل (المشاة)». ركّز!"
+          },
+          {
+            "audioId": "word-ueberqueren",
+            "speakText": "überqueren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يَعبُر (الشارع!)",
+              "منطقة المشاة",
+              "يُفرمل (يوقف!)"
+            ],
+            "a": "يَعبُر (الشارع!)",
+            "why": "الصوت يقول «überqueren» — معناها «يَعبُر (الشارع!)». ركّز!"
+          },
+          {
+            "audioId": "word-fussgaengerzone",
+            "speakText": "die Fußgängerzone.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "منطقة المشاة",
+              "يَعبُر (الشارع!)",
+              "يُفرمل (يوقف!)"
+            ],
+            "a": "منطقة المشاة",
+            "why": "الصوت يقول «die Fußgängerzone» — معناها «منطقة المشاة». ركّز!"
+          },
+          {
+            "audioId": "word-bremsen",
+            "speakText": "bremsen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُفرمل (يوقف!)",
+              "يَعبُر (الشارع!)",
+              "منطقة المشاة"
+            ],
+            "a": "يُفرمل (يوقف!)",
+            "why": "الصوت يقول «bremsen» — معناها «يُفرمل (يوقف!)». ركّز!"
           }
         ]
       },
@@ -519,6 +610,24 @@
             "speakText": "der Fußgänger.",
             "a": "der Fußgänger",
             "why": "اكتب ما تسمعه حرفياً: «der Fußgänger» تعني «الراجل (المشاة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ueberqueren",
+            "speakText": "überqueren.",
+            "a": "überqueren",
+            "why": "اكتب ما تسمعه حرفياً: «überqueren» تعني «يَعبُر (الشارع!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fussgaengerzone",
+            "speakText": "die Fußgängerzone.",
+            "a": "die Fußgängerzone",
+            "why": "اكتب ما تسمعه حرفياً: «die Fußgängerzone» تعني «منطقة المشاة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bremsen",
+            "speakText": "bremsen.",
+            "a": "bremsen",
+            "why": "اكتب ما تسمعه حرفياً: «bremsen» تعني «يُفرمل (يوقف!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -567,6 +676,21 @@
             "q": "Der ___ geht langsam. (الراجل!)",
             "a": "Fußgänger",
             "why": "der Fußgänger الراجل (المشاة) (der! مذكّر (der!) وجمعه die Fußgänger (بلا تغيير!) — والمؤنث die Fußgängerin.) — Der Fußgänger geht langsam."
+          },
+          {
+            "q": "Wir ___ die Straße. (نعبُر!)",
+            "a": "überqueren",
+            "why": "überqueren يَعبُر (الشارع!) (فعل (überquert, überquerte, hat überquert) — بلا جمع.) — Wir überqueren die Straße."
+          },
+          {
+            "q": "Die ___ ist ruhig. (منطقة المشاة!)",
+            "a": "Fußgängerzone",
+            "why": "die Fußgängerzone منطقة المشاة (die! مركّبة (Fußgänger+Zone) مؤنثة (die! -e!) وجمعها die Fußgängerzonen (علامة -n!).) — Die Fußgängerzone ist ruhig."
+          },
+          {
+            "q": "Das Auto ___. (تُفرمل!)",
+            "a": "bremst",
+            "why": "bremsen يُفرمل (يوقف!) (فعل (bremst, bremste, hat gebremst) — بلا جمع.) — Das Auto bremst."
           }
         ],
         "passingScore": 0.75
@@ -606,6 +730,21 @@
             "q": "Der ___ geht langsam. (الراجل!)",
             "a": "Fußgänger",
             "why": "der Fußgänger الراجل (المشاة) (der! مذكّر (der!) وجمعه die Fußgänger (بلا تغيير!) — والمؤنث die Fußgängerin.) — Der Fußgänger geht langsam."
+          },
+          {
+            "q": "Wir ___ die Straße. (نعبُر!)",
+            "a": "überqueren",
+            "why": "überqueren يَعبُر (الشارع!) (فعل (überquert, überquerte, hat überquert) — بلا جمع.) — Wir überqueren die Straße."
+          },
+          {
+            "q": "Die ___ ist ruhig. (منطقة المشاة!)",
+            "a": "Fußgängerzone",
+            "why": "die Fußgängerzone منطقة المشاة (die! مركّبة (Fußgänger+Zone) مؤنثة (die! -e!) وجمعها die Fußgängerzonen (علامة -n!).) — Die Fußgängerzone ist ruhig."
+          },
+          {
+            "q": "Das Auto ___. (تُفرمل!)",
+            "a": "bremst",
+            "why": "bremsen يُفرمل (يوقف!) (فعل (bremst, bremste, hat gebremst) — بلا جمع.) — Das Auto bremst."
           }
         ],
         "passingScore": 0.75
@@ -645,6 +784,21 @@
             "q": "Der ___ geht langsam. (الراجل!)",
             "a": "Fußgänger",
             "why": "der Fußgänger الراجل (المشاة) (der! مذكّر (der!) وجمعه die Fußgänger (بلا تغيير!) — والمؤنث die Fußgängerin.) — Der Fußgänger geht langsam."
+          },
+          {
+            "q": "Wir ___ die Straße. (نعبُر!)",
+            "a": "überqueren",
+            "why": "überqueren يَعبُر (الشارع!) (فعل (überquert, überquerte, hat überquert) — بلا جمع.) — Wir überqueren die Straße."
+          },
+          {
+            "q": "Die ___ ist ruhig. (منطقة المشاة!)",
+            "a": "Fußgängerzone",
+            "why": "die Fußgängerzone منطقة المشاة (die! مركّبة (Fußgänger+Zone) مؤنثة (die! -e!) وجمعها die Fußgängerzonen (علامة -n!).) — Die Fußgängerzone ist ruhig."
+          },
+          {
+            "q": "Das Auto ___. (تُفرمل!)",
+            "a": "bremst",
+            "why": "bremsen يُفرمل (يوقف!) (فعل (bremst, bremste, hat gebremst) — بلا جمع.) — Das Auto bremst."
           }
         ],
         "passingScore": 0.75
@@ -653,8 +807,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Morgen fahre ich entlang der Straße mit dem Rad zur Arbeit. Die Rückfahrt dauert heute länger: Die U-Bahn hat Verspätung. Es gibt eine Kontrolle. Heute fahre ich wegen der Gefahr langsam entlang der Fahrbahn zurück. In der Schweiz sagt man Billett. Meinetwegen fährst du mit dem Rad. Ich kenne diese Gegend. Meine Umgebung ist ruhig. Das Fahrzeug ist neu. Der Fußgänger geht langsam.",
-      "ar": "يوم وصف الطريق: غداً أذهب بالدراجة على طول الشارع إلى العمل. رحلة العودة اليوم أطول: مترو الأنفاق متأخر. هناك فحص تذاكر. اليوم أعود ببطء على طول مسار المركبات بسبب الخطر. في سويسرا يقال: التذكرة Billett. من أجلي تركب الدراجة. أنا أعرف هذا الحي. جواري هادئ. المركبة جديدة. الراجل يمشي ببطء."
+      "de": "Morgen fahre ich entlang der Straße mit dem Rad zur Arbeit. Die Rückfahrt dauert heute länger: Die U-Bahn hat Verspätung. Es gibt eine Kontrolle. Heute fahre ich wegen der Gefahr langsam entlang der Fahrbahn zurück. In der Schweiz sagt man Billett. Meinetwegen fährst du mit dem Rad. Ich kenne diese Gegend. Meine Umgebung ist ruhig. Das Fahrzeug ist neu. Der Fußgänger geht langsam. Wir überqueren die Straße. Die Fußgängerzone ist ruhig. Das Auto bremst.",
+      "ar": "يوم وصف الطريق: غداً أذهب بالدراجة على طول الشارع إلى العمل. رحلة العودة اليوم أطول: مترو الأنفاق متأخر. هناك فحص تذاكر. اليوم أعود ببطء على طول مسار المركبات بسبب الخطر. في سويسرا يقال: التذكرة Billett. من أجلي تركب الدراجة. أنا أعرف هذا الحي. جواري هادئ. المركبة جديدة. الراجل يمشي ببطء. نعبر الشارع. منطقة المشاة هادئة. السيارة تُفرمل."
     },
     "srsBundleWordIds": [
       "u-bahn",
@@ -671,7 +825,10 @@
       "billett",
       "meinetwegen",
       "fahrzeug",
-      "fussgaenger"
+      "fussgaenger",
+      "ueberqueren",
+      "fussgaengerzone",
+      "bremsen"
     ],
     "warningCards": [
       {
@@ -761,7 +918,10 @@
     "word-billett",
     "word-meinetwegen",
     "word-fahrzeug",
-    "word-fussgaenger"
+    "word-fussgaenger",
+    "word-ueberqueren",
+    "word-fussgaengerzone",
+    "word-bremsen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -781,7 +941,10 @@
       "billett",
       "meinetwegen",
       "fahrzeug",
-      "fussgaenger"
+      "fussgaenger",
+      "ueberqueren",
+      "fussgaengerzone",
+      "bremsen"
     ]
   }
 }

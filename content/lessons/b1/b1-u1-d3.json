@@ -68,7 +68,10 @@
       "begruendung",
       "absagen",
       "obwohl",
-      "gehsteig"
+      "gehsteig",
+      "terminkalender",
+      "kopierer",
+      "ausrichten"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich stimme zu, obwohl die Besprechung lang ist. Der Gehsteig ist breit.",
+        "de": "Ich stimme zu, obwohl die Besprechung lang ist. Der Gehsteig ist breit. Der Terminkalender ist voll. Der Kopierer ist kaputt, und ich möchte die Nachricht ausrichten.",
         "ar": "يبرّر موقفه في نقاش العمل — رغم أن + التعليل!"
       },
       "situation": {
@@ -216,6 +219,23 @@
               }
             ],
             "why": "der Gehsteig الرصيف · obwohl رغم أنّ · absagen يُلغي (الموعد) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "روزنامة المواعيد",
+                "de": "der Terminkalender"
+              },
+              {
+                "ar": "آلة النسخ",
+                "de": "der Kopierer"
+              },
+              {
+                "ar": "يُبلّغ (رسالة!)",
+                "de": "ausrichten"
+              }
+            ],
+            "why": "der Terminkalender روزنامة المواعيد · der Kopierer آلة النسخ · ausrichten يُبلّغ (رسالة!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +302,21 @@
             "q": "Der ___ ist breit. (الرصيف!)",
             "a": "Gehsteig",
             "why": "der Gehsteig الرصيف (der! مركّب (Gehen+Steig) مذكّر (der!) وجمعه die Gehsteige — وفي سويسرا: das Trottoir.) — Der Gehsteig ist breit."
+          },
+          {
+            "q": "Der ___ ist voll. (روزنامة المواعيد!)",
+            "a": "Terminkalender",
+            "why": "der Terminkalender روزنامة المواعيد (der! مركّب (Termin+Kalender) مذكّر (der!) وجمعه die Terminkalender (علامة «-» = مطابق!).) — Der Terminkalender ist voll."
+          },
+          {
+            "q": "Der ___ ist kaputt. (آلة النسخ!)",
+            "a": "Kopierer",
+            "why": "der Kopierer آلة النسخ (der! مذكّر (der!) وجمعه die Kopierer (علامة «-» = مطابق!) — اسم فاعل على -er.) — Der Kopierer ist kaputt."
+          },
+          {
+            "q": "Ich möchte die Nachricht ___. (أُبلّغ!)",
+            "a": "ausrichten",
+            "why": "ausrichten يُبلّغ (رسالة!) (فعل منفصل (richtet aus, richtete aus, hat ausgerichtet) — بلا جمع.) — Ich möchte die Nachricht ausrichten."
           }
         ]
       },
@@ -333,6 +368,21 @@
             "q": "~~die Gehsteig ist breit~~",
             "a": "der Gehsteig ist breit",
             "why": "الألمانية: der Gehsteig (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Terminkalender ist voll~~",
+            "a": "der Terminkalender ist voll",
+            "why": "الألمانية: der Terminkalender (der! مركّب!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Kopierer ist kaputt~~",
+            "a": "der Kopierer ist kaputt",
+            "why": "الألمانية: der Kopierer (der! -er مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich möchte die Nachricht ausrichte~~",
+            "a": "Ich möchte die Nachricht ausrichten",
+            "why": "الفعل ausrichten منفصل — مع möchte يبقى في آخر الجملة: möchte ... ausrichten! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -372,6 +422,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Gehsteig)",
             "a": "Der Gehsteig ist breit.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Terminkalender · der Kopierer · ausrichten)",
+            "a": "Der Terminkalender ist voll. Der Kopierer ist kaputt, und ich möchte die Nachricht ausrichten.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -478,6 +533,42 @@
             ],
             "a": "الرصيف",
             "why": "الصوت يقول «der Gehsteig» — معناها «الرصيف». ركّز!"
+          },
+          {
+            "audioId": "word-terminkalender",
+            "speakText": "der Terminkalender.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "روزنامة المواعيد",
+              "آلة النسخ",
+              "يُبلّغ (رسالة!)"
+            ],
+            "a": "روزنامة المواعيد",
+            "why": "الصوت يقول «der Terminkalender» — معناها «روزنامة المواعيد». ركّز!"
+          },
+          {
+            "audioId": "word-kopierer",
+            "speakText": "der Kopierer.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "آلة النسخ",
+              "روزنامة المواعيد",
+              "يُبلّغ (رسالة!)"
+            ],
+            "a": "آلة النسخ",
+            "why": "الصوت يقول «der Kopierer» — معناها «آلة النسخ». ركّز!"
+          },
+          {
+            "audioId": "word-ausrichten",
+            "speakText": "ausrichten.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُبلّغ (رسالة!)",
+              "روزنامة المواعيد",
+              "آلة النسخ"
+            ],
+            "a": "يُبلّغ (رسالة!)",
+            "why": "الصوت يقول «ausrichten» — معناها «يُبلّغ (رسالة!)». ركّز!"
           }
         ]
       },
@@ -517,6 +608,24 @@
             "speakText": "der Gehsteig.",
             "a": "der Gehsteig",
             "why": "اكتب ما تسمعه حرفياً: «der Gehsteig» تعني «الرصيف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-terminkalender",
+            "speakText": "der Terminkalender.",
+            "a": "der Terminkalender",
+            "why": "اكتب ما تسمعه حرفياً: «der Terminkalender» تعني «روزنامة المواعيد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kopierer",
+            "speakText": "der Kopierer.",
+            "a": "der Kopierer",
+            "why": "اكتب ما تسمعه حرفياً: «der Kopierer» تعني «آلة النسخ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ausrichten",
+            "speakText": "ausrichten.",
+            "a": "ausrichten",
+            "why": "اكتب ما تسمعه حرفياً: «ausrichten» تعني «يُبلّغ (رسالة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -560,6 +669,21 @@
             "q": "Der ___ ist breit. (الرصيف!)",
             "a": "Gehsteig",
             "why": "der Gehsteig الرصيف (der! مركّب (Gehen+Steig) مذكّر (der!) وجمعه die Gehsteige — وفي سويسرا: das Trottoir.) — Der Gehsteig ist breit."
+          },
+          {
+            "q": "Der ___ ist voll. (روزنامة المواعيد!)",
+            "a": "Terminkalender",
+            "why": "der Terminkalender روزنامة المواعيد (der! مركّب (Termin+Kalender) مذكّر (der!) وجمعه die Terminkalender (علامة «-» = مطابق!).) — Der Terminkalender ist voll."
+          },
+          {
+            "q": "Der ___ ist kaputt. (آلة النسخ!)",
+            "a": "Kopierer",
+            "why": "der Kopierer آلة النسخ (der! مذكّر (der!) وجمعه die Kopierer (علامة «-» = مطابق!) — اسم فاعل على -er.) — Der Kopierer ist kaputt."
+          },
+          {
+            "q": "Ich möchte die Nachricht ___. (أُبلّغ!)",
+            "a": "ausrichten",
+            "why": "ausrichten يُبلّغ (رسالة!) (فعل منفصل (richtet aus, richtete aus, hat ausgerichtet) — بلا جمع.) — Ich möchte die Nachricht ausrichten."
           }
         ],
         "passingScore": 0.75
@@ -594,6 +718,21 @@
             "q": "Der ___ ist breit. (الرصيف!)",
             "a": "Gehsteig",
             "why": "der Gehsteig الرصيف (der! مركّب (Gehen+Steig) مذكّر (der!) وجمعه die Gehsteige — وفي سويسرا: das Trottoir.) — Der Gehsteig ist breit."
+          },
+          {
+            "q": "Der ___ ist voll. (روزنامة المواعيد!)",
+            "a": "Terminkalender",
+            "why": "der Terminkalender روزنامة المواعيد (der! مركّب (Termin+Kalender) مذكّر (der!) وجمعه die Terminkalender (علامة «-» = مطابق!).) — Der Terminkalender ist voll."
+          },
+          {
+            "q": "Der ___ ist kaputt. (آلة النسخ!)",
+            "a": "Kopierer",
+            "why": "der Kopierer آلة النسخ (der! مذكّر (der!) وجمعه die Kopierer (علامة «-» = مطابق!) — اسم فاعل على -er.) — Der Kopierer ist kaputt."
+          },
+          {
+            "q": "Ich möchte die Nachricht ___. (أُبلّغ!)",
+            "a": "ausrichten",
+            "why": "ausrichten يُبلّغ (رسالة!) (فعل منفصل (richtet aus, richtete aus, hat ausgerichtet) — بلا جمع.) — Ich möchte die Nachricht ausrichten."
           }
         ],
         "passingScore": 0.75
@@ -628,6 +767,21 @@
             "q": "Der ___ ist breit. (الرصيف!)",
             "a": "Gehsteig",
             "why": "der Gehsteig الرصيف (der! مركّب (Gehen+Steig) مذكّر (der!) وجمعه die Gehsteige — وفي سويسرا: das Trottoir.) — Der Gehsteig ist breit."
+          },
+          {
+            "q": "Der ___ ist voll. (روزنامة المواعيد!)",
+            "a": "Terminkalender",
+            "why": "der Terminkalender روزنامة المواعيد (der! مركّب (Termin+Kalender) مذكّر (der!) وجمعه die Terminkalender (علامة «-» = مطابق!).) — Der Terminkalender ist voll."
+          },
+          {
+            "q": "Der ___ ist kaputt. (آلة النسخ!)",
+            "a": "Kopierer",
+            "why": "der Kopierer آلة النسخ (der! مذكّر (der!) وجمعه die Kopierer (علامة «-» = مطابق!) — اسم فاعل على -er.) — Der Kopierer ist kaputt."
+          },
+          {
+            "q": "Ich möchte die Nachricht ___. (أُبلّغ!)",
+            "a": "ausrichten",
+            "why": "ausrichten يُبلّغ (رسالة!) (فعل منفصل (richtet aus, richtete aus, hat ausgerichtet) — بلا جمع.) — Ich möchte die Nachricht ausrichten."
           }
         ],
         "passingScore": 0.75
@@ -636,8 +790,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ich stimme zu, obwohl die Besprechung lang ist. Ich habe eine Begründung: Die Regel ist wichtig. Ich schlage das vor. Allerdings ist die Zeit heute kurz. Ich lehne das ab, denn ich habe eine Begründung. Nämlich ist die Zusammenarbeit wichtig. Ich teile das dem Team mit. Das erledige ich heute. Der Gehsteig ist breit.",
-      "ar": "يوم نقاش العمل: أوافق رغم أن الاجتماع طويل. لديّ تبرير: القاعدة مهمة. أقترح ذلك. صحيح لكن الوقت اليوم قصير. أرفض ذلك، فالعندي حجة. أي أن التعاون مهم. أُعلم الفريق بذلك. أُنجز ذلك اليوم. الرصيف عريض."
+      "de": "Ich stimme zu, obwohl die Besprechung lang ist. Ich habe eine Begründung: Die Regel ist wichtig. Ich schlage das vor. Allerdings ist die Zeit heute kurz. Ich lehne das ab, denn ich habe eine Begründung. Nämlich ist die Zusammenarbeit wichtig. Ich teile das dem Team mit. Das erledige ich heute. Der Gehsteig ist breit. Der Terminkalender ist voll. Der Kopierer ist kaputt. Ich möchte die Nachricht ausrichten.",
+      "ar": "يوم نقاش العمل: أوافق رغم أن الاجتماع طويل. لديّ تبرير: القاعدة مهمة. أقترح ذلك. صحيح لكن الوقت اليوم قصير. أرفض ذلك، فالعندي حجة. أي أن التعاون مهم. أُعلم الفريق بذلك. أُنجز ذلك اليوم. الرصيف عريض. روزنامة المواعيد ممتلئة. آلة النسخ معطّلة. أُبلّغ الرسالة."
     },
     "srsBundleWordIds": [
       "zustimmen",
@@ -654,7 +808,10 @@
       "begruendung",
       "absagen",
       "obwohl",
-      "gehsteig"
+      "gehsteig",
+      "terminkalender",
+      "kopierer",
+      "ausrichten"
     ],
     "warningCards": [
       {
@@ -746,7 +903,10 @@
     "word-begruendung",
     "word-absagen",
     "word-obwohl",
-    "word-gehsteig"
+    "word-gehsteig",
+    "word-terminkalender",
+    "word-kopierer",
+    "word-ausrichten"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -766,7 +926,10 @@
       "begruendung",
       "absagen",
       "obwohl",
-      "gehsteig"
+      "gehsteig",
+      "terminkalender",
+      "kopierer",
+      "ausrichten"
     ]
   }
 }

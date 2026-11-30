@@ -68,7 +68,10 @@
       "vorort",
       "erkundigen",
       "terrasse",
-      "hausmeister"
+      "hausmeister",
+      "bewohner",
+      "einrichten",
+      "vermietung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Wohnung ist möbliert und hat eine gute Lage. Die Terrasse ist schön. Der Hausmeister hilft.",
+        "de": "Die Wohnung ist möbliert und hat eine gute Lage. Die Terrasse ist schön. Der Hausmeister hilft. Der Bewohner wohnt hier. Wir möchten die Wohnung einrichten, und die Vermietung ist hier.",
         "ar": "تصف شقة يبحث عنها مستأجر — بكلمات اليوم وجمل موصولة!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "جمل موصولة: der/die/das حسب الجنس + der/den/dem حسب الموقع!",
         "الفعل آخراً في الجملة الموصولة!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -204,6 +207,23 @@
               }
             ],
             "why": "die Terrasse الشرفة (الواسعة) · der Hausmeister حارس العمارة · sich erkundigen يستفسر (عن) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الساكن (المقيم!)",
+                "de": "der Bewohner"
+              },
+              {
+                "ar": "يُجهّز (السكن!)",
+                "de": "einrichten"
+              },
+              {
+                "ar": "التأجير (الكراء!)",
+                "de": "die Vermietung"
+              }
+            ],
+            "why": "der Bewohner الساكن (المقيم!) · einrichten يُجهّز (السكن!) · die Vermietung التأجير (الكراء!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -274,6 +294,21 @@
             "q": "Der ___ hilft. (حارس العمارة!)",
             "a": "Hausmeister",
             "why": "der Hausmeister حارس العمارة (der! مركّب (Haus+Meister) مذكّر (der!) وجمعه die Hausmeister — والمؤنث die Hausmeisterin (وفي سويسرا: der Abwart!).) — Der Hausmeister hilft."
+          },
+          {
+            "q": "Der ___ wohnt hier. (الساكن!)",
+            "a": "Bewohner",
+            "why": "der Bewohner الساكن (المقيم!) (der! مذكّر (der!) وجمعه die Bewohner (علامة «-» = مطابق!) — والمؤنث die Bewohnerin.) — Der Bewohner wohnt hier."
+          },
+          {
+            "q": "Wir möchten die Wohnung ___. (نُجهّز!)",
+            "a": "einrichten",
+            "why": "einrichten يُجهّز (السكن!) (فعل منفصل (richtet ein, richtete ein, hat eingerichtet) — بلا جمع.) — Wir möchten die Wohnung einrichten."
+          },
+          {
+            "q": "Die ___ ist hier. (التأجير!)",
+            "a": "Vermietung",
+            "why": "die Vermietung التأجير (الكراء!) (die! مؤنثة (die! -ung!) وجمعها die Vermietungen (علامة -n!).) — Die Vermietung ist hier."
           }
         ]
       },
@@ -329,6 +364,21 @@
             "q": "~~die Hausmeister hilft~~",
             "a": "der Hausmeister hilft",
             "why": "الألمانية: der Hausmeister (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Bewohner wohnt hier~~",
+            "a": "der Bewohner wohnt hier",
+            "why": "الألمانية: der Bewohner (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir möchten die Wohnung einrichten ein~~",
+            "a": "Wir möchten die Wohnung einrichten",
+            "why": "الفعل einrichten منفصل — مع möchte يبقى في آخر الجملة: möchte ... einrichten! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Vermietung ist hier~~",
+            "a": "die Vermietung ist hier",
+            "why": "الألمانية: die Vermietung (die! -ung مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -362,6 +412,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Terrasse · der Hausmeister)",
             "a": "Die Terrasse ist schön. Der Hausmeister hilft.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Bewohner · einrichten · die Vermietung)",
+            "a": "Der Bewohner wohnt hier. Wir möchten die Wohnung einrichten, und die Vermietung ist hier.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -480,6 +535,42 @@
             ],
             "a": "حارس العمارة",
             "why": "الصوت يقول «der Hausmeister» — معناها «حارس العمارة». ركّز!"
+          },
+          {
+            "audioId": "word-bewohner",
+            "speakText": "der Bewohner.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الساكن (المقيم!)",
+              "يُجهّز (السكن!)",
+              "التأجير (الكراء!)"
+            ],
+            "a": "الساكن (المقيم!)",
+            "why": "الصوت يقول «der Bewohner» — معناها «الساكن (المقيم!)». ركّز!"
+          },
+          {
+            "audioId": "word-einrichten",
+            "speakText": "einrichten.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُجهّز (السكن!)",
+              "الساكن (المقيم!)",
+              "التأجير (الكراء!)"
+            ],
+            "a": "يُجهّز (السكن!)",
+            "why": "الصوت يقول «einrichten» — معناها «يُجهّز (السكن!)». ركّز!"
+          },
+          {
+            "audioId": "word-vermietung",
+            "speakText": "die Vermietung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التأجير (الكراء!)",
+              "الساكن (المقيم!)",
+              "يُجهّز (السكن!)"
+            ],
+            "a": "التأجير (الكراء!)",
+            "why": "الصوت يقول «die Vermietung» — معناها «التأجير (الكراء!)». ركّز!"
           }
         ]
       },
@@ -525,6 +616,24 @@
             "speakText": "der Hausmeister.",
             "a": "der Hausmeister",
             "why": "اكتب ما تسمعه حرفياً: «der Hausmeister» تعني «حارس العمارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bewohner",
+            "speakText": "der Bewohner.",
+            "a": "der Bewohner",
+            "why": "اكتب ما تسمعه حرفياً: «der Bewohner» تعني «الساكن (المقيم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einrichten",
+            "speakText": "einrichten.",
+            "a": "einrichten",
+            "why": "اكتب ما تسمعه حرفياً: «einrichten» تعني «يُجهّز (السكن!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-vermietung",
+            "speakText": "die Vermietung.",
+            "a": "die Vermietung",
+            "why": "اكتب ما تسمعه حرفياً: «die Vermietung» تعني «التأجير (الكراء!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -573,6 +682,21 @@
             "q": "Der ___ hilft. (حارس العمارة!)",
             "a": "Hausmeister",
             "why": "der Hausmeister حارس العمارة (der! مركّب (Haus+Meister) مذكّر (der!) وجمعه die Hausmeister — والمؤنث die Hausmeisterin (وفي سويسرا: der Abwart!).) — Der Hausmeister hilft."
+          },
+          {
+            "q": "Der ___ wohnt hier. (الساكن!)",
+            "a": "Bewohner",
+            "why": "der Bewohner الساكن (المقيم!) (der! مذكّر (der!) وجمعه die Bewohner (علامة «-» = مطابق!) — والمؤنث die Bewohnerin.) — Der Bewohner wohnt hier."
+          },
+          {
+            "q": "Wir möchten die Wohnung ___. (نُجهّز!)",
+            "a": "einrichten",
+            "why": "einrichten يُجهّز (السكن!) (فعل منفصل (richtet ein, richtete ein, hat eingerichtet) — بلا جمع.) — Wir möchten die Wohnung einrichten."
+          },
+          {
+            "q": "Die ___ ist hier. (التأجير!)",
+            "a": "Vermietung",
+            "why": "die Vermietung التأجير (الكراء!) (die! مؤنثة (die! -ung!) وجمعها die Vermietungen (علامة -n!).) — Die Vermietung ist hier."
           }
         ],
         "passingScore": 0.75
@@ -612,6 +736,21 @@
             "q": "Der ___ hilft. (حارس العمارة!)",
             "a": "Hausmeister",
             "why": "der Hausmeister حارس العمارة (der! مركّب (Haus+Meister) مذكّر (der!) وجمعه die Hausmeister — والمؤنث die Hausmeisterin (وفي سويسرا: der Abwart!).) — Der Hausmeister hilft."
+          },
+          {
+            "q": "Der ___ wohnt hier. (الساكن!)",
+            "a": "Bewohner",
+            "why": "der Bewohner الساكن (المقيم!) (der! مذكّر (der!) وجمعه die Bewohner (علامة «-» = مطابق!) — والمؤنث die Bewohnerin.) — Der Bewohner wohnt hier."
+          },
+          {
+            "q": "Wir möchten die Wohnung ___. (نُجهّز!)",
+            "a": "einrichten",
+            "why": "einrichten يُجهّز (السكن!) (فعل منفصل (richtet ein, richtete ein, hat eingerichtet) — بلا جمع.) — Wir möchten die Wohnung einrichten."
+          },
+          {
+            "q": "Die ___ ist hier. (التأجير!)",
+            "a": "Vermietung",
+            "why": "die Vermietung التأجير (الكراء!) (die! مؤنثة (die! -ung!) وجمعها die Vermietungen (علامة -n!).) — Die Vermietung ist hier."
           }
         ],
         "passingScore": 0.75
@@ -651,6 +790,21 @@
             "q": "Der ___ hilft. (حارس العمارة!)",
             "a": "Hausmeister",
             "why": "der Hausmeister حارس العمارة (der! مركّب (Haus+Meister) مذكّر (der!) وجمعه die Hausmeister — والمؤنث die Hausmeisterin (وفي سويسرا: der Abwart!).) — Der Hausmeister hilft."
+          },
+          {
+            "q": "Der ___ wohnt hier. (الساكن!)",
+            "a": "Bewohner",
+            "why": "der Bewohner الساكن (المقيم!) (der! مذكّر (der!) وجمعه die Bewohner (علامة «-» = مطابق!) — والمؤنث die Bewohnerin.) — Der Bewohner wohnt hier."
+          },
+          {
+            "q": "Wir möchten die Wohnung ___. (نُجهّز!)",
+            "a": "einrichten",
+            "why": "einrichten يُجهّز (السكن!) (فعل منفصل (richtet ein, richtete ein, hat eingerichtet) — بلا جمع.) — Wir möchten die Wohnung einrichten."
+          },
+          {
+            "q": "Die ___ ist hier. (التأجير!)",
+            "a": "Vermietung",
+            "why": "die Vermietung التأجير (الكراء!) (die! مؤنثة (die! -ung!) وجمعها die Vermietungen (علامة -n!).) — Die Vermietung ist hier."
           }
         ],
         "passingScore": 0.75
@@ -659,8 +813,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Das Inserat ist neu. Der Mieter, der die Wohnung sucht, ist freundlich. Die Wohnung ist möbliert und hat eine gute Lage. Sie hat 60 Quadratmeter. Die Bestätigung, die ich schreibe, kommt morgen. Die Frist ist kurz. Der Wohnsitz, den ich melde, ist im Vorort. Das Einkommen ist wichtig. Die Terrasse ist schön. Der Hausmeister hilft.",
-      "ar": "الإعلان جديد. المستأجر الذي يبحث عن الشقة ودود. الشقة مؤثّثة وموقعها جيد. مساحتها 60 متراً مربعاً. التأكيد الذي أكتبه يأتي غداً. المهلة قصيرة. محل الإقامة الذي أسجّله في الضاحية. الدخل مهم. الشرفة جميلة. حارس العمارة يساعد."
+      "de": "Das Inserat ist neu. Der Mieter, der die Wohnung sucht, ist freundlich. Die Wohnung ist möbliert und hat eine gute Lage. Sie hat 60 Quadratmeter. Die Bestätigung, die ich schreibe, kommt morgen. Die Frist ist kurz. Der Wohnsitz, den ich melde, ist im Vorort. Das Einkommen ist wichtig. Die Terrasse ist schön. Der Hausmeister hilft. Der Bewohner wohnt hier. Wir möchten die Wohnung einrichten. Die Vermietung ist hier.",
+      "ar": "الإعلان جديد. المستأجر الذي يبحث عن الشقة ودود. الشقة مؤثّثة وموقعها جيد. مساحتها 60 متراً مربعاً. التأكيد الذي أكتبه يأتي غداً. المهلة قصيرة. محل الإقامة الذي أسجّله في الضاحية. الدخل مهم. الشرفة جميلة. حارس العمارة يساعد. الساكن يسكن هنا. نُجهّز الشقة. التأجير هنا."
     },
     "srsBundleWordIds": [
       "mieter",
@@ -677,7 +831,10 @@
       "vorort",
       "erkundigen",
       "terrasse",
-      "hausmeister"
+      "hausmeister",
+      "bewohner",
+      "einrichten",
+      "vermietung"
     ],
     "warningCards": [
       {
@@ -762,7 +919,10 @@
     "word-vorort",
     "word-erkundigen",
     "word-terrasse",
-    "word-hausmeister"
+    "word-hausmeister",
+    "word-bewohner",
+    "word-einrichten",
+    "word-vermietung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -782,7 +942,10 @@
       "vorort",
       "erkundigen",
       "terrasse",
-      "hausmeister"
+      "hausmeister",
+      "bewohner",
+      "einrichten",
+      "vermietung"
     ]
   }
 }

@@ -68,7 +68,10 @@
       "regelmaessig",
       "gelegenheit",
       "klingel",
-      "briefkasten"
+      "briefkasten",
+      "klingeln",
+      "einbruch",
+      "haustier"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Brief an die Behörde ist fertig. Die Klingel ist laut. Der Briefkasten ist voll.",
+        "de": "Der Brief an die Behörde ist fertig. Die Klingel ist laut. Der Briefkasten ist voll. Der Besucher klingelt. Der Einbruch ist schlimm, und das Haustier ist klein.",
         "ar": "يكتب خطاباً رسمياً للجهة الرسمية بكلمات اليوم!"
       },
       "situation": {
@@ -94,7 +97,7 @@
       },
       "successCriteria": [
         "Anrede و Gruß بالصيغ المثالية!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "جمل قصيرة مباشرة!",
         "Anrede/Gruß مهذبان!"
       ]
@@ -204,6 +207,23 @@
               }
             ],
             "why": "die Klingel الجرس (الباب) · der Briefkasten صندوق البريد · die Gelegenheit الفرصة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُجرّ الجرس!",
+                "de": "klingeln"
+              },
+              {
+                "ar": "السطو (الاقتحام!)",
+                "de": "der Einbruch"
+              },
+              {
+                "ar": "الحيوان الأليف",
+                "de": "das Haustier"
+              }
+            ],
+            "why": "klingeln يُجرّ الجرس! · der Einbruch السطو (الاقتحام!) · das Haustier الحيوان الأليف (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -274,6 +294,21 @@
             "q": "Der ___ ist voll. (صندوق البريد!)",
             "a": "Briefkasten",
             "why": "der Briefkasten صندوق البريد (der! مركّب (Brief+Kasten) مذكّر (der!) وجمعه die Briefkästen (تقلب a→ä!).) — Der Briefkasten ist voll."
+          },
+          {
+            "q": "Der Besucher ___. (يُجرّ الجرس!)",
+            "a": "klingelt",
+            "why": "klingeln يُجرّ الجرس! (فعل (klingelt, klingelte, hat geklingelt) — بلا جمع.) — Der Besucher klingelt."
+          },
+          {
+            "q": "Der ___ ist schlimm! (السطو!)",
+            "a": "Einbruch",
+            "why": "der Einbruch السطو (الاقتحام!) (der! مركّب (Ein+Bruch) مذكّر (der!) وجمعه die Einbrüche (تقلب u→ü!).) — Der Einbruch ist schlimm!"
+          },
+          {
+            "q": "Das ___ ist klein. (الحيوان الأليف!)",
+            "a": "Haustier",
+            "why": "das Haustier الحيوان الأليف (das! مركّب (Haus+Tier) محايد (das!) وجمعه die Haustiere.) — Das Haustier ist klein."
           }
         ]
       },
@@ -323,6 +358,21 @@
             "q": "~~die Briefkasten ist voll~~",
             "a": "der Briefkasten ist voll",
             "why": "الألمانية: der Briefkasten (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Besucher klingeln~~",
+            "a": "Der Besucher klingelt",
+            "why": "الفعل klingeln: ich klingele · du klingelst · er/sie klingelt — مع er/sie يصبح klingelt! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Einbruch ist schlimm~~",
+            "a": "der Einbruch ist schlimm",
+            "why": "الألمانية: der Einbruch (der! مركّب!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Haustier ist klein~~",
+            "a": "das Haustier ist klein",
+            "why": "الألمانية: das Haustier (das! مركّب محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -362,6 +412,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Klingel · der Briefkasten)",
             "a": "Die Klingel ist laut. Der Briefkasten ist voll.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: klingeln · der Einbruch · das Haustier)",
+            "a": "Der Besucher klingelt. Der Einbruch ist schlimm, und das Haustier ist klein.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -480,6 +535,42 @@
             ],
             "a": "صندوق البريد",
             "why": "الصوت يقول «der Briefkasten» — معناها «صندوق البريد». ركّز!"
+          },
+          {
+            "audioId": "word-klingeln",
+            "speakText": "klingeln.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُجرّ الجرس!",
+              "السطو (الاقتحام!)",
+              "الحيوان الأليف"
+            ],
+            "a": "يُجرّ الجرس!",
+            "why": "الصوت يقول «klingeln» — معناها «يُجرّ الجرس!». ركّز!"
+          },
+          {
+            "audioId": "word-einbruch",
+            "speakText": "der Einbruch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السطو (الاقتحام!)",
+              "يُجرّ الجرس!",
+              "الحيوان الأليف"
+            ],
+            "a": "السطو (الاقتحام!)",
+            "why": "الصوت يقول «der Einbruch» — معناها «السطو (الاقتحام!)». ركّز!"
+          },
+          {
+            "audioId": "word-haustier",
+            "speakText": "das Haustier.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحيوان الأليف",
+              "يُجرّ الجرس!",
+              "السطو (الاقتحام!)"
+            ],
+            "a": "الحيوان الأليف",
+            "why": "الصوت يقول «das Haustier» — معناها «الحيوان الأليف». ركّز!"
           }
         ]
       },
@@ -525,6 +616,24 @@
             "speakText": "der Briefkasten.",
             "a": "der Briefkasten",
             "why": "اكتب ما تسمعه حرفياً: «der Briefkasten» تعني «صندوق البريد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-klingeln",
+            "speakText": "klingeln.",
+            "a": "klingeln",
+            "why": "اكتب ما تسمعه حرفياً: «klingeln» تعني «يُجرّ الجرس!». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einbruch",
+            "speakText": "der Einbruch.",
+            "a": "der Einbruch",
+            "why": "اكتب ما تسمعه حرفياً: «der Einbruch» تعني «السطو (الاقتحام!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-haustier",
+            "speakText": "das Haustier.",
+            "a": "das Haustier",
+            "why": "اكتب ما تسمعه حرفياً: «das Haustier» تعني «الحيوان الأليف». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -573,6 +682,21 @@
             "q": "Der ___ ist voll. (صندوق البريد!)",
             "a": "Briefkasten",
             "why": "der Briefkasten صندوق البريد (der! مركّب (Brief+Kasten) مذكّر (der!) وجمعه die Briefkästen (تقلب a→ä!).) — Der Briefkasten ist voll."
+          },
+          {
+            "q": "Der Besucher ___. (يُجرّ الجرس!)",
+            "a": "klingelt",
+            "why": "klingeln يُجرّ الجرس! (فعل (klingelt, klingelte, hat geklingelt) — بلا جمع.) — Der Besucher klingelt."
+          },
+          {
+            "q": "Der ___ ist schlimm! (السطو!)",
+            "a": "Einbruch",
+            "why": "der Einbruch السطو (الاقتحام!) (der! مركّب (Ein+Bruch) مذكّر (der!) وجمعه die Einbrüche (تقلب u→ü!).) — Der Einbruch ist schlimm!"
+          },
+          {
+            "q": "Das ___ ist klein. (الحيوان الأليف!)",
+            "a": "Haustier",
+            "why": "das Haustier الحيوان الأليف (das! مركّب (Haus+Tier) محايد (das!) وجمعه die Haustiere.) — Das Haustier ist klein."
           }
         ],
         "passingScore": 0.75
@@ -612,6 +736,21 @@
             "q": "Der ___ ist voll. (صندوق البريد!)",
             "a": "Briefkasten",
             "why": "der Briefkasten صندوق البريد (der! مركّب (Brief+Kasten) مذكّر (der!) وجمعه die Briefkästen (تقلب a→ä!).) — Der Briefkasten ist voll."
+          },
+          {
+            "q": "Der Besucher ___. (يُجرّ الجرس!)",
+            "a": "klingelt",
+            "why": "klingeln يُجرّ الجرس! (فعل (klingelt, klingelte, hat geklingelt) — بلا جمع.) — Der Besucher klingelt."
+          },
+          {
+            "q": "Der ___ ist schlimm! (السطو!)",
+            "a": "Einbruch",
+            "why": "der Einbruch السطو (الاقتحام!) (der! مركّب (Ein+Bruch) مذكّر (der!) وجمعه die Einbrüche (تقلب u→ü!).) — Der Einbruch ist schlimm!"
+          },
+          {
+            "q": "Das ___ ist klein. (الحيوان الأليف!)",
+            "a": "Haustier",
+            "why": "das Haustier الحيوان الأليف (das! مركّب (Haus+Tier) محايد (das!) وجمعه die Haustiere.) — Das Haustier ist klein."
           }
         ],
         "passingScore": 0.75
@@ -651,6 +790,21 @@
             "q": "Der ___ ist voll. (صندوق البريد!)",
             "a": "Briefkasten",
             "why": "der Briefkasten صندوق البريد (der! مركّب (Brief+Kasten) مذكّر (der!) وجمعه die Briefkästen (تقلب a→ä!).) — Der Briefkasten ist voll."
+          },
+          {
+            "q": "Der Besucher ___. (يُجرّ الجرس!)",
+            "a": "klingelt",
+            "why": "klingeln يُجرّ الجرس! (فعل (klingelt, klingelte, hat geklingelt) — بلا جمع.) — Der Besucher klingelt."
+          },
+          {
+            "q": "Der ___ ist schlimm! (السطو!)",
+            "a": "Einbruch",
+            "why": "der Einbruch السطو (الاقتحام!) (der! مركّب (Ein+Bruch) مذكّر (der!) وجمعه die Einbrüche (تقلب u→ü!).) — Der Einbruch ist schlimm!"
+          },
+          {
+            "q": "Das ___ ist klein. (الحيوان الأليف!)",
+            "a": "Haustier",
+            "why": "das Haustier الحيوان الأليف (das! مركّب (Haus+Tier) محايد (das!) وجمعه die Haustiere.) — Das Haustier ist klein."
           }
         ],
         "passingScore": 0.75
@@ -659,8 +813,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, ich beantrage eine Bestätigung. Der Antrag ist fertig. Die Behörde braucht die Anlage. Das Amt ist in der Stadt. Ich warte auf die Zustimmung. Die Gebühr ist hoch. Ich schreibe regelmäßig. Mit freundlichen Grüßen Die Klingel ist laut. Der Briefkasten ist voll.",
-      "ar": "سادة أعزاء، أطلب تأكيداً رسمياً. الطلب جاهز. الجهة الرسمية تحتاج المرفق. الهيئة في المدينة. أنتظر الموافقة. الرسوم مرتفعة. أكتب بانتظام. مع تحياتي الخالصة. الجرس صاخب. صندوق البريد ممتلئ."
+      "de": "Sehr geehrte Damen und Herren, ich beantrage eine Bestätigung. Der Antrag ist fertig. Die Behörde braucht die Anlage. Das Amt ist in der Stadt. Ich warte auf die Zustimmung. Die Gebühr ist hoch. Ich schreibe regelmäßig. Mit freundlichen Grüßen Die Klingel ist laut. Der Briefkasten ist voll. Der Besucher klingelt. Der Einbruch ist schlimm! Das Haustier ist klein.",
+      "ar": "سادة أعزاء، أطلب تأكيداً رسمياً. الطلب جاهز. الجهة الرسمية تحتاج المرفق. الهيئة في المدينة. أنتظر الموافقة. الرسوم مرتفعة. أكتب بانتظام. مع تحياتي الخالصة. الجرس صاخب. صندوق البريد ممتلئ. الزائر يُجرّ الجرس. السطو فظيع! الحيوان الأليف صغير."
     },
     "srsBundleWordIds": [
       "empfehlung",
@@ -677,7 +831,10 @@
       "regelmaessig",
       "gelegenheit",
       "klingel",
-      "briefkasten"
+      "briefkasten",
+      "klingeln",
+      "einbruch",
+      "haustier"
     ],
     "warningCards": [
       {
@@ -762,7 +919,10 @@
     "word-regelmaessig",
     "word-gelegenheit",
     "word-klingel",
-    "word-briefkasten"
+    "word-briefkasten",
+    "word-klingeln",
+    "word-einbruch",
+    "word-haustier"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -782,7 +942,10 @@
       "regelmaessig",
       "gelegenheit",
       "klingel",
-      "briefkasten"
+      "briefkasten",
+      "klingeln",
+      "einbruch",
+      "haustier"
     ]
   }
 }

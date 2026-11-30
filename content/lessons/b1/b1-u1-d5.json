@@ -69,7 +69,9 @@
       "einigen",
       "standpunkt",
       "streit",
-      "tankstelle"
+      "tankstelle",
+      "aerger",
+      "ausschliesslich"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich bin müde, deshalb schlafe ich früh. Die Tankstelle ist offen.",
+        "de": "Ich bin müde, deshalb schlafe ich früh. Die Tankstelle ist offen. Der Ärger ist groß! Wir sprechen ausschließlich hier.",
         "ar": "يخلط الروابط في نقاش واحد بموضعها الصحيح!"
       },
       "situation": {
@@ -221,6 +223,23 @@
               }
             ],
             "why": "die Tankstelle محطة البنزين · der Streit الشجار · der Standpunkt وجهة النظر (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الغيظ (الانزعاج!)",
+                "de": "der Ärger"
+              },
+              {
+                "ar": "حصريًا (فقط!)",
+                "de": "ausschließlich"
+              },
+              {
+                "ar": "محطة البنزين",
+                "de": "die Tankstelle"
+              }
+            ],
+            "why": "der Ärger الغيظ (الانزعاج!) · ausschließlich حصريًا (فقط!) · die Tankstelle محطة البنزين (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +301,16 @@
             "q": "Die ___ ist offen. (محطة البنزين!)",
             "a": "Tankstelle",
             "why": "die Tankstelle محطة البنزين (die! مركّبة (Tank+Stelle) مؤنثة (die!) وجمعها die Tankstellen.) — Die Tankstelle ist offen."
+          },
+          {
+            "q": "Der ___ ist groß! (الغيظ!)",
+            "a": "Ärger",
+            "why": "der Ärger الغيظ (الانزعاج!) (der! يُستعمل عادةً بلا جمع: der Ärger.) — Der Ärger ist groß!"
+          },
+          {
+            "q": "Wir sprechen ___ hier. (حصريًا!)",
+            "a": "ausschließlich",
+            "why": "ausschließlich حصريًا (فقط!) (ظرف/صفة (ausschließlich) — بلا أداة ولا جمع.) — Wir sprechen ausschließlich hier."
           }
         ]
       },
@@ -333,6 +362,16 @@
             "q": "~~der Tankstelle ist offen~~",
             "a": "die Tankstelle ist offen",
             "why": "الألمانية: die Tankstelle (die! مركّبة مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Ärger ist groß~~",
+            "a": "der Ärger ist groß",
+            "why": "الألمانية: der Ärger (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir ausschließlich sprechen hier.~~",
+            "a": "Wir sprechen ausschließlich hier",
+            "why": "«ausschließlich» ظرف — يأتي قرب الفعل لا قبله! (خريطة التداخل 10-ي!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -367,6 +406,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Tankstelle)",
             "a": "Die Tankstelle ist offen.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Ärger · ausschließlich)",
+            "a": "Der Ärger ist groß! Wir sprechen ausschließlich hier.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -473,6 +517,30 @@
             ],
             "a": "محطة البنزين",
             "why": "الصوت يقول «die Tankstelle» — معناها «محطة البنزين». ركّز!"
+          },
+          {
+            "audioId": "word-aerger",
+            "speakText": "der Ärger.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغيظ (الانزعاج!)",
+              "حصريًا (فقط!)",
+              "أخيراً"
+            ],
+            "a": "الغيظ (الانزعاج!)",
+            "why": "الصوت يقول «der Ärger» — معناها «الغيظ (الانزعاج!)». ركّز!"
+          },
+          {
+            "audioId": "word-ausschliesslich",
+            "speakText": "ausschließlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "حصريًا (فقط!)",
+              "الغيظ (الانزعاج!)",
+              "أخيراً"
+            ],
+            "a": "حصريًا (فقط!)",
+            "why": "الصوت يقول «ausschließlich» — معناها «حصريًا (فقط!)». ركّز!"
           }
         ]
       },
@@ -512,6 +580,18 @@
             "speakText": "die Tankstelle.",
             "a": "die Tankstelle",
             "why": "اكتب ما تسمعه حرفياً: «die Tankstelle» تعني «محطة البنزين». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-aerger",
+            "speakText": "der Ärger.",
+            "a": "der Ärger",
+            "why": "اكتب ما تسمعه حرفياً: «der Ärger» تعني «الغيظ (الانزعاج!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ausschliesslich",
+            "speakText": "ausschließlich.",
+            "a": "ausschließlich",
+            "why": "اكتب ما تسمعه حرفياً: «ausschließlich» تعني «حصريًا (فقط!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -555,6 +635,16 @@
             "q": "Die ___ ist offen. (محطة البنزين!)",
             "a": "Tankstelle",
             "why": "die Tankstelle محطة البنزين (die! مركّبة (Tank+Stelle) مؤنثة (die!) وجمعها die Tankstellen.) — Die Tankstelle ist offen."
+          },
+          {
+            "q": "Der ___ ist groß! (الغيظ!)",
+            "a": "Ärger",
+            "why": "der Ärger الغيظ (الانزعاج!) (der! يُستعمل عادةً بلا جمع: der Ärger.) — Der Ärger ist groß!"
+          },
+          {
+            "q": "Wir sprechen ___ hier. (حصريًا!)",
+            "a": "ausschließlich",
+            "why": "ausschließlich حصريًا (فقط!) (ظرف/صفة (ausschließlich) — بلا أداة ولا جمع.) — Wir sprechen ausschließlich hier."
           }
         ],
         "passingScore": 0.75
@@ -589,6 +679,16 @@
             "q": "Die ___ ist offen. (محطة البنزين!)",
             "a": "Tankstelle",
             "why": "die Tankstelle محطة البنزين (die! مركّبة (Tank+Stelle) مؤنثة (die!) وجمعها die Tankstellen.) — Die Tankstelle ist offen."
+          },
+          {
+            "q": "Der ___ ist groß! (الغيظ!)",
+            "a": "Ärger",
+            "why": "der Ärger الغيظ (الانزعاج!) (der! يُستعمل عادةً بلا جمع: der Ärger.) — Der Ärger ist groß!"
+          },
+          {
+            "q": "Wir sprechen ___ hier. (حصريًا!)",
+            "a": "ausschließlich",
+            "why": "ausschließlich حصريًا (فقط!) (ظرف/صفة (ausschließlich) — بلا أداة ولا جمع.) — Wir sprechen ausschließlich hier."
           }
         ],
         "passingScore": 0.75
@@ -623,6 +723,16 @@
             "q": "Die ___ ist offen. (محطة البنزين!)",
             "a": "Tankstelle",
             "why": "die Tankstelle محطة البنزين (die! مركّبة (Tank+Stelle) مؤنثة (die!) وجمعها die Tankstellen.) — Die Tankstelle ist offen."
+          },
+          {
+            "q": "Der ___ ist groß! (الغيظ!)",
+            "a": "Ärger",
+            "why": "der Ärger الغيظ (الانزعاج!) (der! يُستعمل عادةً بلا جمع: der Ärger.) — Der Ärger ist groß!"
+          },
+          {
+            "q": "Wir sprechen ___ hier. (حصريًا!)",
+            "a": "ausschließlich",
+            "why": "ausschließlich حصريًا (فقط!) (ظرف/صفة (ausschließlich) — بلا أداة ولا جمع.) — Wir sprechen ausschließlich hier."
           }
         ],
         "passingScore": 0.75
@@ -631,8 +741,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Einerseits bin ich müde, andererseits arbeite ich weiter. Zwar ist die Zeit kurz, aber ich mache weiter. Obwohl die Arbeit schwer ist, stimme ich zu. Denn ich denke nach: Das ist mein Standpunkt. Übrigens bemerke ich etwas: Er behauptet das. Schließlich fasse ich das zusammen. Das ist die Tatsache: Nach einem Streit können wir uns einigen. Insgesamt ist das genauso wichtig. Die Tankstelle ist offen.",
-      "ar": "من ناحية أنا متعب، ومن ناحية أخرى أعمل مستمراً. صحيح أن الوقت قصير، لكنني أستمر. رغم أن العمل صعب، أوافق. فالأنام أفكّر: هذا موقفي. بالمناسبة ألاحظ شيئاً: هو يزعم ذلك. أخيراً أُلخّص ذلك. هذه الحقيقة: بعد شجار يمكننا الاتفاق. إجمالاً هذا مهم بنفس القدر. محطة البنزين مفتوحة."
+      "de": "Einerseits bin ich müde, andererseits arbeite ich weiter. Zwar ist die Zeit kurz, aber ich mache weiter. Obwohl die Arbeit schwer ist, stimme ich zu. Denn ich denke nach: Das ist mein Standpunkt. Übrigens bemerke ich etwas: Er behauptet das. Schließlich fasse ich das zusammen. Das ist die Tatsache: Nach einem Streit können wir uns einigen. Insgesamt ist das genauso wichtig. Die Tankstelle ist offen. Der Ärger ist groß! Wir sprechen ausschließlich hier.",
+      "ar": "من ناحية أنا متعب، ومن ناحية أخرى أعمل مستمراً. صحيح أن الوقت قصير، لكنني أستمر. رغم أن العمل صعب، أوافق. فالأنام أفكّر: هذا موقفي. بالمناسبة ألاحظ شيئاً: هو يزعم ذلك. أخيراً أُلخّص ذلك. هذه الحقيقة: بعد شجار يمكننا الاتفاق. إجمالاً هذا مهم بنفس القدر. محطة البنزين مفتوحة. الغيظ كبير! هذا ينطبق هنا حصريًا."
     },
     "srsBundleWordIds": [
       "schliesslich",
@@ -650,7 +760,9 @@
       "einigen",
       "standpunkt",
       "streit",
-      "tankstelle"
+      "tankstelle",
+      "aerger",
+      "ausschliesslich"
     ],
     "warningCards": [
       {
@@ -741,7 +853,9 @@
     "word-einigen",
     "word-standpunkt",
     "word-streit",
-    "word-tankstelle"
+    "word-tankstelle",
+    "word-aerger",
+    "word-ausschliesslich"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -762,7 +876,9 @@
       "einigen",
       "standpunkt",
       "streit",
-      "tankstelle"
+      "tankstelle",
+      "aerger",
+      "ausschliesslich"
     ]
   }
 }

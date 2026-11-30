@@ -68,7 +68,10 @@
       "zuverlaessig",
       "beanstanden",
       "enttaeuschung",
-      "einfahrt"
+      "einfahrt",
+      "abmachen",
+      "bestrafen",
+      "beschaedigen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Könnten Sie das bitte überprüfen? Die Einfahrt ist frei.",
+        "de": "Könnten Sie das bitte überprüfen? Die Einfahrt ist frei. Wir möchten einen Termin abmachen. Die Polizei bestraft den Fahrer, und das Wetter beschädigt das Auto.",
         "ar": "يعترض مهذباً في إيميل رسمي!"
       },
       "situation": {
@@ -216,6 +219,23 @@
               }
             ],
             "why": "die Einfahrt مدخل السيارات · die Enttäuschung خيبة الأمل · beanstanden يعترض رسمياً (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يَتَّفق على (يُنظّم!)",
+                "de": "abmachen"
+              },
+              {
+                "ar": "يُعاقِب",
+                "de": "bestrafen"
+              },
+              {
+                "ar": "يُتلف (يُضرّ!)",
+                "de": "beschädigen"
+              }
+            ],
+            "why": "abmachen يَتَّفق على (يُنظّم!) · bestrafen يُعاقِب · beschädigen يُتلف (يُضرّ!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +302,21 @@
             "q": "Die ___ ist frei. (مدخل السيارات!)",
             "a": "Einfahrt",
             "why": "die Einfahrt مدخل السيارات (die! مؤنثة (die!) وجمعها die Einfahrten — والنظير die Ausfahrt (المخرج!).) — Die Einfahrt ist frei."
+          },
+          {
+            "q": "Wir möchten einen Termin ___. (نتّفق!)",
+            "a": "abmachen",
+            "why": "abmachen يَتَّفق على (يُنظّم!) (فعل منفصل (macht ab, machte ab, hat abgemacht) — بلا جمع.) — Wir möchten einen Termin abmachen."
+          },
+          {
+            "q": "Die Polizei ___ den Fahrer. (تُعاقب!)",
+            "a": "bestraft",
+            "why": "bestrafen يُعاقِب (فعل (bestraft, bestrafte, hat bestraft) — بلا جمع.) — Die Polizei bestraft den Fahrer."
+          },
+          {
+            "q": "Das Wetter ___ das Auto. (تُتلف!)",
+            "a": "beschädigt",
+            "why": "beschädigen يُتلف (يُضرّ!) (فعل (beschädigt, beschädigte, hat beschädigt) — بلا جمع.) — Das Wetter beschädigt das Auto."
           }
         ]
       },
@@ -333,6 +368,21 @@
             "q": "~~der Einfahrt ist frei~~",
             "a": "die Einfahrt ist frei",
             "why": "الألمانية: die Einfahrt (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir möchten einen Termin abmachen ab~~",
+            "a": "Wir machen einen Termin ab",
+            "why": "الفعل abmachen منفصل — مع möchte يبقى في آخر الجملة: möchte ... abmachen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Polizei bestrafen den Fahrer~~",
+            "a": "Die Polizei bestraft den Fahrer",
+            "why": "الفعل bestrafen: ich bestrafe · du bestrafst · er/sie bestraft — مع sie (الشرطة!) يصبح bestraft! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Wetter beschädigen das Auto~~",
+            "a": "Das Wetter beschädigt das Auto",
+            "why": "الفعل beschädigen: ich beschädige · du beschädigst · er/sie beschädigt — مع er/sie يصبح beschädigt! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -372,6 +422,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Einfahrt)",
             "a": "Die Einfahrt ist frei.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: abmachen · bestrafen · beschädigen)",
+            "a": "Wir möchten einen Termin abmachen. Die Polizei bestraft den Fahrer, und das Wetter beschädigt das Auto.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -478,6 +533,42 @@
             ],
             "a": "مدخل السيارات",
             "why": "الصوت يقول «die Einfahrt» — معناها «مدخل السيارات». ركّز!"
+          },
+          {
+            "audioId": "word-abmachen",
+            "speakText": "abmachen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يَتَّفق على (يُنظّم!)",
+              "يُعاقِب",
+              "يُتلف (يُضرّ!)"
+            ],
+            "a": "يَتَّفق على (يُنظّم!)",
+            "why": "الصوت يقول «abmachen» — معناها «يَتَّفق على (يُنظّم!)». ركّز!"
+          },
+          {
+            "audioId": "word-bestrafen",
+            "speakText": "bestrafen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُعاقِب",
+              "يَتَّفق على (يُنظّم!)",
+              "يُتلف (يُضرّ!)"
+            ],
+            "a": "يُعاقِب",
+            "why": "الصوت يقول «bestrafen» — معناها «يُعاقِب». ركّز!"
+          },
+          {
+            "audioId": "word-beschaedigen",
+            "speakText": "beschädigen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُتلف (يُضرّ!)",
+              "يَتَّفق على (يُنظّم!)",
+              "يُعاقِب"
+            ],
+            "a": "يُتلف (يُضرّ!)",
+            "why": "الصوت يقول «beschädigen» — معناها «يُتلف (يُضرّ!)». ركّز!"
           }
         ]
       },
@@ -517,6 +608,24 @@
             "speakText": "die Einfahrt.",
             "a": "die Einfahrt",
             "why": "اكتب ما تسمعه حرفياً: «die Einfahrt» تعني «مدخل السيارات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-abmachen",
+            "speakText": "abmachen.",
+            "a": "abmachen",
+            "why": "اكتب ما تسمعه حرفياً: «abmachen» تعني «يَتَّفق على (يُنظّم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bestrafen",
+            "speakText": "bestrafen.",
+            "a": "bestrafen",
+            "why": "اكتب ما تسمعه حرفياً: «bestrafen» تعني «يُعاقِب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-beschaedigen",
+            "speakText": "beschädigen.",
+            "a": "beschädigen",
+            "why": "اكتب ما تسمعه حرفياً: «beschädigen» تعني «يُتلف (يُضرّ!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -560,6 +669,21 @@
             "q": "Die ___ ist frei. (مدخل السيارات!)",
             "a": "Einfahrt",
             "why": "die Einfahrt مدخل السيارات (die! مؤنثة (die!) وجمعها die Einfahrten — والنظير die Ausfahrt (المخرج!).) — Die Einfahrt ist frei."
+          },
+          {
+            "q": "Wir möchten einen Termin ___. (نتّفق!)",
+            "a": "abmachen",
+            "why": "abmachen يَتَّفق على (يُنظّم!) (فعل منفصل (macht ab, machte ab, hat abgemacht) — بلا جمع.) — Wir möchten einen Termin abmachen."
+          },
+          {
+            "q": "Die Polizei ___ den Fahrer. (تُعاقب!)",
+            "a": "bestraft",
+            "why": "bestrafen يُعاقِب (فعل (bestraft, bestrafte, hat bestraft) — بلا جمع.) — Die Polizei bestraft den Fahrer."
+          },
+          {
+            "q": "Das Wetter ___ das Auto. (تُتلف!)",
+            "a": "beschädigt",
+            "why": "beschädigen يُتلف (يُضرّ!) (فعل (beschädigt, beschädigte, hat beschädigt) — بلا جمع.) — Das Wetter beschädigt das Auto."
           }
         ],
         "passingScore": 0.75
@@ -594,6 +718,21 @@
             "q": "Die ___ ist frei. (مدخل السيارات!)",
             "a": "Einfahrt",
             "why": "die Einfahrt مدخل السيارات (die! مؤنثة (die!) وجمعها die Einfahrten — والنظير die Ausfahrt (المخرج!).) — Die Einfahrt ist frei."
+          },
+          {
+            "q": "Wir möchten einen Termin ___. (نتّفق!)",
+            "a": "abmachen",
+            "why": "abmachen يَتَّفق على (يُنظّم!) (فعل منفصل (macht ab, machte ab, hat abgemacht) — بلا جمع.) — Wir möchten einen Termin abmachen."
+          },
+          {
+            "q": "Die Polizei ___ den Fahrer. (تُعاقب!)",
+            "a": "bestraft",
+            "why": "bestrafen يُعاقِب (فعل (bestraft, bestrafte, hat bestraft) — بلا جمع.) — Die Polizei bestraft den Fahrer."
+          },
+          {
+            "q": "Das Wetter ___ das Auto. (تُتلف!)",
+            "a": "beschädigt",
+            "why": "beschädigen يُتلف (يُضرّ!) (فعل (beschädigt, beschädigte, hat beschädigt) — بلا جمع.) — Das Wetter beschädigt das Auto."
           }
         ],
         "passingScore": 0.75
@@ -628,6 +767,21 @@
             "q": "Die ___ ist frei. (مدخل السيارات!)",
             "a": "Einfahrt",
             "why": "die Einfahrt مدخل السيارات (die! مؤنثة (die!) وجمعها die Einfahrten — والنظير die Ausfahrt (المخرج!).) — Die Einfahrt ist frei."
+          },
+          {
+            "q": "Wir möchten einen Termin ___. (نتّفق!)",
+            "a": "abmachen",
+            "why": "abmachen يَتَّفق على (يُنظّم!) (فعل منفصل (macht ab, machte ab, hat abgemacht) — بلا جمع.) — Wir möchten einen Termin abmachen."
+          },
+          {
+            "q": "Die Polizei ___ den Fahrer. (تُعاقب!)",
+            "a": "bestraft",
+            "why": "bestrafen يُعاقِب (فعل (bestraft, bestrafte, hat bestraft) — بلا جمع.) — Die Polizei bestraft den Fahrer."
+          },
+          {
+            "q": "Das Wetter ___ das Auto. (تُتلف!)",
+            "a": "beschädigt",
+            "why": "beschädigen يُتلف (يُضرّ!) (فعل (beschädigt, beschädigte, hat beschädigt) — بلا جمع.) — Das Wetter beschädigt das Auto."
           }
         ],
         "passingScore": 0.75
@@ -636,8 +790,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrter Herr Direktor! Ich beanstande die Zahlung: Der Betrag stimmt nicht. Die Garantie ist wichtig. Es gibt einen Mangel. Das hat mich enttäuscht — das war eine Enttäuschung. Der Eindruck war nicht zuverlässig. Ich kann das beweisen! Ich habe Anspruch auf eine Antwort. Könnten Sie das bitte überprüfen? Wären Sie so freundlich, das zu korrigieren oder zu ersetzen? Mit freundlichen Grüßen! Die Einfahrt ist frei.",
-      "ar": "سيدي المحترم! أعترض على الدفع: المبلغ غير صحيح. الكفالة مهمة. هناك عيب. هذا خيّب أملي — كانت خيبة أمل. الانطباع لم يكن موثوقاً. أستطيع إثبات ذلك! ليّ حقّ في إجابة. هل يمكنكم فحص ذلك من فضلكم؟ هل تكرّمون بتصحيح ذلك أو استبداله؟ مع تحياتي المحبّة! مدخل السيارات فارغ."
+      "de": "Sehr geehrter Herr Direktor! Ich beanstande die Zahlung: Der Betrag stimmt nicht. Die Garantie ist wichtig. Es gibt einen Mangel. Das hat mich enttäuscht — das war eine Enttäuschung. Der Eindruck war nicht zuverlässig. Ich kann das beweisen! Ich habe Anspruch auf eine Antwort. Könnten Sie das bitte überprüfen? Wären Sie so freundlich, das zu korrigieren oder zu ersetzen? Mit freundlichen Grüßen! Die Einfahrt ist frei. Wir möchten einen Termin abmachen. Die Polizei bestraft den Fahrer. Das Wetter beschädigt das Auto.",
+      "ar": "سيدي المحترم! أعترض على الدفع: المبلغ غير صحيح. الكفالة مهمة. هناك عيب. هذا خيّب أملي — كانت خيبة أمل. الانطباع لم يكن موثوقاً. أستطيع إثبات ذلك! ليّ حقّ في إجابة. هل يمكنكم فحص ذلك من فضلكم؟ هل تكرّمون بتصحيح ذلك أو استبداله؟ مع تحياتي المحبّة! مدخل السيارات فارغ. نتّفق على موعد. الشرطة تُعاقب السائق. العاصفة تُتلف السيارة."
     },
     "srsBundleWordIds": [
       "korrigieren",
@@ -654,7 +808,10 @@
       "zuverlaessig",
       "beanstanden",
       "enttaeuschung",
-      "einfahrt"
+      "einfahrt",
+      "abmachen",
+      "bestrafen",
+      "beschaedigen"
     ],
     "warningCards": [
       {
@@ -742,7 +899,10 @@
     "word-zuverlaessig",
     "word-beanstanden",
     "word-enttaeuschung",
-    "word-einfahrt"
+    "word-einfahrt",
+    "word-abmachen",
+    "word-bestrafen",
+    "word-beschaedigen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -762,7 +922,10 @@
       "zuverlaessig",
       "beanstanden",
       "enttaeuschung",
-      "einfahrt"
+      "einfahrt",
+      "abmachen",
+      "bestrafen",
+      "beschaedigen"
     ]
   }
 }

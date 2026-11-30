@@ -68,7 +68,10 @@
       "hoeflich",
       "muehe",
       "strafzettel",
-      "vorfahrt"
+      "vorfahrt",
+      "bau",
+      "tanken",
+      "spur"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Trotzdem komme ich rechtzeitig zur Arbeit. Der Strafzettel ist teuer. Die Vorfahrt ist wichtig.",
+        "de": "Trotzdem komme ich rechtzeitig zur Arbeit. Der Strafzettel ist teuer. Die Vorfahrt ist wichtig. Der Bau ist hier. Wir tanken das Auto, und die Spur ist frei.",
         "ar": "يصل رغم التأخير إلى العمل في الوقت المحدد — بلباقة!"
       },
       "situation": {
@@ -191,6 +194,23 @@
               }
             ],
             "why": "der Strafzettel الغرامة (المرورية) · die Vorfahrt الأسبقية (في المرور) · die Mühe مجهود (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الورشة (البناء)",
+                "de": "der Bau"
+              },
+              {
+                "ar": "يُزوّد بالوقود",
+                "de": "tanken"
+              },
+              {
+                "ar": "المسار (الخط)",
+                "de": "die Spur"
+              }
+            ],
+            "why": "der Bau الورشة (البناء) · tanken يُزوّد بالوقود · die Spur المسار (الخط) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -257,6 +277,21 @@
             "q": "Die ___ ist wichtig. (الأسبقية!)",
             "a": "Vorfahrt",
             "why": "die Vorfahrt الأسبقية (في المرور) (die! تُستعمل عادةً بلا جمع: die Vorfahrt (الأسبقية في المرور).) — Die Vorfahrt ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (الورشة!)",
+            "a": "Bau",
+            "why": "der Bau الورشة (البناء) (der! مذكّر (der!) وجمعه die Bauten (شاذ قصير!).) — Der Bau ist hier."
+          },
+          {
+            "q": "Wir ___ das Auto. (نُزوّد بالوقود!)",
+            "a": "tanken",
+            "why": "tanken يُزوّد بالوقود (فعل (tankt, tankte, hat getankt) — بلا جمع.) — Wir tanken das Auto."
+          },
+          {
+            "q": "Die ___ ist frei. (المسار!)",
+            "a": "Spur",
+            "why": "die Spur المسار (الخط) (die! مؤنثة (die!) وجمعها die Spuren (علامة -n!).) — Die Spur ist frei."
           }
         ]
       },
@@ -313,6 +348,21 @@
             "q": "~~der Vorfahrt ist wichtig~~",
             "a": "die Vorfahrt ist wichtig",
             "why": "الألمانية: die Vorfahrt (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Bau ist hier~~",
+            "a": "der Bau ist hier",
+            "why": "الألمانية: der Bau (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir tankst das Auto~~",
+            "a": "Wir tanken das Auto",
+            "why": "الفعل tanken: ich tanke · du tankst · er/sie tankt — مع wir يبقى tanken! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Spur ist frei~~",
+            "a": "die Spur ist frei",
+            "why": "الألمانية: die Spur (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -337,6 +387,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Strafzettel · die Vorfahrt)",
             "a": "Der Strafzettel ist teuer. Die Vorfahrt ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Bau · tanken · die Spur)",
+            "a": "Der Bau ist hier. Wir tanken das Auto, und die Spur ist frei.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -455,6 +510,42 @@
             ],
             "a": "الأسبقية (في المرور)",
             "why": "الصوت يقول «die Vorfahrt» — معناها «الأسبقية (في المرور)». ركّز!"
+          },
+          {
+            "audioId": "word-bau",
+            "speakText": "der Bau.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الورشة (البناء)",
+              "يُزوّد بالوقود",
+              "المسار (الخط)"
+            ],
+            "a": "الورشة (البناء)",
+            "why": "الصوت يقول «der Bau» — معناها «الورشة (البناء)». ركّز!"
+          },
+          {
+            "audioId": "word-tanken",
+            "speakText": "tanken.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُزوّد بالوقود",
+              "الورشة (البناء)",
+              "المسار (الخط)"
+            ],
+            "a": "يُزوّد بالوقود",
+            "why": "الصوت يقول «tanken» — معناها «يُزوّد بالوقود». ركّز!"
+          },
+          {
+            "audioId": "word-spur",
+            "speakText": "die Spur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المسار (الخط)",
+              "الورشة (البناء)",
+              "يُزوّد بالوقود"
+            ],
+            "a": "المسار (الخط)",
+            "why": "الصوت يقول «die Spur» — معناها «المسار (الخط)». ركّز!"
           }
         ]
       },
@@ -500,6 +591,24 @@
             "speakText": "die Vorfahrt.",
             "a": "die Vorfahrt",
             "why": "اكتب ما تسمعه حرفياً: «die Vorfahrt» تعني «الأسبقية (في المرور)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bau",
+            "speakText": "der Bau.",
+            "a": "der Bau",
+            "why": "اكتب ما تسمعه حرفياً: «der Bau» تعني «الورشة (البناء)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-tanken",
+            "speakText": "tanken.",
+            "a": "tanken",
+            "why": "اكتب ما تسمعه حرفياً: «tanken» تعني «يُزوّد بالوقود». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-spur",
+            "speakText": "die Spur.",
+            "a": "die Spur",
+            "why": "اكتب ما تسمعه حرفياً: «die Spur» تعني «المسار (الخط)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -548,6 +657,21 @@
             "q": "Die ___ ist wichtig. (الأسبقية!)",
             "a": "Vorfahrt",
             "why": "die Vorfahrt الأسبقية (في المرور) (die! تُستعمل عادةً بلا جمع: die Vorfahrt (الأسبقية في المرور).) — Die Vorfahrt ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (الورشة!)",
+            "a": "Bau",
+            "why": "der Bau الورشة (البناء) (der! مذكّر (der!) وجمعه die Bauten (شاذ قصير!).) — Der Bau ist hier."
+          },
+          {
+            "q": "Wir ___ das Auto. (نُزوّد بالوقود!)",
+            "a": "tanken",
+            "why": "tanken يُزوّد بالوقود (فعل (tankt, tankte, hat getankt) — بلا جمع.) — Wir tanken das Auto."
+          },
+          {
+            "q": "Die ___ ist frei. (المسار!)",
+            "a": "Spur",
+            "why": "die Spur المسار (الخط) (die! مؤنثة (die!) وجمعها die Spuren (علامة -n!).) — Die Spur ist frei."
           }
         ],
         "passingScore": 0.75
@@ -587,6 +711,21 @@
             "q": "Die ___ ist wichtig. (الأسبقية!)",
             "a": "Vorfahrt",
             "why": "die Vorfahrt الأسبقية (في المرور) (die! تُستعمل عادةً بلا جمع: die Vorfahrt (الأسبقية في المرور).) — Die Vorfahrt ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (الورشة!)",
+            "a": "Bau",
+            "why": "der Bau الورشة (البناء) (der! مذكّر (der!) وجمعه die Bauten (شاذ قصير!).) — Der Bau ist hier."
+          },
+          {
+            "q": "Wir ___ das Auto. (نُزوّد بالوقود!)",
+            "a": "tanken",
+            "why": "tanken يُزوّد بالوقود (فعل (tankt, tankte, hat getankt) — بلا جمع.) — Wir tanken das Auto."
+          },
+          {
+            "q": "Die ___ ist frei. (المسار!)",
+            "a": "Spur",
+            "why": "die Spur المسار (الخط) (die! مؤنثة (die!) وجمعها die Spuren (علامة -n!).) — Die Spur ist frei."
           }
         ],
         "passingScore": 0.75
@@ -626,6 +765,21 @@
             "q": "Die ___ ist wichtig. (الأسبقية!)",
             "a": "Vorfahrt",
             "why": "die Vorfahrt الأسبقية (في المرور) (die! تُستعمل عادةً بلا جمع: die Vorfahrt (الأسبقية في المرور).) — Die Vorfahrt ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (الورشة!)",
+            "a": "Bau",
+            "why": "der Bau الورشة (البناء) (der! مذكّر (der!) وجمعه die Bauten (شاذ قصير!).) — Der Bau ist hier."
+          },
+          {
+            "q": "Wir ___ das Auto. (نُزوّد بالوقود!)",
+            "a": "tanken",
+            "why": "tanken يُزوّد بالوقود (فعل (tankt, tankte, hat getankt) — بلا جمع.) — Wir tanken das Auto."
+          },
+          {
+            "q": "Die ___ ist frei. (المسار!)",
+            "a": "Spur",
+            "why": "die Spur المسار (الخط) (die! مؤنثة (die!) وجمعها die Spuren (علامة -n!).) — Die Spur ist frei."
           }
         ],
         "passingScore": 0.75
@@ -634,8 +788,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Zug fällt heute aus. Es gibt eine Störung. Deshalb komme ich mit dem Bus. Der Streik ist schlimm. Trotzdem komme ich rechtzeitig zur Arbeit. Ich melde mich beim Chef. Bitte haben Sie Geduld! Vielen Dank für Ihr Verständnis! Der Strafzettel ist teuer. Die Vorfahrt ist wichtig.",
-      "ar": "يوم الوصول للعمل: القطار يُلغى اليوم. هناك عطل. لذلك أصل مع الحافلة. الإضراب سيّئ. رغم ذلك أصل في الوقت المحدد. أُعلم الرئيس بوصولي. رجاءً اصبروا! شكراً جزيلاً لتفهّمكم! الغرامة غالية. الأسبقية مهمة."
+      "de": "Der Zug fällt heute aus. Es gibt eine Störung. Deshalb komme ich mit dem Bus. Der Streik ist schlimm. Trotzdem komme ich rechtzeitig zur Arbeit. Ich melde mich beim Chef. Bitte haben Sie Geduld! Vielen Dank für Ihr Verständnis! Der Strafzettel ist teuer. Die Vorfahrt ist wichtig. Der Bau ist hier. Wir tanken das Auto. Die Spur ist frei.",
+      "ar": "يوم الوصول للعمل: القطار يُلغى اليوم. هناك عطل. لذلك أصل مع الحافلة. الإضراب سيّئ. رغم ذلك أصل في الوقت المحدد. أُعلم الرئيس بوصولي. رجاءً اصبروا! شكراً جزيلاً لتفهّمكم! الغرامة غالية. الأسبقية مهمة. الورشة هنا. نُزوّد السيارة بالوقود. المسار مفتوح."
     },
     "srsBundleWordIds": [
       "trotzdem",
@@ -652,7 +806,10 @@
       "hoeflich",
       "muehe",
       "strafzettel",
-      "vorfahrt"
+      "vorfahrt",
+      "bau",
+      "tanken",
+      "spur"
     ],
     "warningCards": [
       {
@@ -742,7 +899,10 @@
     "word-hoeflich",
     "word-muehe",
     "word-strafzettel",
-    "word-vorfahrt"
+    "word-vorfahrt",
+    "word-bau",
+    "word-tanken",
+    "word-spur"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -762,7 +922,10 @@
       "hoeflich",
       "muehe",
       "strafzettel",
-      "vorfahrt"
+      "vorfahrt",
+      "bau",
+      "tanken",
+      "spur"
     ]
   }
 }

@@ -68,7 +68,10 @@
       "strom",
       "abstimmen",
       "stecker",
-      "grundstueck"
+      "grundstueck",
+      "heizen",
+      "spuelen",
+      "flaeche"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Wie viel kostet die Wohnung? Das ist mir zu teuer! Der Stecker ist hier. Das Grundstück ist groß.",
+        "de": "Wie viel kostet die Wohnung? Das ist mir zu teuer! Der Stecker ist hier. Das Grundstück ist groß. Wir heizen die Wohnung. Wir spülen das Geschirr, und die Fläche ist groß.",
         "ar": "يتصل بسمسار: يسأل عن الشقة ويتفاوض على السعر!"
       },
       "situation": {
@@ -208,6 +211,23 @@
               }
             ],
             "why": "der Stecker القابس (الكهربائي) · das Grundstück القطعة الأرضية · abstimmen يتناسق (مع) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُدفئ (يُشعل التدفئة!)",
+                "de": "heizen"
+              },
+              {
+                "ar": "يَغسل (الأواني!)",
+                "de": "spülen"
+              },
+              {
+                "ar": "المساحة",
+                "de": "die Fläche"
+              }
+            ],
+            "why": "heizen يُدفئ (يُشعل التدفئة!) · spülen يَغسل (الأواني!) · die Fläche المساحة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -263,6 +283,21 @@
             "q": "Das ___ ist groß. (القطعة الأرضية!)",
             "a": "Grundstück",
             "why": "das Grundstück القطعة الأرضية (das! مركّب (Grund+Stück) محايد (das!) وجمعه die Grundstücke.) — Das Grundstück ist groß."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُدفئ!)",
+            "a": "heizen",
+            "why": "heizen يُدفئ (يُشعل التدفئة!) (فعل (heizt, heizte, hat geheizt) — بلا جمع.) — Wir heizen die Wohnung."
+          },
+          {
+            "q": "Wir ___ das Geschirr. (نغسل!)",
+            "a": "spülen",
+            "why": "spülen يَغسل (الأواني!) (فعل (spült, spülte, hat gespült) — بلا جمع.) — Wir spülen das Geschirr."
+          },
+          {
+            "q": "Die ___ ist groß. (المساحة!)",
+            "a": "Fläche",
+            "why": "die Fläche المساحة (die! مؤنثة (die! -e!) وجمعها die Flächen (علامة -n!).) — Die Fläche ist groß."
           }
         ]
       },
@@ -307,6 +342,21 @@
             "q": "~~der Grundstück ist groß~~",
             "a": "das Grundstück ist groß",
             "why": "الألمانية: das Grundstück (das! مركّب محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir heizt die Wohnung~~",
+            "a": "Wir heizen die Wohnung",
+            "why": "الفعل heizen: ich heize · du heizt · er/sie heizt — مع wir يبقى heizen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir spülst das Geschirr~~",
+            "a": "Wir spülen das Geschirr",
+            "why": "الفعل spülen: ich spüle · du spülst · er/sie spült — مع wir يبقى spülen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Fläche ist groß~~",
+            "a": "die Fläche ist groß",
+            "why": "الألمانية: die Fläche (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -331,6 +381,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Stecker · das Grundstück)",
             "a": "Der Stecker ist hier. Das Grundstück ist groß.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: heizen · spülen · die Fläche)",
+            "a": "Wir heizen die Wohnung. Wir spülen das Geschirr, und die Fläche ist groß.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -449,6 +504,42 @@
             ],
             "a": "القطعة الأرضية",
             "why": "الصوت يقول «das Grundstück» — معناها «القطعة الأرضية». ركّز!"
+          },
+          {
+            "audioId": "word-heizen",
+            "speakText": "heizen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُدفئ (يُشعل التدفئة!)",
+              "يَغسل (الأواني!)",
+              "المساحة"
+            ],
+            "a": "يُدفئ (يُشعل التدفئة!)",
+            "why": "الصوت يقول «heizen» — معناها «يُدفئ (يُشعل التدفئة!)». ركّز!"
+          },
+          {
+            "audioId": "word-spuelen",
+            "speakText": "spülen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يَغسل (الأواني!)",
+              "يُدفئ (يُشعل التدفئة!)",
+              "المساحة"
+            ],
+            "a": "يَغسل (الأواني!)",
+            "why": "الصوت يقول «spülen» — معناها «يَغسل (الأواني!)». ركّز!"
+          },
+          {
+            "audioId": "word-flaeche",
+            "speakText": "die Fläche.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المساحة",
+              "يُدفئ (يُشعل التدفئة!)",
+              "يَغسل (الأواني!)"
+            ],
+            "a": "المساحة",
+            "why": "الصوت يقول «die Fläche» — معناها «المساحة». ركّز!"
           }
         ]
       },
@@ -494,6 +585,24 @@
             "speakText": "das Grundstück.",
             "a": "das Grundstück",
             "why": "اكتب ما تسمعه حرفياً: «das Grundstück» تعني «القطعة الأرضية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-heizen",
+            "speakText": "heizen.",
+            "a": "heizen",
+            "why": "اكتب ما تسمعه حرفياً: «heizen» تعني «يُدفئ (يُشعل التدفئة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-spuelen",
+            "speakText": "spülen.",
+            "a": "spülen",
+            "why": "اكتب ما تسمعه حرفياً: «spülen» تعني «يَغسل (الأواني!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-flaeche",
+            "speakText": "die Fläche.",
+            "a": "die Fläche",
+            "why": "اكتب ما تسمعه حرفياً: «die Fläche» تعني «المساحة». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -542,6 +651,21 @@
             "q": "Das ___ ist groß. (القطعة الأرضية!)",
             "a": "Grundstück",
             "why": "das Grundstück القطعة الأرضية (das! مركّب (Grund+Stück) محايد (das!) وجمعه die Grundstücke.) — Das Grundstück ist groß."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُدفئ!)",
+            "a": "heizen",
+            "why": "heizen يُدفئ (يُشعل التدفئة!) (فعل (heizt, heizte, hat geheizt) — بلا جمع.) — Wir heizen die Wohnung."
+          },
+          {
+            "q": "Wir ___ das Geschirr. (نغسل!)",
+            "a": "spülen",
+            "why": "spülen يَغسل (الأواني!) (فعل (spült, spülte, hat gespült) — بلا جمع.) — Wir spülen das Geschirr."
+          },
+          {
+            "q": "Die ___ ist groß. (المساحة!)",
+            "a": "Fläche",
+            "why": "die Fläche المساحة (die! مؤنثة (die! -e!) وجمعها die Flächen (علامة -n!).) — Die Fläche ist groß."
           }
         ],
         "passingScore": 0.75
@@ -581,6 +705,21 @@
             "q": "Das ___ ist groß. (القطعة الأرضية!)",
             "a": "Grundstück",
             "why": "das Grundstück القطعة الأرضية (das! مركّب (Grund+Stück) محايد (das!) وجمعه die Grundstücke.) — Das Grundstück ist groß."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُدفئ!)",
+            "a": "heizen",
+            "why": "heizen يُدفئ (يُشعل التدفئة!) (فعل (heizt, heizte, hat geheizt) — بلا جمع.) — Wir heizen die Wohnung."
+          },
+          {
+            "q": "Wir ___ das Geschirr. (نغسل!)",
+            "a": "spülen",
+            "why": "spülen يَغسل (الأواني!) (فعل (spült, spülte, hat gespült) — بلا جمع.) — Wir spülen das Geschirr."
+          },
+          {
+            "q": "Die ___ ist groß. (المساحة!)",
+            "a": "Fläche",
+            "why": "die Fläche المساحة (die! مؤنثة (die! -e!) وجمعها die Flächen (علامة -n!).) — Die Fläche ist groß."
           }
         ],
         "passingScore": 0.75
@@ -620,6 +759,21 @@
             "q": "Das ___ ist groß. (القطعة الأرضية!)",
             "a": "Grundstück",
             "why": "das Grundstück القطعة الأرضية (das! مركّب (Grund+Stück) محايد (das!) وجمعه die Grundstücke.) — Das Grundstück ist groß."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُدفئ!)",
+            "a": "heizen",
+            "why": "heizen يُدفئ (يُشعل التدفئة!) (فعل (heizt, heizte, hat geheizt) — بلا جمع.) — Wir heizen die Wohnung."
+          },
+          {
+            "q": "Wir ___ das Geschirr. (نغسل!)",
+            "a": "spülen",
+            "why": "spülen يَغسل (الأواني!) (فعل (spült, spülte, hat gespült) — بلا جمع.) — Wir spülen das Geschirr."
+          },
+          {
+            "q": "Die ___ ist groß. (المساحة!)",
+            "a": "Fläche",
+            "why": "die Fläche المساحة (die! مؤنثة (die! -e!) وجمعها die Flächen (علامة -n!).) — Die Fläche ist groß."
           }
         ],
         "passingScore": 0.75
@@ -628,8 +782,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag. Ich bin interessiert an der Wohnung. Wie hoch ist die Summe? Das ist mir zu teuer. Höchstens 600 Euro, ungefähr. Der Preis ist endgültig: Sie können ihn nicht erhöhen. Ich möchte die Wohnung übernehmen und nicht mieten. Die Unterlagen schicke ich morgen. Mit freundlichen Grüßen Der Stecker ist hier. Das Grundstück ist groß.",
-      "ar": "مرحباً. أنا مهتم بالشقة. كم المبلغ؟ هذا غالٍ جداً بالنسبة لي. 600 يورو على الأكثر، تقريباً. السعر نهائي: لا يمكنكم رفعه. أريد أن أتسلّم الشقة ولا أستأجرها. الأوراق أرسلها غداً. مع تحياتي الخالصة. القابس هنا. القطعة الأرضية كبيرة."
+      "de": "Guten Tag. Ich bin interessiert an der Wohnung. Wie hoch ist die Summe? Das ist mir zu teuer. Höchstens 600 Euro, ungefähr. Der Preis ist endgültig: Sie können ihn nicht erhöhen. Ich möchte die Wohnung übernehmen und nicht mieten. Die Unterlagen schicke ich morgen. Mit freundlichen Grüßen Der Stecker ist hier. Das Grundstück ist groß. Wir heizen die Wohnung. Wir spülen das Geschirr. Die Fläche ist groß.",
+      "ar": "مرحباً. أنا مهتم بالشقة. كم المبلغ؟ هذا غالٍ جداً بالنسبة لي. 600 يورو على الأكثر، تقريباً. السعر نهائي: لا يمكنكم رفعه. أريد أن أتسلّم الشقة ولا أستأجرها. الأوراق أرسلها غداً. مع تحياتي الخالصة. القابس هنا. القطعة الأرضية كبيرة. نُدفئ الشقة. نغسل الأواني. المساحة كبيرة."
     },
     "srsBundleWordIds": [
       "hinterlassen",
@@ -646,7 +800,10 @@
       "strom",
       "abstimmen",
       "stecker",
-      "grundstueck"
+      "grundstueck",
+      "heizen",
+      "spuelen",
+      "flaeche"
     ],
     "warningCards": [
       {
@@ -732,7 +889,10 @@
     "word-strom",
     "word-abstimmen",
     "word-stecker",
-    "word-grundstueck"
+    "word-grundstueck",
+    "word-heizen",
+    "word-spuelen",
+    "word-flaeche"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -752,7 +912,10 @@
       "strom",
       "abstimmen",
       "stecker",
-      "grundstueck"
+      "grundstueck",
+      "heizen",
+      "spuelen",
+      "flaeche"
     ]
   }
 }

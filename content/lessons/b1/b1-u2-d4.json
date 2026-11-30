@@ -68,7 +68,10 @@
       "entscheiden",
       "eventuell",
       "korridor",
-      "treppenhaus"
+      "treppenhaus",
+      "feucht",
+      "dreck",
+      "glatt"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ihre Anzeige habe ich gelesen: Ihre Wohnung ist tatsächlich gut! Der Korridor ist lang. Das Treppenhaus ist hell.",
+        "de": "Ihre Anzeige habe ich gelesen: Ihre Wohnung ist tatsächlich gut! Der Korridor ist lang. Das Treppenhaus ist hell. Die Wohnung ist feucht. Der Dreck ist hier, und der Boden ist glatt.",
         "ar": "يكتب رداً رسمياً على إعلان شقة!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "الترتيب: الرجوع! التعريف! الطلب! الختام!",
         "Anrede و Gruß الثابتان!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "spätestens للحدود الزمنية!"
       ]
     },
@@ -208,6 +211,23 @@
               }
             ],
             "why": "der Korridor الممر · das Treppenhaus الدرج (بيت الدرج) · eventuell ربما (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "رطب (بلّ!)",
+                "de": "feucht"
+              },
+              {
+                "ar": "القذارة",
+                "de": "der Dreck"
+              },
+              {
+                "ar": "أملس (زلق!)",
+                "de": "glatt"
+              }
+            ],
+            "why": "feucht رطب (بلّ!) · der Dreck القذارة · glatt أملس (زلق!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -273,6 +293,21 @@
             "q": "Das ___ ist hell. (بيت الدرج!)",
             "a": "Treppenhaus",
             "why": "das Treppenhaus الدرج (بيت الدرج) (das! مركّب (Treppen+Haus) محايد (das!) وجمعه die Treppenhäuser (تقلب a→ä!).) — Das Treppenhaus ist hell."
+          },
+          {
+            "q": "Die Wohnung ist ___. (رطبة!)",
+            "a": "feucht",
+            "why": "feucht رطب (بلّ!) (صفة (feucht) — تُنوَّن مثل كل الصفات.) — Die Wohnung ist feucht."
+          },
+          {
+            "q": "Der ___ ist hier! (القذارة!)",
+            "a": "Dreck",
+            "why": "der Dreck القذارة (der! يُستعمل عادةً بلا جمع: der Dreck.) — Der Dreck ist hier!"
+          },
+          {
+            "q": "Der Boden ist ___. (زلقة!)",
+            "a": "glatt",
+            "why": "glatt أملس (زلق!) (صفة (glatt) — تُنوَّن مثل كل الصفات.) — Der Boden ist glatt."
           }
         ]
       },
@@ -328,6 +363,21 @@
             "q": "~~der Treppenhaus ist hell~~",
             "a": "das Treppenhaus ist hell",
             "why": "الألمانية: das Treppenhaus (das! مركّب محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die feucht Wohnung~~",
+            "a": "die feuchte Wohnung",
+            "why": "«feucht» صفة — تتغيّن قبل الاسم: die feuchte Wohnung! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Dreck ist hier~~",
+            "a": "der Dreck ist hier",
+            "why": "الألمانية: der Dreck (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der glatt Boden~~",
+            "a": "der glatte Boden",
+            "why": "«glatt» صفة — تتغيّن قبل الاسم: der glatte Boden! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -361,6 +411,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Korridor · das Treppenhaus)",
             "a": "Der Korridor ist lang. Das Treppenhaus ist hell.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: feucht · der Dreck · glatt)",
+            "a": "Die Wohnung ist feucht. Der Dreck ist hier, und der Boden ist glatt.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -479,6 +534,42 @@
             ],
             "a": "الدرج (بيت الدرج)",
             "why": "الصوت يقول «das Treppenhaus» — معناها «الدرج (بيت الدرج)». ركّز!"
+          },
+          {
+            "audioId": "word-feucht",
+            "speakText": "feucht.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "رطب (بلّ!)",
+              "القذارة",
+              "أملس (زلق!)"
+            ],
+            "a": "رطب (بلّ!)",
+            "why": "الصوت يقول «feucht» — معناها «رطب (بلّ!)». ركّز!"
+          },
+          {
+            "audioId": "word-dreck",
+            "speakText": "der Dreck.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القذارة",
+              "رطب (بلّ!)",
+              "أملس (زلق!)"
+            ],
+            "a": "القذارة",
+            "why": "الصوت يقول «der Dreck» — معناها «القذارة». ركّز!"
+          },
+          {
+            "audioId": "word-glatt",
+            "speakText": "glatt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أملس (زلق!)",
+              "رطب (بلّ!)",
+              "القذارة"
+            ],
+            "a": "أملس (زلق!)",
+            "why": "الصوت يقول «glatt» — معناها «أملس (زلق!)». ركّز!"
           }
         ]
       },
@@ -524,6 +615,24 @@
             "speakText": "das Treppenhaus.",
             "a": "das Treppenhaus",
             "why": "اكتب ما تسمعه حرفياً: «das Treppenhaus» تعني «الدرج (بيت الدرج)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-feucht",
+            "speakText": "feucht.",
+            "a": "feucht",
+            "why": "اكتب ما تسمعه حرفياً: «feucht» تعني «رطب (بلّ!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-dreck",
+            "speakText": "der Dreck.",
+            "a": "der Dreck",
+            "why": "اكتب ما تسمعه حرفياً: «der Dreck» تعني «القذارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-glatt",
+            "speakText": "glatt.",
+            "a": "glatt",
+            "why": "اكتب ما تسمعه حرفياً: «glatt» تعني «أملس (زلق!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -572,6 +681,21 @@
             "q": "Das ___ ist hell. (بيت الدرج!)",
             "a": "Treppenhaus",
             "why": "das Treppenhaus الدرج (بيت الدرج) (das! مركّب (Treppen+Haus) محايد (das!) وجمعه die Treppenhäuser (تقلب a→ä!).) — Das Treppenhaus ist hell."
+          },
+          {
+            "q": "Die Wohnung ist ___. (رطبة!)",
+            "a": "feucht",
+            "why": "feucht رطب (بلّ!) (صفة (feucht) — تُنوَّن مثل كل الصفات.) — Die Wohnung ist feucht."
+          },
+          {
+            "q": "Der ___ ist hier! (القذارة!)",
+            "a": "Dreck",
+            "why": "der Dreck القذارة (der! يُستعمل عادةً بلا جمع: der Dreck.) — Der Dreck ist hier!"
+          },
+          {
+            "q": "Der Boden ist ___. (زلقة!)",
+            "a": "glatt",
+            "why": "glatt أملس (زلق!) (صفة (glatt) — تُنوَّن مثل كل الصفات.) — Der Boden ist glatt."
           }
         ],
         "passingScore": 0.75
@@ -611,6 +735,21 @@
             "q": "Das ___ ist hell. (بيت الدرج!)",
             "a": "Treppenhaus",
             "why": "das Treppenhaus الدرج (بيت الدرج) (das! مركّب (Treppen+Haus) محايد (das!) وجمعه die Treppenhäuser (تقلب a→ä!).) — Das Treppenhaus ist hell."
+          },
+          {
+            "q": "Die Wohnung ist ___. (رطبة!)",
+            "a": "feucht",
+            "why": "feucht رطب (بلّ!) (صفة (feucht) — تُنوَّن مثل كل الصفات.) — Die Wohnung ist feucht."
+          },
+          {
+            "q": "Der ___ ist hier! (القذارة!)",
+            "a": "Dreck",
+            "why": "der Dreck القذارة (der! يُستعمل عادةً بلا جمع: der Dreck.) — Der Dreck ist hier!"
+          },
+          {
+            "q": "Der Boden ist ___. (زلقة!)",
+            "a": "glatt",
+            "why": "glatt أملس (زلق!) (صفة (glatt) — تُنوَّن مثل كل الصفات.) — Der Boden ist glatt."
           }
         ],
         "passingScore": 0.75
@@ -650,6 +789,21 @@
             "q": "Das ___ ist hell. (بيت الدرج!)",
             "a": "Treppenhaus",
             "why": "das Treppenhaus الدرج (بيت الدرج) (das! مركّب (Treppen+Haus) محايد (das!) وجمعه die Treppenhäuser (تقلب a→ä!).) — Das Treppenhaus ist hell."
+          },
+          {
+            "q": "Die Wohnung ist ___. (رطبة!)",
+            "a": "feucht",
+            "why": "feucht رطب (بلّ!) (صفة (feucht) — تُنوَّن مثل كل الصفات.) — Die Wohnung ist feucht."
+          },
+          {
+            "q": "Der ___ ist hier! (القذارة!)",
+            "a": "Dreck",
+            "why": "der Dreck القذارة (der! يُستعمل عادةً بلا جمع: der Dreck.) — Der Dreck ist hier!"
+          },
+          {
+            "q": "Der Boden ist ___. (زلقة!)",
+            "a": "glatt",
+            "why": "glatt أملس (زلق!) (صفة (glatt) — تُنوَّن مثل كل الصفات.) — Der Boden ist glatt."
           }
         ],
         "passingScore": 0.75
@@ -658,8 +812,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, Ihre Anzeige habe ich gelesen. Zunächst schreibe ich über mich: ich bin Mieter und interessiert an der Wohnung. Der Zustand ist tatsächlich gut. Bitte geben Sie den Zeitpunkt an — spätestens am Montag. Ich möchte die Wohnung gerne auswählen. Daher warte ich auf die Entscheidung. Mit freundlichen Grüßen Der Korridor ist lang. Das Treppenhaus ist hell.",
-      "ar": "سادة أعزاء، قرأت إعلانكم. أولاً أكتب عن نفسي: أنا مستأجر ومهتم بالشقة. الحالة جيدة في الواقع. يرجى ذكر التوقيت — في أبعد تقدير يوم الاثنين. أود اختيار الشقة. لذا أنتظر القرار. مع تحياتي الخالصة. الممر طويل. بيت الدرج مضيء."
+      "de": "Sehr geehrte Damen und Herren, Ihre Anzeige habe ich gelesen. Zunächst schreibe ich über mich: ich bin Mieter und interessiert an der Wohnung. Der Zustand ist tatsächlich gut. Bitte geben Sie den Zeitpunkt an — spätestens am Montag. Ich möchte die Wohnung gerne auswählen. Daher warte ich auf die Entscheidung. Mit freundlichen Grüßen Der Korridor ist lang. Das Treppenhaus ist hell. Die Wohnung ist feucht. Der Dreck ist hier! Der Boden ist glatt.",
+      "ar": "سادة أعزاء، قرأت إعلانكم. أولاً أكتب عن نفسي: أنا مستأجر ومهتم بالشقة. الحالة جيدة في الواقع. يرجى ذكر التوقيت — في أبعد تقدير يوم الاثنين. أود اختيار الشقة. لذا أنتظر القرار. مع تحياتي الخالصة. الممر طويل. بيت الدرج مضيء. الشقة رطبة. القذارة هنا! الأرضية زلقة."
     },
     "srsBundleWordIds": [
       "vorstellung",
@@ -676,7 +830,10 @@
       "entscheiden",
       "eventuell",
       "korridor",
-      "treppenhaus"
+      "treppenhaus",
+      "feucht",
+      "dreck",
+      "glatt"
     ],
     "warningCards": [
       {
@@ -762,7 +919,10 @@
     "word-entscheiden",
     "word-eventuell",
     "word-korridor",
-    "word-treppenhaus"
+    "word-treppenhaus",
+    "word-feucht",
+    "word-dreck",
+    "word-glatt"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -782,7 +942,10 @@
       "entscheiden",
       "eventuell",
       "korridor",
-      "treppenhaus"
+      "treppenhaus",
+      "feucht",
+      "dreck",
+      "glatt"
     ]
   }
 }

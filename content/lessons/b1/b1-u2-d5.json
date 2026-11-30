@@ -69,7 +69,9 @@
       "verlassen",
       "schulden",
       "einkauf",
-      "mauer"
+      "mauer",
+      "verpacken",
+      "staubsaugen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich ziehe in die Wohnung: Das Angebot gilt! Die Mauer ist hoch.",
+        "de": "Ich ziehe in die Wohnung: Das Angebot gilt! Die Mauer ist hoch. Wir verpacken die Sachen, und wir staubsaugen die Wohnung.",
         "ar": "يحكِّ انتقاله للشقة بكل كولوكاسيونات اليوم!"
       },
       "situation": {
@@ -96,7 +98,7 @@
       "successCriteria": [
         "الشراكات: ziehen in! gelten! wenden an! verlassen!",
         "الأفعال القوية: gilt/galt! verlässt/verließ!",
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Anrede/Gruß مهذبان!"
       ]
     },
@@ -217,6 +219,23 @@
               }
             ],
             "why": "die Mauer الجدار · der Einkauf التسوّق · die Schulden الديون (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُغلّف (يحزم!)",
+                "de": "verpacken"
+              },
+              {
+                "ar": "يُكنس بالمكنسة الكهربائية!",
+                "de": "staubsaugen"
+              },
+              {
+                "ar": "الجدار",
+                "de": "die Mauer"
+              }
+            ],
+            "why": "verpacken يُغلّف (يحزم!) · staubsaugen يُكنس بالمكنسة الكهربائية! · die Mauer الجدار (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -282,6 +301,16 @@
             "q": "Die ___ ist hoch. (الجدار!)",
             "a": "Mauer",
             "why": "die Mauer الجدار (die! مؤنثة (die!) وجمعها die Mauern.) — Die Mauer ist hoch."
+          },
+          {
+            "q": "Wir ___ die Sachen. (نُغلّف!)",
+            "a": "verpacken",
+            "why": "verpacken يُغلّف (يحزم!) (فعل (verpackt, verpackte, hat verpackt) — بلا جمع.) — Wir verpacken die Sachen."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُكنس!)",
+            "a": "staubsaugen",
+            "why": "staubsaugen يُكنس بالمكنسة الكهربائية! (فعل مركّب (staubsaugt, staubsaugte, hat gestaubsaugt) — بلا جمع.) — Wir staubsaugen die Wohnung."
           }
         ]
       },
@@ -332,6 +361,16 @@
             "q": "~~der Mauer ist hoch~~",
             "a": "die Mauer ist hoch",
             "why": "الألمانية: die Mauer (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir verpackst die Sachen~~",
+            "a": "Wir verpacken die Sachen",
+            "why": "الفعل verpacken: ich verpacke · du verpackst · er/sie verpackt — مع wir يبقى verpacken! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir staubsaugst die Wohnung~~",
+            "a": "Wir staubsaugen die Wohnung",
+            "why": "الفعل staubsaugen: ich staubsauge · du staubsaugst · er/sie staubsaugt — مع wir يبقى staubsaugen! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -371,6 +410,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Mauer)",
             "a": "Die Mauer ist hoch.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: verpacken · staubsaugen)",
+            "a": "Wir verpacken die Sachen, und wir staubsaugen die Wohnung.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -477,6 +521,30 @@
             ],
             "a": "الجدار",
             "why": "الصوت يقول «die Mauer» — معناها «الجدار». ركّز!"
+          },
+          {
+            "audioId": "word-verpacken",
+            "speakText": "verpacken.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُغلّف (يحزم!)",
+              "يُكنس بالمكنسة الكهربائية!",
+              "يتجنّب"
+            ],
+            "a": "يُغلّف (يحزم!)",
+            "why": "الصوت يقول «verpacken» — معناها «يُغلّف (يحزم!)». ركّز!"
+          },
+          {
+            "audioId": "word-staubsaugen",
+            "speakText": "staubsaugen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُكنس بالمكنسة الكهربائية!",
+              "يُغلّف (يحزم!)",
+              "يتجنّب"
+            ],
+            "a": "يُكنس بالمكنسة الكهربائية!",
+            "why": "الصوت يقول «staubsaugen» — معناها «يُكنس بالمكنسة الكهربائية!». ركّز!"
           }
         ]
       },
@@ -516,6 +584,18 @@
             "speakText": "die Mauer.",
             "a": "die Mauer",
             "why": "اكتب ما تسمعه حرفياً: «die Mauer» تعني «الجدار». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verpacken",
+            "speakText": "verpacken.",
+            "a": "verpacken",
+            "why": "اكتب ما تسمعه حرفياً: «verpacken» تعني «يُغلّف (يحزم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-staubsaugen",
+            "speakText": "staubsaugen.",
+            "a": "staubsaugen",
+            "why": "اكتب ما تسمعه حرفياً: «staubsaugen» تعني «يُكنس بالمكنسة الكهربائية!». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -559,6 +639,16 @@
             "q": "Die ___ ist hoch. (الجدار!)",
             "a": "Mauer",
             "why": "die Mauer الجدار (die! مؤنثة (die!) وجمعها die Mauern.) — Die Mauer ist hoch."
+          },
+          {
+            "q": "Wir ___ die Sachen. (نُغلّف!)",
+            "a": "verpacken",
+            "why": "verpacken يُغلّف (يحزم!) (فعل (verpackt, verpackte, hat verpackt) — بلا جمع.) — Wir verpacken die Sachen."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُكنس!)",
+            "a": "staubsaugen",
+            "why": "staubsaugen يُكنس بالمكنسة الكهربائية! (فعل مركّب (staubsaugt, staubsaugte, hat gestaubsaugt) — بلا جمع.) — Wir staubsaugen die Wohnung."
           }
         ],
         "passingScore": 0.75
@@ -593,6 +683,16 @@
             "q": "Die ___ ist hoch. (الجدار!)",
             "a": "Mauer",
             "why": "die Mauer الجدار (die! مؤنثة (die!) وجمعها die Mauern.) — Die Mauer ist hoch."
+          },
+          {
+            "q": "Wir ___ die Sachen. (نُغلّف!)",
+            "a": "verpacken",
+            "why": "verpacken يُغلّف (يحزم!) (فعل (verpackt, verpackte, hat verpackt) — بلا جمع.) — Wir verpacken die Sachen."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُكنس!)",
+            "a": "staubsaugen",
+            "why": "staubsaugen يُكنس بالمكنسة الكهربائية! (فعل مركّب (staubsaugt, staubsaugte, hat gestaubsaugt) — بلا جمع.) — Wir staubsaugen die Wohnung."
           }
         ],
         "passingScore": 0.75
@@ -627,6 +727,16 @@
             "q": "Die ___ ist hoch. (الجدار!)",
             "a": "Mauer",
             "why": "die Mauer الجدار (die! مؤنثة (die!) وجمعها die Mauern.) — Die Mauer ist hoch."
+          },
+          {
+            "q": "Wir ___ die Sachen. (نُغلّف!)",
+            "a": "verpacken",
+            "why": "verpacken يُغلّف (يحزم!) (فعل (verpackt, verpackte, hat verpackt) — بلا جمع.) — Wir verpacken die Sachen."
+          },
+          {
+            "q": "Wir ___ die Wohnung. (نُكنس!)",
+            "a": "staubsaugen",
+            "why": "staubsaugen يُكنس بالمكنسة الكهربائية! (فعل مركّب (staubsaugt, staubsaugte, hat gestaubsaugt) — بلا جمع.) — Wir staubsaugen die Wohnung."
           }
         ],
         "passingScore": 0.75
@@ -635,8 +745,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ich ziehe in die Wohnung. Das Angebot gilt heute. Ich möchte Fehler vermeiden. Die Unterlagen ergänze ich morgen. Die Zahlung leiste ich pünktlich. Der Zustand kann sich verbessern. Die Wohnung verlasse ich spät. Mit freundlichen Grüßen Die Mauer ist hoch.",
-      "ar": "أنتقل إلى الشقة. العرض يسري اليوم. أود تجنّب الأخطاء. الأوراق أُكملها غداً. الدفع أُقدّمه في الموعد. الحالة قد تتحسّن. الشقة أُغادرها متأخراً. مع تحياتي الخالصة. الجدار مرتفع."
+      "de": "Ich ziehe in die Wohnung. Das Angebot gilt heute. Ich möchte Fehler vermeiden. Die Unterlagen ergänze ich morgen. Die Zahlung leiste ich pünktlich. Der Zustand kann sich verbessern. Die Wohnung verlasse ich spät. Mit freundlichen Grüßen Die Mauer ist hoch. Wir verpacken die Sachen. Wir staubsaugen die Wohnung.",
+      "ar": "أنتقل إلى الشقة. العرض يسري اليوم. أود تجنّب الأخطاء. الأوراق أُكملها غداً. الدفع أُقدّمه في الموعد. الحالة قد تتحسّن. الشقة أُغادرها متأخراً. مع تحياتي الخالصة. الجدار مرتفع. نُغلّف الأشياء. نُكنس الشقة."
     },
     "srsBundleWordIds": [
       "vermeiden",
@@ -654,7 +764,9 @@
       "verlassen",
       "schulden",
       "einkauf",
-      "mauer"
+      "mauer",
+      "verpacken",
+      "staubsaugen"
     ],
     "warningCards": [
       {
@@ -743,7 +855,9 @@
     "word-verlassen",
     "word-schulden",
     "word-einkauf",
-    "word-mauer"
+    "word-mauer",
+    "word-verpacken",
+    "word-staubsaugen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -764,7 +878,9 @@
       "verlassen",
       "schulden",
       "einkauf",
-      "mauer"
+      "mauer",
+      "verpacken",
+      "staubsaugen"
     ]
   }
 }

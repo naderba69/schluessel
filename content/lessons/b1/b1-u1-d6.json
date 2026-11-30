@@ -57,7 +57,9 @@
       "abschluss",
       "planung",
       "einbahnstrasse",
-      "ausfahrt"
+      "ausfahrt",
+      "verkehrszeichen",
+      "hupen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -74,7 +76,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Woche ist zu Ende: dein Abschluss und deine Planung! Die Einbahnstraße ist lang. Die Ausfahrt ist dort.",
+        "de": "Die Woche ist zu Ende: dein Abschluss und deine Planung! Die Einbahnstraße ist lang. Die Ausfahrt ist dort. Das Verkehrszeichen ist wichtig, und das Auto hupt.",
         "ar": "يكتب ملخص أسبوعه ويخطّط للقادم بكل الروابط!"
       },
       "situation": {
@@ -184,6 +186,23 @@
               }
             ],
             "why": "die Einbahnstraße الشارع أحادي الاتجاه · die Ausfahrt مخرج السيارات · die Planung التخطيط (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "لافتة المرور",
+                "de": "das Verkehrszeichen"
+              },
+              {
+                "ar": "يُبوق (بالسيارة!)",
+                "de": "hupen"
+              },
+              {
+                "ar": "مخرج السيارات",
+                "de": "die Ausfahrt"
+              }
+            ],
+            "why": "das Verkehrszeichen لافتة المرور · hupen يُبوق (بالسيارة!) · die Ausfahrt مخرج السيارات (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -255,6 +274,16 @@
             "q": "Die ___ ist dort. (مخرج السيارات!)",
             "a": "Ausfahrt",
             "why": "die Ausfahrt مخرج السيارات (die! مؤنثة (die!) وجمعها die Ausfahrten — والنظير die Einfahrt (المدخل!).) — Die Ausfahrt ist dort."
+          },
+          {
+            "q": "Das ___ ist wichtig. (لافتة المرور!)",
+            "a": "Verkehrszeichen",
+            "why": "das Verkehrszeichen لافتة المرور (das! مركّب (Verkehr+Zeichen) محايد (das!) وجمعه die Verkehrszeichen (علامة «-» = مطابق!).) — Das Verkehrszeichen ist wichtig."
+          },
+          {
+            "q": "Das Auto ___. (تُبوق!)",
+            "a": "hupt",
+            "why": "hupen يُبوق (بالسيارة!) (فعل (hupt, hupte, hat gehupt) — بلا جمع.) — Das Auto hupt."
           }
         ]
       },
@@ -310,6 +339,16 @@
             "q": "~~der Ausfahrt ist dort~~",
             "a": "die Ausfahrt ist dort",
             "why": "الألمانية: die Ausfahrt (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Verkehrszeichen ist wichtig~~",
+            "a": "das Verkehrszeichen ist wichtig",
+            "why": "الألمانية: das Verkehrszeichen (das! مركّب محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Auto hupen~~",
+            "a": "Das Auto hupt",
+            "why": "الفعل hupen: ich hupe · du hupst · er/sie hupt — مع er/sie يصبح hupt! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -344,6 +383,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Einbahnstraße · die Ausfahrt)",
             "a": "Die Einbahnstraße ist lang. Die Ausfahrt ist dort.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Verkehrszeichen · hupen)",
+            "a": "Das Verkehrszeichen ist wichtig, und das Auto hupt.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -448,6 +492,30 @@
             ],
             "a": "مخرج السيارات",
             "why": "الصوت يقول «die Ausfahrt» — معناها «مخرج السيارات». ركّز!"
+          },
+          {
+            "audioId": "word-verkehrszeichen",
+            "speakText": "das Verkehrszeichen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "لافتة المرور",
+              "يُبوق (بالسيارة!)",
+              "الختام"
+            ],
+            "a": "لافتة المرور",
+            "why": "الصوت يقول «das Verkehrszeichen» — معناها «لافتة المرور». ركّز!"
+          },
+          {
+            "audioId": "word-hupen",
+            "speakText": "hupen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُبوق (بالسيارة!)",
+              "لافتة المرور",
+              "الختام"
+            ],
+            "a": "يُبوق (بالسيارة!)",
+            "why": "الصوت يقول «hupen» — معناها «يُبوق (بالسيارة!)». ركّز!"
           }
         ]
       },
@@ -487,6 +555,18 @@
             "speakText": "die Ausfahrt.",
             "a": "die Ausfahrt",
             "why": "اكتب ما تسمعه حرفياً: «die Ausfahrt» تعني «مخرج السيارات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verkehrszeichen",
+            "speakText": "das Verkehrszeichen.",
+            "a": "das Verkehrszeichen",
+            "why": "اكتب ما تسمعه حرفياً: «das Verkehrszeichen» تعني «لافتة المرور». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hupen",
+            "speakText": "hupen.",
+            "a": "hupen",
+            "why": "اكتب ما تسمعه حرفياً: «hupen» تعني «يُبوق (بالسيارة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -535,6 +615,16 @@
             "q": "Die ___ ist dort. (مخرج السيارات!)",
             "a": "Ausfahrt",
             "why": "die Ausfahrt مخرج السيارات (die! مؤنثة (die!) وجمعها die Ausfahrten — والنظير die Einfahrt (المدخل!).) — Die Ausfahrt ist dort."
+          },
+          {
+            "q": "Das ___ ist wichtig. (لافتة المرور!)",
+            "a": "Verkehrszeichen",
+            "why": "das Verkehrszeichen لافتة المرور (das! مركّب (Verkehr+Zeichen) محايد (das!) وجمعه die Verkehrszeichen (علامة «-» = مطابق!).) — Das Verkehrszeichen ist wichtig."
+          },
+          {
+            "q": "Das Auto ___. (تُبوق!)",
+            "a": "hupt",
+            "why": "hupen يُبوق (بالسيارة!) (فعل (hupt, hupte, hat gehupt) — بلا جمع.) — Das Auto hupt."
           }
         ],
         "passingScore": 0.75
@@ -574,6 +664,16 @@
             "q": "Die ___ ist dort. (مخرج السيارات!)",
             "a": "Ausfahrt",
             "why": "die Ausfahrt مخرج السيارات (die! مؤنثة (die!) وجمعها die Ausfahrten — والنظير die Einfahrt (المدخل!).) — Die Ausfahrt ist dort."
+          },
+          {
+            "q": "Das ___ ist wichtig. (لافتة المرور!)",
+            "a": "Verkehrszeichen",
+            "why": "das Verkehrszeichen لافتة المرور (das! مركّب (Verkehr+Zeichen) محايد (das!) وجمعه die Verkehrszeichen (علامة «-» = مطابق!).) — Das Verkehrszeichen ist wichtig."
+          },
+          {
+            "q": "Das Auto ___. (تُبوق!)",
+            "a": "hupt",
+            "why": "hupen يُبوق (بالسيارة!) (فعل (hupt, hupte, hat gehupt) — بلا جمع.) — Das Auto hupt."
           }
         ],
         "passingScore": 0.75
@@ -613,6 +713,16 @@
             "q": "Die ___ ist dort. (مخرج السيارات!)",
             "a": "Ausfahrt",
             "why": "die Ausfahrt مخرج السيارات (die! مؤنثة (die!) وجمعها die Ausfahrten — والنظير die Einfahrt (المدخل!).) — Die Ausfahrt ist dort."
+          },
+          {
+            "q": "Das ___ ist wichtig. (لافتة المرور!)",
+            "a": "Verkehrszeichen",
+            "why": "das Verkehrszeichen لافتة المرور (das! مركّب (Verkehr+Zeichen) محايد (das!) وجمعه die Verkehrszeichen (علامة «-» = مطابق!).) — Das Verkehrszeichen ist wichtig."
+          },
+          {
+            "q": "Das Auto ___. (تُبوق!)",
+            "a": "hupt",
+            "why": "hupen يُبوق (بالسيارة!) (فعل (hupt, hupte, hat gehupt) — بلا جمع.) — Das Auto hupt."
           }
         ],
         "passingScore": 0.75
@@ -621,14 +731,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Woche ist zu Ende: Das ist der Abschluss. Heute fahre ich wegen der Arbeit mit dem Bus. Obwohl die Zeit kurz war, war die Planung gut. Zwar war es schwer, aber ich mache weiter. Ich bin müde, denn die Woche war lang. Deshalb schlafe ich heute früh. Könnten Sie mir morgen helfen? Schließlich fasse ich das zusammen: Insgesamt war die Woche gut. Die Einbahnstraße ist lang. Die Ausfahrt ist dort.",
-      "ar": "الأسبوع انتهى: هذا هو الختام. اليوم أذهب بسبب العمل بالحافلة. رغم أن الوقت قصير، كان التخطيط جيداً. صحيح أنه كان صعباً، لكنني أستمر. أنا متعب، فالأسبوع كان طويلاً. لذلك أنام اليوم مبكراً. هل يمكنكم مساعدتي غداً؟ أخيراً أُلخّص ذلك: إجمالاً كان الأسبوع جيداً. الشارع أحادي الاتجاه طويل. مخرج السيارات هناك."
+      "de": "Die Woche ist zu Ende: Das ist der Abschluss. Heute fahre ich wegen der Arbeit mit dem Bus. Obwohl die Zeit kurz war, war die Planung gut. Zwar war es schwer, aber ich mache weiter. Ich bin müde, denn die Woche war lang. Deshalb schlafe ich heute früh. Könnten Sie mir morgen helfen? Schließlich fasse ich das zusammen: Insgesamt war die Woche gut. Die Einbahnstraße ist lang. Die Ausfahrt ist dort. Das Verkehrszeichen ist wichtig. Das Auto hupt.",
+      "ar": "الأسبوع انتهى: هذا هو الختام. اليوم أذهب بسبب العمل بالحافلة. رغم أن الوقت قصير، كان التخطيط جيداً. صحيح أنه كان صعباً، لكنني أستمر. أنا متعب، فالأسبوع كان طويلاً. لذلك أنام اليوم مبكراً. هل يمكنكم مساعدتي غداً؟ أخيراً أُلخّص ذلك: إجمالاً كان الأسبوع جيداً. الشارع أحادي الاتجاه طويل. مخرج السيارات هناك. لافتة المرور مهمة. السيارة تُبوق."
     },
     "srsBundleWordIds": [
       "abschluss",
       "planung",
       "einbahnstrasse",
-      "ausfahrt"
+      "ausfahrt",
+      "verkehrszeichen",
+      "hupen"
     ],
     "warningCards": [
       {
@@ -696,7 +808,9 @@
     "word-abschluss",
     "word-planung",
     "word-einbahnstrasse",
-    "word-ausfahrt"
+    "word-ausfahrt",
+    "word-verkehrszeichen",
+    "word-hupen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -705,7 +819,9 @@
       "abschluss",
       "planung",
       "einbahnstrasse",
-      "ausfahrt"
+      "ausfahrt",
+      "verkehrszeichen",
+      "hupen"
     ]
   }
 }

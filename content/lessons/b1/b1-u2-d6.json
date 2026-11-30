@@ -57,7 +57,9 @@
       "beginn",
       "aufenthalt",
       "abfalleimer",
-      "garderobe"
+      "garderobe",
+      "staub",
+      "zuhause"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -74,7 +76,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Beginn ist gut: der Aufenthalt in der Wohnung! Der Abfalleimer ist leer. Die Garderobe ist hier.",
+        "de": "Der Beginn ist gut: der Aufenthalt in der Wohnung! Der Abfalleimer ist leer. Die Garderobe ist hier. Der Staub ist überall! Das Zuhause ist schön!",
         "ar": "يلخّص قصة البحث عن السكن في 8 جمل!"
       },
       "situation": {
@@ -185,6 +187,23 @@
               }
             ],
             "why": "der Abfalleimer سلة المهملات · die Garderobe معلّقة المعاطف · der Aufenthalt الإقامة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الغبار",
+                "de": "der Staub"
+              },
+              {
+                "ar": "البيت (المسكن!)",
+                "de": "das Zuhause"
+              },
+              {
+                "ar": "معلّقة المعاطف",
+                "de": "die Garderobe"
+              }
+            ],
+            "why": "der Staub الغبار · das Zuhause البيت (المسكن!) · die Garderobe معلّقة المعاطف (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -250,6 +269,16 @@
             "q": "Die ___ ist hier. (معلّقة المعاطف!)",
             "a": "Garderobe",
             "why": "die Garderobe معلّقة المعاطف (die! مؤنثة (die!) وجمعها die Garderoben — قرض فرنسي (المكان لتعليق المعاطف!).) — Die Garderobe ist hier."
+          },
+          {
+            "q": "Der ___ ist überall! (الغبار!)",
+            "a": "Staub",
+            "why": "der Staub الغبار (der! يُستعمل عادةً بلا جمع: der Staub.) — Der Staub ist überall!"
+          },
+          {
+            "q": "Das ___ ist schön! (البيت!)",
+            "a": "Zuhause",
+            "why": "das Zuhause البيت (المسكن!) (das! يُستعمل عادةً بلا جمع: das Zuhause.) — Das Zuhause ist schön!"
           }
         ]
       },
@@ -295,6 +324,16 @@
             "q": "~~der Garderobe ist hier~~",
             "a": "die Garderobe ist hier",
             "why": "الألمانية: die Garderobe (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Staub ist überall~~",
+            "a": "der Staub ist überall",
+            "why": "الألمانية: der Staub (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Zuhause ist schön~~",
+            "a": "das Zuhause ist schön",
+            "why": "الألمانية: das Zuhause (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -324,6 +363,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Abfalleimer · die Garderobe)",
             "a": "Der Abfalleimer ist leer. Die Garderobe ist hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Staub · das Zuhause)",
+            "a": "Der Staub ist überall! Das Zuhause ist schön!",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -428,6 +472,30 @@
             ],
             "a": "معلّقة المعاطف",
             "why": "الصوت يقول «die Garderobe» — معناها «معلّقة المعاطف». ركّز!"
+          },
+          {
+            "audioId": "word-staub",
+            "speakText": "der Staub.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغبار",
+              "البيت (المسكن!)",
+              "البداية"
+            ],
+            "a": "الغبار",
+            "why": "الصوت يقول «der Staub» — معناها «الغبار». ركّز!"
+          },
+          {
+            "audioId": "word-zuhause",
+            "speakText": "das Zuhause.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البيت (المسكن!)",
+              "الغبار",
+              "البداية"
+            ],
+            "a": "البيت (المسكن!)",
+            "why": "الصوت يقول «das Zuhause» — معناها «البيت (المسكن!)». ركّز!"
           }
         ]
       },
@@ -467,6 +535,18 @@
             "speakText": "die Garderobe.",
             "a": "die Garderobe",
             "why": "اكتب ما تسمعه حرفياً: «die Garderobe» تعني «معلّقة المعاطف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-staub",
+            "speakText": "der Staub.",
+            "a": "der Staub",
+            "why": "اكتب ما تسمعه حرفياً: «der Staub» تعني «الغبار». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zuhause",
+            "speakText": "das Zuhause.",
+            "a": "das Zuhause",
+            "why": "اكتب ما تسمعه حرفياً: «das Zuhause» تعني «البيت (المسكن!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -515,6 +595,16 @@
             "q": "Die ___ ist hier. (معلّقة المعاطف!)",
             "a": "Garderobe",
             "why": "die Garderobe معلّقة المعاطف (die! مؤنثة (die!) وجمعها die Garderoben — قرض فرنسي (المكان لتعليق المعاطف!).) — Die Garderobe ist hier."
+          },
+          {
+            "q": "Der ___ ist überall! (الغبار!)",
+            "a": "Staub",
+            "why": "der Staub الغبار (der! يُستعمل عادةً بلا جمع: der Staub.) — Der Staub ist überall!"
+          },
+          {
+            "q": "Das ___ ist schön! (البيت!)",
+            "a": "Zuhause",
+            "why": "das Zuhause البيت (المسكن!) (das! يُستعمل عادةً بلا جمع: das Zuhause.) — Das Zuhause ist schön!"
           }
         ],
         "passingScore": 0.75
@@ -554,6 +644,16 @@
             "q": "Die ___ ist hier. (معلّقة المعاطف!)",
             "a": "Garderobe",
             "why": "die Garderobe معلّقة المعاطف (die! مؤنثة (die!) وجمعها die Garderoben — قرض فرنسي (المكان لتعليق المعاطف!).) — Die Garderobe ist hier."
+          },
+          {
+            "q": "Der ___ ist überall! (الغبار!)",
+            "a": "Staub",
+            "why": "der Staub الغبار (der! يُستعمل عادةً بلا جمع: der Staub.) — Der Staub ist überall!"
+          },
+          {
+            "q": "Das ___ ist schön! (البيت!)",
+            "a": "Zuhause",
+            "why": "das Zuhause البيت (المسكن!) (das! يُستعمل عادةً بلا جمع: das Zuhause.) — Das Zuhause ist schön!"
           }
         ],
         "passingScore": 0.75
@@ -593,6 +693,16 @@
             "q": "Die ___ ist hier. (معلّقة المعاطف!)",
             "a": "Garderobe",
             "why": "die Garderobe معلّقة المعاطف (die! مؤنثة (die!) وجمعها die Garderoben — قرض فرنسي (المكان لتعليق المعاطف!).) — Die Garderobe ist hier."
+          },
+          {
+            "q": "Der ___ ist überall! (الغبار!)",
+            "a": "Staub",
+            "why": "der Staub الغبار (der! يُستعمل عادةً بلا جمع: der Staub.) — Der Staub ist überall!"
+          },
+          {
+            "q": "Das ___ ist schön! (البيت!)",
+            "a": "Zuhause",
+            "why": "das Zuhause البيت (المسكن!) (das! يُستعمل عادةً بلا جمع: das Zuhause.) — Das Zuhause ist schön!"
           }
         ],
         "passingScore": 0.75
@@ -601,14 +711,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, Ihre Anzeige habe ich gelesen. Der Mieter, der die Wohnung sucht, bin ich. Das ist mir zu teuer: höchstens 600 Euro, ungefähr. Zunächst schreibe ich über mich. Die Unterlagen schicke ich morgen. Daher warte ich auf die Entscheidung. Der Beginn des Aufenthalts ist bald. Mit freundlichen Grüßen Der Abfalleimer ist leer. Die Garderobe ist hier.",
-      "ar": "سادة أعزاء، قرأت إعلانكم. المستأجر الذي يبحث عن الشقة أنا. هذا غالٍ جداً بالنسبة لي: 600 يورو على الأكثر، تقريباً. أولاً أكتب عن نفسي. الأوراق أرسلها غداً. لذا أنتظر القرار. بداية الإقامة قريبة. مع تحياتي الخالصة. سلة المهملات فارغة. معلّقة المعاطف هنا."
+      "de": "Sehr geehrte Damen und Herren, Ihre Anzeige habe ich gelesen. Der Mieter, der die Wohnung sucht, bin ich. Das ist mir zu teuer: höchstens 600 Euro, ungefähr. Zunächst schreibe ich über mich. Die Unterlagen schicke ich morgen. Daher warte ich auf die Entscheidung. Der Beginn des Aufenthalts ist bald. Mit freundlichen Grüßen Der Abfalleimer ist leer. Die Garderobe ist hier. Der Staub ist überall! Das Zuhause ist schön!",
+      "ar": "سادة أعزاء، قرأت إعلانكم. المستأجر الذي يبحث عن الشقة أنا. هذا غالٍ جداً بالنسبة لي: 600 يورو على الأكثر، تقريباً. أولاً أكتب عن نفسي. الأوراق أرسلها غداً. لذا أنتظر القرار. بداية الإقامة قريبة. مع تحياتي الخالصة. سلة المهملات فارغة. معلّقة المعاطف هنا. الغبار في كل مكان! البيت جميل!"
     },
     "srsBundleWordIds": [
       "beginn",
       "aufenthalt",
       "abfalleimer",
-      "garderobe"
+      "garderobe",
+      "staub",
+      "zuhause"
     ],
     "warningCards": [
       {
@@ -676,7 +788,9 @@
     "word-beginn",
     "word-aufenthalt",
     "word-abfalleimer",
-    "word-garderobe"
+    "word-garderobe",
+    "word-staub",
+    "word-zuhause"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -685,7 +799,9 @@
       "beginn",
       "aufenthalt",
       "abfalleimer",
-      "garderobe"
+      "garderobe",
+      "staub",
+      "zuhause"
     ]
   }
 }
