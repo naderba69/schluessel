@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u10-d1",
+  "level": "B2",
+  "unit": 10,
+  "day": 1,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Annahme ist klar: das Zitat ist lang und die Interpretation ist neu!",
+    "ar": "الوحدة 10 (نقد المصادر!) اليوم الأول: الافتراض والاقتباس والتأويل!"
+  },
+  "canDoDaily": [
+    "يصف الافتراض! (die Annahme!)",
+    "يصف الاقتباس والتأويل! (das Zitat! die Interpretation!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "hinweis",
+      "behauptung",
+      "klaerung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الافتراض واضح.»؟"
+        },
+        "choices": [
+          "Die Annahme ist klar.",
+          "Der Annahme ist klar.",
+          "Das Annahme ist klar."
+        ],
+        "answer": "Die Annahme ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الاقتباس طويل.»؟"
+        },
+        "choices": [
+          "Das Zitat ist lang.",
+          "Die Zitat ist lang.",
+          "Der Zitat ist lang."
+        ],
+        "answer": "Das Zitat ist lang.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "annahme",
+      "zitat",
+      "interpretation"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u10-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Annahme, Zitat, Interpretation: Wir sprechen zusammen!",
+        "ar": "اليوم الأول من الوحدة 10! (الافتراض! الاقتباس! التأويل!)"
+      },
+      "situation": {
+        "de": "Annahme, Zitat, Interpretation — zusammen sprechen.",
+        "ar": "افتراض! اقتباس! تأويل! — نتحدّث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Annahme (die! مؤنثة!) وdas Zitat (das! محايد!) وdie Interpretation (die! مؤنثة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Annahme machen! ein Zitat finden!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hinweis",
+          "behauptung",
+          "klaerung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Annahme",
+                "ar": "الافتراض"
+              },
+              {
+                "de": "das Zitat",
+                "ar": "الاقتباس (النص المنقول)"
+              },
+              {
+                "de": "die Interpretation",
+                "ar": "التأويل (التفسير)"
+              }
+            ],
+            "why": "die Annahme الافتراض (die! -e مؤنثة!) · das Zitat الاقتباس (النص المنقول) (das! das!) · die Interpretation التأويل (التفسير) (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Hinweis",
+                "ar": "تنبيه"
+              },
+              {
+                "de": "die Behauptung",
+                "ar": "الزعم"
+              },
+              {
+                "de": "die Klärung",
+                "ar": "التوضيح"
+              }
+            ],
+            "why": "استدعاء سابق: der Hinweis تنبيه · die Behauptung الزعم · die Klärung التوضيح"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Annahme",
+                "ar": "الافتراض"
+              },
+              {
+                "de": "der Hinweis",
+                "ar": "تنبيه"
+              },
+              {
+                "de": "das Zitat",
+                "ar": "الاقتباس (النص المنقول)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hinweis",
+          "behauptung",
+          "klaerung"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الافتراض!)",
+            "a": "Annahme",
+            "why": "die Annahme الافتراض (die! -e مؤنثة!) — Die Annahme ist klar."
+          },
+          {
+            "q": "das ___ ist wichtig. (الاقتباس (النص المنقول)!)",
+            "a": "Zitat",
+            "why": "das Zitat الاقتباس (النص المنقول) (das! das!) — Das Zitat ist lang."
+          },
+          {
+            "q": "die ___ ist wichtig. (التأويل (التفسير)!)",
+            "a": "Interpretation",
+            "why": "die Interpretation التأويل (التفسير) (die! die!) — Die Interpretation ist neu."
+          },
+          {
+            "q": "Danke für den ___!",
+            "a": "Hinweis",
+            "why": "الكلمة الناقصة «Hinweis» تعني «تنبيه» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist nur eine ___!",
+            "a": "Behauptung",
+            "why": "الكلمة الناقصة «Behauptung» تعني «الزعم» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Danke für die ___!",
+            "a": "Klärung",
+            "why": "الكلمة الناقصة «Klärung» تعني «التوضيح» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hinweis",
+          "behauptung",
+          "klaerung"
+        ],
+        "items": [
+          {
+            "q": "~~der Annahme!~~",
+            "a": "Die Annahme ist klar.",
+            "why": "العربية: «الافتراض» مذكّر! والألمانية: die Annahme (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Zitat!~~",
+            "a": "Das Zitat ist lang.",
+            "why": "العربية: «الاقتباس» مذكّر! والألمانية: das Zitat (محايد!) — die Zitat خطأ! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Interpretation!~~",
+            "a": "Die Interpretation ist neu.",
+            "why": "الألمانية: die Interpretation (die! على -tion!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Danke für den hinweis!~~",
+            "a": "Danke für den Hinweis!",
+            "why": "الخطأ في «hinweis»! الصواب «Hinweis» — راجع القاعدة (تنبيه)."
+          },
+          {
+            "q": "~~Das ist nur eine behauptung!~~",
+            "a": "Das ist nur eine Behauptung!",
+            "why": "الخطأ في «behauptung»! الصواب «Behauptung» — راجع القاعدة (الزعم)."
+          },
+          {
+            "q": "~~Danke für die klärung!~~",
+            "a": "Danke für die Klärung!",
+            "why": "الخطأ في «klärung»! الصواب «Klärung» — راجع القاعدة (التوضيح)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "hinweis",
+          "behauptung",
+          "klaerung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالافتراض! (جملتان!)",
+            "a": "Die Annahme ist klar. Das Zitat ist lang.",
+            "why": "الافتراض أولًا!"
+          },
+          {
+            "q": "تحدّث عن الاقتباس (النص المنقول)! (جملتان!)",
+            "a": "Das Zitat ist lang. Das ist gut.",
+            "why": "الاقتباس (النص المنقول) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التأويل (التفسير)! (جملتان!)",
+            "a": "Die Interpretation ist neu. die Interpretation hilft.",
+            "why": "التأويل (التفسير) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Hinweis» («تنبيه») ثم تحدّث بها.",
+            "a": "Danke für den Hinweis!",
+            "why": "استعمل «der Hinweis» («تنبيه») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Behauptung» («الزعم») ثم تحدّث بها.",
+            "a": "Das ist nur eine Behauptung!",
+            "why": "استعمل «die Behauptung» («الزعم») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Klärung» («التوضيح») ثم تحدّث بها.",
+            "a": "Danke für die Klärung!",
+            "why": "استعمل «die Klärung» («التوضيح») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hinweis",
+          "behauptung",
+          "klaerung"
+        ],
+        "items": [
+          {
+            "audioId": "word-annahme",
+            "speakText": "die Annahme.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الافتراض",
+              "الاقتباس (النص المنقول)",
+              "التأويل (التفسير)"
+            ],
+            "a": "الافتراض",
+            "why": "الصوت يقول «die Annahme» — معناها «الافتراض». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-zitat",
+            "speakText": "das Zitat.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاقتباس (النص المنقول)",
+              "التأويل (التفسير)",
+              "الافتراض"
+            ],
+            "a": "الاقتباس (النص المنقول)",
+            "why": "الصوت يقول «das Zitat» — معناها «الاقتباس (النص المنقول)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-interpretation",
+            "speakText": "die Interpretation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التأويل (التفسير)",
+              "الافتراض",
+              "الاقتباس (النص المنقول)"
+            ],
+            "a": "التأويل (التفسير)",
+            "why": "الصوت يقول «die Interpretation» — معناها «التأويل (التفسير)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-hinweis",
+            "speakText": "der Hinweis.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "تنبيه",
+              "الزعم",
+              "الافتراض"
+            ],
+            "a": "تنبيه",
+            "why": "الكلمة المسموعة «der Hinweis» تعني «تنبيه». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-behauptung",
+            "speakText": "die Behauptung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الزعم",
+              "التوضيح",
+              "الاقتباس (النص المنقول)"
+            ],
+            "a": "الزعم",
+            "why": "الكلمة المسموعة «die Behauptung» تعني «الزعم». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-klaerung",
+            "speakText": "die Klärung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التوضيح",
+              "تنبيه",
+              "التأويل (التفسير)"
+            ],
+            "a": "التوضيح",
+            "why": "الكلمة المسموعة «die Klärung» تعني «التوضيح». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-hinweis",
+            "speakText": "der Hinweis.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "تنبيه",
+              "الزعم",
+              "الافتراض"
+            ],
+            "a": "تنبيه",
+            "why": "الكلمة المسموعة «der Hinweis» تعني «تنبيه». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "hinweis",
+          "behauptung"
+        ],
+        "items": [
+          {
+            "audioId": "word-annahme",
+            "speakText": "die Annahme.",
+            "a": "die Annahme",
+            "why": "اكتب ما تسمعه حرفياً: «die Annahme» تعني «الافتراض». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zitat",
+            "speakText": "das Zitat.",
+            "a": "das Zitat",
+            "why": "اكتب ما تسمعه حرفياً: «das Zitat» تعني «الاقتباس (النص المنقول)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hinweis",
+            "speakText": "der Hinweis.",
+            "a": "der Hinweis",
+            "why": "اكتب ما تسمعه حرفياً: «der Hinweis» تعني «تنبيه». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-behauptung",
+            "speakText": "die Behauptung.",
+            "a": "die Behauptung",
+            "why": "اكتب ما تسمعه حرفياً: «die Behauptung» تعني «الزعم». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الافتراض»؟",
+            "a": "die Annahme"
+          },
+          {
+            "q": "«الاقتباس (النص المنقول)»؟",
+            "a": "das Zitat"
+          },
+          {
+            "q": "«التأويل (التفسير)»؟",
+            "a": "die Interpretation"
+          },
+          {
+            "q": "«الافتراض واضح.»؟",
+            "a": "Die Annahme ist klar."
+          },
+          {
+            "q": "«الاقتباس طويل.»؟",
+            "a": "Das Zitat ist lang."
+          },
+          {
+            "q": "«التأويل جديد.»؟",
+            "a": "Die Interpretation ist neu."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Annahme",
+            "a": "الافتراض"
+          },
+          {
+            "q": "das Zitat",
+            "a": "الاقتباس (النص المنقول)"
+          },
+          {
+            "q": "die Interpretation",
+            "a": "التأويل (التفسير)"
+          },
+          {
+            "q": "«التأويل جديد.»؟",
+            "a": "Die Interpretation ist neu."
+          },
+          {
+            "q": "«الاقتباس طويل.»؟",
+            "a": "Das Zitat ist lang."
+          },
+          {
+            "q": "«الافتراض واضح.»؟",
+            "a": "Die Annahme ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التأويل (التفسير)»؟",
+            "a": "die Interpretation"
+          },
+          {
+            "q": "«الاقتباس (النص المنقول)»؟",
+            "a": "das Zitat"
+          },
+          {
+            "q": "«الافتراض»؟",
+            "a": "die Annahme"
+          },
+          {
+            "q": "die Annahme",
+            "a": "الافتراض"
+          },
+          {
+            "q": "das Zitat",
+            "a": "الاقتباس (النص المنقول)"
+          },
+          {
+            "q": "die Interpretation",
+            "a": "التأويل (التفسير)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Annahme ist klar. Das Zitat ist lang. Die Interpretation ist neu. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 10 (نقد المصادر!) اليوم الأول: الافتراض والاقتباس والتأويل! نتعلّم اليوم: الافتراض والاقتباس (النص المنقول) والتأويل (التفسير)!"
+    },
+    "srsBundleWordIds": [
+      "annahme",
+      "zitat",
+      "interpretation"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Annahme!",
+          "de": "~~der Annahme ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Annahme!",
+          "de": "Die Annahme ist klar."
+        },
+        "exercise": {
+          "q": "___ Annahme ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الافتراض» مذكّر! والألمانية: die Annahme (die! على -e!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Zitat!",
+          "de": "~~die Zitat ist lang.~~"
+        },
+        "correct": {
+          "ar": "das Zitat!",
+          "de": "Das Zitat ist lang."
+        },
+        "exercise": {
+          "q": "___ Zitat ist lang.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الاقتباس» مذكّر! والألمانية: das Zitat (محايد!) — die Zitat خطأ! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Interpretation!",
+          "de": "~~der Interpretation ist neu.~~"
+        },
+        "correct": {
+          "ar": "die Interpretation!",
+          "de": "Die Interpretation ist neu."
+        },
+        "exercise": {
+          "q": "___ Interpretation ist neu.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Interpretation (die! على -tion!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Annahme",
+      "https://www.duden.de/rechtschreibung/Zitat",
+      "https://www.duden.de/rechtschreibung/Interpretation"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-annahme",
+    "word-zitat",
+    "word-interpretation"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 10 (نقد المصادر!) الافتراض",
+    "goetheWordListOverlap": [
+      "annahme",
+      "zitat",
+      "interpretation"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d6",
+  "level": "B2",
+  "unit": 12,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Der Prüfungstag ist morgen: die Klausur ist schwer und die Wertung ist fair!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم السادس: يوم الامتحان والورقة والتقييم!"
+  },
+  "canDoDaily": [
+    "يصف يوم الامتحان! (der Prüfungstag!)",
+    "يصف الورقة والتقييم! (die Klausur! die Wertung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "pruefung",
+      "zeugnis",
+      "zertifikat"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«يوم الامتحان غدًا.»؟"
+        },
+        "choices": [
+          "Der Prüfungstag ist morgen.",
+          "Das Prüfungstag ist morgen.",
+          "Die Prüfungstag ist morgen."
+        ],
+        "answer": "Der Prüfungstag ist morgen.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«التقييم عادل.»؟"
+        },
+        "choices": [
+          "Die Wertung ist fair.",
+          "Der Wertung ist fair.",
+          "Das Wertung ist fair."
+        ],
+        "answer": "Die Wertung ist fair.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "pruefungstag",
+      "klausur",
+      "wertung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Prüfungstag, Klausur, Wertung: Wir schreiben zusammen!",
+        "ar": "اليوم السادس (الأخير!) من الوحدة 12! (يوم الامتحان! الورقة! التقييم!)"
+      },
+      "situation": {
+        "de": "Prüfungstag, Klausur, Wertung — zusammen schreiben.",
+        "ar": "يوم الامتحان! ورقة! تقييم! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "der Prüfungstag (مذكّر! والجمع Prüfungstage!) وdie Klausur (مؤنثة! والجمع Klausuren!) وdie Wertung (مؤنثة! والجمع Wertungen!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Klausur schreiben! die Wertung bekommen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis",
+          "zertifikat"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "der Prüfungstag",
+                "ar": "يوم الامتحان"
+              },
+              {
+                "de": "die Klausur",
+                "ar": "الامتحان المكتوب (الورقة)"
+              },
+              {
+                "de": "die Wertung",
+                "ar": "التقييم (التنقيط)"
+              }
+            ],
+            "why": "der Prüfungstag يوم الامتحان (der! der!) · die Klausur الامتحان المكتوب (الورقة) (die! die!) · die Wertung التقييم (التنقيط) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Prüfung",
+                "ar": "الامتحان"
+              },
+              {
+                "de": "das Zeugnis",
+                "ar": "شهادة (مدرسية)"
+              },
+              {
+                "de": "das Zertifikat",
+                "ar": "الشهادة"
+              }
+            ],
+            "why": "استدعاء سابق: die Prüfung الامتحان · das Zeugnis شهادة (مدرسية) · das Zertifikat الشهادة"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Prüfungstag",
+                "ar": "يوم الامتحان"
+              },
+              {
+                "de": "die Prüfung",
+                "ar": "الامتحان"
+              },
+              {
+                "de": "die Klausur",
+                "ar": "الامتحان المكتوب (الورقة)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis",
+          "zertifikat"
+        ],
+        "items": [
+          {
+            "q": "der ___ ist wichtig. (يوم الامتحان!)",
+            "a": "Prüfungstag",
+            "why": "der Prüfungstag يوم الامتحان (der! der!) — Der Prüfungstag ist morgen."
+          },
+          {
+            "q": "die ___ ist wichtig. (الامتحان المكتوب (الورقة)!)",
+            "a": "Klausur",
+            "why": "die Klausur الامتحان المكتوب (الورقة) (die! die!) — Die Klausur ist schwer."
+          },
+          {
+            "q": "die ___ ist wichtig. (التقييم (التنقيط)!)",
+            "a": "Wertung",
+            "why": "die Wertung التقييم (التنقيط) (die! -ung مؤنثة!) — Die Wertung ist fair."
+          },
+          {
+            "q": "Die ___ ist bald.",
+            "a": "Prüfung",
+            "why": "الكلمة الناقصة «Prüfung» تعني «الامتحان» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist gut.",
+            "a": "Zeugnis",
+            "why": "الكلمة الناقصة «Zeugnis» تعني «شهادة (مدرسية)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist wichtig.",
+            "a": "Zertifikat",
+            "why": "الكلمة الناقصة «Zertifikat» تعني «الشهادة» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis",
+          "zertifikat"
+        ],
+        "items": [
+          {
+            "q": "~~die Prüfungstag!~~",
+            "a": "Der Prüfungstag ist morgen.",
+            "why": "العربية: «اليوم» مذكّر! والألمانية: der Prüfungstag (der! مركّب على Tag!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Klausur!~~",
+            "a": "Die Klausur ist schwer.",
+            "why": "العربية: «الورقة» محايدة! والألمانية: die Klausur (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wertung!~~",
+            "a": "Die Wertung ist fair.",
+            "why": "الألمانية: die Wertung (die! مركّبة على -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die prüfung ist bald.~~",
+            "a": "Die Prüfung ist bald.",
+            "why": "الخطأ في «prüfung»! الصواب «Prüfung» — راجع القاعدة (الامتحان)."
+          },
+          {
+            "q": "~~Das zeugnis ist gut.~~",
+            "a": "Das Zeugnis ist gut.",
+            "why": "الخطأ في «zeugnis»! الصواب «Zeugnis» — راجع القاعدة (شهادة (مدرسية))."
+          },
+          {
+            "q": "~~Das zertifikat ist wichtig.~~",
+            "a": "Das Zertifikat ist wichtig.",
+            "why": "الخطأ في «zertifikat»! الصواب «Zertifikat» — راجع القاعدة (الشهادة)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis",
+          "zertifikat"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـيوم الامتحان! (جملتان!)",
+            "a": "Der Prüfungstag ist morgen. Die Klausur ist schwer.",
+            "why": "يوم الامتحان أولًا!"
+          },
+          {
+            "q": "تحدّث عن الامتحان المكتوب (الورقة)! (جملتان!)",
+            "a": "Die Klausur ist schwer. Das ist gut.",
+            "why": "الامتحان المكتوب (الورقة) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التقييم (التنقيط)! (جملتان!)",
+            "a": "Die Wertung ist fair. die Wertung hilft.",
+            "why": "التقييم (التنقيط) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Prüfung» («الامتحان») ثم تحدّث بها.",
+            "a": "Die Prüfung ist bald.",
+            "why": "استعمل «die Prüfung» («الامتحان») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Zeugnis» («شهادة (مدرسية)») ثم تحدّث بها.",
+            "a": "Das Zeugnis ist gut.",
+            "why": "استعمل «das Zeugnis» («شهادة (مدرسية)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Zertifikat» («الشهادة») ثم تحدّث بها.",
+            "a": "Das Zertifikat ist wichtig.",
+            "why": "استعمل «das Zertifikat» («الشهادة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis",
+          "zertifikat"
+        ],
+        "items": [
+          {
+            "audioId": "word-pruefungstag",
+            "speakText": "der Prüfungstag.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يوم الامتحان",
+              "الامتحان المكتوب (الورقة)",
+              "التقييم (التنقيط)"
+            ],
+            "a": "يوم الامتحان",
+            "why": "الصوت يقول «der Prüfungstag» — معناها «يوم الامتحان». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-klausur",
+            "speakText": "die Klausur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الامتحان المكتوب (الورقة)",
+              "التقييم (التنقيط)",
+              "يوم الامتحان"
+            ],
+            "a": "الامتحان المكتوب (الورقة)",
+            "why": "الصوت يقول «die Klausur» — معناها «الامتحان المكتوب (الورقة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-wertung",
+            "speakText": "die Wertung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التقييم (التنقيط)",
+              "يوم الامتحان",
+              "الامتحان المكتوب (الورقة)"
+            ],
+            "a": "التقييم (التنقيط)",
+            "why": "الصوت يقول «die Wertung» — معناها «التقييم (التنقيط)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الامتحان",
+              "شهادة (مدرسية)",
+              "يوم الامتحان"
+            ],
+            "a": "الامتحان",
+            "why": "الكلمة المسموعة «die Prüfung» تعني «الامتحان». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeugnis",
+            "speakText": "das Zeugnis.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "شهادة (مدرسية)",
+              "الشهادة",
+              "الامتحان المكتوب (الورقة)"
+            ],
+            "a": "شهادة (مدرسية)",
+            "why": "الكلمة المسموعة «das Zeugnis» تعني «شهادة (مدرسية)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zertifikat",
+            "speakText": "das Zertifikat.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الشهادة",
+              "الامتحان",
+              "التقييم (التنقيط)"
+            ],
+            "a": "الشهادة",
+            "why": "الكلمة المسموعة «das Zertifikat» تعني «الشهادة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الامتحان",
+              "شهادة (مدرسية)",
+              "يوم الامتحان"
+            ],
+            "a": "الامتحان",
+            "why": "الكلمة المسموعة «die Prüfung» تعني «الامتحان». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "pruefung",
+          "zeugnis"
+        ],
+        "items": [
+          {
+            "audioId": "word-pruefungstag",
+            "speakText": "der Prüfungstag.",
+            "a": "der Prüfungstag",
+            "why": "اكتب ما تسمعه حرفياً: «der Prüfungstag» تعني «يوم الامتحان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-klausur",
+            "speakText": "die Klausur.",
+            "a": "die Klausur",
+            "why": "اكتب ما تسمعه حرفياً: «die Klausur» تعني «الامتحان المكتوب (الورقة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-pruefung",
+            "speakText": "die Prüfung.",
+            "a": "die Prüfung",
+            "why": "اكتب ما تسمعه حرفياً: «die Prüfung» تعني «الامتحان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeugnis",
+            "speakText": "das Zeugnis.",
+            "a": "das Zeugnis",
+            "why": "اكتب ما تسمعه حرفياً: «das Zeugnis» تعني «شهادة (مدرسية)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«يوم الامتحان»؟",
+            "a": "der Prüfungstag"
+          },
+          {
+            "q": "«الامتحان المكتوب (الورقة)»؟",
+            "a": "die Klausur"
+          },
+          {
+            "q": "«التقييم (التنقيط)»؟",
+            "a": "die Wertung"
+          },
+          {
+            "q": "«يوم الامتحان غدًا.»؟",
+            "a": "Der Prüfungstag ist morgen."
+          },
+          {
+            "q": "«الورقة صعبة.»؟",
+            "a": "Die Klausur ist schwer."
+          },
+          {
+            "q": "«التقييم عادل.»؟",
+            "a": "Die Wertung ist fair."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "der Prüfungstag",
+            "a": "يوم الامتحان"
+          },
+          {
+            "q": "die Klausur",
+            "a": "الامتحان المكتوب (الورقة)"
+          },
+          {
+            "q": "die Wertung",
+            "a": "التقييم (التنقيط)"
+          },
+          {
+            "q": "«التقييم عادل.»؟",
+            "a": "Die Wertung ist fair."
+          },
+          {
+            "q": "«الورقة صعبة.»؟",
+            "a": "Die Klausur ist schwer."
+          },
+          {
+            "q": "«يوم الامتحان غدًا.»؟",
+            "a": "Der Prüfungstag ist morgen."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التقييم (التنقيط)»؟",
+            "a": "die Wertung"
+          },
+          {
+            "q": "«الامتحان المكتوب (الورقة)»؟",
+            "a": "die Klausur"
+          },
+          {
+            "q": "«يوم الامتحان»؟",
+            "a": "der Prüfungstag"
+          },
+          {
+            "q": "der Prüfungstag",
+            "a": "يوم الامتحان"
+          },
+          {
+            "q": "die Klausur",
+            "a": "الامتحان المكتوب (الورقة)"
+          },
+          {
+            "q": "die Wertung",
+            "a": "التقييم (التنقيط)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Der Prüfungstag ist morgen. Die Klausur ist schwer. Die Wertung ist fair. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم السادس: يوم الامتحان والورقة والتقييم! نتعلّم اليوم: يوم الامتحان والامتحان المكتوب (الورقة) والتقييم (التنقيط)!"
+    },
+    "srsBundleWordIds": [
+      "pruefungstag",
+      "klausur",
+      "wertung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "die Prüfungstag!",
+          "de": "~~die Prüfungstag ist morgen.~~"
+        },
+        "correct": {
+          "ar": "der Prüfungstag!",
+          "de": "Der Prüfungstag ist morgen."
+        },
+        "exercise": {
+          "q": "___ Prüfungstag ist morgen.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «اليوم» مذكّر! والألمانية: der Prüfungstag (der! مركّب على Tag!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Klausur!",
+          "de": "~~das Klausur ist schwer.~~"
+        },
+        "correct": {
+          "ar": "die Klausur!",
+          "de": "Die Klausur ist schwer."
+        },
+        "exercise": {
+          "q": "___ Klausur ist schwer.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الورقة» محايدة! والألمانية: die Klausur (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Wertung!",
+          "de": "~~der Wertung ist fair.~~"
+        },
+        "correct": {
+          "ar": "die Wertung!",
+          "de": "Die Wertung ist fair."
+        },
+        "exercise": {
+          "q": "___ Wertung ist fair.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Wertung (die! مركّبة على -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Pruefungstag",
+      "https://www.duden.de/rechtschreibung/Klausur",
+      "https://www.duden.de/rechtschreibung/Wertung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-pruefungstag",
+    "word-klausur",
+    "word-wertung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) يوم الامتحان",
+    "goetheWordListOverlap": [
+      "pruefungstag",
+      "klausur",
+      "wertung"
+    ]
+  }
+}

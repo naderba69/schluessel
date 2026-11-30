@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u10-d5",
+  "level": "B2",
+  "unit": 10,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Schlussfolgerung ist klar: die Konsequenz ist wichtig und die Analyse ist fertig!",
+    "ar": "الوحدة 10 (نقد المصادر!) اليوم الخامس: الاستنتاج والنتيجة والتحليل!"
+  },
+  "canDoDaily": [
+    "يصف الاستنتاج! (die Schlussfolgerung!)",
+    "يصف النتيجة والتحليل! (die Konsequenz! die Analyse!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "these",
+      "sichtweise",
+      "vermutung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الاستنتاج واضح.»؟"
+        },
+        "choices": [
+          "Die Schlussfolgerung ist klar.",
+          "Der Schlussfolgerung ist klar.",
+          "Das Schlussfolgerung ist klar."
+        ],
+        "answer": "Die Schlussfolgerung ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«التحليل جاهز.»؟"
+        },
+        "choices": [
+          "Die Analyse ist fertig.",
+          "Der Analyse ist fertig.",
+          "Das Analyse ist fertig."
+        ],
+        "answer": "Die Analyse ist fertig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "schlussfolgerung",
+      "konsequenz",
+      "analyse"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u10-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Schlussfolgerung, Konsequenz, Analyse: Wir schreiben zusammen!",
+        "ar": "اليوم الخامس من الوحدة 10! (الاستنتاج! النتيجة! التحليل!)"
+      },
+      "situation": {
+        "de": "Schlussfolgerung, Konsequenz, Analyse — zusammen schreiben.",
+        "ar": "استنتاج! نتيجة! تحليل! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Schlussfolgerung (die! -ung! مركّبة!) وdie Konsequenz (die! مؤنثة!) وdie Analyse (die! مؤنثة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Schlussfolgerung machen! eine Analyse machen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "these",
+          "sichtweise",
+          "vermutung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Schlussfolgerung",
+                "ar": "الاستنتاج"
+              },
+              {
+                "de": "die Konsequenz",
+                "ar": "النتيجة (العاقبة)"
+              },
+              {
+                "de": "die Analyse",
+                "ar": "التحليل"
+              }
+            ],
+            "why": "die Schlussfolgerung الاستنتاج (die! -ung مؤنثة!) · die Konsequenz النتيجة (العاقبة) (die! die!) · die Analyse التحليل (die! -e مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die These",
+                "ar": "الفرضية"
+              },
+              {
+                "de": "die Sichtweise",
+                "ar": "زاوية النظر"
+              },
+              {
+                "de": "die Vermutung",
+                "ar": "الافتراض"
+              }
+            ],
+            "why": "استدعاء سابق: die These الفرضية · die Sichtweise زاوية النظر · die Vermutung الافتراض"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Schlussfolgerung",
+                "ar": "الاستنتاج"
+              },
+              {
+                "de": "die These",
+                "ar": "الفرضية"
+              },
+              {
+                "de": "die Konsequenz",
+                "ar": "النتيجة (العاقبة)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "these",
+          "sichtweise",
+          "vermutung"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الاستنتاج!)",
+            "a": "Schlussfolgerung",
+            "why": "die Schlussfolgerung الاستنتاج (die! -ung مؤنثة!) — Die Schlussfolgerung ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (النتيجة (العاقبة)!)",
+            "a": "Konsequenz",
+            "why": "die Konsequenz النتيجة (العاقبة) (die! die!) — Die Konsequenz ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (التحليل!)",
+            "a": "Analyse",
+            "why": "die Analyse التحليل (die! -e مؤنثة!) — Die Analyse ist fertig."
+          },
+          {
+            "q": "Meine ___ ist kurz.",
+            "a": "These",
+            "why": "الكلمة الناقصة «These» تعني «الفرضية» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Sichtweise",
+            "why": "الكلمة الناقصة «Sichtweise» تعني «زاوية النظر» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Vermutung",
+            "why": "الكلمة الناقصة «Vermutung» تعني «الافتراض» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "these",
+          "sichtweise",
+          "vermutung"
+        ],
+        "items": [
+          {
+            "q": "~~der Schlussfolgerung!~~",
+            "a": "Die Schlussfolgerung ist klar.",
+            "why": "العربية: «الاستنتاج» مذكّر! والألمانية: die Schlussfolgerung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Konsequenz!~~",
+            "a": "Die Konsequenz ist wichtig.",
+            "why": "الألمانية: die Konsequenz (die! على -enz!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Analyse!~~",
+            "a": "Die Analyse ist fertig.",
+            "why": "العربية: «التحليل» مذكّر! والألمانية: die Analyse (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Meine these ist kurz.~~",
+            "a": "Meine These ist kurz.",
+            "why": "الخطأ في «these»! الصواب «These» — راجع القاعدة (الفرضية)."
+          },
+          {
+            "q": "~~Die sichtweise ist wichtig.~~",
+            "a": "Die Sichtweise ist wichtig.",
+            "why": "الخطأ في «sichtweise»! الصواب «Sichtweise» — راجع القاعدة (زاوية النظر)."
+          },
+          {
+            "q": "~~Die vermutung ist klar.~~",
+            "a": "Die Vermutung ist klar.",
+            "why": "الخطأ في «vermutung»! الصواب «Vermutung» — راجع القاعدة (الافتراض)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "these",
+          "sichtweise",
+          "vermutung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالاستنتاج! (جملتان!)",
+            "a": "Die Schlussfolgerung ist klar. Die Konsequenz ist wichtig.",
+            "why": "الاستنتاج أولًا!"
+          },
+          {
+            "q": "تحدّث عن النتيجة (العاقبة)! (جملتان!)",
+            "a": "Die Konsequenz ist wichtig. Das ist gut.",
+            "why": "النتيجة (العاقبة) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التحليل! (جملتان!)",
+            "a": "Die Analyse ist fertig. die Analyse hilft.",
+            "why": "التحليل — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die These» («الفرضية») ثم تحدّث بها.",
+            "a": "Meine These ist kurz.",
+            "why": "استعمل «die These» («الفرضية») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Sichtweise» («زاوية النظر») ثم تحدّث بها.",
+            "a": "Die Sichtweise ist wichtig.",
+            "why": "استعمل «die Sichtweise» («زاوية النظر») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Vermutung» («الافتراض») ثم تحدّث بها.",
+            "a": "Die Vermutung ist klar.",
+            "why": "استعمل «die Vermutung» («الافتراض») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "these",
+          "sichtweise",
+          "vermutung"
+        ],
+        "items": [
+          {
+            "audioId": "word-schlussfolgerung",
+            "speakText": "die Schlussfolgerung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاستنتاج",
+              "النتيجة (العاقبة)",
+              "التحليل"
+            ],
+            "a": "الاستنتاج",
+            "why": "الصوت يقول «die Schlussfolgerung» — معناها «الاستنتاج». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-konsequenz",
+            "speakText": "die Konsequenz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النتيجة (العاقبة)",
+              "التحليل",
+              "الاستنتاج"
+            ],
+            "a": "النتيجة (العاقبة)",
+            "why": "الصوت يقول «die Konsequenz» — معناها «النتيجة (العاقبة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-analyse",
+            "speakText": "die Analyse.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التحليل",
+              "الاستنتاج",
+              "النتيجة (العاقبة)"
+            ],
+            "a": "التحليل",
+            "why": "الصوت يقول «die Analyse» — معناها «التحليل». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-these",
+            "speakText": "die These.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الفرضية",
+              "زاوية النظر",
+              "الاستنتاج"
+            ],
+            "a": "الفرضية",
+            "why": "الكلمة المسموعة «die These» تعني «الفرضية». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-sichtweise",
+            "speakText": "die Sichtweise.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "زاوية النظر",
+              "الافتراض",
+              "النتيجة (العاقبة)"
+            ],
+            "a": "زاوية النظر",
+            "why": "الكلمة المسموعة «die Sichtweise» تعني «زاوية النظر». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-vermutung",
+            "speakText": "die Vermutung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الافتراض",
+              "الفرضية",
+              "التحليل"
+            ],
+            "a": "الافتراض",
+            "why": "الكلمة المسموعة «die Vermutung» تعني «الافتراض». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-these",
+            "speakText": "die These.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الفرضية",
+              "زاوية النظر",
+              "الاستنتاج"
+            ],
+            "a": "الفرضية",
+            "why": "الكلمة المسموعة «die These» تعني «الفرضية». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "these",
+          "sichtweise"
+        ],
+        "items": [
+          {
+            "audioId": "word-schlussfolgerung",
+            "speakText": "die Schlussfolgerung.",
+            "a": "die Schlussfolgerung",
+            "why": "اكتب ما تسمعه حرفياً: «die Schlussfolgerung» تعني «الاستنتاج». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-konsequenz",
+            "speakText": "die Konsequenz.",
+            "a": "die Konsequenz",
+            "why": "اكتب ما تسمعه حرفياً: «die Konsequenz» تعني «النتيجة (العاقبة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-these",
+            "speakText": "die These.",
+            "a": "die These",
+            "why": "اكتب ما تسمعه حرفياً: «die These» تعني «الفرضية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sichtweise",
+            "speakText": "die Sichtweise.",
+            "a": "die Sichtweise",
+            "why": "اكتب ما تسمعه حرفياً: «die Sichtweise» تعني «زاوية النظر». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الاستنتاج»؟",
+            "a": "die Schlussfolgerung"
+          },
+          {
+            "q": "«النتيجة (العاقبة)»؟",
+            "a": "die Konsequenz"
+          },
+          {
+            "q": "«التحليل»؟",
+            "a": "die Analyse"
+          },
+          {
+            "q": "«الاستنتاج واضح.»؟",
+            "a": "Die Schlussfolgerung ist klar."
+          },
+          {
+            "q": "«النتيجة مهمة.»؟",
+            "a": "Die Konsequenz ist wichtig."
+          },
+          {
+            "q": "«التحليل جاهز.»؟",
+            "a": "Die Analyse ist fertig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Schlussfolgerung",
+            "a": "الاستنتاج"
+          },
+          {
+            "q": "die Konsequenz",
+            "a": "النتيجة (العاقبة)"
+          },
+          {
+            "q": "die Analyse",
+            "a": "التحليل"
+          },
+          {
+            "q": "«التحليل جاهز.»؟",
+            "a": "Die Analyse ist fertig."
+          },
+          {
+            "q": "«النتيجة مهمة.»؟",
+            "a": "Die Konsequenz ist wichtig."
+          },
+          {
+            "q": "«الاستنتاج واضح.»؟",
+            "a": "Die Schlussfolgerung ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التحليل»؟",
+            "a": "die Analyse"
+          },
+          {
+            "q": "«النتيجة (العاقبة)»؟",
+            "a": "die Konsequenz"
+          },
+          {
+            "q": "«الاستنتاج»؟",
+            "a": "die Schlussfolgerung"
+          },
+          {
+            "q": "die Schlussfolgerung",
+            "a": "الاستنتاج"
+          },
+          {
+            "q": "die Konsequenz",
+            "a": "النتيجة (العاقبة)"
+          },
+          {
+            "q": "die Analyse",
+            "a": "التحليل"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Schlussfolgerung ist klar. Die Konsequenz ist wichtig. Die Analyse ist fertig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 10 (نقد المصادر!) اليوم الخامس: الاستنتاج والنتيجة والتحليل! نتعلّم اليوم: الاستنتاج والنتيجة (العاقبة) والتحليل!"
+    },
+    "srsBundleWordIds": [
+      "schlussfolgerung",
+      "konsequenz",
+      "analyse"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Schlussfolgerung!",
+          "de": "~~der Schlussfolgerung ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Schlussfolgerung!",
+          "de": "Die Schlussfolgerung ist klar."
+        },
+        "exercise": {
+          "q": "___ Schlussfolgerung ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الاستنتاج» مذكّر! والألمانية: die Schlussfolgerung (die! -ung!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Konsequenz!",
+          "de": "~~das Konsequenz ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Konsequenz!",
+          "de": "Die Konsequenz ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Konsequenz ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Konsequenz (die! على -enz!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Analyse!",
+          "de": "~~der Analyse ist fertig.~~"
+        },
+        "correct": {
+          "ar": "die Analyse!",
+          "de": "Die Analyse ist fertig."
+        },
+        "exercise": {
+          "q": "___ Analyse ist fertig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التحليل» مذكّر! والألمانية: die Analyse (die! على -e!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Schlussfolgerung",
+      "https://www.duden.de/rechtschreibung/Konsequenz",
+      "https://www.duden.de/rechtschreibung/Analyse"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-schlussfolgerung",
+    "word-konsequenz",
+    "word-analyse"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 10 (نقد المصادر!) الاستنتاج",
+    "goetheWordListOverlap": [
+      "schlussfolgerung",
+      "konsequenz",
+      "analyse"
+    ]
+  }
+}

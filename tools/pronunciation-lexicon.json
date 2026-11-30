@@ -767,7 +767,9 @@
         "ek-14",
         "a2u5d5-l6",
         "a2u9d5-l6",
-        "b1u11d2-l3"
+        "b1u11d2-l3",
+        "b2u14d5-l1",
+        "b2u10d5-l5"
       ]
     },
     {
@@ -1094,7 +1096,8 @@
         "ez-14",
         "b1u14d1-l3",
         "b1u3d3-l4",
-        "b1u9d3-l5"
+        "b1u9d3-l5",
+        "b2u10d5-l3"
       ]
     },
     {
@@ -1237,7 +1240,14 @@
         "a2u12d3-l7",
         "a2u12d6-l6",
         "a2u4d5-l6",
-        "a2u7d5-l6"
+        "a2u7d5-l6",
+        "b2u14d4-l5",
+        "b2u8d6-l7",
+        "b2u10d2-l7",
+        "b2u10d4-l5",
+        "b2u10d5-l7",
+        "b2u10d6-l3",
+        "b2u11d5-l7"
       ]
     },
     {
@@ -1619,7 +1629,10 @@
         "fr-3",
         "eb-14",
         "a2u13d1-l3",
-        "a2u13d3-l3"
+        "a2u13d3-l3",
+        "a2u15d4-l1",
+        "a2u15d4-l6",
+        "a2u15d4-l7"
       ]
     },
     {
@@ -1772,7 +1785,8 @@
       "regeneratedTracks": [
         "be-11",
         "wn-16",
-        "wn-17"
+        "wn-17",
+        "b2u14d6-l5"
       ]
     },
     {
@@ -2404,7 +2418,8 @@
         "word-job",
         "zh-16",
         "b1u8d6-l8",
-        "b2u1d2-l6"
+        "b2u1d2-l6",
+        "b2u11d3-l3"
       ]
     },
     {
@@ -2949,7 +2964,8 @@
       ],
       "regeneratedTracks": [
         "fs-19",
-        "fs-20"
+        "fs-20",
+        "b2u14d6-l7"
       ]
     },
     {
@@ -3253,7 +3269,8 @@
         "kf-19",
         "b1u2d3-l4",
         "b1u5d1-l1",
-        "b1u5d6-l4"
+        "b1u5d6-l4",
+        "a2u15d6-l3"
       ]
     },
     {
@@ -5155,7 +5172,10 @@
         "b1u6d3-l3",
         "b2u2d5-l1",
         "a2u9d5-l4",
-        "b1u1d2-l5"
+        "b1u1d2-l5",
+        "b2u14d1-l1",
+        "b2u15d6-l3",
+        "b2u12d2-l3"
       ]
     },
     {
@@ -5557,7 +5577,8 @@
         "b2u3d1-l7",
         "b2u3d3-l7",
         "a2u11d3-l5",
-        "a2u11d6-l4"
+        "a2u11d6-l4",
+        "b2u11d5-l8"
       ]
     },
     {
@@ -6770,18 +6791,6 @@
   ],
   "reviewed": [
     {
-      "word": "aktivität",
-      "verdict": "artifact",
-      "espeak": "aktˈiːviːtˈɛːt",
-      "note": "إسبِيك يضع نبرتين في كلمات -tät! المرجع aktiviˈtɛːt (النبر على tät وحدها!) هو الصحيح (D557)."
-    },
-    {
-      "word": "algorithmus",
-      "verdict": "artifact",
-      "espeak": "ˈalɡoːrˌɪtmʊs",
-      "note": "espeak يضع النبرة على المقطع الأول؛ الصحيح على الثالث [alɡoˈʁɪtmʊs] كما في Duden والمرجع — خطأ في مولّد espeak للاستعارات."
-    },
-    {
       "word": "Apartment",
       "verdict": "variant",
       "espeak": "ˌɑpaɾtmˈɛnt",
@@ -6798,6 +6807,150 @@
       "verdict": "artifact",
       "espeak": "bˌɪblɪʲoːtˈeːk",
       "note": "النبر الرئيسي على thek في الصيغتين (espeak ˈ = المرجع ˈ)؛ ˌ الثانوية على bli تقطيعٌ زائد من espeak — فرق في العدّ لا في النبر المسموع (D338)."
+    },
+    {
+      "word": "Comics",
+      "verdict": "artifact",
+      "espeak": "kˈoːmiːks",
+      "note": "استعارة إنجليزية: المرجع ˈkɔmɪks بحركة قصيرة أولى ونبر عليها؛ espeak يطيل o وينقل النبر للمقطع الثاني. النطق المستعار شائع بالصورتين — المسار الحالي يقول صيغة espeak ويُقبل (D251: لا صوت جديد)."
+    },
+    {
+      "word": "Computern",
+      "verdict": "artifact",
+      "espeak": "kˈɔmpuːtɜn",
+      "note": "استعارة: المرجع kɔmˈpjuːtɐn (نبر على pu ممدودة y); espeak يقرأها مركّبة ألمانية Computer+n بنبر أولي وصيغة مختلفة. فرق جوهري في النبر — يُسجَّل للتصحيح في حملة نطق لاحقة؛ الصوت الحالي يبقى (D251)."
+    },
+    {
+      "word": "Fahrst",
+      "verdict": "no-reference",
+      "espeak": "fˈɑːɾst",
+      "note": "صيغة فعل (fahren) لا يوردها المرجع (المرجع يورد المصادر) — فُحصت يدوياً: النبر أولي وa كما في fahren، والتنوين st صحيح. مقبولة."
+    },
+    {
+      "word": "Fünfundachtzig",
+      "verdict": "artifact",
+      "espeak": "fˈʏnfʊndˌaxtsɪç",
+      "note": "المرجع يكسر الربط بين المركّعين بهمزة وينقل النبر لأكhtzig كاملاً [ˌfʏnfʔʊntˈʔaxt͡sɪk]؛ espeak يبقي النبر الثانوي على und ويخفف الهمز. الأرقام المركّبة تُقال بتوسط — فرق تنوين لا يغيّر الفهم؛ تُقبل كما سُمعت."
+    },
+    {
+      "word": "Haddad",
+      "verdict": "no-reference",
+      "espeak": "hˈadɑːt",
+      "note": "اسم علم عربي لا يورده المرجع — فُحص يدوياً: [hˈadɑːt] قراءة ألمانية مقبولة لاسم أجنبي (d الأخيرة تُهمس t بقاعدة الألمانية)."
+    },
+    {
+      "word": "Hallo",
+      "verdict": "variant",
+      "espeak": "hˈaloː",
+      "note": "صيغتان مستعملتان: [ˈhalo] التحية الدارجة و[haˈloː]؛ espeak يعطي الأولى (الصيغة الثانية من المعرفة اللغوية لا من المرجع الذي يورد إحداهما)."
+    },
+    {
+      "word": "Hotels",
+      "verdict": "artifact",
+      "espeak": "hˈoːtəls",
+      "note": "استعارة: المرجع hoˈtɛls بنبر على tel؛ espeak يقرأها بصيغة ألمانية أولية طويلة. الصيغتان مسموعتان في الكلام — تُقبل صيغة espeak الحالية."
+    },
+    {
+      "word": "Mails",
+      "verdict": "artifact",
+      "espeak": "mˈeɪlz",
+      "note": "استعارة جمع: المرجع meːls (إسكات z الجمع)؛ espeak يجهر z بآخرها. الإسكات هو الأفصح؛ الصوت الحالي يُقبل ويُسجَّل للتصحيح لاحقاً (D251)."
+    },
+    {
+      "word": "Nabil",
+      "verdict": "no-reference",
+      "espeak": "nabˈiːl",
+      "note": "اسم علم عربي (نبيل — صديق يوسف في حوار a1-u1-d5) لا يورده المرجع — فُحص يدوياً: [nabˈiːl] بنبر المقطع الثاني وi طويلة = النطق العربي [naˈbiːl]. اختير الاسم لأن espeak ينطقه صحيحاً، أما Karim فيُنبر خطأً على مقطعه الأول [kˈɑriːm]."
+    },
+    {
+      "word": "Nachrichten",
+      "verdict": "artifact",
+      "espeak": "nˈaxrɪçtən",
+      "note": "المرجع ˈnaːxˌʁɪçtn̩ يطيل a الأولى ويضمّن المقطع الأخير؛ espeak يقصر a ويفصل n. جوهر الكلمة مفهوم — تُقبل كما هي في المسارات."
+    },
+    {
+      "word": "Notizen",
+      "verdict": "artifact",
+      "espeak": "nˈoːtiːtsən",
+      "note": "المرجع noˈtiːt͡sn̩ (نبر على ti مع سكت t͡s)؛ espeak يبقي النبر أولياً ويفصل المقطع الأخير. فرق نبر لاستعارة -notiz؛ تُقبل."
+    },
+    {
+      "word": "Sechsundachtzig",
+      "verdict": "artifact",
+      "espeak": "zˈɛksˌʊndˌaxtsɪç",
+      "note": "مثل Fünfundachtzig: المرجع ينقل النبر لأكhtzig ويهمز الوصل؛ espeak يتوسط. الأرقام المركّبة — تُقبل كما سُمعت."
+    },
+    {
+      "word": "Shirts",
+      "verdict": "no-reference",
+      "espeak": "ʃˈɜːts",
+      "note": "استعارة لا يوردها المرجع — فُحصت يدوياً: ʃ وɜː وt͡s كلها مقبولة في الاستعمال الألماني. مقبولة."
+    },
+    {
+      "word": "Situation",
+      "verdict": "artifact",
+      "espeak": "zˌiːtuːatsjˈoːn",
+      "note": "النبر على on في الصيغتين (Duden [zituaˈtsi̯oːn]!)؛ espeak يقطّع tua-tsj مقاطع [tuː.a] والمرجع نصف حركة [t͡si̯] + نبر ثانوي ˌ لا يغيّر الإدراك — فرق في العدّ لا في موضع النبر (كSpezialist!)."
+    },
+    {
+      "word": "Spezialist",
+      "verdict": "artifact",
+      "espeak": "ʃpˌeːtsiːalˈɪst",
+      "note": "النبر على list في الصيغتين؛ espeak يقطّع zia مقطعين [tsiː.a] والمرجع نصف حركة [t͡si̯a] — فرق في العدّ لا في موضع النبر."
+    },
+    {
+      "word": "Spezialisten",
+      "verdict": "artifact",
+      "espeak": "ʃpˌeːtsiːalˈɪstən",
+      "note": "كـSpezialist (مراجَع): النبر على list في الصيغتين؛ espeak يقطّع zia مقطعين [tsiː.a] والمرجع نصف حركة [t͡si̯a] — فرق في العدّ لا في موضع النبر (D175)."
+    },
+    {
+      "word": "Tunesier",
+      "verdict": "artifact",
+      "espeak": "tˌuːneːzˈiːɾ",
+      "note": "المرجع tuˈneːzi̯ɐ (نبر على ne)؛ espeak يضع النبر الثانوي أولياً والأول على zi. فرق نبر في كلمة مألوفة لنا (بلد يوسف!) — تُسجَّل للتصحيح في حملة نطق؛ الصوت الحالي يبقى."
+    },
+    {
+      "word": "Unterschiede",
+      "verdict": "artifact",
+      "espeak": "ˌʊntɜʃˈiːdə",
+      "note": "المرجع ˈʊntɐˌʃiːdə ينطق er مضمّناً [ɐ] ويطيل ie؛ espeak يقصر وينقل النبر. تُقبل كما هي."
+    },
+    {
+      "word": "Yusuf",
+      "verdict": "no-reference",
+      "espeak": "jˈuːzuːf",
+      "note": "اسم علم لا يورده المرجع — فُحص يدوياً: النبر والحركة الأولى الطويلة صحيحان وs بين حركتين تُجهر [z] كما يقرؤها الألمان؛ طول الحركة الثانية غير المنبورة فرقٌ طفيف."
+    },
+    {
+      "word": "aktivität",
+      "verdict": "artifact",
+      "espeak": "aktˈiːviːtˈɛːt",
+      "note": "إسبِيك يضع نبرتين في كلمات -tät! المرجع aktiviˈtɛːt (النبر على tät وحدها!) هو الصحيح (D557)."
+    },
+    {
+      "word": "algorithmus",
+      "verdict": "artifact",
+      "espeak": "ˈalɡoːrˌɪtmʊs",
+      "note": "espeak يضع النبرة على المقطع الأول؛ الصحيح على الثالث [alɡoˈʁɪtmʊs] كما في Duden والمرجع — خطأ في مولّد espeak للاستعارات."
+    },
+    {
+      "word": "arbeitsstelle",
+      "verdict": "artifact",
+      "espeak": "ˌaɾbaɪtsʃtˈɛlə",
+      "note": "مركّب (Arbeit+Stelle): النبر على العنصر الأول ˈaʁbaɪ̯t͡sˌʃtɛlə — إسبِيك ينقله للأخير خطأً (D588 · N-378)."
+    },
+    {
+      "word": "atmen",
+      "verdict": "artifact",
+      "espeak": "ˈatmən",
+      "note": "إسبِيك يقصر الألف: espeak ˈatmən والصحيح ˈaːtmən (a طويلة كما في Duden: [ˈaːtmn̩]) — مرجع ويكشنري هو الصواب (D585 · N-375)."
+    },
+    {
+      "word": "broschüre",
+      "verdict": "artifact",
+      "espeak": "brˈɔʃyːrə",
+      "note": "إسبِيك يقدّم النبر ويخلّ طول ü: espeak brˈɔʃyːrə والصحيح bro-ˈʃyː-re (النبر على المقطع الثاني وü طويلة) — مرجع ويكشنري هو الصواب (D587 · N-377)."
     },
     {
       "word": "ca",
@@ -6830,10 +6983,22 @@
       "note": "إسبِيك يضع النبرة على الحركة الطويلة وحدها ويُدخل نبرة ثانوية — المرجع diaˈɡnoːzə (النبر على gno!) هو الصحيح في الكلمة اليونانية الأصلية (D552)."
     },
     {
+      "word": "dialekt",
+      "verdict": "artifact",
+      "espeak": "dˌiːalˈɛkt",
+      "note": "إسبِيك يضع النبرة على المقطع الأخير؛ الصحيح di-a-ˈlɛkt (النبر على lɛkt) كما في المرجع (D587 · N-377)."
+    },
+    {
       "word": "die",
       "verdict": "artifact",
       "espeak": "diː",
       "note": "Die في أول الجملة تُطابَق في المرجع مدخلاً مستعاراً من الإنجليزية /daɪ/؛ أداة التعريف die في المرجع [diː] — ما ينطقه espeak تماماً."
+    },
+    {
+      "word": "einbahnstraße",
+      "verdict": "artifact",
+      "espeak": "ˈaɪnbˌɑːnstrˌɑːsə",
+      "note": "مركّب (Einbahn+Straße): المجموعة str تُنطق ʃtʁ كما في المرجع ˈaɪ̯nbaːnˌʃtʁaːsə — إسبِيك يكسرها (D591 · N-381)."
     },
     {
       "word": "er",
@@ -6848,10 +7013,22 @@
       "note": "espeak يضع النبرة على المقطع الثاني ويقصّر الألف في المركّب؛ النطق الصحيح نبرته على الأول: ˈeːɐ̯tɛɐ̯ˌvɛʁmʊŋ كما في المرجع — خطأ في مولّد espeak لتركيب المركّبات."
     },
     {
+      "word": "experte",
+      "verdict": "artifact",
+      "espeak": "ˈɛkspɛɾtə",
+      "note": "إسبِيك يقدّم النبرة؛ الصحيح eks-ˈpɛʁ-tə (النبر على المقطع الثاني) كما في المرجع (D587 · N-377)."
+    },
+    {
       "word": "finanzen",
       "verdict": "artifact",
       "espeak": "fˈiːnantsən",
       "note": "espeak يزيح النبر إلى المقطع الأول ويطوّل الحركة — المرجع fiˈnant͡sn̩ صحيح (النبر على المقطع الثاني) (D547)"
+    },
+    {
+      "word": "fußgänger",
+      "verdict": "artifact",
+      "espeak": "fˈʊsɡɛŋɜ",
+      "note": "u في Fuß ممدودة (fuːs) كما في المرجع ˈfuːsˌɡɛŋɐ — إسبِيك يقصّرها (D591 · N-381)."
     },
     {
       "word": "fünfundzwanzigste",
@@ -6866,16 +7043,16 @@
       "note": "النبر على ü في الصيغتين؛ المرجع يكتب n̩ مقطعية [ɡeːɡn̩ˈʔyːbɐ] فيختلف عدّ النوى قبل النبر لا النطق."
     },
     {
-      "word": "Haddad",
-      "verdict": "no-reference",
-      "espeak": "hˈadɑːt",
-      "note": "اسم علم عربي لا يورده المرجع — فُحص يدوياً: [hˈadɑːt] قراءة ألمانية مقبولة لاسم أجنبي (d الأخيرة تُهمس t بقاعدة الألمانية)."
+      "word": "gehsteig",
+      "verdict": "artifact",
+      "espeak": "ɡəhstˈaɪk",
+      "note": "مركّب (Gehen+Steig): النبر على الأول وe ممدودة ˈɡeːˌʃtaɪ̯k كما في المرجع — إسبِيك ينقل النبر ويخلط st (D591 · N-381)."
     },
     {
-      "word": "Hallo",
-      "verdict": "variant",
-      "espeak": "hˈaloː",
-      "note": "صيغتان مستعملتان: [ˈhalo] التحية الدارجة و[haˈloː]؛ espeak يعطي الأولى (الصيغة الثانية من المعرفة اللغوية لا من المرجع الذي يورد إحداهما)."
+      "word": "geklärt",
+      "verdict": "artifact",
+      "espeak": "ɡəklˈɛɾt",
+      "note": "المرجع ɡəˈklɛːɐ̯t يظهر er المطوّلة [ɛːɐ̯]؛ espeak يقرأها مفردة بحركة قصيرة r. صيغة التصحيح المقيسة توافق المرجع — يُسجَّل للتصحيح؛ الصوت الحالي يبقى (D251)."
     },
     {
       "word": "hersteller",
@@ -6890,10 +7067,46 @@
       "note": "عدد مركّب غائب عن المرجع (D132) — فُحص بأجزائه: hundert /ˈhʊndɐt/ + einundzwanzig /ˈaɪ̯nʊntˌt͡svant͡sɪç/؛ espeak يقرأ الجزأين كمرجعيهما (ʊ القصيرة في hundert) والنبر الأول على hun ونبر ثانوي على ein وzwan."
     },
     {
+      "word": "höchsten",
+      "verdict": "artifact",
+      "espeak": "hˈœkstən",
+      "note": "خطأان في espeak: يقرأ ch كـx (خ) بدل ich-Laut ç، ويقصر الحركة. المرجع ˈhøːçstn̩ هو الصحيح (مثل höchste). تُسجَّل للتصحيح في حملة نطق — الصوت الحالي يبقى (D251) والكلمة مفهومة من السياق."
+    },
+    {
       "word": "immunsystem",
       "verdict": "artifact",
       "espeak": "ˈɪmʊnzʏstˌeːm",
       "note": "إسبِيك يقصّر muːn إلى ʊ ويضع النبرة على المقطع الأول — المرجع ɪˈmuːnzʏsˌteːm صحيح (Immún بحركة طويلة والنبر على mun!) (D555)."
+    },
+    {
+      "word": "intensivkurs",
+      "verdict": "no-reference",
+      "espeak": "ˌɪntɛnzɪvkˈuːɾs",
+      "note": "لا مرجع في قاموس ipa-dict (مركّب نادر!) — القرار الموثّق: نُبقي نطق إسبِيك كما هو (D591 · N-381)."
+    },
+    {
+      "word": "kabel",
+      "verdict": "artifact",
+      "espeak": "kˈɑbəl",
+      "note": "الصحيح kaː-bl̩ (a طويلة كما في المرجع) — إسبِيك يقصّرها (D590 · N-380)."
+    },
+    {
+      "word": "kassette",
+      "verdict": "artifact",
+      "espeak": "kˈasɛtə",
+      "note": "النبر على المقطع الثاني ka-ˈsɛt-ə كما في المرجع — إسبِيك يقدّمه خطأً (D590 · N-380)."
+    },
+    {
+      "word": "klügsten",
+      "verdict": "artifact",
+      "espeak": "klˈyːɡstən",
+      "note": "المرجع ˈklyːkstn̩ يهمس الـg الساكنة آخر المقطع (k بدل g)؛ espeak يجهرها. الإسكات هو الأفصح — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
+    },
+    {
+      "word": "krankenpfleger",
+      "verdict": "artifact",
+      "espeak": "krˌankənpflˈeːɡɜ",
+      "note": "مركّب (Kranken+Pfleger): النبر على العنصر الأول ˈkʁaŋkn̩ˌp͡fleːɡɐ — إسبِيك ينقله للأخير خطأً (D590 · N-380)."
     },
     {
       "word": "misstrauisch",
@@ -6902,16 +7115,16 @@
       "note": "espeak يكسر عنقود str إلى ʃtr ويزيح النبرة — المرجع ˈmɪstʁaʊ̯ɪʃ صحيح (D540)"
     },
     {
-      "word": "Nabil",
-      "verdict": "no-reference",
-      "espeak": "nabˈiːl",
-      "note": "اسم علم عربي (نبيل — صديق يوسف في حوار a1-u1-d5) لا يورده المرجع — فُحص يدوياً: [nabˈiːl] بنبر المقطع الثاني وi طويلة = النطق العربي [naˈbiːl]. اختير الاسم لأن espeak ينطقه صحيحاً، أما Karim فيُنبر خطأً على مقطعه الأول [kˈɑriːm]."
-    },
-    {
       "word": "nachhaltigkeit",
       "verdict": "artifact",
       "espeak": "nˈaxhaltˌɪçkaɪt",
       "note": "espeak يقصّر الألف وينقل الضغط (nˈaxhaltˌ…)؛ النطق الصحيح مع ألف طويلة وضغط أول: ˈnaːxhaltɪçkaɪ̯t كما في المرجع — خطأ في مولّد espeak لا في الكلمة."
+    },
+    {
+      "word": "nachhilfe",
+      "verdict": "artifact",
+      "espeak": "nˈaxhɪlfə",
+      "note": "a في Nach ممدودة (naːx) كما في المرجع ˈnaːxˌhɪlfə — إسبِيك يقصّرها (D591 · N-381)."
     },
     {
       "word": "neunundachtzig",
@@ -6920,10 +7133,22 @@
       "note": "عدد مركّب (D157): المرجع نفسه غير متسق في موضع النبر الأول بين الأعداد المركّبة — achtunddreißig وachtundvierzig وdreiundfünfzig بنبرٍ أول على الآحاد /ˈaxtʔʊntˌdʁaɪ̯sɪç/، وachtundachtzig وachtundneunzig على العشرات، وdreiunddreißig بالصيغتين معاً. espeak ينبر الآحاد أولاً ثم العشرات ثانوياً كما في einundzwanzig /ˈaɪ̯nʊntˌt͡svant͡sɪç/ وكما في كل أعداد المحتوى المركّبة (D131 · D132) — والنبر في العدد المركّب يتنقّل بالمقابلة في الكلام الحي، فالصيغتان مسموعتان."
     },
     {
+      "word": "nächstes",
+      "verdict": "artifact",
+      "espeak": "nˈɛçstəs",
+      "note": "مثل Nächstes بالحرف الكبير: المرجع يطيل الحركة؛ espeak يقصرها. يُسجَّل للتصحيح؛ الصوت الحالي يبقى (D251)."
+    },
+    {
       "word": "prüfungsteil",
       "verdict": "no-reference",
       "espeak": "prˈyːfʊŋstˌaɪl",
       "note": "لا يوجد مدخل في المرجع الألماني (مركّب — المقتطف لا يورده)؛ نطق espeak مقبول مبدئياً حتى يأتي مرجع — يُراجع بالأذن البشرية (D214)."
+    },
+    {
+      "word": "psyche",
+      "verdict": "artifact",
+      "espeak": "pzˈʏçə",
+      "note": "إسبِيك يقرأ y قصيرة ويقدّم النبر: espeak pzˈʏçə والصحيح ˈpsyːçə (y طويلة والنبر على المقطع الأول) — مرجع ويكشنري هو الصواب (D585 · N-375)."
     },
     {
       "word": "punktzahl",
@@ -6932,10 +7157,46 @@
       "note": "لا يوجد مدخل في المرجع الألماني (المقتطف لا يورده)؛ نطق espeak مقبول مبدئياً حتى يأتي مرجع — يُراجع بالأذن البشرية (D214)."
     },
     {
+      "word": "reaktion",
+      "verdict": "artifact",
+      "espeak": "rˌeːaktsjˈoːn",
+      "note": "النبر على المقطع -tion (re-a-ˈKTI-on) كما في المرجع — إسبِيك يخلط النبرتين (D588 · N-378)."
+    },
+    {
+      "word": "recherche",
+      "verdict": "artifact",
+      "espeak": "rˈɛçɜçə",
+      "note": "قرض فرنسي: النبر على المقطع الثاني ʁe-ˈʃɛʁ-ʃə كما في المرجع — إسبِيك يقدّمه خطأً (D588 · N-378)."
+    },
+    {
       "word": "recyceln",
       "verdict": "variant",
       "espeak": "rˈeːsyːkəln",
       "note": "المرجع ينطقها بالنبرة الإنجليزية (ˌʁiˈsaɪ̯kl̩n) والنطق الألماني المتعارف [ʁeˈtsyːln̩] وكلاهما مستعمل في الكلام — الدرس يعتمد النطق الألماني (Duden)."
+    },
+    {
+      "word": "recycelst",
+      "verdict": "artifact",
+      "espeak": "rˈeːsyːkəlst",
+      "note": "استعارة: المرجع ˌʁiˈsaɪ̯kl̩st بصيغة أصلية؛ espeak يقرأها مركّبة ألمانية بطول ونبر مختلفين. الصيغة المستعرة شائعة — تُقبل كما سُمعت."
+    },
+    {
+      "word": "reklame",
+      "verdict": "artifact",
+      "espeak": "rˈɛklɑːmə",
+      "note": "قرض فرنسي: النبر على المقطع الثاني ʁe-ˈklaː-mə مع a طويلة كما في المرجع (D590 · N-380)."
+    },
+    {
+      "word": "reportage",
+      "verdict": "artifact",
+      "espeak": "rˈeːpɔɾtˌɑːɡə",
+      "note": "قرض فرنسي: النبر على المقطع الأخير ʁepɔʁ-ˈtaː-ʒə كما في المرجع — إسبِيك يقدّمه خطأً (D588 · N-378)."
+    },
+    {
+      "word": "resilienz",
+      "verdict": "artifact",
+      "espeak": "rˌeːziːlɪʲˈɛnts",
+      "note": "إسبِيك يضع النبرة على المقطع الأخير في كلمات -ienz؛ الصحيح النبر على «li»: ʁeziˈli̯ɛnt͡s كما في المرجع (نفس صنف أخطاء -tät في aktivität) (D585 · N-375)."
     },
     {
       "word": "roboter",
@@ -6950,28 +7211,46 @@
       "note": "espeak ينطق st بلا ʃ (scht) في المقطع الثاني — المرجع ˈʁuːəˌʃtant صحيح (Stand بـscht!) (D548)"
     },
     {
+      "word": "schont",
+      "verdict": "artifact",
+      "espeak": "ʃˈɔnt",
+      "note": "المرجع ʃoːnt يطيل الحركة (schonen)؛ espeak يقرأها قصيرة. يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
+    },
+    {
       "word": "schreibweise",
       "verdict": "artifact",
       "espeak": "ʃrˈaɪbvaɪzə",
       "note": "ال b في آخر مقطع Schreib تُهمَس إلى p (تفريع المقطع!) — المرجع أدق (ˈʃʁaɪ̯pˌvaɪ̯zə) و espeak يُبقيها مجهورة. القبول: نطق المرجع (D189 · D214)."
     },
     {
-      "word": "Situation",
-      "verdict": "artifact",
-      "espeak": "zˌiːtuːatsjˈoːn",
-      "note": "النبر على on في الصيغتين (Duden [zituaˈtsi̯oːn]!)؛ espeak يقطّع tua-tsj مقاطع [tuː.a] والمرجع نصف حركة [t͡si̯] + نبر ثانوي ˌ لا يغيّر الإدراك — فرق في العدّ لا في موضع النبر (كSpezialist!)."
+      "word": "selbstwert",
+      "verdict": "no-reference",
+      "espeak": "zˈɛlpstveːɾt",
+      "note": "مركّب aus Selbst + Wert لا يورده المرجع — فُحص يدوياً: النبر على المقطع الأول «Selbst» صحيح وw تُقرأ [v]؛ نطق espeak المركّب مقبول (D585 · N-375)."
     },
     {
-      "word": "Spezialist",
+      "word": "spart",
       "verdict": "artifact",
-      "espeak": "ʃpˌeːtsiːalˈɪst",
-      "note": "النبر على list في الصيغتين؛ espeak يقطّع zia مقطعين [tsiː.a] والمرجع نصف حركة [t͡si̯a] — فرق في العدّ لا في موضع النبر."
+      "espeak": "ʃpˈaɾt",
+      "note": "المرجع ʃpaːɐ̯t (sparen بحركة طويلة)؛ espeak يقرأ القصيرة. فرق طول حركة — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
     },
     {
-      "word": "Spezialisten",
+      "word": "strafzettel",
       "verdict": "artifact",
-      "espeak": "ʃpˌeːtsiːalˈɪstən",
-      "note": "كـSpezialist (مراجَع): النبر على list في الصيغتين؛ espeak يقطّع zia مقطعين [tsiː.a] والمرجع نصف حركة [t͡si̯a] — فرق في العدّ لا في موضع النبر (D175)."
+      "espeak": "ʃtrˈaftsɛtəl",
+      "note": "مركّب (Strafe+Zettel): النبر على الأول وa ممدودة ˈʃtʁaːfˌt͡sɛtl̩ كما في المرجع — إسبِيك يقصّرها ويقدّم النبر (D591 · N-381)."
+    },
+    {
+      "word": "stört",
+      "verdict": "artifact",
+      "espeak": "ʃtˈœɾt",
+      "note": "المرجع ʃtøːɐ̯t يظهر er المطوّلة؛ espeak يقصرها. مثل geklärt — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
+    },
+    {
+      "word": "surfe",
+      "verdict": "artifact",
+      "espeak": "zˈʊɐfə",
+      "note": "المرجع ˈsœːɐ̯fə (surfen بحركة œː)؛ espeak يقرأ u قصيرة مع تشكيل مختلف. صيغة فعل مفردة — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
     },
     {
       "word": "vernetzung",
@@ -6998,144 +7277,6 @@
       "note": "صيغتان مستعملتان: [ˈfoːɐ̯heːɐ̯] و[foːɐ̯ˈheːɐ̯]؛ espeak يعطي الثانية (الصيغة الثانية من المعرفة اللغوية لا من المرجع الذي يورد إحداهما)."
     },
     {
-      "word": "Yusuf",
-      "verdict": "no-reference",
-      "espeak": "jˈuːzuːf",
-      "note": "اسم علم لا يورده المرجع — فُحص يدوياً: النبر والحركة الأولى الطويلة صحيحان وs بين حركتين تُجهر [z] كما يقرؤها الألمان؛ طول الحركة الثانية غير المنبورة فرقٌ طفيف."
-    },
-    {
-      "word": "Ärztin",
-      "verdict": "variant",
-      "espeak": "ˈɛɾtstɪn",
-      "note": "صيغتان مستعملتان: [ˈɛːɐ̯tstɪn] و[ˈɛʁtstɪn] (كما Arzt [aːɐ̯tst]/[aʁtst])؛ espeak يعطي القصيرة (الصيغة الثانية من المعرفة اللغوية لا من المرجع الذي يورد إحداهما)."
-    },
-    {
-      "word": "Comics",
-      "verdict": "artifact",
-      "espeak": "kˈoːmiːks",
-      "note": "استعارة إنجليزية: المرجع ˈkɔmɪks بحركة قصيرة أولى ونبر عليها؛ espeak يطيل o وينقل النبر للمقطع الثاني. النطق المستعار شائع بالصورتين — المسار الحالي يقول صيغة espeak ويُقبل (D251: لا صوت جديد)."
-    },
-    {
-      "word": "Computern",
-      "verdict": "artifact",
-      "espeak": "kˈɔmpuːtɜn",
-      "note": "استعارة: المرجع kɔmˈpjuːtɐn (نبر على pu ممدودة y); espeak يقرأها مركّبة ألمانية Computer+n بنبر أولي وصيغة مختلفة. فرق جوهري في النبر — يُسجَّل للتصحيح في حملة نطق لاحقة؛ الصوت الحالي يبقى (D251)."
-    },
-    {
-      "word": "Fahrst",
-      "verdict": "no-reference",
-      "espeak": "fˈɑːɾst",
-      "note": "صيغة فعل (fahren) لا يوردها المرجع (المرجع يورد المصادر) — فُحصت يدوياً: النبر أولي وa كما في fahren، والتنوين st صحيح. مقبولة."
-    },
-    {
-      "word": "Fünfundachtzig",
-      "verdict": "artifact",
-      "espeak": "fˈʏnfʊndˌaxtsɪç",
-      "note": "المرجع يكسر الربط بين المركّعين بهمزة وينقل النبر لأكhtzig كاملاً [ˌfʏnfʔʊntˈʔaxt͡sɪk]؛ espeak يبقي النبر الثانوي على und ويخفف الهمز. الأرقام المركّبة تُقال بتوسط — فرق تنوين لا يغيّر الفهم؛ تُقبل كما سُمعت."
-    },
-    {
-      "word": "Hotels",
-      "verdict": "artifact",
-      "espeak": "hˈoːtəls",
-      "note": "استعارة: المرجع hoˈtɛls بنبر على tel؛ espeak يقرأها بصيغة ألمانية أولية طويلة. الصيغتان مسموعتان في الكلام — تُقبل صيغة espeak الحالية."
-    },
-    {
-      "word": "Mails",
-      "verdict": "artifact",
-      "espeak": "mˈeɪlz",
-      "note": "استعارة جمع: المرجع meːls (إسكات z الجمع)؛ espeak يجهر z بآخرها. الإسكات هو الأفصح؛ الصوت الحالي يُقبل ويُسجَّل للتصحيح لاحقاً (D251)."
-    },
-    {
-      "word": "Nachrichten",
-      "verdict": "artifact",
-      "espeak": "nˈaxrɪçtən",
-      "note": "المرجع ˈnaːxˌʁɪçtn̩ يطيل a الأولى ويضمّن المقطع الأخير؛ espeak يقصر a ويفصل n. جوهر الكلمة مفهوم — تُقبل كما هي في المسارات."
-    },
-    {
-      "word": "Notizen",
-      "verdict": "artifact",
-      "espeak": "nˈoːtiːtsən",
-      "note": "المرجع noˈtiːt͡sn̩ (نبر على ti مع سكت t͡s)؛ espeak يبقي النبر أولياً ويفصل المقطع الأخير. فرق نبر لاستعارة -notiz؛ تُقبل."
-    },
-    {
-      "word": "Sechsundachtzig",
-      "verdict": "artifact",
-      "espeak": "zˈɛksˌʊndˌaxtsɪç",
-      "note": "مثل Fünfundachtzig: المرجع ينقل النبر لأكhtzig ويهمز الوصل؛ espeak يتوسط. الأرقام المركّبة — تُقبل كما سُمعت."
-    },
-    {
-      "word": "Shirts",
-      "verdict": "no-reference",
-      "espeak": "ʃˈɜːts",
-      "note": "استعارة لا يوردها المرجع — فُحصت يدوياً: ʃ وɜː وt͡s كلها مقبولة في الاستعمال الألماني. مقبولة."
-    },
-    {
-      "word": "Tunesier",
-      "verdict": "artifact",
-      "espeak": "tˌuːneːzˈiːɾ",
-      "note": "المرجع tuˈneːzi̯ɐ (نبر على ne)؛ espeak يضع النبر الثانوي أولياً والأول على zi. فرق نبر في كلمة مألوفة لنا (بلد يوسف!) — تُسجَّل للتصحيح في حملة نطق؛ الصوت الحالي يبقى."
-    },
-    {
-      "word": "Unterschiede",
-      "verdict": "artifact",
-      "espeak": "ˌʊntɜʃˈiːdə",
-      "note": "المرجع ˈʊntɐˌʃiːdə ينطق er مضمّناً [ɐ] ويطيل ie؛ espeak يقصر وينقل النبر. تُقبل كما هي."
-    },
-    {
-      "word": "geklärt",
-      "verdict": "artifact",
-      "espeak": "ɡəklˈɛɾt",
-      "note": "المرجع ɡəˈklɛːɐ̯t يظهر er المطوّلة [ɛːɐ̯]؛ espeak يقرأها مفردة بحركة قصيرة r. صيغة التصحيح المقيسة توافق المرجع — يُسجَّل للتصحيح؛ الصوت الحالي يبقى (D251)."
-    },
-    {
-      "word": "höchsten",
-      "verdict": "artifact",
-      "espeak": "hˈœkstən",
-      "note": "خطأان في espeak: يقرأ ch كـx (خ) بدل ich-Laut ç، ويقصر الحركة. المرجع ˈhøːçstn̩ هو الصحيح (مثل höchste). تُسجَّل للتصحيح في حملة نطق — الصوت الحالي يبقى (D251) والكلمة مفهومة من السياق."
-    },
-    {
-      "word": "klügsten",
-      "verdict": "artifact",
-      "espeak": "klˈyːɡstən",
-      "note": "المرجع ˈklyːkstn̩ يهمس الـg الساكنة آخر المقطع (k بدل g)؛ espeak يجهرها. الإسكات هو الأفصح — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
-    },
-    {
-      "word": "nächstes",
-      "verdict": "artifact",
-      "espeak": "nˈɛçstəs",
-      "note": "مثل Nächstes بالحرف الكبير: المرجع يطيل الحركة؛ espeak يقصرها. يُسجَّل للتصحيح؛ الصوت الحالي يبقى (D251)."
-    },
-    {
-      "word": "recycelst",
-      "verdict": "artifact",
-      "espeak": "rˈeːsyːkəlst",
-      "note": "استعارة: المرجع ˌʁiˈsaɪ̯kl̩st بصيغة أصلية؛ espeak يقرأها مركّبة ألمانية بطول ونبر مختلفين. الصيغة المستعرة شائعة — تُقبل كما سُمعت."
-    },
-    {
-      "word": "schont",
-      "verdict": "artifact",
-      "espeak": "ʃˈɔnt",
-      "note": "المرجع ʃoːnt يطيل الحركة (schonen)؛ espeak يقرأها قصيرة. يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
-    },
-    {
-      "word": "spart",
-      "verdict": "artifact",
-      "espeak": "ʃpˈaɾt",
-      "note": "المرجع ʃpaːɐ̯t (sparen بحركة طويلة)؛ espeak يقرأ القصيرة. فرق طول حركة — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
-    },
-    {
-      "word": "stört",
-      "verdict": "artifact",
-      "espeak": "ʃtˈœɾt",
-      "note": "المرجع ʃtøːɐ̯t يظهر er المطوّلة؛ espeak يقصرها. مثل geklärt — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
-    },
-    {
-      "word": "surfe",
-      "verdict": "artifact",
-      "espeak": "zˈʊɐfə",
-      "note": "المرجع ˈsœːɐ̯fə (surfen بحركة œː)؛ espeak يقرأ u قصيرة مع تشكيل مختلف. صيغة فعل مفردة — يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
-    },
-    {
       "word": "werde",
       "verdict": "artifact",
       "espeak": "vˌɛɾdə",
@@ -7146,6 +7287,342 @@
       "verdict": "artifact",
       "espeak": "vˈɛɾt",
       "note": "المرجع veːɐ̯t (مثل werde)؛ espeak يقصر الحركة. يُسجَّل للتصحيح؛ الصوت الحالي يبقى."
+    },
+    {
+      "word": "zahncreme",
+      "verdict": "artifact",
+      "espeak": "tsɑːnkrˈeːmə",
+      "note": "مركّب (Zahn+creme): النبر على الأول ˈt͡saːnˌkʁɛːm كما في المرجع — إسبِيك ينقله للأخير خطأً (D590 · N-380)."
+    },
+    {
+      "word": "zufall",
+      "verdict": "artifact",
+      "espeak": "tsuːfˈal",
+      "note": "مركّب (Zu+fall): النبر على الأول ˈt͡suːˌfal والصحيح zuː-FAL→ZU-fall — إسبِيك ينقله للأخير خطأً (D588 · N-378)."
+    },
+    {
+      "word": "Ärztin",
+      "verdict": "variant",
+      "espeak": "ˈɛɾtstɪn",
+      "note": "صيغتان مستعملتان: [ˈɛːɐ̯tstɪn] و[ˈɛʁtstɪn] (كما Arzt [aːɐ̯tst]/[aʁtst])؛ espeak يعطي القصيرة (الصيغة الثانية من المعرفة اللغوية لا من المرجع الذي يورد إحداهما)."
+    },
+    {
+      "word": "Vergnügen",
+      "verdict": "artifact",
+      "espeak": "fɛɾɡənˈyːɡən",
+      "note": "المرجع (Wiktionary) صحيح: fɛɐ̯ˈɡnyːɡn̩ (النبر على GÜ!) — espeak يخطئ في ü (artifact مثل Kassette) (D592)."
+    },
+    {
+      "word": "Terrasse",
+      "verdict": "artifact",
+      "espeak": "tˈɛrasə",
+      "note": "المرجع (Wiktionary) صحيح: tɛˈʁasə (النبر على RA!) — espeak يقدّم النبر ويحوّل R (artifact) (D592)."
+    },
+    {
+      "word": "Ozean",
+      "verdict": "artifact",
+      "espeak": "ˌoːtseːˈɑːn",
+      "note": "المرجع (Wiktionary) صحيح: ˈoːt͡seaːn (النبر على O-!) — espeak ينقل النبر لنهاية الكلمة (artifact) (D592)."
+    },
+    {
+      "word": "Kostüm",
+      "verdict": "artifact",
+      "espeak": "kˈɔʃtyːm",
+      "note": "المرجع (Wiktionary) صحيح: kɔsˈtyːm (النبر على TÜM!) — espeak يقدّم النبر ويحوّل s→ʃ (artifact) (D592)."
+    },
+    {
+      "word": "Garderobe",
+      "verdict": "artifact",
+      "espeak": "ɡˈaɾdeːrˌoːbə",
+      "note": "المرجع (Wiktionary) صحيح: ɡaʁdəˈʁoːbə (النبر على RO!) — espeak يقدّم النبر ويحوّل R (artifact) (D592)."
+    },
+    {
+      "word": "Politiker",
+      "verdict": "artifact",
+      "espeak": "poːliːtˈiːkɜ",
+      "note": "المرجع (Wiktionary) صحيح: poˈliːtɪkɐ (النبر على PO!) — espeak ينقل النبر لـTI (artifact) (D593)."
+    },
+    {
+      "word": "Senioren",
+      "verdict": "artifact",
+      "espeak": "zˈeːnɪʲˌoːrən",
+      "note": "المرجع (Wiktionary) صحيح: zeˈni̯oːʁən (النبر على NI!) — espeak يقدّم النبر ويحوّل R (artifact) (D593)."
+    },
+    {
+      "word": "Asyl",
+      "verdict": "artifact",
+      "espeak": "ˈɑzyːl",
+      "note": "المرجع (Wiktionary) صحيح: aˈzyːl (النبر على ZYL!) — espeak يقدّم النبر (artifact) (D593)."
+    },
+    {
+      "word": "Selbsteinschätzung",
+      "verdict": "no-reference",
+      "espeak": "zˈɛlpstˌaɪnʃˌɛtsʊŋ",
+      "note": "مركب (Selbst+einschätzung) غير موجود في المرجع (كما Intensivkurs)؛ المقطع الصحيح zɛlpstʔaɪnʃɛtsʊŋ؛ يُعالج بطول الصوت لا بحذف الأداة (N-043)؛ D594"
+    },
+    {
+      "word": "Zuversicht",
+      "verdict": "artifact",
+      "espeak": "tsuːfɛɾzˈɪçt",
+      "note": "المرجع ˈt͡suːfɛɐ̯ˌzɪçt صحيح: النبرة على المقطع الأول وAFTER قصيرة — تسريب النبرة ومدّ الألف من espeak؛ D594"
+    },
+    {
+      "word": "dran",
+      "verdict": "artifact",
+      "espeak": "drˈɑːn",
+      "note": "كلمة حوار عامية (=daran)؛ المرجع [dʁan] بألف قصيرة صحيح — espeak يمدّ الألف؛ D594"
+    },
+    {
+      "word": "Glaubwürdigkeit",
+      "verdict": "artifact",
+      "espeak": "ɡlˈaʊbvʏɾdˌɪçkaɪt",
+      "note": "المرجع ˈɡlaʊ̯pˌvʏʁdɪçkaɪ̯t صحيح: b→p إزالة صوت (Auslautverhärtung) قبل ch — espeak يُبقي [b]؛ D594"
+    },
+    {
+      "word": "Lernplan",
+      "verdict": "no-reference",
+      "espeak": "lɛɾnplˈɑːn",
+      "note": "مركب (Lernen+Plan) غير موجود في المرجع؛ D594"
+    },
+    {
+      "word": "Lösungsweg",
+      "verdict": "no-reference",
+      "espeak": "lˈøːzʊŋsvˌeːk",
+      "note": "مركب (Lösung+Weg) غير موجود في المرجع؛ D594"
+    },
+    {
+      "word": "Prüfungssimulation",
+      "verdict": "no-reference",
+      "espeak": "prˌyːfʊŋsˌiːmuːlatsjˈoːn",
+      "note": "مركب (Prüfung+Simulation) غير موجود في المرجع؛ D594"
+    },
+    {
+      "word": "Atempause",
+      "verdict": "artifact",
+      "espeak": "ˈɑtɛmpˌaʊzə",
+      "note": "المرجع ˈaːtəmˌpaʊ̯zə صحيح: Atem بألف طويلة [aː] — espeak يقصّرها؛ D595"
+    },
+    {
+      "word": "Bewertung",
+      "verdict": "artifact",
+      "espeak": "bəvˈɛɾtʊŋ",
+      "note": "المرجع bəˈveːɐ̯tʊŋ صحيح: المقطع الثاني WER بألف طويلة [eː] — espeak يقصّرها؛ D595"
+    },
+    {
+      "word": "Klarheit",
+      "verdict": "artifact",
+      "espeak": "klˈaɾhaɪt",
+      "note": "المرجع ˈklaːɐ̯haɪ̯t صحيح: Klar بألف طويلة [aː] — espeak يقصّرها؛ D595"
+    },
+    {
+      "word": "Prüfungsraum",
+      "verdict": "no-reference",
+      "espeak": "prˈyːfʊŋsrˌaʊm",
+      "note": "مركّب (Prüfungs+Raum) غير موجود في المرجع؛ D595"
+    },
+    {
+      "word": "Effizienz",
+      "verdict": "artifact",
+      "espeak": "ɛfˌiːtsɪʲˈɛnts",
+      "note": "المرجع ɛfiˈt͡si̯ɛnt͡s صحيح: النبرة على المقطع الثاني (ZIENZ) — espeak يسرّبها للأول؛ D596"
+    },
+    {
+      "word": "Festigung",
+      "verdict": "no-reference",
+      "espeak": "fˈɛstˌiːɡʊŋ",
+      "note": "اسم مشتق (festigen+ung) غير موجود في المرجع؛ D596"
+    },
+    {
+      "word": "Kontinuität",
+      "verdict": "artifact",
+      "espeak": "kɔntˌiːnuːiːtˈɛːt",
+      "note": "المرجع ˌkɔntinuiˈtɛːt صحيح: النبرة على المقطع الأخير (TÄT) — espeak يسرّبها للأول؛ D596"
+    },
+    {
+      "word": "Erdkugel",
+      "verdict": "artifact",
+      "espeak": "ɛɾtkˈuːɡəl",
+      "note": "المرجع ˈeːɐ̯tˌkuːɡl̩ صحيح: النبرة على المقطع الأول (ERD-kugel — قاعدة نبرة المركّب!) — espeak يسرّبها للثاني؛ D597"
+    },
+    {
+      "word": "Wüste",
+      "verdict": "artifact",
+      "espeak": "vˈʏstə",
+      "note": "المرجع ˈvyːstə صحيح: الواو/الياء مدّة طويلة (WÜ-ste) — espeak يقصّرها؛ D597"
+    },
+    {
+      "word": "Zugverbindung",
+      "verdict": "artifact",
+      "espeak": "tsˈuːɡfɛɾbˌɪndʊŋ",
+      "note": "المرجع ˈt͡suːkfɛɐ̯ˌbɪndʊŋ صحيح: سكون الـg في التركيب (Zug→Zuk — قاعدة إسكات الزوائد!) — espeak يتركها مجهورة؛ D597"
+    },
+    {
+      "word": "Lernform",
+      "verdict": "no-reference",
+      "espeak": "lˈɛɾnfɔɾm",
+      "note": "مركّبة (Lern+Form) غير موجودة في المرجع؛ المكوّنان موجودان؛ D598"
+    },
+    {
+      "word": "Lerngruppe",
+      "verdict": "no-reference",
+      "espeak": "lˈɛɾŋɡrʊpə",
+      "note": "مركّبة (Lern+Gruppe) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Lernmethode",
+      "verdict": "no-reference",
+      "espeak": "lˈɛɾnmeːtˌoːdə",
+      "note": "مركّبة (Lern+Methode) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Lernpartner",
+      "verdict": "no-reference",
+      "espeak": "lˈɛɾnpaɾtnɜ",
+      "note": "مركّبة (Lern+Partner) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Lernstrategie",
+      "verdict": "no-reference",
+      "espeak": "lˈɛɾnʃtrˌɑteːɡˌiː",
+      "note": "مركّبة (Lern+Strategie) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Merkhilfe",
+      "verdict": "no-reference",
+      "espeak": "mˈɛɾkhɪlfə",
+      "note": "مركّبة (Merk+Hilfe) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Selbstbeobachtung",
+      "verdict": "no-reference",
+      "espeak": "zˈɛlpstbəˌoːbaxtˌʊŋ",
+      "note": "مركّبة (Selbst+Beobachtung) غير موجودة في المرجع؛ D598"
+    },
+    {
+      "word": "Denkens",
+      "verdict": "artifact",
+      "espeak": "dˈɛnkəns",
+      "note": "المرجع ˈdɛŋkn̩s صحيح: nk تُنطق ŋk (إدغام!) — espeak يفصلهما؛ D599"
+    },
+    {
+      "word": "Grundlage",
+      "verdict": "artifact",
+      "espeak": "ɡrˈʊndlɑːɡə",
+      "note": "المرجع ˈɡʁʊntˌlaːɡə صحيح: سكون الـd في التركيب (Grund→Grunt!) — espeak يتركها مجهورة؛ D599"
+    },
+    {
+      "word": "Indiz",
+      "verdict": "artifact",
+      "espeak": "ˈɪndiːts",
+      "note": "المرجع ɪnˈdiːt͡s صحيح: النبرة على المقطع الأخير (in-DIZ) والـi طويلة — espeak يسرّب النبر ويقصّر؛ D599"
+    },
+    {
+      "word": "Neutralität",
+      "verdict": "artifact",
+      "espeak": "nɔøtrˈɑːliːtˈɛːt",
+      "note": "المرجع ˌnɔɪ̯tʁaliˈtɛːt صحيح: النبرة على TÄT (قاعدة -tät!) — espeak يسرّبها؛ D599"
+    },
+    {
+      "word": "Objektivität",
+      "verdict": "artifact",
+      "espeak": "ɔpjɛktˈiːviːtˈɛːt",
+      "note": "المرجع ˌɔpjɛktiviˈtɛːt صحيح: النبرة على TÄT — espeak يسرّبها؛ D599"
+    },
+    {
+      "word": "Plausibilität",
+      "verdict": "artifact",
+      "espeak": "plˌaʊziːbˈiːliːtˈɛːt",
+      "note": "المرجع ˌplaʊ̯zibiliˈtɛːt صحيح: النبرة على TÄT — espeak يسرّبها؛ D599"
+    },
+    {
+      "word": "Schlussfolgerung",
+      "verdict": "artifact",
+      "espeak": "ʃlʊsfˈɔlɡərˌʊŋ",
+      "note": "المرجع ˈʃlʊsˌfɔlɡəʁʊŋ صحيح: نبرة المركّب على الأول (SCHLUSS-folgerung!) — espeak يسرّبها للثاني؛ D599"
+    },
+    {
+      "word": "Zuverlässigkeit",
+      "verdict": "artifact",
+      "espeak": "tsuːfɛɾlˈɛsɪçkˌaɪt",
+      "note": "المرجع ˈt͡suːfɛɐ̯ˌlɛsɪkkaɪ̯t صحيح: النبر على ZU والمدّة في LÄS — espeak يسرّب النبر؛ D599"
+    },
+    {
+      "word": "Analyse",
+      "verdict": "artifact",
+      "espeak": "anˈɑlyːzə",
+      "note": "المرجع anaˈlyːzə صحيح: النبرة على المقطع الثالث (a-na-LY-ze) والـy طويلة — espeak يسرّبها للأول؛ D599"
+    },
+    {
+      "word": "Berufsleben",
+      "verdict": "artifact",
+      "espeak": "bərˈʊfsleːbən",
+      "note": "المرجع bəˈʁuːfsˌleːbn̩ صحيح: مدّة eu في Beruf مع نبر المركّب — espeak يحرّف المدّة؛ D600"
+    },
+    {
+      "word": "Jobs",
+      "verdict": "artifact",
+      "espeak": "dʒˈɒbz",
+      "note": "المرجع d͡ʒɔps صحيح: سكون الجيم في الوقف (Auslaut!) — espeak يتركها مجهورة؛ D600"
+    },
+    {
+      "word": "Stabilität",
+      "verdict": "artifact",
+      "espeak": "ʃtabˈiːliːtˈɛːt",
+      "note": "المرجع ʃtabiliˈtɛːt صحيح: النبرة على TÄT (قاعدة -tät!) — espeak يسرّبها؛ D600"
+    },
+    {
+      "word": "Werdegang",
+      "verdict": "artifact",
+      "espeak": "vˈɛɾdeːɡˌaŋ",
+      "note": "المرجع ˈveːɐ̯dəˌɡaŋ صحيح: مدّة WE طويلة ونبر المركّب على الأول — espeak يقلب المدّة؛ D600"
+    },
+    {
+      "word": "Examen",
+      "verdict": "artifact",
+      "espeak": "ˈɛksɑːmən",
+      "note": "المرجع ɛˈksaːmən صحيح: النبرة على المدّ الثاني (E-xa-men!) — espeak يحرّف؛ D601"
+    },
+    {
+      "word": "Musterklausur",
+      "verdict": "no-reference",
+      "espeak": "mˌʊstɜklaʊzˈuːɾ",
+      "note": "مركّب Muster+Klausur بلا مرجع — مبني من الكلمتين؛ D601"
+    },
+    {
+      "word": "Probeprüfung",
+      "verdict": "no-reference",
+      "espeak": "prˈoːbəprˌyːfʊŋ",
+      "note": "مركّب Probe+Prüfung بلا مرجع — مبني من الكلمتين؛ D601"
+    },
+    {
+      "word": "Prüfungstag",
+      "verdict": "no-reference",
+      "espeak": "prˈyːfʊŋstˌɑːk",
+      "note": "مركّب Prüfungs+Tag بلا مرجع — مبني من الكلمتين؛ D601"
+    },
+    {
+      "word": "Wertung",
+      "verdict": "artifact",
+      "espeak": "vˈɛɾtʊŋ",
+      "note": "المرجع ˈveːɐ̯tʊŋ صحيح: مدّة WE طويلة (Wertung!) — espeak يقصرها؛ D601"
+    },
+    {
+      "word": "wiederkehrende",
+      "verdict": "artifact",
+      "espeak": "viːdɜkˈeːrəndə",
+      "note": "المرجع ˈviːdɐˌkeːʁəndə صحيح: نبر المركّب على WIE (wiederkehrend!) — espeak ينقله؛ D601"
+    },
+    {
+      "word": "Kakao",
+      "verdict": "artifact",
+      "espeak": "kˈɑkaˌoː",
+      "note": "المرجع kaˈkaʊ̯, kaˈkaːo صحيح: النبرة على المقطع الثاني (Ka-KAO!) — espeak يسرّبها؛ D602"
+    },
+    {
+      "word": "Radiergummi",
+      "verdict": "artifact",
+      "espeak": "rˌɑdiːɾɡˈʊmiː",
+      "note": "المرجع ʁaˈdiːɐ̯ˌɡʊmi صحيح: مدّة RA ونبر المركّب على GUMMI — espeak يحرّف المدّة؛ D602"
     }
   ]
 }

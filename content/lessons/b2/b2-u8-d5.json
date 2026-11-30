@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d5",
+  "level": "B2",
+  "unit": 8,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Der Planet ist weit: der Gletscher ist weiß und die Wüste ist heiß!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم الخامس: الكوكب والنهر الجليدي والصحراء!"
+  },
+  "canDoDaily": [
+    "يصف الكوكب! (der Planet!)",
+    "يصف النهر الجليدي والصحراء! (der Gletscher! die Wüste!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "umweltverschmutzung",
+      "landwirtschaft",
+      "ernte"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الكوكب بعيد.»؟"
+        },
+        "choices": [
+          "Der Planet ist weit.",
+          "Das Planet ist weit.",
+          "Die Planet ist weit."
+        ],
+        "answer": "Der Planet ist weit.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الصحراء حارّة.»؟"
+        },
+        "choices": [
+          "Die Wüste ist heiß.",
+          "Der Wüste ist heiß.",
+          "Das Wüste ist heiß."
+        ],
+        "answer": "Die Wüste ist heiß.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "planet",
+      "gletscher",
+      "wueste"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Planet, Gletscher, Wüste: Wir sprechen über die Erde!",
+        "ar": "اليوم الخامس من الوحدة 8! (الكوكب! الجليد! الصحراء!)"
+      },
+      "situation": {
+        "de": "Planet, Gletscher, Wüste — zusammen sprechen.",
+        "ar": "كوكب! جليد! صحراء! — نتحدّث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "der Planet (der! جمعه -en!) وder Gletscher (der! جمعه بلا تغيير!) وdie Wüste (die! على -e!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: einen Gletscher sehen! durch die Wüste fahren!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft",
+          "ernte"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "der Planet",
+                "ar": "الكوكب"
+              },
+              {
+                "de": "der Gletscher",
+                "ar": "النهر الجليدي"
+              },
+              {
+                "de": "die Wüste",
+                "ar": "الصحراء"
+              }
+            ],
+            "why": "der Planet الكوكب (der! der!) · der Gletscher النهر الجليدي (der! der!) · die Wüste الصحراء (die! -e مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Umweltverschmutzung",
+                "ar": "تلّوث البيئة"
+              },
+              {
+                "de": "die Landwirtschaft",
+                "ar": "الفلاحة (الزراعة)"
+              },
+              {
+                "de": "die Ernte",
+                "ar": "الحصاد"
+              }
+            ],
+            "why": "استدعاء سابق: die Umweltverschmutzung تلّوث البيئة · die Landwirtschaft الفلاحة (الزراعة) · die Ernte الحصاد"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Planet",
+                "ar": "الكوكب"
+              },
+              {
+                "de": "die Umweltverschmutzung",
+                "ar": "تلّوث البيئة"
+              },
+              {
+                "de": "der Gletscher",
+                "ar": "النهر الجليدي"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft",
+          "ernte"
+        ],
+        "items": [
+          {
+            "q": "der ___ ist wichtig. (الكوكب!)",
+            "a": "Planet",
+            "why": "der Planet الكوكب (der! der!) — Der Planet ist weit."
+          },
+          {
+            "q": "der ___ ist wichtig. (النهر الجليدي!)",
+            "a": "Gletscher",
+            "why": "der Gletscher النهر الجليدي (der! der!) — Der Gletscher ist weiß."
+          },
+          {
+            "q": "die ___ ist wichtig. (الصحراء!)",
+            "a": "Wüste",
+            "why": "die Wüste الصحراء (die! -e مؤنثة!) — Die Wüste ist heiß."
+          },
+          {
+            "q": "Die ___ ist groß.",
+            "a": "Umweltverschmutzung",
+            "why": "الكلمة الناقصة «Umweltverschmutzung» تعني «تلّوث البيئة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Landwirtschaft",
+            "why": "الكلمة الناقصة «Landwirtschaft» تعني «الفلاحة (الزراعة)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist gut.",
+            "a": "Ernte",
+            "why": "الكلمة الناقصة «Ernte» تعني «الحصاد» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft",
+          "ernte"
+        ],
+        "items": [
+          {
+            "q": "~~die Planet!~~",
+            "a": "Der Planet ist weit.",
+            "why": "العربية: «الكوكب» مؤنث! والألمانية: der Planet (der! مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Gletscher!~~",
+            "a": "Der Gletscher ist weiß.",
+            "why": "الألمانية: der Gletscher (der! مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Wüste!~~",
+            "a": "Die Wüste ist heiß.",
+            "why": "العربية: «الصحراء» مؤنثة! والألمانية: die Wüste (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die umweltverschmutzung ist groß.~~",
+            "a": "Die Umweltverschmutzung ist groß.",
+            "why": "الخطأ في «umweltverschmutzung»! الصواب «Umweltverschmutzung» — راجع القاعدة (تلّوث البيئة)."
+          },
+          {
+            "q": "~~Die landwirtschaft ist wichtig.~~",
+            "a": "Die Landwirtschaft ist wichtig.",
+            "why": "الخطأ في «landwirtschaft»! الصواب «Landwirtschaft» — راجع القاعدة (الفلاحة (الزراعة))."
+          },
+          {
+            "q": "~~Die ernte ist gut.~~",
+            "a": "Die Ernte ist gut.",
+            "why": "الخطأ في «ernte»! الصواب «Ernte» — راجع القاعدة (الحصاد)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft",
+          "ernte"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالكوكب! (جملتان!)",
+            "a": "Der Planet ist weit. Der Gletscher ist weiß.",
+            "why": "الكوكب أولًا!"
+          },
+          {
+            "q": "تحدّث عن النهر الجليدي! (جملتان!)",
+            "a": "Der Gletscher ist weiß. Das ist gut.",
+            "why": "النهر الجليدي — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الصحراء! (جملتان!)",
+            "a": "Die Wüste ist heiß. die Wüste hilft.",
+            "why": "الصحراء — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Umweltverschmutzung» («تلّوث البيئة») ثم تحدّث بها.",
+            "a": "Die Umweltverschmutzung ist groß.",
+            "why": "استعمل «die Umweltverschmutzung» («تلّوث البيئة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Landwirtschaft» («الفلاحة (الزراعة)») ثم تحدّث بها.",
+            "a": "Die Landwirtschaft ist wichtig.",
+            "why": "استعمل «die Landwirtschaft» («الفلاحة (الزراعة)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Ernte» («الحصاد») ثم تحدّث بها.",
+            "a": "Die Ernte ist gut.",
+            "why": "استعمل «die Ernte» («الحصاد») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft",
+          "ernte"
+        ],
+        "items": [
+          {
+            "audioId": "word-planet",
+            "speakText": "der Planet.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكوكب",
+              "النهر الجليدي",
+              "الصحراء"
+            ],
+            "a": "الكوكب",
+            "why": "الصوت يقول «der Planet» — معناها «الكوكب». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-gletscher",
+            "speakText": "der Gletscher.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النهر الجليدي",
+              "الصحراء",
+              "الكوكب"
+            ],
+            "a": "النهر الجليدي",
+            "why": "الصوت يقول «der Gletscher» — معناها «النهر الجليدي». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-wueste",
+            "speakText": "die Wüste.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الصحراء",
+              "الكوكب",
+              "النهر الجليدي"
+            ],
+            "a": "الصحراء",
+            "why": "الصوت يقول «die Wüste» — معناها «الصحراء». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-umweltverschmutzung",
+            "speakText": "die Umweltverschmutzung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "تلّوث البيئة",
+              "الفلاحة (الزراعة)",
+              "الكوكب"
+            ],
+            "a": "تلّوث البيئة",
+            "why": "الكلمة المسموعة «die Umweltverschmutzung» تعني «تلّوث البيئة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-landwirtschaft",
+            "speakText": "die Landwirtschaft.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الفلاحة (الزراعة)",
+              "الحصاد",
+              "النهر الجليدي"
+            ],
+            "a": "الفلاحة (الزراعة)",
+            "why": "الكلمة المسموعة «die Landwirtschaft» تعني «الفلاحة (الزراعة)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-ernte",
+            "speakText": "die Ernte.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الحصاد",
+              "تلّوث البيئة",
+              "الصحراء"
+            ],
+            "a": "الحصاد",
+            "why": "الكلمة المسموعة «die Ernte» تعني «الحصاد». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-umweltverschmutzung",
+            "speakText": "die Umweltverschmutzung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "تلّوث البيئة",
+              "الفلاحة (الزراعة)",
+              "الكوكب"
+            ],
+            "a": "تلّوث البيئة",
+            "why": "الكلمة المسموعة «die Umweltverschmutzung» تعني «تلّوث البيئة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "umweltverschmutzung",
+          "landwirtschaft"
+        ],
+        "items": [
+          {
+            "audioId": "word-planet",
+            "speakText": "der Planet.",
+            "a": "der Planet",
+            "why": "اكتب ما تسمعه حرفياً: «der Planet» تعني «الكوكب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gletscher",
+            "speakText": "der Gletscher.",
+            "a": "der Gletscher",
+            "why": "اكتب ما تسمعه حرفياً: «der Gletscher» تعني «النهر الجليدي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-umweltverschmutzung",
+            "speakText": "die Umweltverschmutzung.",
+            "a": "die Umweltverschmutzung",
+            "why": "اكتب ما تسمعه حرفياً: «die Umweltverschmutzung» تعني «تلّوث البيئة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-landwirtschaft",
+            "speakText": "die Landwirtschaft.",
+            "a": "die Landwirtschaft",
+            "why": "اكتب ما تسمعه حرفياً: «die Landwirtschaft» تعني «الفلاحة (الزراعة)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الكوكب»؟",
+            "a": "der Planet"
+          },
+          {
+            "q": "«النهر الجليدي»؟",
+            "a": "der Gletscher"
+          },
+          {
+            "q": "«الصحراء»؟",
+            "a": "die Wüste"
+          },
+          {
+            "q": "«الكوكب بعيد.»؟",
+            "a": "Der Planet ist weit."
+          },
+          {
+            "q": "«النهر الجليدي أبيض.»؟",
+            "a": "Der Gletscher ist weiß."
+          },
+          {
+            "q": "«الصحراء حارّة.»؟",
+            "a": "Die Wüste ist heiß."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "der Planet",
+            "a": "الكوكب"
+          },
+          {
+            "q": "der Gletscher",
+            "a": "النهر الجليدي"
+          },
+          {
+            "q": "die Wüste",
+            "a": "الصحراء"
+          },
+          {
+            "q": "«الصحراء حارّة.»؟",
+            "a": "Die Wüste ist heiß."
+          },
+          {
+            "q": "«النهر الجليدي أبيض.»؟",
+            "a": "Der Gletscher ist weiß."
+          },
+          {
+            "q": "«الكوكب بعيد.»؟",
+            "a": "Der Planet ist weit."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الصحراء»؟",
+            "a": "die Wüste"
+          },
+          {
+            "q": "«النهر الجليدي»؟",
+            "a": "der Gletscher"
+          },
+          {
+            "q": "«الكوكب»؟",
+            "a": "der Planet"
+          },
+          {
+            "q": "der Planet",
+            "a": "الكوكب"
+          },
+          {
+            "q": "der Gletscher",
+            "a": "النهر الجليدي"
+          },
+          {
+            "q": "die Wüste",
+            "a": "الصحراء"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Der Planet ist weit. Der Gletscher ist weiß. Die Wüste ist heiß. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم الخامس: الكوكب والنهر الجليدي والصحراء! نتعلّم اليوم: الكوكب والنهر الجليدي والصحراء!"
+    },
+    "srsBundleWordIds": [
+      "planet",
+      "gletscher",
+      "wueste"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "die Planet!",
+          "de": "~~die Planet ist weit.~~"
+        },
+        "correct": {
+          "ar": "der Planet!",
+          "de": "Der Planet ist weit."
+        },
+        "exercise": {
+          "q": "___ Planet ist weit.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «الكوكب» مؤنث! والألمانية: der Planet (der! مذكّر!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Gletscher!",
+          "de": "~~die Gletscher ist weiß.~~"
+        },
+        "correct": {
+          "ar": "der Gletscher!",
+          "de": "Der Gletscher ist weiß."
+        },
+        "exercise": {
+          "q": "___ Gletscher ist weiß.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Gletscher (der! مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Wüste!",
+          "de": "~~das Wüste ist heiß.~~"
+        },
+        "correct": {
+          "ar": "die Wüste!",
+          "de": "Die Wüste ist heiß."
+        },
+        "exercise": {
+          "q": "___ Wüste ist heiß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الصحراء» مؤنثة! والألمانية: die Wüste (die! على -e!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Planet",
+      "https://www.duden.de/rechtschreibung/Gletscher",
+      "https://www.duden.de/rechtschreibung/Wueste"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-planet",
+    "word-gletscher",
+    "word-wueste"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) الكوكب",
+    "goetheWordListOverlap": [
+      "planet",
+      "gletscher",
+      "wueste"
+    ]
+  }
+}

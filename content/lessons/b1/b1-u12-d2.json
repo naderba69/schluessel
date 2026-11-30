@@ -52,7 +52,18 @@
     "wordIds": [
       "zeitplan",
       "einteilen",
-      "disziplin"
+      "disziplin",
+      "anstrengend",
+      "augenblick",
+      "anfangs",
+      "gewohnheit",
+      "eile",
+      "dauernd",
+      "entspannend",
+      "arbeitsstelle",
+      "anwalt",
+      "verwaltung",
+      "kantine"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +82,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Zeitplan ist wichtig und die Disziplin ist gut!",
+        "de": "Der Zeitplan ist wichtig und die Disziplin ist gut! Anfangs war der Tag anstrengend. Aber jeder Augenblick ist wichtig. Die Gewohnheit ist gut, aber die Eile ist nicht gut. Der Abend ist dauernd entspannend. Die Arbeitsstelle ist gut. Der Anwalt hilft, und die Verwaltung hilft auch. Die Kantine ist offen.",
         "ar": "يقسّم وقت امتحانه (٥٠٪!) في جدول ويتحدث عنه!"
       },
       "situation": {
@@ -79,7 +90,7 @@
         "ar": "ثلاث مهام! جدول واحد! خمسون بالمئة! (إدارة الوقت!)"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في الجدول!",
+        "كلمات اليوم الجديدة كلها في الجدول!",
         "الانفصال: teilt … ein! (الجزء ein آخر!)",
         "مراجعة القواعد: trotzdem/obwohl والمرتبة الثانية!",
         "المواعيد: pünktlich! rechtzeitig! (كلمات مُدرَّسة!)"
@@ -187,6 +198,65 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: der Wortschatz = «المفردات» · das Zertifikat = «الشهادة» · der Zeitplan = «جدول الوقت»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "مرهق · شاقّ",
+                "de": "anstrengend"
+              },
+              {
+                "ar": "اللحظة",
+                "de": "der Augenblick"
+              },
+              {
+                "ar": "في البداية · أول الأمر",
+                "de": "anfangs"
+              }
+            ],
+            "why": "anstrengend مرهق · شاقّ · der Augenblick اللحظة · anfangs في البداية · أول الأمر (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العادة",
+                "de": "die Gewohnheit"
+              },
+              {
+                "ar": "العجلة",
+                "de": "die Eile"
+              },
+              {
+                "ar": "دائماً · مستمرّ",
+                "de": "dauernd"
+              },
+              {
+                "ar": "مُريح · مُرخٍ",
+                "de": "entspannend"
+              }
+            ],
+            "why": "die Gewohnheit العادة · die Eile العجلة · dauernd دائماً · مستمرّ · entspannend مُريح · مُرخٍ (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "مكان العمل · الوظيفة",
+                "de": "die Arbeitsstelle"
+              },
+              {
+                "ar": "المحامي",
+                "de": "der Anwalt"
+              },
+              {
+                "ar": "الإدارة · السلطة الإدارية",
+                "de": "die Verwaltung"
+              },
+              {
+                "ar": "المطعم (في العمل أو المدرسة)",
+                "de": "die Kantine"
+              }
+            ],
+            "why": "die Arbeitsstelle مكان العمل · الوظيفة · der Anwalt المحامي · die Verwaltung الإدارة · السلطة الإدارية · die Kantine المطعم (في العمل أو المدرسة) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -236,6 +306,61 @@
             "q": "Das ___ ist wichtig.",
             "a": "Zertifikat",
             "why": "الكلمة الناقصة «Zertifikat» تعني «الشهادة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der Tag ist ___. (مرهق!)",
+            "a": "anstrengend",
+            "why": "anstrengend مرهق · شاقّ — Der Tag ist anstrengend."
+          },
+          {
+            "q": "Der ___ ist wichtig. (اللحظة!)",
+            "a": "Augenblick",
+            "why": "der Augenblick اللحظة (der! مذكّر (der!) وجمعه die Augenblicke (بلا تغيير الجذر!).) — Der Augenblick ist wichtig."
+          },
+          {
+            "q": "___ war es schwer. (في البداية!)",
+            "a": "Anfangs",
+            "why": "anfangs في البداية · أول الأمر — Anfangs war es schwer."
+          },
+          {
+            "q": "Die ___ ist gut. (العادة!)",
+            "a": "Gewohnheit",
+            "why": "die Gewohnheit العادة (die! مؤنثة (die!) وجمعها die Gewohnheiten.) — Die Gewohnheit ist gut."
+          },
+          {
+            "q": "Die ___ ist nicht gut. (العجلة!)",
+            "a": "Eile",
+            "why": "die Eile العجلة (die! تُستعمل عادةً بلا جمع: die Eile.) — Die Eile ist nicht gut."
+          },
+          {
+            "q": "Das Wetter ist ___ schlecht. (دائماً!)",
+            "a": "dauernd",
+            "why": "dauernd دائماً · مستمرّ — Das Wetter ist dauernd schlecht."
+          },
+          {
+            "q": "Der Abend ist ___. (مريح!)",
+            "a": "entspannend",
+            "why": "entspannend مُريح · مُرخٍ — Der Abend ist entspannend."
+          },
+          {
+            "q": "Die ___ ist gut. (مكان العمل!)",
+            "a": "Arbeitsstelle",
+            "why": "die Arbeitsstelle مكان العمل · الوظيفة (die! مؤنثة (die!) وجمعها die Arbeitsstellen.) — Die Arbeitsstelle ist gut."
+          },
+          {
+            "q": "Der ___ hilft. (المحامي!)",
+            "a": "Anwalt",
+            "why": "der Anwalt المحامي (der! مذكّر (der!) وجمعه die Anwälte (تقلب a→ä!).) — Der Anwalt hilft."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإدارة!)",
+            "a": "Verwaltung",
+            "why": "die Verwaltung الإدارة · السلطة الإدارية (die! مؤنثة (die!) وجمعها die Verwaltungen.) — Die Verwaltung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist offen. (المطعم!)",
+            "a": "Kantine",
+            "why": "die Kantine المطعم (في العمل أو المدرسة) (die! مؤنثة (die!) وجمعها die Kantinen.) — Die Kantine ist offen."
           }
         ]
       },
@@ -281,6 +406,61 @@
             "q": "~~Die reihenfolge ist klar.~~",
             "a": "Die Reihenfolge ist klar.",
             "why": "الخطأ في «reihenfolge»! الصواب «Reihenfolge» — راجع القاعدة (الترتيب)."
+          },
+          {
+            "q": "~~Der Tag ist anstrengende.~~",
+            "a": "Der Tag ist anstrengend.",
+            "why": "anstrengend صفة بعد ist تبقى بلا لاحقة! (لا anstrengende!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Augenblick ist wichtig~~",
+            "a": "der Augenblick ist wichtig",
+            "why": "الألمانية: der Augenblick (der! -e مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Anfang war es schwer.~~",
+            "a": "Anfangs war es schwer.",
+            "why": "anfangs الظرف (في البداية!) بحرف s — لا «Anfang» (الاسم!) هنا! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Gewohnheit ist gut~~",
+            "a": "die Gewohnheit ist gut",
+            "why": "الألمانية: die Gewohnheit (die!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Eile ist nicht gut~~",
+            "a": "die Eile ist nicht gut",
+            "why": "الألمانية: die Eile (die! مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Wetter ist dauernde schlecht.~~",
+            "a": "Das Wetter ist dauernd schlecht.",
+            "why": "dauernd ظرف/صفة ثابتة الشكل! (لا dauernde!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Abend ist entspannende.~~",
+            "a": "Der Abend ist entspannend.",
+            "why": "entspannend صفة بعد ist بلا لاحقة! (لا entspannende!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Arbeitsstelle ist gut~~",
+            "a": "die Arbeitsstelle ist gut",
+            "why": "الألمانية: die Arbeitsstelle (die! مركّبة مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Anwalt hilft~~",
+            "a": "der Anwalt hilft",
+            "why": "الألمانية: der Anwalt (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Verwaltung ist wichtig~~",
+            "a": "die Verwaltung ist wichtig",
+            "why": "الألمانية: die Verwaltung (die! -ung مؤنثة!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kantine ist offen~~",
+            "a": "die Kantine ist offen",
+            "why": "الألمانية: die Kantine (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -326,6 +506,21 @@
             "q": "كوّن جملة فيها «die Pause» («استراحة») ثم تحدّث بها.",
             "a": "Die Pause ist kurz: zehn Minuten.",
             "why": "استعمل «die Pause» («استراحة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم: anstrengend · der Augenblick · anfangs)",
+            "a": "Anfangs war der Tag anstrengend. Aber jeder Augenblick ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الست كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Gewohnheit · die Eile · dauernd · entspannend)",
+            "a": "Die Gewohnheit ist gut, aber die Eile ist nicht gut. Der Abend ist dauernd entspannend.",
+            "why": "المراجعة بالكلام! كلمات اليوم العشر كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Arbeitsstelle · der Anwalt · die Verwaltung · die Kantine)",
+            "a": "Die Arbeitsstelle ist gut. Der Anwalt hilft, und die Verwaltung hilft auch. Die Kantine ist offen.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -419,6 +614,138 @@
             ],
             "a": "Danke! Heute beginne ich.",
             "why": "«يوسف» في الحوار: عزم"
+          },
+          {
+            "audioId": "word-anstrengend",
+            "speakText": "anstrengend.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مرهق · شاقّ",
+              "اللحظة",
+              "في البداية · أول الأمر"
+            ],
+            "a": "مرهق · شاقّ",
+            "why": "الصوت يقول «anstrengend» — معناها «مرهق · شاقّ». ركّز!"
+          },
+          {
+            "audioId": "word-augenblick",
+            "speakText": "der Augenblick.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اللحظة",
+              "في البداية · أول الأمر",
+              "مرهق · شاقّ"
+            ],
+            "a": "اللحظة",
+            "why": "الصوت يقول «der Augenblick» — معناها «اللحظة». ركّز!"
+          },
+          {
+            "audioId": "word-anfangs",
+            "speakText": "anfangs.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "في البداية · أول الأمر",
+              "مرهق · شاقّ",
+              "اللحظة"
+            ],
+            "a": "في البداية · أول الأمر",
+            "why": "الصوت يقول «anfangs» — معناها «في البداية · أول الأمر». ركّز!"
+          },
+          {
+            "audioId": "word-gewohnheit",
+            "speakText": "die Gewohnheit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العادة",
+              "العجلة",
+              "دائماً · مستمرّ"
+            ],
+            "a": "العادة",
+            "why": "الصوت يقول «die Gewohnheit» — معناها «العادة». ركّز!"
+          },
+          {
+            "audioId": "word-eile",
+            "speakText": "die Eile.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العجلة",
+              "دائماً · مستمرّ",
+              "مُريح · مُرخٍ"
+            ],
+            "a": "العجلة",
+            "why": "الصوت يقول «die Eile» — معناها «العجلة». ركّز!"
+          },
+          {
+            "audioId": "word-dauernd",
+            "speakText": "dauernd.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "دائماً · مستمرّ",
+              "مُريح · مُرخٍ",
+              "العادة"
+            ],
+            "a": "دائماً · مستمرّ",
+            "why": "الصوت يقول «dauernd» — معناها «دائماً · مستمرّ». ركّز!"
+          },
+          {
+            "audioId": "word-entspannend",
+            "speakText": "entspannend.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مُريح · مُرخٍ",
+              "العادة",
+              "العجلة"
+            ],
+            "a": "مُريح · مُرخٍ",
+            "why": "الصوت يقول «entspannend» — معناها «مُريح · مُرخٍ». ركّز!"
+          },
+          {
+            "audioId": "word-arbeitsstelle",
+            "speakText": "die Arbeitsstelle.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مكان العمل · الوظيفة",
+              "المحامي",
+              "الإدارة · السلطة الإدارية"
+            ],
+            "a": "مكان العمل · الوظيفة",
+            "why": "الصوت يقول «die Arbeitsstelle» — معناها «مكان العمل · الوظيفة». ركّز!"
+          },
+          {
+            "audioId": "word-anwalt",
+            "speakText": "der Anwalt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المحامي",
+              "الإدارة · السلطة الإدارية",
+              "المطعم (في العمل أو المدرسة)"
+            ],
+            "a": "المحامي",
+            "why": "الصوت يقول «der Anwalt» — معناها «المحامي». ركّز!"
+          },
+          {
+            "audioId": "word-verwaltung",
+            "speakText": "die Verwaltung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإدارة · السلطة الإدارية",
+              "المطعم (في العمل أو المدرسة)",
+              "مكان العمل · الوظيفة"
+            ],
+            "a": "الإدارة · السلطة الإدارية",
+            "why": "الصوت يقول «die Verwaltung» — معناها «الإدارة · السلطة الإدارية». ركّز!"
+          },
+          {
+            "audioId": "word-kantine",
+            "speakText": "die Kantine.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المطعم (في العمل أو المدرسة)",
+              "مكان العمل · الوظيفة",
+              "المحامي"
+            ],
+            "a": "المطعم (في العمل أو المدرسة)",
+            "why": "الصوت يقول «die Kantine» — معناها «المطعم (في العمل أو المدرسة)». ركّز!"
           }
         ]
       },
@@ -452,6 +779,72 @@
             "speakText": "das Zertifikat.",
             "a": "das Zertifikat",
             "why": "اكتب ما تسمعه حرفياً: «das Zertifikat» تعني «الشهادة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anstrengend",
+            "speakText": "anstrengend.",
+            "a": "anstrengend",
+            "why": "اكتب ما تسمعه حرفياً: «anstrengend» تعني «مرهق · شاقّ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-augenblick",
+            "speakText": "der Augenblick.",
+            "a": "der Augenblick",
+            "why": "اكتب ما تسمعه حرفياً: «der Augenblick» تعني «اللحظة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anfangs",
+            "speakText": "anfangs.",
+            "a": "anfangs",
+            "why": "اكتب ما تسمعه حرفياً: «anfangs» تعني «في البداية · أول الأمر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gewohnheit",
+            "speakText": "die Gewohnheit.",
+            "a": "die Gewohnheit",
+            "why": "اكتب ما تسمعه حرفياً: «die Gewohnheit» تعني «العادة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-eile",
+            "speakText": "die Eile.",
+            "a": "die Eile",
+            "why": "اكتب ما تسمعه حرفياً: «die Eile» تعني «العجلة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-dauernd",
+            "speakText": "dauernd.",
+            "a": "dauernd",
+            "why": "اكتب ما تسمعه حرفياً: «dauernd» تعني «دائماً · مستمرّ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-entspannend",
+            "speakText": "entspannend.",
+            "a": "entspannend",
+            "why": "اكتب ما تسمعه حرفياً: «entspannend» تعني «مُريح · مُرخٍ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-arbeitsstelle",
+            "speakText": "die Arbeitsstelle.",
+            "a": "die Arbeitsstelle",
+            "why": "اكتب ما تسمعه حرفياً: «die Arbeitsstelle» تعني «مكان العمل · الوظيفة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anwalt",
+            "speakText": "der Anwalt.",
+            "a": "der Anwalt",
+            "why": "اكتب ما تسمعه حرفياً: «der Anwalt» تعني «المحامي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verwaltung",
+            "speakText": "die Verwaltung.",
+            "a": "die Verwaltung",
+            "why": "اكتب ما تسمعه حرفياً: «die Verwaltung» تعني «الإدارة · السلطة الإدارية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kantine",
+            "speakText": "die Kantine.",
+            "a": "die Kantine",
+            "why": "اكتب ما تسمعه حرفياً: «die Kantine» تعني «المطعم (في العمل أو المدرسة)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -490,6 +883,61 @@
           {
             "q": "«البرنامج الزمني»؟",
             "a": "der Zeitplan"
+          },
+          {
+            "q": "Der Tag ist ___. (مرهق!)",
+            "a": "anstrengend",
+            "why": "anstrengend مرهق · شاقّ — Der Tag ist anstrengend."
+          },
+          {
+            "q": "Der ___ ist wichtig. (اللحظة!)",
+            "a": "Augenblick",
+            "why": "der Augenblick اللحظة (der! مذكّر (der!) وجمعه die Augenblicke (بلا تغيير الجذر!).) — Der Augenblick ist wichtig."
+          },
+          {
+            "q": "___ war es schwer. (في البداية!)",
+            "a": "Anfangs",
+            "why": "anfangs في البداية · أول الأمر — Anfangs war es schwer."
+          },
+          {
+            "q": "Die ___ ist gut. (العادة!)",
+            "a": "Gewohnheit",
+            "why": "die Gewohnheit العادة (die! مؤنثة (die!) وجمعها die Gewohnheiten.) — Die Gewohnheit ist gut."
+          },
+          {
+            "q": "Die ___ ist nicht gut. (العجلة!)",
+            "a": "Eile",
+            "why": "die Eile العجلة (die! تُستعمل عادةً بلا جمع: die Eile.) — Die Eile ist nicht gut."
+          },
+          {
+            "q": "Das Wetter ist ___ schlecht. (دائماً!)",
+            "a": "dauernd",
+            "why": "dauernd دائماً · مستمرّ — Das Wetter ist dauernd schlecht."
+          },
+          {
+            "q": "Der Abend ist ___. (مريح!)",
+            "a": "entspannend",
+            "why": "entspannend مُريح · مُرخٍ — Der Abend ist entspannend."
+          },
+          {
+            "q": "Die ___ ist gut. (مكان العمل!)",
+            "a": "Arbeitsstelle",
+            "why": "die Arbeitsstelle مكان العمل · الوظيفة (die! مؤنثة (die!) وجمعها die Arbeitsstellen.) — Die Arbeitsstelle ist gut."
+          },
+          {
+            "q": "Der ___ hilft. (المحامي!)",
+            "a": "Anwalt",
+            "why": "der Anwalt المحامي (der! مذكّر (der!) وجمعه die Anwälte (تقلب a→ä!).) — Der Anwalt hilft."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإدارة!)",
+            "a": "Verwaltung",
+            "why": "die Verwaltung الإدارة · السلطة الإدارية (die! مؤنثة (die!) وجمعها die Verwaltungen.) — Die Verwaltung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist offen. (المطعم!)",
+            "a": "Kantine",
+            "why": "die Kantine المطعم (في العمل أو المدرسة) (die! مؤنثة (die!) وجمعها die Kantinen.) — Die Kantine ist offen."
           }
         ]
       },
@@ -518,6 +966,61 @@
           {
             "q": "«يقسّم»؟",
             "a": "einteilen"
+          },
+          {
+            "q": "Der Tag ist ___. (مرهق!)",
+            "a": "anstrengend",
+            "why": "anstrengend مرهق · شاقّ — Der Tag ist anstrengend."
+          },
+          {
+            "q": "Der ___ ist wichtig. (اللحظة!)",
+            "a": "Augenblick",
+            "why": "der Augenblick اللحظة (der! مذكّر (der!) وجمعه die Augenblicke (بلا تغيير الجذر!).) — Der Augenblick ist wichtig."
+          },
+          {
+            "q": "___ war es schwer. (في البداية!)",
+            "a": "Anfangs",
+            "why": "anfangs في البداية · أول الأمر — Anfangs war es schwer."
+          },
+          {
+            "q": "Die ___ ist gut. (العادة!)",
+            "a": "Gewohnheit",
+            "why": "die Gewohnheit العادة (die! مؤنثة (die!) وجمعها die Gewohnheiten.) — Die Gewohnheit ist gut."
+          },
+          {
+            "q": "Die ___ ist nicht gut. (العجلة!)",
+            "a": "Eile",
+            "why": "die Eile العجلة (die! تُستعمل عادةً بلا جمع: die Eile.) — Die Eile ist nicht gut."
+          },
+          {
+            "q": "Das Wetter ist ___ schlecht. (دائماً!)",
+            "a": "dauernd",
+            "why": "dauernd دائماً · مستمرّ — Das Wetter ist dauernd schlecht."
+          },
+          {
+            "q": "Der Abend ist ___. (مريح!)",
+            "a": "entspannend",
+            "why": "entspannend مُريح · مُرخٍ — Der Abend ist entspannend."
+          },
+          {
+            "q": "Die ___ ist gut. (مكان العمل!)",
+            "a": "Arbeitsstelle",
+            "why": "die Arbeitsstelle مكان العمل · الوظيفة (die! مؤنثة (die!) وجمعها die Arbeitsstellen.) — Die Arbeitsstelle ist gut."
+          },
+          {
+            "q": "Der ___ hilft. (المحامي!)",
+            "a": "Anwalt",
+            "why": "der Anwalt المحامي (der! مذكّر (der!) وجمعه die Anwälte (تقلب a→ä!).) — Der Anwalt hilft."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإدارة!)",
+            "a": "Verwaltung",
+            "why": "die Verwaltung الإدارة · السلطة الإدارية (die! مؤنثة (die!) وجمعها die Verwaltungen.) — Die Verwaltung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist offen. (المطعم!)",
+            "a": "Kantine",
+            "why": "die Kantine المطعم (في العمل أو المدرسة) (die! مؤنثة (die!) وجمعها die Kantinen.) — Die Kantine ist offen."
           }
         ]
       },
@@ -546,6 +1049,61 @@
           {
             "q": "«يقسّم»؟",
             "a": "einteilen"
+          },
+          {
+            "q": "Der Tag ist ___. (مرهق!)",
+            "a": "anstrengend",
+            "why": "anstrengend مرهق · شاقّ — Der Tag ist anstrengend."
+          },
+          {
+            "q": "Der ___ ist wichtig. (اللحظة!)",
+            "a": "Augenblick",
+            "why": "der Augenblick اللحظة (der! مذكّر (der!) وجمعه die Augenblicke (بلا تغيير الجذر!).) — Der Augenblick ist wichtig."
+          },
+          {
+            "q": "___ war es schwer. (في البداية!)",
+            "a": "Anfangs",
+            "why": "anfangs في البداية · أول الأمر — Anfangs war es schwer."
+          },
+          {
+            "q": "Die ___ ist gut. (العادة!)",
+            "a": "Gewohnheit",
+            "why": "die Gewohnheit العادة (die! مؤنثة (die!) وجمعها die Gewohnheiten.) — Die Gewohnheit ist gut."
+          },
+          {
+            "q": "Die ___ ist nicht gut. (العجلة!)",
+            "a": "Eile",
+            "why": "die Eile العجلة (die! تُستعمل عادةً بلا جمع: die Eile.) — Die Eile ist nicht gut."
+          },
+          {
+            "q": "Das Wetter ist ___ schlecht. (دائماً!)",
+            "a": "dauernd",
+            "why": "dauernd دائماً · مستمرّ — Das Wetter ist dauernd schlecht."
+          },
+          {
+            "q": "Der Abend ist ___. (مريح!)",
+            "a": "entspannend",
+            "why": "entspannend مُريح · مُرخٍ — Der Abend ist entspannend."
+          },
+          {
+            "q": "Die ___ ist gut. (مكان العمل!)",
+            "a": "Arbeitsstelle",
+            "why": "die Arbeitsstelle مكان العمل · الوظيفة (die! مؤنثة (die!) وجمعها die Arbeitsstellen.) — Die Arbeitsstelle ist gut."
+          },
+          {
+            "q": "Der ___ hilft. (المحامي!)",
+            "a": "Anwalt",
+            "why": "der Anwalt المحامي (der! مذكّر (der!) وجمعه die Anwälte (تقلب a→ä!).) — Der Anwalt hilft."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإدارة!)",
+            "a": "Verwaltung",
+            "why": "die Verwaltung الإدارة · السلطة الإدارية (die! مؤنثة (die!) وجمعها die Verwaltungen.) — Die Verwaltung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist offen. (المطعم!)",
+            "a": "Kantine",
+            "why": "die Kantine المطعم (في العمل أو المدرسة) (die! مؤنثة (die!) وجمعها die Kantinen.) — Die Kantine ist offen."
           }
         ]
       }
@@ -553,13 +1111,24 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Zeitplan ist wichtig und die Disziplin ist gut. Er teilt die Zeit ein. Er kommt pünktlich und rechtzeitig. Die Reihenfolge ist klar. Die Uhr zeigt die Zeit und die Minute ist kurz. Die Stunde ist lang und die Woche ist schnell. Die Konzentration ist gut und die Pause ist wichtig. Die Ruhe ist da. Trotzdem ist die Zeit kurz!",
-      "ar": "جدول الوقت مهم والانضباط جيد. هو يقسّم الوقت. يأتي بالموعد وفي الوقت المناسب. الترتيب واضح. الساعة تُظهر الوقت والدقيقة قصيرة. الساعة (الزمن) طويلة والأسبوع سريع. التركيز جيد والاستراحة مهمة. الراحة موجودة. ومع ذلك الوقت قصير!"
+      "de": "Der Zeitplan ist wichtig und die Disziplin ist gut. Er teilt die Zeit ein. Er kommt pünktlich und rechtzeitig. Die Reihenfolge ist klar. Die Uhr zeigt die Zeit und die Minute ist kurz. Die Stunde ist lang und die Woche ist schnell. Die Konzentration ist gut und die Pause ist wichtig. Die Ruhe ist da. Trotzdem ist die Zeit kurz! Der Tag ist anstrengend. Der Augenblick ist wichtig. Anfangs war es schwer. Die Gewohnheit ist gut. Die Eile ist nicht gut. Das Wetter ist dauernd schlecht. Der Abend ist entspannend. Die Arbeitsstelle ist gut. Der Anwalt hilft. Die Verwaltung ist wichtig. Die Kantine ist offen.",
+      "ar": "جدول الوقت مهم والانضباط جيد. هو يقسّم الوقت. يأتي بالموعد وفي الوقت المناسب. الترتيب واضح. الساعة تُظهر الوقت والدقيقة قصيرة. الساعة (الزمن) طويلة والأسبوع سريع. التركيز جيد والاستراحة مهمة. الراحة موجودة. ومع ذلك الوقت قصير! اليوم مرهق. اللحظة مهمة. في البداية كان الأمر صعباً. العادة جيدة. العجلة ليست جيدة. الطقس سيئ دائماً. المساء مريح. مكان العمل جيد. المحامي يساعد. الإدارة مهمة. المطعم مفتوح."
     },
     "srsBundleWordIds": [
       "zeitplan",
       "einteilen",
-      "disziplin"
+      "disziplin",
+      "anstrengend",
+      "augenblick",
+      "anfangs",
+      "gewohnheit",
+      "eile",
+      "dauernd",
+      "entspannend",
+      "arbeitsstelle",
+      "anwalt",
+      "verwaltung",
+      "kantine"
     ],
     "warningCards": [
       {
@@ -623,7 +1192,18 @@
   "audioManifestRefs": [
     "word-zeitplan",
     "word-einteilen",
-    "word-disziplin"
+    "word-disziplin",
+    "word-anstrengend",
+    "word-augenblick",
+    "word-anfangs",
+    "word-gewohnheit",
+    "word-eile",
+    "word-dauernd",
+    "word-entspannend",
+    "word-arbeitsstelle",
+    "word-anwalt",
+    "word-verwaltung",
+    "word-kantine"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -631,7 +1211,18 @@
     "goetheWordListOverlap": [
       "zeitplan",
       "einteilen",
-      "disziplin"
+      "disziplin",
+      "anstrengend",
+      "augenblick",
+      "anfangs",
+      "gewohnheit",
+      "eile",
+      "dauernd",
+      "entspannend",
+      "arbeitsstelle",
+      "anwalt",
+      "verwaltung",
+      "kantine"
     ]
   }
 }

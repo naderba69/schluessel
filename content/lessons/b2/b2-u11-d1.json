@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d1",
+  "level": "B2",
+  "unit": 11,
+  "day": 1,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Referenz ist wichtig: das Profil ist klar und die Ausschreibung ist neu!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الأول: المرجع والملف الشخصي وإعلان الوظيفة!"
+  },
+  "canDoDaily": [
+    "يصف المرجع والملف الشخصي! (die Referenz! das Profil!)",
+    "يصف إعلان الوظيفة! (die Ausschreibung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "bewerbung",
+      "lebenslauf",
+      "gehalt"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«المرجع مهم.»؟"
+        },
+        "choices": [
+          "Die Referenz ist wichtig.",
+          "Der Referenz ist wichtig.",
+          "Das Referenz ist wichtig."
+        ],
+        "answer": "Die Referenz ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«إعلان الوظيفة جديد.»؟"
+        },
+        "choices": [
+          "Die Ausschreibung ist neu.",
+          "Der Ausschreibung ist neu.",
+          "Das Ausschreibung ist neu."
+        ],
+        "answer": "Die Ausschreibung ist neu.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "referenz",
+      "profil",
+      "ausschreibung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Referenz, Profil, Ausschreibung: Wir suchen zusammen!",
+        "ar": "اليوم الأول من الوحدة 11! (المرجع! الملف! الإعلان!)"
+      },
+      "situation": {
+        "de": "Referenz, Profil, Ausschreibung — zusammen suchen.",
+        "ar": "مرجع! ملف! إعلان! — نبحث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Referenz (مؤنثة! والجمع Referenzen فقط!) وdas Profil (محايد!) وdie Ausschreibung (مؤنثة! والجمع Ausschreibungen!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Referenz haben! eine Ausschreibung lesen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf",
+          "gehalt"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Referenz",
+                "ar": "المرجع (التوصية)"
+              },
+              {
+                "de": "das Profil",
+                "ar": "الملف الشخصي"
+              },
+              {
+                "de": "die Ausschreibung",
+                "ar": "إعلان الوظيفة"
+              }
+            ],
+            "why": "die Referenz المرجع (التوصية) (die! die!) · das Profil الملف الشخصي (das! das!) · die Ausschreibung إعلان الوظيفة (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Bewerbung",
+                "ar": "طلب (توظيف)"
+              },
+              {
+                "de": "der Lebenslauf",
+                "ar": "السيرة الذاتية"
+              },
+              {
+                "de": "das Gehalt",
+                "ar": "راتب"
+              }
+            ],
+            "why": "استدعاء سابق: die Bewerbung طلب (توظيف) · der Lebenslauf السيرة الذاتية · das Gehalt راتب"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Referenz",
+                "ar": "المرجع (التوصية)"
+              },
+              {
+                "de": "die Bewerbung",
+                "ar": "طلب (توظيف)"
+              },
+              {
+                "de": "das Profil",
+                "ar": "الملف الشخصي"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf",
+          "gehalt"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (المرجع (التوصية)!)",
+            "a": "Referenz",
+            "why": "die Referenz المرجع (التوصية) (die! die!) — Die Referenz ist wichtig."
+          },
+          {
+            "q": "das ___ ist wichtig. (الملف الشخصي!)",
+            "a": "Profil",
+            "why": "das Profil الملف الشخصي (das! das!) — Das Profil ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (إعلان الوظيفة!)",
+            "a": "Ausschreibung",
+            "why": "die Ausschreibung إعلان الوظيفة (die! -ung مؤنثة!) — Die Ausschreibung ist neu."
+          },
+          {
+            "q": "Die ___ ist fertig.",
+            "a": "Bewerbung",
+            "why": "الكلمة الناقصة «Bewerbung» تعني «طلب (توظيف)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist fertig.",
+            "a": "Lebenslauf",
+            "why": "الكلمة الناقصة «Lebenslauf» تعني «السيرة الذاتية» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist gut.",
+            "a": "Gehalt",
+            "why": "الكلمة الناقصة «Gehalt» تعني «راتب» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf",
+          "gehalt"
+        ],
+        "items": [
+          {
+            "q": "~~der Referenz!~~",
+            "a": "Die Referenz ist wichtig.",
+            "why": "العربية: «المرجع» مذكّر! والألمانية: die Referenz (die! على -enz!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Profil!~~",
+            "a": "Das Profil ist klar.",
+            "why": "العربية: «الملف» مذكّر! والألمانية: das Profil (محايد!) — die Profil خطأ! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Ausschreibung!~~",
+            "a": "Die Ausschreibung ist neu.",
+            "why": "الألمانية: die Ausschreibung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die bewerbung ist fertig.~~",
+            "a": "Die Bewerbung ist fertig.",
+            "why": "الخطأ في «bewerbung»! الصواب «Bewerbung» — راجع القاعدة (طلب (توظيف))."
+          },
+          {
+            "q": "~~Der lebenslauf ist fertig.~~",
+            "a": "Der Lebenslauf ist fertig.",
+            "why": "الخطأ في «lebenslauf»! الصواب «Lebenslauf» — راجع القاعدة (السيرة الذاتية)."
+          },
+          {
+            "q": "~~Das gehalt ist gut.~~",
+            "a": "Das Gehalt ist gut.",
+            "why": "الخطأ في «gehalt»! الصواب «Gehalt» — راجع القاعدة (راتب)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf",
+          "gehalt"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالمرجع (التوصية)! (جملتان!)",
+            "a": "Die Referenz ist wichtig. Das Profil ist klar.",
+            "why": "المرجع (التوصية) أولًا!"
+          },
+          {
+            "q": "تحدّث عن الملف الشخصي! (جملتان!)",
+            "a": "Das Profil ist klar. Das ist gut.",
+            "why": "الملف الشخصي — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن إعلان الوظيفة! (جملتان!)",
+            "a": "Die Ausschreibung ist neu. die Ausschreibung hilft.",
+            "why": "إعلان الوظيفة — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Bewerbung» («طلب (توظيف)») ثم تحدّث بها.",
+            "a": "Die Bewerbung ist fertig.",
+            "why": "استعمل «die Bewerbung» («طلب (توظيف)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Lebenslauf» («السيرة الذاتية») ثم تحدّث بها.",
+            "a": "Der Lebenslauf ist fertig.",
+            "why": "استعمل «der Lebenslauf» («السيرة الذاتية») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Gehalt» («راتب») ثم تحدّث بها.",
+            "a": "Das Gehalt ist gut.",
+            "why": "استعمل «das Gehalt» («راتب») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf",
+          "gehalt"
+        ],
+        "items": [
+          {
+            "audioId": "word-referenz",
+            "speakText": "die Referenz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المرجع (التوصية)",
+              "الملف الشخصي",
+              "إعلان الوظيفة"
+            ],
+            "a": "المرجع (التوصية)",
+            "why": "الصوت يقول «die Referenz» — معناها «المرجع (التوصية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-profil",
+            "speakText": "das Profil.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الملف الشخصي",
+              "إعلان الوظيفة",
+              "المرجع (التوصية)"
+            ],
+            "a": "الملف الشخصي",
+            "why": "الصوت يقول «das Profil» — معناها «الملف الشخصي». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-ausschreibung",
+            "speakText": "die Ausschreibung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إعلان الوظيفة",
+              "المرجع (التوصية)",
+              "الملف الشخصي"
+            ],
+            "a": "إعلان الوظيفة",
+            "why": "الصوت يقول «die Ausschreibung» — معناها «إعلان الوظيفة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-bewerbung",
+            "speakText": "die Bewerbung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "طلب (توظيف)",
+              "السيرة الذاتية",
+              "المرجع (التوصية)"
+            ],
+            "a": "طلب (توظيف)",
+            "why": "الكلمة المسموعة «die Bewerbung» تعني «طلب (توظيف)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-lebenslauf",
+            "speakText": "der Lebenslauf.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "السيرة الذاتية",
+              "راتب",
+              "الملف الشخصي"
+            ],
+            "a": "السيرة الذاتية",
+            "why": "الكلمة المسموعة «der Lebenslauf» تعني «السيرة الذاتية». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-gehalt",
+            "speakText": "das Gehalt.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "راتب",
+              "طلب (توظيف)",
+              "إعلان الوظيفة"
+            ],
+            "a": "راتب",
+            "why": "الكلمة المسموعة «das Gehalt» تعني «راتب». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-bewerbung",
+            "speakText": "die Bewerbung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "طلب (توظيف)",
+              "السيرة الذاتية",
+              "المرجع (التوصية)"
+            ],
+            "a": "طلب (توظيف)",
+            "why": "الكلمة المسموعة «die Bewerbung» تعني «طلب (توظيف)». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "bewerbung",
+          "lebenslauf"
+        ],
+        "items": [
+          {
+            "audioId": "word-referenz",
+            "speakText": "die Referenz.",
+            "a": "die Referenz",
+            "why": "اكتب ما تسمعه حرفياً: «die Referenz» تعني «المرجع (التوصية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-profil",
+            "speakText": "das Profil.",
+            "a": "das Profil",
+            "why": "اكتب ما تسمعه حرفياً: «das Profil» تعني «الملف الشخصي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bewerbung",
+            "speakText": "die Bewerbung.",
+            "a": "die Bewerbung",
+            "why": "اكتب ما تسمعه حرفياً: «die Bewerbung» تعني «طلب (توظيف)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lebenslauf",
+            "speakText": "der Lebenslauf.",
+            "a": "der Lebenslauf",
+            "why": "اكتب ما تسمعه حرفياً: «der Lebenslauf» تعني «السيرة الذاتية». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«المرجع (التوصية)»؟",
+            "a": "die Referenz"
+          },
+          {
+            "q": "«الملف الشخصي»؟",
+            "a": "das Profil"
+          },
+          {
+            "q": "«إعلان الوظيفة»؟",
+            "a": "die Ausschreibung"
+          },
+          {
+            "q": "«المرجع مهم.»؟",
+            "a": "Die Referenz ist wichtig."
+          },
+          {
+            "q": "«الملف واضح.»؟",
+            "a": "Das Profil ist klar."
+          },
+          {
+            "q": "«إعلان الوظيفة جديد.»؟",
+            "a": "Die Ausschreibung ist neu."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Referenz",
+            "a": "المرجع (التوصية)"
+          },
+          {
+            "q": "das Profil",
+            "a": "الملف الشخصي"
+          },
+          {
+            "q": "die Ausschreibung",
+            "a": "إعلان الوظيفة"
+          },
+          {
+            "q": "«إعلان الوظيفة جديد.»؟",
+            "a": "Die Ausschreibung ist neu."
+          },
+          {
+            "q": "«الملف واضح.»؟",
+            "a": "Das Profil ist klar."
+          },
+          {
+            "q": "«المرجع مهم.»؟",
+            "a": "Die Referenz ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«إعلان الوظيفة»؟",
+            "a": "die Ausschreibung"
+          },
+          {
+            "q": "«الملف الشخصي»؟",
+            "a": "das Profil"
+          },
+          {
+            "q": "«المرجع (التوصية)»؟",
+            "a": "die Referenz"
+          },
+          {
+            "q": "die Referenz",
+            "a": "المرجع (التوصية)"
+          },
+          {
+            "q": "das Profil",
+            "a": "الملف الشخصي"
+          },
+          {
+            "q": "die Ausschreibung",
+            "a": "إعلان الوظيفة"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Referenz ist wichtig. Das Profil ist klar. Die Ausschreibung ist neu. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الأول: المرجع والملف الشخصي وإعلان الوظيفة! نتعلّم اليوم: المرجع (التوصية) والملف الشخصي وإعلان الوظيفة!"
+    },
+    "srsBundleWordIds": [
+      "referenz",
+      "profil",
+      "ausschreibung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Referenz!",
+          "de": "~~der Referenz ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Referenz!",
+          "de": "Die Referenz ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Referenz ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المرجع» مذكّر! والألمانية: die Referenz (die! على -enz!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Profil!",
+          "de": "~~die Profil ist klar.~~"
+        },
+        "correct": {
+          "ar": "das Profil!",
+          "de": "Das Profil ist klar."
+        },
+        "exercise": {
+          "q": "___ Profil ist klar.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الملف» مذكّر! والألمانية: das Profil (محايد!) — die Profil خطأ! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Ausschreibung!",
+          "de": "~~der Ausschreibung ist neu.~~"
+        },
+        "correct": {
+          "ar": "die Ausschreibung!",
+          "de": "Die Ausschreibung ist neu."
+        },
+        "exercise": {
+          "q": "___ Ausschreibung ist neu.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Ausschreibung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Referenz",
+      "https://www.duden.de/rechtschreibung/Profil",
+      "https://www.duden.de/rechtschreibung/Ausschreibung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-referenz",
+    "word-profil",
+    "word-ausschreibung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) المرجع",
+    "goetheWordListOverlap": [
+      "referenz",
+      "profil",
+      "ausschreibung"
+    ]
+  }
+}

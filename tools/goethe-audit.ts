@@ -11,7 +11,7 @@ import { Word, type Word as WordT, type OfficialWordlist, type WordlistEntry } f
 import { loadWordlists } from "./lib/content-disk.js";
 import { CLOSED } from "./lib/vocab-forms.js";
 import {
-  deriveGoetheList, describeEvidence, evidenceFor, indexWordlists, lemmaFor, pluralsFor, sameLevels, type Evidence, type ListIndex,
+  deriveGoetheList, describeEvidence, evidenceFor, indexWordlists, lemmaFor, normKey, pluralsFor, sameLevels, type Evidence, type ListIndex,
 } from "./lib/goethe-lists.js";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -25,11 +25,13 @@ export type ListCoverage = {
 };
 
 /** مدخل تغطيه الكلمات الوظيفية المغلقة (vocab-forms CLOSED — تُعرف دون درس: ich · nicht · können …) */
+// D602: «leid» وظيفي — يُعرف من العبارة الجاهزة «Es tut mir leid» (مدخل leidtun) بلا درس مستقل
+const EXTRA_FUNCTIONAL = new Set(["leid"]);
 export function closedCovers(e: WordlistEntry): boolean {
   return e.lemmas.some((l) => {
     const low = l.toLowerCase();
     if (low.endsWith("-")) return ["", "e", "er", "es", "en", "em"].some((end) => CLOSED.has(low.slice(0, -1) + end));
-    return CLOSED.has(low);
+    return CLOSED.has(low) || EXTRA_FUNCTIONAL.has(low);
   });
 }
 
@@ -38,6 +40,8 @@ export function auditGoethe(words: WordT[], lists: OfficialWordlist[]): { change
   const ixs: ListIndex[] = indexWordlists(lists);
   const changes: AuditChange[] = [];
   const hitHeadwords = new Map<string, Set<string>>(lists.map((l) => [l.id, new Set<string>()]));
+  // D602: تغطية على مستوى اللِّمَّة — الكلمة المعلَّمة تغطّي كل صفوف لِمَّتها في القائمة (تكرارات الرسمية + انقسام المعاني)
+  const hitLemmas = new Map<string, Set<string>>(lists.map((l) => [l.id, new Set<string>()]));
   const byKind: Record<string, number> = {};
   const entryAt = new Map<string, WordlistEntry>();
   for (const l of lists) for (const e of l.entries) entryAt.set(`${l.id}|${e.page}|${e.headword}`, e);
@@ -55,7 +59,10 @@ export function auditGoethe(words: WordT[], lists: OfficialWordlist[]): { change
     }
     for (const e of evidence) {
       byKind[e.kind] = (byKind[e.kind] ?? 0) + 1;
-      if (e.kind !== "herkunft") hitHeadwords.get(e.list)!.add(`${e.page}|${e.headword}`);
+      if (e.kind !== "herkunft") {
+        hitHeadwords.get(e.list)!.add(`${e.page}|${e.headword}`);
+        hitLemmas.get(e.list)!.add(normKey((lemmaFor(w) || "").toLowerCase()));
+      }
       if (e.kind === "composed" && e.via) for (const h of e.via.split(" + ")) hitHeadwords.get(e.list)!.add(`*|${h}`);
     }
     const derived = deriveGoetheList(w, ixs);
@@ -65,7 +72,10 @@ export function auditGoethe(words: WordT[], lists: OfficialWordlist[]): { change
   const uncovered = new Map<string, WordlistEntry[]>();
   for (const l of lists) {
     const hit = hitHeadwords.get(l.id)!;
-    const isHit = (e: WordlistEntry) => hit.has(`${e.page}|${e.headword}`) || hit.has(`*|${e.headword}`);
+    const lem = hitLemmas.get(l.id)!;
+    const isHit = (e: WordlistEntry) =>
+      hit.has(`${e.page}|${e.headword}`) || hit.has(`*|${e.headword}`) ||
+      e.lemmas.some((x) => lem.has(normKey(x.toLowerCase())));
     const of = (k: WordlistEntry["kind"]) => l.entries.filter((e) => e.kind === k);
     coverage.push({
       id: l.id, level: l.level,

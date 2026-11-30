@@ -52,7 +52,17 @@
     "wordIds": [
       "anerkennung",
       "nachweisen",
-      "benoten"
+      "benoten",
+      "ausgezeichnet",
+      "befriedigend",
+      "benoetigen",
+      "experte",
+      "erhoehung",
+      "faellig",
+      "broschuere",
+      "infektion",
+      "temperatur",
+      "langeweile"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +81,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Anerkennung ist wichtig und das Niveau B1 ist da!",
+        "de": "Die Anerkennung ist wichtig und das Niveau B1 ist da! Das Ergebnis ist ausgezeichnet — und das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt, und das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch, und ich habe Langeweile.",
         "ar": "يحكي عن رحلة B1: ثقافة + شهادة + تقييم!"
       },
       "situation": {
@@ -79,7 +89,7 @@
         "ar": "امتحان! شهادة! اعتراف! — المستوى B1! (الثقافة!)"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في الحكي!",
+        "كلمات اليوم الجديدة كلها في الحكي!",
         "الانفصال: الفعل المُركَّب ينفصل والجزء الأخير يهرب آخر الجملة! والفعل ذو البادئة غير المنفصلة يُصرَّف بلا زيادة التمام!",
         "المفردات الثابتة: die Anerkennung bekommen! das Zertifikat nachweisen! die Prüfung benoten!",
         "الثقافة: معهد جوته وأوسد! (بطاقة الثقافة!)"
@@ -195,6 +205,61 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Rechtschreibung = «الإملاء» · der Stil = «الأسلوب» · überarbeiten = «يعيد العمل في»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "ممتاز",
+                "de": "ausgezeichnet"
+              },
+              {
+                "ar": "مُرضٍ",
+                "de": "befriedigend"
+              },
+              {
+                "ar": "يحتاج إلى",
+                "de": "benötigen"
+              }
+            ],
+            "why": "ausgezeichnet ممتاز · befriedigend مُرضٍ · benötigen يحتاج إلى (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الخبير",
+                "de": "der Experte"
+              },
+              {
+                "ar": "الزيادة · الرفع",
+                "de": "die Erhöhung"
+              },
+              {
+                "ar": "مستحقّ (الأداء)",
+                "de": "fällig"
+              },
+              {
+                "ar": "الكتيب (الدعاوي)",
+                "de": "die Broschüre"
+              }
+            ],
+            "why": "der Experte الخبير · die Erhöhung الزيادة · الرفع · fällig مستحقّ (الأداء) · die Broschüre الكتيب (الدعاوي) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العدوى",
+                "de": "die Infektion"
+              },
+              {
+                "ar": "درجة الحرارة",
+                "de": "die Temperatur"
+              },
+              {
+                "ar": "الملل",
+                "de": "die Langeweile"
+              }
+            ],
+            "why": "die Infektion العدوى · die Temperatur درجة الحرارة · die Langeweile الملل (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -244,6 +309,56 @@
             "q": "Der ___ ist klar.",
             "a": "Stil",
             "why": "الكلمة الناقصة «Stil» تعني «الأسلوب» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das Ergebnis ist ___. (ممتاز!)",
+            "a": "ausgezeichnet",
+            "why": "ausgezeichnet ممتاز — Das Ergebnis ist ausgezeichnet."
+          },
+          {
+            "q": "Das ist ___. (مُرضٍ!)",
+            "a": "befriedigend",
+            "why": "befriedigend مُرضٍ — Das ist befriedigend."
+          },
+          {
+            "q": "Das ___ Zeit. (يحتاج!)",
+            "a": "benötigt",
+            "why": "benötigen يحتاج إلى — Das benötigt Zeit."
+          },
+          {
+            "q": "Der ___ ist da. (الخبير!)",
+            "a": "Experte",
+            "why": "der Experte الخبير (der! اسم -e مذكّر n-Deklination! (der Experte!) وجمعه die Experten.) — Der Experte ist da."
+          },
+          {
+            "q": "Die ___ kommt. (الزيادة!)",
+            "a": "Erhöhung",
+            "why": "die Erhöhung الزيادة · الرفع (die! -ung مؤنثة دائماً (die!) وجمعها -ungen.) — Die Erhöhung kommt."
+          },
+          {
+            "q": "Das ist ___. (مستحق!)",
+            "a": "fällig",
+            "why": "fällig مستحقّ (الأداء) — Das ist fällig."
+          },
+          {
+            "q": "Die ___ ist neu. (الكتيب!)",
+            "a": "Broschüre",
+            "why": "die Broschüre الكتيب (الدعاوي) (die! مؤنثة (die!) وجمعها die Broschüren.) — Die Broschüre ist neu."
+          },
+          {
+            "q": "Die ___ ist schlimm. (العدوى!)",
+            "a": "Infektion",
+            "why": "die Infektion العدوى (die! مؤنثة (die!) وجمعها die Infektionen.) — Die Infektion ist schlimm."
+          },
+          {
+            "q": "Die ___ ist hoch. (درجة الحرارة!)",
+            "a": "Temperatur",
+            "why": "die Temperatur درجة الحرارة (die! مؤنثة (die!) وجمعها die Temperaturen.) — Die Temperatur ist hoch."
+          },
+          {
+            "q": "Ich habe ___. (أشعر بالملل!)",
+            "a": "Langeweile",
+            "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
           }
         ]
       },
@@ -279,6 +394,56 @@
             "q": "~~Das niveau ist hoch.~~",
             "a": "Das Niveau ist hoch.",
             "why": "الخطأ في «niveau»! الصواب «Niveau» — راجع القاعدة (المستوى)."
+          },
+          {
+            "q": "~~Das Ergebnis ist ausgezeichnetes.~~",
+            "a": "Das Ergebnis ist ausgezeichnet.",
+            "why": "ausgezeichnet صفة الخبر بعد ist بلا لاحقة! (لا ausgezeichnetes!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist befriedigende.~~",
+            "a": "Das ist befriedigend.",
+            "why": "befriedigend صفة بعد ist تبقى بلا لاحقة! (لا befriedigende!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das benötigen Zeit.~~",
+            "a": "Das benötigt Zeit.",
+            "why": "benötigen مع das/es يحتاج لاحقة -t: benötigt! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Experte ist da~~",
+            "a": "der Experte ist da",
+            "why": "الألمانية: der Experte (der! n-Deklination!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Erhöhung kommt~~",
+            "a": "die Erhöhung kommt",
+            "why": "الألمانية: die Erhöhung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist fällige.~~",
+            "a": "Das ist fällig.",
+            "why": "fällig صفة بعد ist بلا لاحقة! (لا fällige!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Broschüre ist neu~~",
+            "a": "die Broschüre ist neu",
+            "why": "الألمانية: die Broschüre (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Infektion ist schlimm~~",
+            "a": "die Infektion ist schlimm",
+            "why": "الألمانية: die Infektion (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Temperatur ist hoch~~",
+            "a": "die Temperatur ist hoch",
+            "why": "الألمانية: die Temperatur (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~ich habe der Langeweile~~",
+            "a": "Ich habe Langeweile.",
+            "why": "haben + نصب بلا أداة: Langeweile (لا der Langeweile!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -314,6 +479,21 @@
             "q": "اختم بتجربتك! (جملتان!)",
             "a": "Die Erfahrung ist gut. Das Niveau B1 ist da.",
             "why": "التجربة ثم المستوى! (b1-landeskunde-u12!)"
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم: ausgezeichnet · befriedigend · benötigen)",
+            "a": "Das Ergebnis ist ausgezeichnet — und das ist befriedigend. Das benötigt Zeit.",
+            "why": "المراجعة بالكلام! كلمات اليوم الست كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Experte · die Erhöhung · fällig · die Broschüre)",
+            "a": "Der Experte ist da. Die Erhöhung kommt, und das ist fällig. Die Broschüre ist neu.",
+            "why": "المراجعة بالكلام! كلمات اليوم العشر كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Infektion · die Temperatur · die Langeweile)",
+            "a": "Die Infektion ist schlimm. Die Temperatur ist hoch, und ich habe Langeweile.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -407,6 +587,126 @@
             ],
             "a": "Das tue ich! Danke für alles.",
             "why": "«يوسف» في الحوار: امتنان"
+          },
+          {
+            "audioId": "word-ausgezeichnet",
+            "speakText": "ausgezeichnet.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ممتاز",
+              "مُرضٍ",
+              "يحتاج إلى"
+            ],
+            "a": "ممتاز",
+            "why": "الصوت يقول «ausgezeichnet» — معناها «ممتاز». ركّز!"
+          },
+          {
+            "audioId": "word-befriedigend",
+            "speakText": "befriedigend.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مُرضٍ",
+              "يحتاج إلى",
+              "ممتاز"
+            ],
+            "a": "مُرضٍ",
+            "why": "الصوت يقول «befriedigend» — معناها «مُرضٍ». ركّز!"
+          },
+          {
+            "audioId": "word-benoetigen",
+            "speakText": "benötigen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يحتاج إلى",
+              "ممتاز",
+              "مُرضٍ"
+            ],
+            "a": "يحتاج إلى",
+            "why": "الصوت يقول «benötigen» — معناها «يحتاج إلى». ركّز!"
+          },
+          {
+            "audioId": "word-experte",
+            "speakText": "der Experte.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الخبير",
+              "الزيادة · الرفع",
+              "مستحقّ (الأداء)"
+            ],
+            "a": "الخبير",
+            "why": "الصوت يقول «der Experte» — معناها «الخبير». ركّز!"
+          },
+          {
+            "audioId": "word-erhoehung",
+            "speakText": "die Erhöhung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الزيادة · الرفع",
+              "مستحقّ (الأداء)",
+              "الكتيب (الدعاوي)"
+            ],
+            "a": "الزيادة · الرفع",
+            "why": "الصوت يقول «die Erhöhung» — معناها «الزيادة · الرفع». ركّز!"
+          },
+          {
+            "audioId": "word-faellig",
+            "speakText": "fällig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مستحقّ (الأداء)",
+              "الكتيب (الدعاوي)",
+              "الخبير"
+            ],
+            "a": "مستحقّ (الأداء)",
+            "why": "الصوت يقول «fällig» — معناها «مستحقّ (الأداء)». ركّز!"
+          },
+          {
+            "audioId": "word-broschuere",
+            "speakText": "die Broschüre.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكتيب (الدعاوي)",
+              "الخبير",
+              "الزيادة · الرفع"
+            ],
+            "a": "الكتيب (الدعاوي)",
+            "why": "الصوت يقول «die Broschüre» — معناها «الكتيب (الدعاوي)». ركّز!"
+          },
+          {
+            "audioId": "word-infektion",
+            "speakText": "die Infektion.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العدوى",
+              "درجة الحرارة",
+              "الملل"
+            ],
+            "a": "العدوى",
+            "why": "الصوت يقول «die Infektion» — معناها «العدوى». ركّز!"
+          },
+          {
+            "audioId": "word-temperatur",
+            "speakText": "die Temperatur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "درجة الحرارة",
+              "الملل",
+              "العدوى"
+            ],
+            "a": "درجة الحرارة",
+            "why": "الصوت يقول «die Temperatur» — معناها «درجة الحرارة». ركّز!"
+          },
+          {
+            "audioId": "word-langeweile",
+            "speakText": "die Langeweile.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الملل",
+              "العدوى",
+              "درجة الحرارة"
+            ],
+            "a": "الملل",
+            "why": "الصوت يقول «die Langeweile» — معناها «الملل». ركّز!"
           }
         ]
       },
@@ -440,6 +740,66 @@
             "speakText": "der Stil.",
             "a": "der Stil",
             "why": "اكتب ما تسمعه حرفياً: «der Stil» تعني «الأسلوب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ausgezeichnet",
+            "speakText": "ausgezeichnet.",
+            "a": "ausgezeichnet",
+            "why": "اكتب ما تسمعه حرفياً: «ausgezeichnet» تعني «ممتاز». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-befriedigend",
+            "speakText": "befriedigend.",
+            "a": "befriedigend",
+            "why": "اكتب ما تسمعه حرفياً: «befriedigend» تعني «مُرضٍ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-benoetigen",
+            "speakText": "benötigen.",
+            "a": "benötigen",
+            "why": "اكتب ما تسمعه حرفياً: «benötigen» تعني «يحتاج إلى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-experte",
+            "speakText": "der Experte.",
+            "a": "der Experte",
+            "why": "اكتب ما تسمعه حرفياً: «der Experte» تعني «الخبير». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-erhoehung",
+            "speakText": "die Erhöhung.",
+            "a": "die Erhöhung",
+            "why": "اكتب ما تسمعه حرفياً: «die Erhöhung» تعني «الزيادة · الرفع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-faellig",
+            "speakText": "fällig.",
+            "a": "fällig",
+            "why": "اكتب ما تسمعه حرفياً: «fällig» تعني «مستحقّ (الأداء)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-broschuere",
+            "speakText": "die Broschüre.",
+            "a": "die Broschüre",
+            "why": "اكتب ما تسمعه حرفياً: «die Broschüre» تعني «الكتيب (الدعاوي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-infektion",
+            "speakText": "die Infektion.",
+            "a": "die Infektion",
+            "why": "اكتب ما تسمعه حرفياً: «die Infektion» تعني «العدوى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-temperatur",
+            "speakText": "die Temperatur.",
+            "a": "die Temperatur",
+            "why": "اكتب ما تسمعه حرفياً: «die Temperatur» تعني «درجة الحرارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-langeweile",
+            "speakText": "die Langeweile.",
+            "a": "die Langeweile",
+            "why": "اكتب ما تسمعه حرفياً: «die Langeweile» تعني «الملل». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -478,6 +838,56 @@
           {
             "q": "«يُقيّم بدرجة»؟",
             "a": "benoten"
+          },
+          {
+            "q": "Das Ergebnis ist ___. (ممتاز!)",
+            "a": "ausgezeichnet",
+            "why": "ausgezeichnet ممتاز — Das Ergebnis ist ausgezeichnet."
+          },
+          {
+            "q": "Das ist ___. (مُرضٍ!)",
+            "a": "befriedigend",
+            "why": "befriedigend مُرضٍ — Das ist befriedigend."
+          },
+          {
+            "q": "Das ___ Zeit. (يحتاج!)",
+            "a": "benötigt",
+            "why": "benötigen يحتاج إلى — Das benötigt Zeit."
+          },
+          {
+            "q": "Der ___ ist da. (الخبير!)",
+            "a": "Experte",
+            "why": "der Experte الخبير (der! اسم -e مذكّر n-Deklination! (der Experte!) وجمعه die Experten.) — Der Experte ist da."
+          },
+          {
+            "q": "Die ___ kommt. (الزيادة!)",
+            "a": "Erhöhung",
+            "why": "die Erhöhung الزيادة · الرفع (die! -ung مؤنثة دائماً (die!) وجمعها -ungen.) — Die Erhöhung kommt."
+          },
+          {
+            "q": "Das ist ___. (مستحق!)",
+            "a": "fällig",
+            "why": "fällig مستحقّ (الأداء) — Das ist fällig."
+          },
+          {
+            "q": "Die ___ ist neu. (الكتيب!)",
+            "a": "Broschüre",
+            "why": "die Broschüre الكتيب (الدعاوي) (die! مؤنثة (die!) وجمعها die Broschüren.) — Die Broschüre ist neu."
+          },
+          {
+            "q": "Die ___ ist schlimm. (العدوى!)",
+            "a": "Infektion",
+            "why": "die Infektion العدوى (die! مؤنثة (die!) وجمعها die Infektionen.) — Die Infektion ist schlimm."
+          },
+          {
+            "q": "Die ___ ist hoch. (درجة الحرارة!)",
+            "a": "Temperatur",
+            "why": "die Temperatur درجة الحرارة (die! مؤنثة (die!) وجمعها die Temperaturen.) — Die Temperatur ist hoch."
+          },
+          {
+            "q": "Ich habe ___. (أشعر بالملل!)",
+            "a": "Langeweile",
+            "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
           }
         ]
       },
@@ -506,6 +916,56 @@
           {
             "q": "«يُثبت»؟",
             "a": "nachweisen"
+          },
+          {
+            "q": "Das Ergebnis ist ___. (ممتاز!)",
+            "a": "ausgezeichnet",
+            "why": "ausgezeichnet ممتاز — Das Ergebnis ist ausgezeichnet."
+          },
+          {
+            "q": "Das ist ___. (مُرضٍ!)",
+            "a": "befriedigend",
+            "why": "befriedigend مُرضٍ — Das ist befriedigend."
+          },
+          {
+            "q": "Das ___ Zeit. (يحتاج!)",
+            "a": "benötigt",
+            "why": "benötigen يحتاج إلى — Das benötigt Zeit."
+          },
+          {
+            "q": "Der ___ ist da. (الخبير!)",
+            "a": "Experte",
+            "why": "der Experte الخبير (der! اسم -e مذكّر n-Deklination! (der Experte!) وجمعه die Experten.) — Der Experte ist da."
+          },
+          {
+            "q": "Die ___ kommt. (الزيادة!)",
+            "a": "Erhöhung",
+            "why": "die Erhöhung الزيادة · الرفع (die! -ung مؤنثة دائماً (die!) وجمعها -ungen.) — Die Erhöhung kommt."
+          },
+          {
+            "q": "Das ist ___. (مستحق!)",
+            "a": "fällig",
+            "why": "fällig مستحقّ (الأداء) — Das ist fällig."
+          },
+          {
+            "q": "Die ___ ist neu. (الكتيب!)",
+            "a": "Broschüre",
+            "why": "die Broschüre الكتيب (الدعاوي) (die! مؤنثة (die!) وجمعها die Broschüren.) — Die Broschüre ist neu."
+          },
+          {
+            "q": "Die ___ ist schlimm. (العدوى!)",
+            "a": "Infektion",
+            "why": "die Infektion العدوى (die! مؤنثة (die!) وجمعها die Infektionen.) — Die Infektion ist schlimm."
+          },
+          {
+            "q": "Die ___ ist hoch. (درجة الحرارة!)",
+            "a": "Temperatur",
+            "why": "die Temperatur درجة الحرارة (die! مؤنثة (die!) وجمعها die Temperaturen.) — Die Temperatur ist hoch."
+          },
+          {
+            "q": "Ich habe ___. (أشعر بالملل!)",
+            "a": "Langeweile",
+            "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
           }
         ]
       },
@@ -534,6 +994,56 @@
           {
             "q": "«يُثبت»؟",
             "a": "nachweisen"
+          },
+          {
+            "q": "Das Ergebnis ist ___. (ممتاز!)",
+            "a": "ausgezeichnet",
+            "why": "ausgezeichnet ممتاز — Das Ergebnis ist ausgezeichnet."
+          },
+          {
+            "q": "Das ist ___. (مُرضٍ!)",
+            "a": "befriedigend",
+            "why": "befriedigend مُرضٍ — Das ist befriedigend."
+          },
+          {
+            "q": "Das ___ Zeit. (يحتاج!)",
+            "a": "benötigt",
+            "why": "benötigen يحتاج إلى — Das benötigt Zeit."
+          },
+          {
+            "q": "Der ___ ist da. (الخبير!)",
+            "a": "Experte",
+            "why": "der Experte الخبير (der! اسم -e مذكّر n-Deklination! (der Experte!) وجمعه die Experten.) — Der Experte ist da."
+          },
+          {
+            "q": "Die ___ kommt. (الزيادة!)",
+            "a": "Erhöhung",
+            "why": "die Erhöhung الزيادة · الرفع (die! -ung مؤنثة دائماً (die!) وجمعها -ungen.) — Die Erhöhung kommt."
+          },
+          {
+            "q": "Das ist ___. (مستحق!)",
+            "a": "fällig",
+            "why": "fällig مستحقّ (الأداء) — Das ist fällig."
+          },
+          {
+            "q": "Die ___ ist neu. (الكتيب!)",
+            "a": "Broschüre",
+            "why": "die Broschüre الكتيب (الدعاوي) (die! مؤنثة (die!) وجمعها die Broschüren.) — Die Broschüre ist neu."
+          },
+          {
+            "q": "Die ___ ist schlimm. (العدوى!)",
+            "a": "Infektion",
+            "why": "die Infektion العدوى (die! مؤنثة (die!) وجمعها die Infektionen.) — Die Infektion ist schlimm."
+          },
+          {
+            "q": "Die ___ ist hoch. (درجة الحرارة!)",
+            "a": "Temperatur",
+            "why": "die Temperatur درجة الحرارة (die! مؤنثة (die!) وجمعها die Temperaturen.) — Die Temperatur ist hoch."
+          },
+          {
+            "q": "Ich habe ___. (أشعر بالملل!)",
+            "a": "Langeweile",
+            "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
           }
         ]
       }
@@ -541,13 +1051,23 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Anerkennung ist wichtig und die Prüfung ist offiziell. Er weist das Zertifikat nach und der Lehrer benotet die Prüfung. Das Niveau B1 ist da und die Note ist gut. Die Kultur ist bekannt und die Tradition ist international. Die Erfahrung ist wichtig und die Prüfung hat eine Note. Die Anerkennung bekommt man mit dem Zertifikat!",
-      "ar": "الاعتراف مهم والامتحان رسمي. هو يُثبت الشهادة والمعلّم يُقيّم الامتحان بدرجة. المستوى B1 حاضر والدرجة جيدة. الثقافة معروفة والتقليد دولي. الخبرة مهمة والامتحان له درجة. الاعتراف يُنال بالشهادة!"
+      "de": "Die Anerkennung ist wichtig und die Prüfung ist offiziell. Er weist das Zertifikat nach und der Lehrer benotet die Prüfung. Das Niveau B1 ist da und die Note ist gut. Die Kultur ist bekannt und die Tradition ist international. Die Erfahrung ist wichtig und die Prüfung hat eine Note. Die Anerkennung bekommt man mit dem Zertifikat! Das Ergebnis ist ausgezeichnet. Das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt. Das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch. Ich habe Langeweile.",
+      "ar": "الاعتراف مهم والامتحان رسمي. هو يُثبت الشهادة والمعلّم يُقيّم الامتحان بدرجة. المستوى B1 حاضر والدرجة جيدة. الثقافة معروفة والتقليد دولي. الخبرة مهمة والامتحان له درجة. الاعتراف يُنال بالشهادة! النتيجة ممتازة. هذا مُرضٍ. هذا يحتاج وقتاً. الخبير حاضر. الزيادة تأتي. هذا مستحق. الكتيب جديد. العدوى سيئة. درجة الحرارة مرتفعة. أشعر بالملل."
     },
     "srsBundleWordIds": [
       "anerkennung",
       "nachweisen",
-      "benoten"
+      "benoten",
+      "ausgezeichnet",
+      "befriedigend",
+      "benoetigen",
+      "experte",
+      "erhoehung",
+      "faellig",
+      "broschuere",
+      "infektion",
+      "temperatur",
+      "langeweile"
     ],
     "warningCards": [
       {
@@ -611,7 +1131,17 @@
   "audioManifestRefs": [
     "word-anerkennung",
     "word-nachweisen",
-    "word-benoten"
+    "word-benoten",
+    "word-ausgezeichnet",
+    "word-befriedigend",
+    "word-benoetigen",
+    "word-experte",
+    "word-erhoehung",
+    "word-faellig",
+    "word-broschuere",
+    "word-infektion",
+    "word-temperatur",
+    "word-langeweile"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -619,7 +1149,17 @@
     "goetheWordListOverlap": [
       "anerkennung",
       "nachweisen",
-      "benoten"
+      "benoten",
+      "ausgezeichnet",
+      "befriedigend",
+      "benoetigen",
+      "experte",
+      "erhoehung",
+      "faellig",
+      "broschuere",
+      "infektion",
+      "temperatur",
+      "langeweile"
     ]
   }
 }

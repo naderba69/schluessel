@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d2",
+  "level": "B2",
+  "unit": 8,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Weltkarte ist offen: die Route ist lang und die Himmelsrichtung ist klar!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم الثاني: خريطة العالم والمسار والجهات!"
+  },
+  "canDoDaily": [
+    "يقرأ خريطة العالم! (die Weltkarte!)",
+    "يصف المسار والجهات! (die Route! die Himmelsrichtung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "fahrbahn",
+      "umgebung",
+      "gegend"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«خريطة العالم واضحة.»؟"
+        },
+        "choices": [
+          "Die Weltkarte ist klar.",
+          "Der Weltkarte ist klar.",
+          "Das Weltkarte ist klar."
+        ],
+        "answer": "Die Weltkarte ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«المسار طويل.»؟"
+        },
+        "choices": [
+          "Die Route ist lang.",
+          "Der Route ist lang.",
+          "Das Route ist lang."
+        ],
+        "answer": "Die Route ist lang.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "weltkarte",
+      "route",
+      "himmelsrichtung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Weltkarte, Route, Himmelsrichtung: Wir finden den Weg!",
+        "ar": "اليوم الثاني من الوحدة 8! (الخريطة! المسار! الجهات!)"
+      },
+      "situation": {
+        "de": "Weltkarte, Route, Himmelsrichtung — zusammen suchen.",
+        "ar": "خريطة! مسار! جهات! — نبحث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Weltkarte (die! مركّبة!) وdie Route (die! على -e!) وdie Himmelsrichtung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Weltkarte lesen! die Route finden!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung",
+          "gegend"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Weltkarte",
+                "ar": "خريطة العالم"
+              },
+              {
+                "de": "die Route",
+                "ar": "المسار (الطريق)"
+              },
+              {
+                "de": "die Himmelsrichtung",
+                "ar": "الجهة (شمال/جنوب/شرق/غرب)"
+              }
+            ],
+            "why": "die Weltkarte خريطة العالم (die! -e مؤنثة!) · die Route المسار (الطريق) (die! -e مؤنثة!) · die Himmelsrichtung الجهة (شمال/جنوب/شرق/غرب) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Fahrbahn",
+                "ar": "مسار المركبات"
+              },
+              {
+                "de": "die Umgebung",
+                "ar": "الجوار"
+              },
+              {
+                "de": "die Gegend",
+                "ar": "حي"
+              }
+            ],
+            "why": "استدعاء سابق: die Fahrbahn مسار المركبات · die Umgebung الجوار · die Gegend حي"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Weltkarte",
+                "ar": "خريطة العالم"
+              },
+              {
+                "de": "die Fahrbahn",
+                "ar": "مسار المركبات"
+              },
+              {
+                "de": "die Route",
+                "ar": "المسار (الطريق)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung",
+          "gegend"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (خريطة العالم!)",
+            "a": "Weltkarte",
+            "why": "die Weltkarte خريطة العالم (die! -e مؤنثة!) — Die Weltkarte ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (المسار (الطريق)!)",
+            "a": "Route",
+            "why": "die Route المسار (الطريق) (die! -e مؤنثة!) — Die Route ist lang."
+          },
+          {
+            "q": "die ___ ist wichtig. (الجهة (شمال/جنوب/شرق/غرب)!)",
+            "a": "Himmelsrichtung",
+            "why": "die Himmelsrichtung الجهة (شمال/جنوب/شرق/غرب) (die! -ung مؤنثة!) — Die Himmelsrichtung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist nass.",
+            "a": "Fahrbahn",
+            "why": "الكلمة الناقصة «Fahrbahn» تعني «مسار المركبات» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Meine ___ ist ruhig.",
+            "a": "Umgebung",
+            "why": "الكلمة الناقصة «Umgebung» تعني «الجوار» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich kenne diese ___.",
+            "a": "Gegend",
+            "why": "الكلمة الناقصة «Gegend» تعني «حي» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung",
+          "gegend"
+        ],
+        "items": [
+          {
+            "q": "~~das Weltkarte!~~",
+            "a": "Die Weltkarte ist klar.",
+            "why": "الألمانية: die Weltkarte (die! مركّبة على Karte!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Route!~~",
+            "a": "Die Route ist lang.",
+            "why": "العربية: «المسار» مذكّر! والألمانية: die Route (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Himmelsrichtung!~~",
+            "a": "Die Himmelsrichtung ist wichtig.",
+            "why": "الألمانية: die Himmelsrichtung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die fahrbahn ist nass.~~",
+            "a": "Die Fahrbahn ist nass.",
+            "why": "الخطأ في «fahrbahn»! الصواب «Fahrbahn» — راجع القاعدة (مسار المركبات)."
+          },
+          {
+            "q": "~~Meine umgebung ist ruhig.~~",
+            "a": "Meine Umgebung ist ruhig.",
+            "why": "الخطأ في «umgebung»! الصواب «Umgebung» — راجع القاعدة (الجوار)."
+          },
+          {
+            "q": "~~Ich kenne diese gegend.~~",
+            "a": "Ich kenne diese Gegend.",
+            "why": "الخطأ في «gegend»! الصواب «Gegend» — راجع القاعدة (حي)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung",
+          "gegend"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـخريطة العالم! (جملتان!)",
+            "a": "Die Weltkarte ist klar. Die Route ist lang.",
+            "why": "خريطة العالم أولًا!"
+          },
+          {
+            "q": "تحدّث عن المسار (الطريق)! (جملتان!)",
+            "a": "Die Route ist lang. Das ist gut.",
+            "why": "المسار (الطريق) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الجهة (شمال/جنوب/شرق/غرب)! (جملتان!)",
+            "a": "Die Himmelsrichtung ist wichtig. die Himmelsrichtung hilft.",
+            "why": "الجهة (شمال/جنوب/شرق/غرب) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Fahrbahn» («مسار المركبات») ثم تحدّث بها.",
+            "a": "Die Fahrbahn ist nass.",
+            "why": "استعمل «die Fahrbahn» («مسار المركبات») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Umgebung» («الجوار») ثم تحدّث بها.",
+            "a": "Meine Umgebung ist ruhig.",
+            "why": "استعمل «die Umgebung» («الجوار») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Gegend» («حي») ثم تحدّث بها.",
+            "a": "Ich kenne diese Gegend.",
+            "why": "استعمل «die Gegend» («حي») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung",
+          "gegend"
+        ],
+        "items": [
+          {
+            "audioId": "word-weltkarte",
+            "speakText": "die Weltkarte.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "خريطة العالم",
+              "المسار (الطريق)",
+              "الجهة (شمال/جنوب/شرق/غرب)"
+            ],
+            "a": "خريطة العالم",
+            "why": "الصوت يقول «die Weltkarte» — معناها «خريطة العالم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-route",
+            "speakText": "die Route.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المسار (الطريق)",
+              "الجهة (شمال/جنوب/شرق/غرب)",
+              "خريطة العالم"
+            ],
+            "a": "المسار (الطريق)",
+            "why": "الصوت يقول «die Route» — معناها «المسار (الطريق)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-himmelsrichtung",
+            "speakText": "die Himmelsrichtung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الجهة (شمال/جنوب/شرق/غرب)",
+              "خريطة العالم",
+              "المسار (الطريق)"
+            ],
+            "a": "الجهة (شمال/جنوب/شرق/غرب)",
+            "why": "الصوت يقول «die Himmelsrichtung» — معناها «الجهة (شمال/جنوب/شرق/غرب)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-fahrbahn",
+            "speakText": "die Fahrbahn.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "مسار المركبات",
+              "الجوار",
+              "خريطة العالم"
+            ],
+            "a": "مسار المركبات",
+            "why": "الكلمة المسموعة «die Fahrbahn» تعني «مسار المركبات». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-umgebung",
+            "speakText": "die Umgebung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الجوار",
+              "حي",
+              "المسار (الطريق)"
+            ],
+            "a": "الجوار",
+            "why": "الكلمة المسموعة «die Umgebung» تعني «الجوار». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-gegend",
+            "speakText": "die Gegend.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "حي",
+              "مسار المركبات",
+              "الجهة (شمال/جنوب/شرق/غرب)"
+            ],
+            "a": "حي",
+            "why": "الكلمة المسموعة «die Gegend» تعني «حي». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-fahrbahn",
+            "speakText": "die Fahrbahn.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "مسار المركبات",
+              "الجوار",
+              "خريطة العالم"
+            ],
+            "a": "مسار المركبات",
+            "why": "الكلمة المسموعة «die Fahrbahn» تعني «مسار المركبات». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "fahrbahn",
+          "umgebung"
+        ],
+        "items": [
+          {
+            "audioId": "word-weltkarte",
+            "speakText": "die Weltkarte.",
+            "a": "die Weltkarte",
+            "why": "اكتب ما تسمعه حرفياً: «die Weltkarte» تعني «خريطة العالم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-route",
+            "speakText": "die Route.",
+            "a": "die Route",
+            "why": "اكتب ما تسمعه حرفياً: «die Route» تعني «المسار (الطريق)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fahrbahn",
+            "speakText": "die Fahrbahn.",
+            "a": "die Fahrbahn",
+            "why": "اكتب ما تسمعه حرفياً: «die Fahrbahn» تعني «مسار المركبات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-umgebung",
+            "speakText": "die Umgebung.",
+            "a": "die Umgebung",
+            "why": "اكتب ما تسمعه حرفياً: «die Umgebung» تعني «الجوار». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«خريطة العالم»؟",
+            "a": "die Weltkarte"
+          },
+          {
+            "q": "«المسار (الطريق)»؟",
+            "a": "die Route"
+          },
+          {
+            "q": "«الجهة (شمال/جنوب/شرق/غرب)»؟",
+            "a": "die Himmelsrichtung"
+          },
+          {
+            "q": "«خريطة العالم واضحة.»؟",
+            "a": "Die Weltkarte ist klar."
+          },
+          {
+            "q": "«المسار طويل.»؟",
+            "a": "Die Route ist lang."
+          },
+          {
+            "q": "«الجهة مهمة.»؟",
+            "a": "Die Himmelsrichtung ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Weltkarte",
+            "a": "خريطة العالم"
+          },
+          {
+            "q": "die Route",
+            "a": "المسار (الطريق)"
+          },
+          {
+            "q": "die Himmelsrichtung",
+            "a": "الجهة (شمال/جنوب/شرق/غرب)"
+          },
+          {
+            "q": "«الجهة مهمة.»؟",
+            "a": "Die Himmelsrichtung ist wichtig."
+          },
+          {
+            "q": "«المسار طويل.»؟",
+            "a": "Die Route ist lang."
+          },
+          {
+            "q": "«خريطة العالم واضحة.»؟",
+            "a": "Die Weltkarte ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الجهة (شمال/جنوب/شرق/غرب)»؟",
+            "a": "die Himmelsrichtung"
+          },
+          {
+            "q": "«المسار (الطريق)»؟",
+            "a": "die Route"
+          },
+          {
+            "q": "«خريطة العالم»؟",
+            "a": "die Weltkarte"
+          },
+          {
+            "q": "die Weltkarte",
+            "a": "خريطة العالم"
+          },
+          {
+            "q": "die Route",
+            "a": "المسار (الطريق)"
+          },
+          {
+            "q": "die Himmelsrichtung",
+            "a": "الجهة (شمال/جنوب/شرق/غرب)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Weltkarte ist klar. Die Route ist lang. Die Himmelsrichtung ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم الثاني: خريطة العالم والمسار والجهات! نتعلّم اليوم: خريطة العالم والمسار (الطريق) والجهة (شمال/جنوب/شرق/غرب)!"
+    },
+    "srsBundleWordIds": [
+      "weltkarte",
+      "route",
+      "himmelsrichtung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das Weltkarte!",
+          "de": "~~das Weltkarte ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Weltkarte!",
+          "de": "Die Weltkarte ist klar."
+        },
+        "exercise": {
+          "q": "___ Weltkarte ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Weltkarte (die! مركّبة على Karte!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Route!",
+          "de": "~~der Route ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Route!",
+          "de": "Die Route ist lang."
+        },
+        "exercise": {
+          "q": "___ Route ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المسار» مذكّر! والألمانية: die Route (die! على -e!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Himmelsrichtung!",
+          "de": "~~der Himmelsrichtung ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Himmelsrichtung!",
+          "de": "Die Himmelsrichtung ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Himmelsrichtung ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Himmelsrichtung (die! -ung مؤنثة دائماً!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Weltkarte",
+      "https://www.duden.de/rechtschreibung/Route",
+      "https://www.duden.de/rechtschreibung/Himmelsrichtung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-weltkarte",
+    "word-route",
+    "word-himmelsrichtung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) خريطة العالم",
+    "goetheWordListOverlap": [
+      "weltkarte",
+      "route",
+      "himmelsrichtung"
+    ]
+  }
+}

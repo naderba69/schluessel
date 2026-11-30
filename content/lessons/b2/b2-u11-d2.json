@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d2",
+  "level": "B2",
+  "unit": 11,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Laufbahn ist lang: der Werdegang ist wichtig und die Beförderung ist gut!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الثاني: المسار والمسار المهني والترقية!"
+  },
+  "canDoDaily": [
+    "يصف المسار! (die Laufbahn! der Werdegang!)",
+    "يصف الترقية! (die Beförderung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "weiterbildung",
+      "fortbildung",
+      "schulung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«المسار طويل.»؟"
+        },
+        "choices": [
+          "Die Laufbahn ist lang.",
+          "Der Laufbahn ist lang.",
+          "Das Laufbahn ist lang."
+        ],
+        "answer": "Die Laufbahn ist lang.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الترقية جيدة.»؟"
+        },
+        "choices": [
+          "Die Beförderung ist gut.",
+          "Der Beförderung ist gut.",
+          "Das Beförderung ist gut."
+        ],
+        "answer": "Die Beförderung ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "laufbahn",
+      "werdegang",
+      "befoerderung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Laufbahn, Werdegang, Beförderung: Wir sprechen zusammen!",
+        "ar": "اليوم الثاني من الوحدة 11! (المسار! التاريخ! الترقية!)"
+      },
+      "situation": {
+        "de": "Laufbahn, Werdegang, Beförderung — zusammen sprechen.",
+        "ar": "مسار! تاريخ! ترقية! — نتحدّث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Laufbahn (مؤنثة! والجمع Laufbahnen!) وder Werdegang (مذكّر! والجمع Werdegänge مع التحويل!) وdie Beförderung (مؤنثة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Laufbahn haben! eine Beförderung bekommen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung",
+          "schulung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Laufbahn",
+                "ar": "المسار (المهني)"
+              },
+              {
+                "de": "der Werdegang",
+                "ar": "المسار المهني (التاريخ)"
+              },
+              {
+                "de": "die Beförderung",
+                "ar": "الترقية"
+              }
+            ],
+            "why": "die Laufbahn المسار (المهني) (die! die!) · der Werdegang المسار المهني (التاريخ) (der! der!) · die Beförderung الترقية (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Weiterbildung",
+                "ar": "التطوير المهني"
+              },
+              {
+                "de": "die Fortbildung",
+                "ar": "التدريب المستمر"
+              },
+              {
+                "de": "die Schulung",
+                "ar": "التدريب (الدورة)"
+              }
+            ],
+            "why": "استدعاء سابق: die Weiterbildung التطوير المهني · die Fortbildung التدريب المستمر · die Schulung التدريب (الدورة)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Laufbahn",
+                "ar": "المسار (المهني)"
+              },
+              {
+                "de": "die Weiterbildung",
+                "ar": "التطوير المهني"
+              },
+              {
+                "de": "der Werdegang",
+                "ar": "المسار المهني (التاريخ)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung",
+          "schulung"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (المسار (المهني)!)",
+            "a": "Laufbahn",
+            "why": "die Laufbahn المسار (المهني) (die! die!) — Die Laufbahn ist lang."
+          },
+          {
+            "q": "der ___ ist wichtig. (المسار المهني (التاريخ)!)",
+            "a": "Werdegang",
+            "why": "der Werdegang المسار المهني (التاريخ) (der! der!) — Der Werdegang ist lang."
+          },
+          {
+            "q": "die ___ ist wichtig. (الترقية!)",
+            "a": "Beförderung",
+            "why": "die Beförderung الترقية (die! -ung مؤنثة!) — Die Beförderung ist gut."
+          },
+          {
+            "q": "Nach der Arbeit kommt die ___.",
+            "a": "Weiterbildung",
+            "why": "الكلمة الناقصة «Weiterbildung» تعني «التطوير المهني» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Nach der Lehre kommt die ___.",
+            "a": "Fortbildung",
+            "why": "الكلمة الناقصة «Fortbildung» تعني «التدريب المستمر» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist lang.",
+            "a": "Schulung",
+            "why": "الكلمة الناقصة «Schulung» تعني «التدريب (الدورة)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung",
+          "schulung"
+        ],
+        "items": [
+          {
+            "q": "~~der Laufbahn!~~",
+            "a": "Die Laufbahn ist lang.",
+            "why": "العربية: «المسار» مذكّر! والألمانية: die Laufbahn (die! مركّبة على Bahn!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Werdegang!~~",
+            "a": "Der Werdegang ist wichtig.",
+            "why": "الألمانية: der Werdegang (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Beförderung!~~",
+            "a": "Die Beförderung ist gut.",
+            "why": "العربية: «الترقية» محايدة! والألمانية: die Beförderung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Nach der Arbeit kommt die weiterbildung.~~",
+            "a": "Nach der Arbeit kommt die Weiterbildung.",
+            "why": "الخطأ في «weiterbildung»! الصواب «Weiterbildung» — راجع القاعدة (التطوير المهني)."
+          },
+          {
+            "q": "~~Nach der Lehre kommt die fortbildung.~~",
+            "a": "Nach der Lehre kommt die Fortbildung.",
+            "why": "الخطأ في «fortbildung»! الصواب «Fortbildung» — راجع القاعدة (التدريب المستمر)."
+          },
+          {
+            "q": "~~Die schulung ist lang.~~",
+            "a": "Die Schulung ist lang.",
+            "why": "الخطأ في «schulung»! الصواب «Schulung» — راجع القاعدة (التدريب (الدورة))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung",
+          "schulung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالمسار (المهني)! (جملتان!)",
+            "a": "Die Laufbahn ist lang. Der Werdegang ist lang.",
+            "why": "المسار (المهني) أولًا!"
+          },
+          {
+            "q": "تحدّث عن المسار المهني (التاريخ)! (جملتان!)",
+            "a": "Der Werdegang ist lang. Das ist gut.",
+            "why": "المسار المهني (التاريخ) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الترقية! (جملتان!)",
+            "a": "Die Beförderung ist gut. die Beförderung hilft.",
+            "why": "الترقية — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Weiterbildung» («التطوير المهني») ثم تحدّث بها.",
+            "a": "Nach der Arbeit kommt die Weiterbildung.",
+            "why": "استعمل «die Weiterbildung» («التطوير المهني») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Fortbildung» («التدريب المستمر») ثم تحدّث بها.",
+            "a": "Nach der Lehre kommt die Fortbildung.",
+            "why": "استعمل «die Fortbildung» («التدريب المستمر») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Schulung» («التدريب (الدورة)») ثم تحدّث بها.",
+            "a": "Die Schulung ist lang.",
+            "why": "استعمل «die Schulung» («التدريب (الدورة)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung",
+          "schulung"
+        ],
+        "items": [
+          {
+            "audioId": "word-laufbahn",
+            "speakText": "die Laufbahn.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المسار (المهني)",
+              "المسار المهني (التاريخ)",
+              "الترقية"
+            ],
+            "a": "المسار (المهني)",
+            "why": "الصوت يقول «die Laufbahn» — معناها «المسار (المهني)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-werdegang",
+            "speakText": "der Werdegang.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المسار المهني (التاريخ)",
+              "الترقية",
+              "المسار (المهني)"
+            ],
+            "a": "المسار المهني (التاريخ)",
+            "why": "الصوت يقول «der Werdegang» — معناها «المسار المهني (التاريخ)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-befoerderung",
+            "speakText": "die Beförderung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الترقية",
+              "المسار (المهني)",
+              "المسار المهني (التاريخ)"
+            ],
+            "a": "الترقية",
+            "why": "الصوت يقول «die Beförderung» — معناها «الترقية». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-weiterbildung",
+            "speakText": "die Weiterbildung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التطوير المهني",
+              "التدريب المستمر",
+              "المسار (المهني)"
+            ],
+            "a": "التطوير المهني",
+            "why": "الكلمة المسموعة «die Weiterbildung» تعني «التطوير المهني». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-fortbildung",
+            "speakText": "die Fortbildung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التدريب المستمر",
+              "التدريب (الدورة)",
+              "المسار المهني (التاريخ)"
+            ],
+            "a": "التدريب المستمر",
+            "why": "الكلمة المسموعة «die Fortbildung» تعني «التدريب المستمر». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-schulung",
+            "speakText": "die Schulung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التدريب (الدورة)",
+              "التطوير المهني",
+              "الترقية"
+            ],
+            "a": "التدريب (الدورة)",
+            "why": "الكلمة المسموعة «die Schulung» تعني «التدريب (الدورة)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-weiterbildung",
+            "speakText": "die Weiterbildung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التطوير المهني",
+              "التدريب المستمر",
+              "المسار (المهني)"
+            ],
+            "a": "التطوير المهني",
+            "why": "الكلمة المسموعة «die Weiterbildung» تعني «التطوير المهني». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "weiterbildung",
+          "fortbildung"
+        ],
+        "items": [
+          {
+            "audioId": "word-laufbahn",
+            "speakText": "die Laufbahn.",
+            "a": "die Laufbahn",
+            "why": "اكتب ما تسمعه حرفياً: «die Laufbahn» تعني «المسار (المهني)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-werdegang",
+            "speakText": "der Werdegang.",
+            "a": "der Werdegang",
+            "why": "اكتب ما تسمعه حرفياً: «der Werdegang» تعني «المسار المهني (التاريخ)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-weiterbildung",
+            "speakText": "die Weiterbildung.",
+            "a": "die Weiterbildung",
+            "why": "اكتب ما تسمعه حرفياً: «die Weiterbildung» تعني «التطوير المهني». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fortbildung",
+            "speakText": "die Fortbildung.",
+            "a": "die Fortbildung",
+            "why": "اكتب ما تسمعه حرفياً: «die Fortbildung» تعني «التدريب المستمر». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«المسار (المهني)»؟",
+            "a": "die Laufbahn"
+          },
+          {
+            "q": "«المسار المهني (التاريخ)»؟",
+            "a": "der Werdegang"
+          },
+          {
+            "q": "«الترقية»؟",
+            "a": "die Beförderung"
+          },
+          {
+            "q": "«المسار طويل.»؟",
+            "a": "Die Laufbahn ist lang."
+          },
+          {
+            "q": "«المسار المهني طويل.»؟",
+            "a": "Der Werdegang ist lang."
+          },
+          {
+            "q": "«الترقية جيدة.»؟",
+            "a": "Die Beförderung ist gut."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Laufbahn",
+            "a": "المسار (المهني)"
+          },
+          {
+            "q": "der Werdegang",
+            "a": "المسار المهني (التاريخ)"
+          },
+          {
+            "q": "die Beförderung",
+            "a": "الترقية"
+          },
+          {
+            "q": "«الترقية جيدة.»؟",
+            "a": "Die Beförderung ist gut."
+          },
+          {
+            "q": "«المسار المهني طويل.»؟",
+            "a": "Der Werdegang ist lang."
+          },
+          {
+            "q": "«المسار طويل.»؟",
+            "a": "Die Laufbahn ist lang."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الترقية»؟",
+            "a": "die Beförderung"
+          },
+          {
+            "q": "«المسار المهني (التاريخ)»؟",
+            "a": "der Werdegang"
+          },
+          {
+            "q": "«المسار (المهني)»؟",
+            "a": "die Laufbahn"
+          },
+          {
+            "q": "die Laufbahn",
+            "a": "المسار (المهني)"
+          },
+          {
+            "q": "der Werdegang",
+            "a": "المسار المهني (التاريخ)"
+          },
+          {
+            "q": "die Beförderung",
+            "a": "الترقية"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Laufbahn ist lang. Der Werdegang ist lang. Die Beförderung ist gut. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الثاني: المسار والمسار المهني والترقية! نتعلّم اليوم: المسار (المهني) والمسار المهني (التاريخ) والترقية!"
+    },
+    "srsBundleWordIds": [
+      "laufbahn",
+      "werdegang",
+      "befoerderung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Laufbahn!",
+          "de": "~~der Laufbahn ist lang.~~"
+        },
+        "correct": {
+          "ar": "die Laufbahn!",
+          "de": "Die Laufbahn ist lang."
+        },
+        "exercise": {
+          "q": "___ Laufbahn ist lang.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «المسار» مذكّر! والألمانية: die Laufbahn (die! مركّبة على Bahn!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Werdegang!",
+          "de": "~~die Werdegang ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "der Werdegang!",
+          "de": "Der Werdegang ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Werdegang ist wichtig.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Werdegang (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Beförderung!",
+          "de": "~~das Beförderung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Beförderung!",
+          "de": "Die Beförderung ist gut."
+        },
+        "exercise": {
+          "q": "___ Beförderung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الترقية» محايدة! والألمانية: die Beförderung (die! -ung!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Laufbahn",
+      "https://www.duden.de/rechtschreibung/Werdegang",
+      "https://www.duden.de/rechtschreibung/Befoerderung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-laufbahn",
+    "word-werdegang",
+    "word-befoerderung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) المسار",
+    "goetheWordListOverlap": [
+      "laufbahn",
+      "werdegang",
+      "befoerderung"
+    ]
+  }
+}

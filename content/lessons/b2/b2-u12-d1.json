@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u12-d1",
+  "level": "B2",
+  "unit": 12,
+  "day": 1,
+  "kind": "content",
+  "ziel": {
+    "de": "Der Fokus ist wichtig: die Ablenkung ist schlecht und die Wachsamkeit ist wichtig!",
+    "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الأول: التركيز والتشتت واليقظة!"
+  },
+  "canDoDaily": [
+    "يصف التركيز والتشتت! (der Fokus! die Ablenkung!)",
+    "يصف اليقظة! (die Wachsamkeit!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "konzentration",
+      "kopf",
+      "zeit"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«التركيز مهم.»؟"
+        },
+        "choices": [
+          "Der Fokus ist wichtig.",
+          "Das Fokus ist wichtig.",
+          "Die Fokus ist wichtig."
+        ],
+        "answer": "Der Fokus ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«اليقظة مهمة.»؟"
+        },
+        "choices": [
+          "Die Wachsamkeit ist wichtig.",
+          "Der Wachsamkeit ist wichtig.",
+          "Das Wachsamkeit ist wichtig."
+        ],
+        "answer": "Die Wachsamkeit ist wichtig.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "fokus",
+      "ablenkung",
+      "wachsamkeit"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u12-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Fokus, Ablenkung, Wachsamkeit: Wir achten zusammen!",
+        "ar": "اليوم الأول من الوحدة 12 (الأخيرة!)! (التركيز! التشتت! اليقظة!)"
+      },
+      "situation": {
+        "de": "Fokus, Ablenkung, Wachsamkeit — zusammen achten.",
+        "ar": "تركيز! تشتت! يقظة! — ننتبه معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "der Fokus (مذكّر! والجمع Fokusse!) وdie Ablenkung (مؤنثة! والجمع Ablenkungen!) وdie Wachsamkeit (مؤنثة! والجمع Wachsamkeiten!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: den Fokus finden! eine Ablenkung haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "konzentration",
+          "kopf",
+          "zeit"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "der Fokus",
+                "ar": "التركيز (الذهني)"
+              },
+              {
+                "de": "die Ablenkung",
+                "ar": "التشتت (الإلهاء)"
+              },
+              {
+                "de": "die Wachsamkeit",
+                "ar": "اليقظة"
+              }
+            ],
+            "why": "der Fokus التركيز (der! der!) · die Ablenkung التشتت (الإلهاء) (die! -ung مؤنثة!) · die Wachsamkeit اليقظة (die! -keit مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Konzentration",
+                "ar": "التركيز"
+              },
+              {
+                "de": "der Kopf",
+                "ar": "الرأس"
+              },
+              {
+                "de": "die Zeit",
+                "ar": "الوقت"
+              }
+            ],
+            "why": "استدعاء سابق: die Konzentration التركيز · der Kopf الرأس · die Zeit الوقت"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Fokus",
+                "ar": "التركيز (الذهني)"
+              },
+              {
+                "de": "die Konzentration",
+                "ar": "التركيز"
+              },
+              {
+                "de": "die Ablenkung",
+                "ar": "التشتت (الإلهاء)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "konzentration",
+          "kopf",
+          "zeit"
+        ],
+        "items": [
+          {
+            "q": "der ___ ist wichtig. (التركيز!)",
+            "a": "Fokus",
+            "why": "der Fokus التركيز (der! der!) — Der Fokus ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (التشتت (الإلهاء)!)",
+            "a": "Ablenkung",
+            "why": "die Ablenkung التشتت (الإلهاء) (die! -ung مؤنثة!) — Die Ablenkung ist schlecht."
+          },
+          {
+            "q": "die ___ ist wichtig. (اليقظة!)",
+            "a": "Wachsamkeit",
+            "why": "die Wachsamkeit اليقظة (die! -keit مؤنثة!) — Die Wachsamkeit ist wichtig."
+          },
+          {
+            "q": "Die ___ ist gut.",
+            "a": "Konzentration",
+            "why": "الكلمة الناقصة «Konzentration» تعني «التركيز» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Mir tut der ___ weh.",
+            "a": "Kopf",
+            "why": "الكلمة الناقصة «Kopf» تعني «الرأس» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich habe ___.",
+            "a": "Zeit",
+            "why": "الكلمة الناقصة «Zeit» تعني «الوقت» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "konzentration",
+          "kopf",
+          "zeit"
+        ],
+        "items": [
+          {
+            "q": "~~der Ablenkung!~~",
+            "a": "Die Ablenkung ist schlecht.",
+            "why": "العربية: «التشتت» مذكّر! والألمانية: die Ablenkung (die! مركّبة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Fokus!~~",
+            "a": "Der Fokus ist wichtig.",
+            "why": "الألمانية: der Fokus (der! لاتيني مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Wachsamkeit!~~",
+            "a": "Die Wachsamkeit ist wichtig.",
+            "why": "العربية: «اليقظة» محايدة! والألمانية: die Wachsamkeit (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die konzentration ist gut.~~",
+            "a": "Die Konzentration ist gut.",
+            "why": "الخطأ في «konzentration»! الصواب «Konzentration» — راجع القاعدة (التركيز)."
+          },
+          {
+            "q": "~~Mir tut der kopf weh.~~",
+            "a": "Mir tut der Kopf weh.",
+            "why": "الخطأ في «kopf»! الصواب «Kopf» — راجع القاعدة (الرأس)."
+          },
+          {
+            "q": "~~Ich habe zeit.~~",
+            "a": "Ich habe Zeit.",
+            "why": "الخطأ في «zeit»! الصواب «Zeit» — راجع القاعدة (الوقت)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "konzentration",
+          "kopf",
+          "zeit"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالتركيز! (جملتان!)",
+            "a": "Der Fokus ist wichtig. Die Ablenkung ist schlecht.",
+            "why": "التركيز أولًا!"
+          },
+          {
+            "q": "تحدّث عن التشتت (الإلهاء)! (جملتان!)",
+            "a": "Die Ablenkung ist schlecht. Das ist gut.",
+            "why": "التشتت (الإلهاء) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن اليقظة! (جملتان!)",
+            "a": "Die Wachsamkeit ist wichtig. die Wachsamkeit hilft.",
+            "why": "اليقظة — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Konzentration» («التركيز») ثم تحدّث بها.",
+            "a": "Die Konzentration ist gut.",
+            "why": "استعمل «die Konzentration» («التركيز») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Kopf» («الرأس») ثم تحدّث بها.",
+            "a": "Mir tut der Kopf weh.",
+            "why": "استعمل «der Kopf» («الرأس») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Zeit» («الوقت») ثم تحدّث بها.",
+            "a": "Ich habe Zeit.",
+            "why": "استعمل «die Zeit» («الوقت») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "konzentration",
+          "kopf",
+          "zeit"
+        ],
+        "items": [
+          {
+            "audioId": "word-fokus",
+            "speakText": "der Fokus.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التركيز (الذهني)",
+              "التشتت (الإلهاء)",
+              "اليقظة"
+            ],
+            "a": "التركيز (الذهني)",
+            "why": "الصوت يقول «der Fokus» — معناها «التركيز (الذهني)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-ablenkung",
+            "speakText": "die Ablenkung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التشتت (الإلهاء)",
+              "اليقظة",
+              "التركيز"
+            ],
+            "a": "التشتت (الإلهاء)",
+            "why": "الصوت يقول «die Ablenkung» — معناها «التشتت (الإلهاء)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-wachsamkeit",
+            "speakText": "die Wachsamkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اليقظة",
+              "التركيز",
+              "التشتت (الإلهاء)"
+            ],
+            "a": "اليقظة",
+            "why": "الصوت يقول «die Wachsamkeit» — معناها «اليقظة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-konzentration",
+            "speakText": "die Konzentration.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التركيز",
+              "الرأس",
+              "التركيز (الذهني)"
+            ],
+            "a": "التركيز",
+            "why": "الكلمة المسموعة «die Konzentration» تعني «التركيز». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-kopf",
+            "speakText": "der Kopf.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الرأس",
+              "الوقت",
+              "التشتت (الإلهاء)"
+            ],
+            "a": "الرأس",
+            "why": "الكلمة المسموعة «der Kopf» تعني «الرأس». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-zeit",
+            "speakText": "die Zeit.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الوقت",
+              "التركيز",
+              "اليقظة"
+            ],
+            "a": "الوقت",
+            "why": "الكلمة المسموعة «die Zeit» تعني «الوقت». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-konzentration",
+            "speakText": "die Konzentration.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التركيز",
+              "الرأس",
+              "التركيز (الذهني)"
+            ],
+            "a": "التركيز",
+            "why": "الكلمة المسموعة «die Konzentration» تعني «التركيز». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "konzentration",
+          "kopf"
+        ],
+        "items": [
+          {
+            "audioId": "word-fokus",
+            "speakText": "der Fokus.",
+            "a": "der Fokus",
+            "why": "اكتب ما تسمعه حرفياً: «der Fokus» تعني «التركيز (الذهني)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ablenkung",
+            "speakText": "die Ablenkung.",
+            "a": "die Ablenkung",
+            "why": "اكتب ما تسمعه حرفياً: «die Ablenkung» تعني «التشتت (الإلهاء)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-konzentration",
+            "speakText": "die Konzentration.",
+            "a": "die Konzentration",
+            "why": "اكتب ما تسمعه حرفياً: «die Konzentration» تعني «التركيز». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kopf",
+            "speakText": "der Kopf.",
+            "a": "der Kopf",
+            "why": "اكتب ما تسمعه حرفياً: «der Kopf» تعني «الرأس». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«التركيز»؟",
+            "a": "der Fokus"
+          },
+          {
+            "q": "«التشتت (الإلهاء)»؟",
+            "a": "die Ablenkung"
+          },
+          {
+            "q": "«اليقظة»؟",
+            "a": "die Wachsamkeit"
+          },
+          {
+            "q": "«التركيز مهم.»؟",
+            "a": "Der Fokus ist wichtig."
+          },
+          {
+            "q": "«التشتت سيء.»؟",
+            "a": "Die Ablenkung ist schlecht."
+          },
+          {
+            "q": "«اليقظة مهمة.»؟",
+            "a": "Die Wachsamkeit ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "der Fokus",
+            "a": "التركيز"
+          },
+          {
+            "q": "die Ablenkung",
+            "a": "التشتت (الإلهاء)"
+          },
+          {
+            "q": "die Wachsamkeit",
+            "a": "اليقظة"
+          },
+          {
+            "q": "«اليقظة مهمة.»؟",
+            "a": "Die Wachsamkeit ist wichtig."
+          },
+          {
+            "q": "«التشتت سيء.»؟",
+            "a": "Die Ablenkung ist schlecht."
+          },
+          {
+            "q": "«التركيز مهم.»؟",
+            "a": "Der Fokus ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«اليقظة»؟",
+            "a": "die Wachsamkeit"
+          },
+          {
+            "q": "«التشتت (الإلهاء)»؟",
+            "a": "die Ablenkung"
+          },
+          {
+            "q": "«التركيز»؟",
+            "a": "der Fokus"
+          },
+          {
+            "q": "der Fokus",
+            "a": "التركيز"
+          },
+          {
+            "q": "die Ablenkung",
+            "a": "التشتت (الإلهاء)"
+          },
+          {
+            "q": "die Wachsamkeit",
+            "a": "اليقظة"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Der Fokus ist wichtig. Die Ablenkung ist schlecht. Die Wachsamkeit ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 12 (تركيز الامتحان!) اليوم الأول: التركيز والتشتت واليقظة! نتعلّم اليوم: التركيز والتشتت (الإلهاء) واليقظة!"
+    },
+    "srsBundleWordIds": [
+      "fokus",
+      "ablenkung",
+      "wachsamkeit"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Ablenkung!",
+          "de": "~~der Ablenkung ist schlecht.~~"
+        },
+        "correct": {
+          "ar": "die Ablenkung!",
+          "de": "Die Ablenkung ist schlecht."
+        },
+        "exercise": {
+          "q": "___ Ablenkung ist schlecht.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التشتت» مذكّر! والألمانية: die Ablenkung (die! مركّبة!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Fokus!",
+          "de": "~~die Fokus ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "der Fokus!",
+          "de": "Der Fokus ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Fokus ist wichtig.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Fokus (der! لاتيني مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Wachsamkeit!",
+          "de": "~~das Wachsamkeit ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Wachsamkeit!",
+          "de": "Die Wachsamkeit ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Wachsamkeit ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «اليقظة» محايدة! والألمانية: die Wachsamkeit (die! مؤنثة!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Fokus",
+      "https://www.duden.de/rechtschreibung/Ablenkung",
+      "https://www.duden.de/rechtschreibung/Wachsamkeit"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-fokus",
+    "word-ablenkung",
+    "word-wachsamkeit"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 12 (تركيز الامتحان!) التركيز",
+    "goetheWordListOverlap": [
+      "fokus",
+      "ablenkung",
+      "wachsamkeit"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u9-d2",
+  "level": "B2",
+  "unit": 9,
+  "day": 2,
+  "kind": "content",
+  "ziel": {
+    "de": "Das Lernziel ist klar: die Lernmethode ist gut und die Lernform ist neu!",
+    "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الثاني: هدف التعلّم وطريقة التعلّم وشكل التعلّم!"
+  },
+  "canDoDaily": [
+    "يحدّد هدف التعلّم! (das Lernziel!)",
+    "يصف الطريقة والشكل! (die Lernmethode! die Lernform!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "statistik",
+      "prognose",
+      "tendenz"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«هدف التعلّم واضح.»؟"
+        },
+        "choices": [
+          "Das Lernziel ist klar.",
+          "Die Lernziel ist klar.",
+          "Der Lernziel ist klar."
+        ],
+        "answer": "Das Lernziel ist klar.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«طريقة التعلّم جيدة.»؟"
+        },
+        "choices": [
+          "Die Lernmethode ist gut.",
+          "Der Lernmethode ist gut.",
+          "Das Lernmethode ist gut."
+        ],
+        "answer": "Die Lernmethode ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "lernziel",
+      "lernmethode",
+      "lernform"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u9-s2"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Lernziel, Lernmethode, Lernform: Wir finden den Weg!",
+        "ar": "اليوم الثاني من الوحدة 9! (الهدف! الطريقة! الشكل!)"
+      },
+      "situation": {
+        "de": "Lernziel, Lernmethode, Lernform — zusammen suchen.",
+        "ar": "هدف! طريقة! شكل! — نبحث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "das Lernziel (das! محايد!) وdie Lernmethode (die! على -e!) وdie Lernform (die! مركّبة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: ein Lernziel haben! die Lernmethode finden!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "das Lernziel",
+                "ar": "هدف التعلّم"
+              },
+              {
+                "de": "die Lernmethode",
+                "ar": "طريقة التعلّم"
+              },
+              {
+                "de": "die Lernform",
+                "ar": "شكل التعلّم"
+              }
+            ],
+            "why": "das Lernziel هدف التعلّم (das! das!) · die Lernmethode طريقة التعلّم (die! -e مؤنثة!) · die Lernform شكل التعلّم (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Statistik",
+                "ar": "الإحصاء"
+              },
+              {
+                "de": "die Prognose",
+                "ar": "التوقّع (المستقبلي)"
+              },
+              {
+                "de": "die Tendenz",
+                "ar": "الاتجاه (العام)"
+              }
+            ],
+            "why": "استدعاء سابق: die Statistik الإحصاء · die Prognose التوقّع (المستقبلي) · die Tendenz الاتجاه (العام)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "das Lernziel",
+                "ar": "هدف التعلّم"
+              },
+              {
+                "de": "die Statistik",
+                "ar": "الإحصاء"
+              },
+              {
+                "de": "die Lernmethode",
+                "ar": "طريقة التعلّم"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "das ___ ist wichtig. (هدف التعلّم!)",
+            "a": "Lernziel",
+            "why": "das Lernziel هدف التعلّم (das! das!) — Das Lernziel ist klar."
+          },
+          {
+            "q": "die ___ ist wichtig. (طريقة التعلّم!)",
+            "a": "Lernmethode",
+            "why": "die Lernmethode طريقة التعلّم (die! -e مؤنثة!) — Die Lernmethode ist gut."
+          },
+          {
+            "q": "die ___ ist wichtig. (شكل التعلّم!)",
+            "a": "Lernform",
+            "why": "die Lernform شكل التعلّم (die! die!) — Die Lernform ist neu."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Statistik",
+            "why": "الكلمة الناقصة «Statistik» تعني «الإحصاء» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist deutlich.",
+            "a": "Prognose",
+            "why": "الكلمة الناقصة «Prognose» تعني «التوقّع (المستقبلي)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Tendenz",
+            "why": "الكلمة الناقصة «Tendenz» تعني «الاتجاه (العام)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "~~die Lernziel!~~",
+            "a": "Das Lernziel ist klar.",
+            "why": "العربية: «الهدف» مذكّر! والألمانية: das Lernziel (محايد!) — die Lernziel خطأ! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Lernmethode!~~",
+            "a": "Die Lernmethode ist gut.",
+            "why": "الألمانية: die Lernmethode (die! مركّبة على Methode!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Lernform!~~",
+            "a": "Die Lernform ist neu.",
+            "why": "الألمانية: die Lernform (die! مركّبة على Form!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die statistik ist klar.~~",
+            "a": "Die Statistik ist klar.",
+            "why": "الخطأ في «statistik»! الصواب «Statistik» — راجع القاعدة (الإحصاء)."
+          },
+          {
+            "q": "~~Die prognose ist deutlich.~~",
+            "a": "Die Prognose ist deutlich.",
+            "why": "الخطأ في «prognose»! الصواب «Prognose» — راجع القاعدة (التوقّع (المستقبلي))."
+          },
+          {
+            "q": "~~Die tendenz ist klar.~~",
+            "a": "Die Tendenz ist klar.",
+            "why": "الخطأ في «tendenz»! الصواب «Tendenz» — راجع القاعدة (الاتجاه (العام))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـهدف التعلّم! (جملتان!)",
+            "a": "Das Lernziel ist klar. Die Lernmethode ist gut.",
+            "why": "هدف التعلّم أولًا!"
+          },
+          {
+            "q": "تحدّث عن طريقة التعلّم! (جملتان!)",
+            "a": "Die Lernmethode ist gut. Das ist gut.",
+            "why": "طريقة التعلّم — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن شكل التعلّم! (جملتان!)",
+            "a": "Die Lernform ist neu. die Lernform hilft.",
+            "why": "شكل التعلّم — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Statistik» («الإحصاء») ثم تحدّث بها.",
+            "a": "Die Statistik ist klar.",
+            "why": "استعمل «die Statistik» («الإحصاء») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Prognose» («التوقّع (المستقبلي)») ثم تحدّث بها.",
+            "a": "Die Prognose ist deutlich.",
+            "why": "استعمل «die Prognose» («التوقّع (المستقبلي)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Tendenz» («الاتجاه (العام)») ثم تحدّث بها.",
+            "a": "Die Tendenz ist klar.",
+            "why": "استعمل «die Tendenz» («الاتجاه (العام)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "audioId": "word-lernziel",
+            "speakText": "das Lernziel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "هدف التعلّم",
+              "طريقة التعلّم",
+              "شكل التعلّم"
+            ],
+            "a": "هدف التعلّم",
+            "why": "الصوت يقول «das Lernziel» — معناها «هدف التعلّم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-lernmethode",
+            "speakText": "die Lernmethode.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "طريقة التعلّم",
+              "شكل التعلّم",
+              "هدف التعلّم"
+            ],
+            "a": "طريقة التعلّم",
+            "why": "الصوت يقول «die Lernmethode» — معناها «طريقة التعلّم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-lernform",
+            "speakText": "die Lernform.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "شكل التعلّم",
+              "هدف التعلّم",
+              "طريقة التعلّم"
+            ],
+            "a": "شكل التعلّم",
+            "why": "الصوت يقول «die Lernform» — معناها «شكل التعلّم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الإحصاء",
+              "التوقّع (المستقبلي)",
+              "هدف التعلّم"
+            ],
+            "a": "الإحصاء",
+            "why": "الكلمة المسموعة «die Statistik» تعني «الإحصاء». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-prognose",
+            "speakText": "die Prognose.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التوقّع (المستقبلي)",
+              "الاتجاه (العام)",
+              "طريقة التعلّم"
+            ],
+            "a": "التوقّع (المستقبلي)",
+            "why": "الكلمة المسموعة «die Prognose» تعني «التوقّع (المستقبلي)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-tendenz",
+            "speakText": "die Tendenz.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الاتجاه (العام)",
+              "الإحصاء",
+              "شكل التعلّم"
+            ],
+            "a": "الاتجاه (العام)",
+            "why": "الكلمة المسموعة «die Tendenz» تعني «الاتجاه (العام)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الإحصاء",
+              "التوقّع (المستقبلي)",
+              "هدف التعلّم"
+            ],
+            "a": "الإحصاء",
+            "why": "الكلمة المسموعة «die Statistik» تعني «الإحصاء». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "statistik",
+          "prognose"
+        ],
+        "items": [
+          {
+            "audioId": "word-lernziel",
+            "speakText": "das Lernziel.",
+            "a": "das Lernziel",
+            "why": "اكتب ما تسمعه حرفياً: «das Lernziel» تعني «هدف التعلّم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lernmethode",
+            "speakText": "die Lernmethode.",
+            "a": "die Lernmethode",
+            "why": "اكتب ما تسمعه حرفياً: «die Lernmethode» تعني «طريقة التعلّم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "a": "die Statistik",
+            "why": "اكتب ما تسمعه حرفياً: «die Statistik» تعني «الإحصاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-prognose",
+            "speakText": "die Prognose.",
+            "a": "die Prognose",
+            "why": "اكتب ما تسمعه حرفياً: «die Prognose» تعني «التوقّع (المستقبلي)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«هدف التعلّم»؟",
+            "a": "das Lernziel"
+          },
+          {
+            "q": "«طريقة التعلّم»؟",
+            "a": "die Lernmethode"
+          },
+          {
+            "q": "«شكل التعلّم»؟",
+            "a": "die Lernform"
+          },
+          {
+            "q": "«هدف التعلّم واضح.»؟",
+            "a": "Das Lernziel ist klar."
+          },
+          {
+            "q": "«طريقة التعلّم جيدة.»؟",
+            "a": "Die Lernmethode ist gut."
+          },
+          {
+            "q": "«شكل التعلّم جديد.»؟",
+            "a": "Die Lernform ist neu."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "das Lernziel",
+            "a": "هدف التعلّم"
+          },
+          {
+            "q": "die Lernmethode",
+            "a": "طريقة التعلّم"
+          },
+          {
+            "q": "die Lernform",
+            "a": "شكل التعلّم"
+          },
+          {
+            "q": "«شكل التعلّم جديد.»؟",
+            "a": "Die Lernform ist neu."
+          },
+          {
+            "q": "«طريقة التعلّم جيدة.»؟",
+            "a": "Die Lernmethode ist gut."
+          },
+          {
+            "q": "«هدف التعلّم واضح.»؟",
+            "a": "Das Lernziel ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«شكل التعلّم»؟",
+            "a": "die Lernform"
+          },
+          {
+            "q": "«طريقة التعلّم»؟",
+            "a": "die Lernmethode"
+          },
+          {
+            "q": "«هدف التعلّم»؟",
+            "a": "das Lernziel"
+          },
+          {
+            "q": "das Lernziel",
+            "a": "هدف التعلّم"
+          },
+          {
+            "q": "die Lernmethode",
+            "a": "طريقة التعلّم"
+          },
+          {
+            "q": "die Lernform",
+            "a": "شكل التعلّم"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Das Lernziel ist klar. Die Lernmethode ist gut. Die Lernform ist neu. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الثاني: هدف التعلّم وطريقة التعلّم وشكل التعلّم! نتعلّم اليوم: هدف التعلّم وطريقة التعلّم وشكل التعلّم!"
+    },
+    "srsBundleWordIds": [
+      "lernziel",
+      "lernmethode",
+      "lernform"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "die Lernziel!",
+          "de": "~~die Lernziel ist klar.~~"
+        },
+        "correct": {
+          "ar": "das Lernziel!",
+          "de": "Das Lernziel ist klar."
+        },
+        "exercise": {
+          "q": "___ Lernziel ist klar.",
+          "a": "das"
+        },
+        "whyArabicSpeakerFails": "العربية: «الهدف» مذكّر! والألمانية: das Lernziel (محايد!) — die Lernziel خطأ! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Lernmethode!",
+          "de": "~~das Lernmethode ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Lernmethode!",
+          "de": "Die Lernmethode ist gut."
+        },
+        "exercise": {
+          "q": "___ Lernmethode ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Lernmethode (die! مركّبة على Methode!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Lernform!",
+          "de": "~~der Lernform ist neu.~~"
+        },
+        "correct": {
+          "ar": "die Lernform!",
+          "de": "Die Lernform ist neu."
+        },
+        "exercise": {
+          "q": "___ Lernform ist neu.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Lernform (die! مركّبة على Form!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Lernziel",
+      "https://www.duden.de/rechtschreibung/Lernmethode",
+      "https://www.duden.de/rechtschreibung/Lernform"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-lernziel",
+    "word-lernmethode",
+    "word-lernform"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 9 (التعليم والتعلم!) هدف التعلّم",
+    "goetheWordListOverlap": [
+      "lernziel",
+      "lernmethode",
+      "lernform"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d1",
+  "level": "B2",
+  "unit": 8,
+  "day": 1,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Einwohnerzahl ist groß: der Kontinent ist weit und die Erdkugel ist rund!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم الأول: عدد السكان والقارة والكرة الأرضية!"
+  },
+  "canDoDaily": [
+    "يصف عدد السكان! (die Einwohnerzahl!)",
+    "يصف القارة والكرة الأرضية! (der Kontinent! die Erdkugel!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "einwohner",
+      "jugend",
+      "senioren"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«عدد السكان كبير.»؟"
+        },
+        "choices": [
+          "Die Einwohnerzahl ist groß.",
+          "Der Einwohnerzahl ist groß.",
+          "Das Einwohnerzahl ist groß."
+        ],
+        "answer": "Die Einwohnerzahl ist groß.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«القارة واسعة.»؟"
+        },
+        "choices": [
+          "Der Kontinent ist weit.",
+          "Das Kontinent ist weit.",
+          "Die Kontinent ist weit."
+        ],
+        "answer": "Der Kontinent ist weit.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "einwohnerzahl",
+      "kontinent",
+      "erdkugel"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Einwohnerzahl, Kontinent, Erdkugel: Wir sehen die Erdkugel!",
+        "ar": "اليوم الأول من الوحدة 8! (السكان! القارة! الكرة!)"
+      },
+      "situation": {
+        "de": "Einwohnerzahl, Kontinent, Erdkugel — zusammen sprechen.",
+        "ar": "سكان! قارة! كرة! — نتحدّث معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Einwohnerzahl (die! مركّبة!) وder Kontinent (der!) وdie Erdkugel (die! مركّبة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Einwohnerzahl zeigen! ein Kontinent sein!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "einwohner",
+          "jugend",
+          "senioren"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Einwohnerzahl",
+                "ar": "عدد السكان"
+              },
+              {
+                "de": "der Kontinent",
+                "ar": "القارة"
+              },
+              {
+                "de": "die Erdkugel",
+                "ar": "الكرة الأرضية"
+              }
+            ],
+            "why": "die Einwohnerzahl عدد السكان (die! die!) · der Kontinent القارة (der! der!) · die Erdkugel الكرة الأرضية (die! die!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Einwohner",
+                "ar": "السكّان"
+              },
+              {
+                "de": "die Jugend",
+                "ar": "الشباب (مرحلة الشباب)"
+              },
+              {
+                "de": "die Senioren",
+                "ar": "كبار السنّ"
+              }
+            ],
+            "why": "استدعاء سابق: der Einwohner السكّان · die Jugend الشباب (مرحلة الشباب) · die Senioren كبار السنّ"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Einwohnerzahl",
+                "ar": "عدد السكان"
+              },
+              {
+                "de": "der Einwohner",
+                "ar": "السكّان"
+              },
+              {
+                "de": "der Kontinent",
+                "ar": "القارة"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "einwohner",
+          "jugend",
+          "senioren"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (عدد السكان!)",
+            "a": "Einwohnerzahl",
+            "why": "die Einwohnerzahl عدد السكان (die! die!) — Die Einwohnerzahl ist groß."
+          },
+          {
+            "q": "der ___ ist wichtig. (القارة!)",
+            "a": "Kontinent",
+            "why": "der Kontinent القارة (der! der!) — Der Kontinent ist weit."
+          },
+          {
+            "q": "die ___ ist wichtig. (الكرة الأرضية!)",
+            "a": "Erdkugel",
+            "why": "die Erdkugel الكرة الأرضية (die! die!) — Die Erdkugel ist rund."
+          },
+          {
+            "q": "Der ___ wohnt hier.",
+            "a": "Einwohner",
+            "why": "الكلمة الناقصة «Einwohner» تعني «السكّان» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist schön.",
+            "a": "Jugend",
+            "why": "الكلمة الناقصة «Jugend» تعني «الشباب (مرحلة الشباب)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ sind hier.",
+            "a": "Senioren",
+            "why": "الكلمة الناقصة «Senioren» تعني «كبار السنّ» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "einwohner",
+          "jugend",
+          "senioren"
+        ],
+        "items": [
+          {
+            "q": "~~der Einwohnerzahl!~~",
+            "a": "Die Einwohnerzahl ist groß.",
+            "why": "العربية: «العدد» مذكّر! والألمانية: die Einwohnerzahl (die! مركّبة على Zahl!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Kontinent!~~",
+            "a": "Der Kontinent ist weit.",
+            "why": "العربية: «القارة» مؤنثة! والألمانية: der Kontinent (der! مذكّر!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Erdkugel!~~",
+            "a": "Die Erdkugel ist rund.",
+            "why": "الألمانية: die Erdkugel (die! مركّبة على Kugel!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der einwohner wohnt hier.~~",
+            "a": "Der Einwohner wohnt hier.",
+            "why": "الخطأ في «einwohner»! الصواب «Einwohner» — راجع القاعدة (السكّان)."
+          },
+          {
+            "q": "~~Die jugend ist schön.~~",
+            "a": "Die Jugend ist schön.",
+            "why": "الخطأ في «jugend»! الصواب «Jugend» — راجع القاعدة (الشباب (مرحلة الشباب))."
+          },
+          {
+            "q": "~~Die senioren sind hier.~~",
+            "a": "Die Senioren sind hier.",
+            "why": "الخطأ في «senioren»! الصواب «Senioren» — راجع القاعدة (كبار السنّ)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "einwohner",
+          "jugend",
+          "senioren"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـعدد السكان! (جملتان!)",
+            "a": "Die Einwohnerzahl ist groß. Der Kontinent ist weit.",
+            "why": "عدد السكان أولًا!"
+          },
+          {
+            "q": "تحدّث عن القارة! (جملتان!)",
+            "a": "Der Kontinent ist weit. Das ist gut.",
+            "why": "القارة — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الكرة الأرضية! (جملتان!)",
+            "a": "Die Erdkugel ist rund. die Erdkugel hilft.",
+            "why": "الكرة الأرضية — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Einwohner» («السكّان») ثم تحدّث بها.",
+            "a": "Der Einwohner wohnt hier.",
+            "why": "استعمل «der Einwohner» («السكّان») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Jugend» («الشباب (مرحلة الشباب)») ثم تحدّث بها.",
+            "a": "Die Jugend ist schön.",
+            "why": "استعمل «die Jugend» («الشباب (مرحلة الشباب)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Senioren» («كبار السنّ») ثم تحدّث بها.",
+            "a": "Die Senioren sind hier.",
+            "why": "استعمل «die Senioren» («كبار السنّ») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "einwohner",
+          "jugend",
+          "senioren"
+        ],
+        "items": [
+          {
+            "audioId": "word-einwohnerzahl",
+            "speakText": "die Einwohnerzahl.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عدد السكان",
+              "القارة",
+              "الكرة الأرضية"
+            ],
+            "a": "عدد السكان",
+            "why": "الصوت يقول «die Einwohnerzahl» — معناها «عدد السكان». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-kontinent",
+            "speakText": "der Kontinent.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القارة",
+              "الكرة الأرضية",
+              "عدد السكان"
+            ],
+            "a": "القارة",
+            "why": "الصوت يقول «der Kontinent» — معناها «القارة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-erdkugel",
+            "speakText": "die Erdkugel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكرة الأرضية",
+              "عدد السكان",
+              "القارة"
+            ],
+            "a": "الكرة الأرضية",
+            "why": "الصوت يقول «die Erdkugel» — معناها «الكرة الأرضية». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-einwohner",
+            "speakText": "der Einwohner.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "السكّان",
+              "الشباب (مرحلة الشباب)",
+              "عدد السكان"
+            ],
+            "a": "السكّان",
+            "why": "الكلمة المسموعة «der Einwohner» تعني «السكّان». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-jugend",
+            "speakText": "die Jugend.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الشباب (مرحلة الشباب)",
+              "كبار السنّ",
+              "القارة"
+            ],
+            "a": "الشباب (مرحلة الشباب)",
+            "why": "الكلمة المسموعة «die Jugend» تعني «الشباب (مرحلة الشباب)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-senioren",
+            "speakText": "die Senioren.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "كبار السنّ",
+              "السكّان",
+              "الكرة الأرضية"
+            ],
+            "a": "كبار السنّ",
+            "why": "الكلمة المسموعة «die Senioren» تعني «كبار السنّ». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-einwohner",
+            "speakText": "der Einwohner.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "السكّان",
+              "الشباب (مرحلة الشباب)",
+              "عدد السكان"
+            ],
+            "a": "السكّان",
+            "why": "الكلمة المسموعة «der Einwohner» تعني «السكّان». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "einwohner",
+          "jugend"
+        ],
+        "items": [
+          {
+            "audioId": "word-einwohnerzahl",
+            "speakText": "die Einwohnerzahl.",
+            "a": "die Einwohnerzahl",
+            "why": "اكتب ما تسمعه حرفياً: «die Einwohnerzahl» تعني «عدد السكان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kontinent",
+            "speakText": "der Kontinent.",
+            "a": "der Kontinent",
+            "why": "اكتب ما تسمعه حرفياً: «der Kontinent» تعني «القارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einwohner",
+            "speakText": "der Einwohner.",
+            "a": "der Einwohner",
+            "why": "اكتب ما تسمعه حرفياً: «der Einwohner» تعني «السكّان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-jugend",
+            "speakText": "die Jugend.",
+            "a": "die Jugend",
+            "why": "اكتب ما تسمعه حرفياً: «die Jugend» تعني «الشباب (مرحلة الشباب)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«عدد السكان»؟",
+            "a": "die Einwohnerzahl"
+          },
+          {
+            "q": "«القارة»؟",
+            "a": "der Kontinent"
+          },
+          {
+            "q": "«الكرة الأرضية»؟",
+            "a": "die Erdkugel"
+          },
+          {
+            "q": "«عدد السكان كبير.»؟",
+            "a": "Die Einwohnerzahl ist groß."
+          },
+          {
+            "q": "«القارة واسعة.»؟",
+            "a": "Der Kontinent ist weit."
+          },
+          {
+            "q": "«الكرة الأرضية مستديرة.»؟",
+            "a": "Die Erdkugel ist rund."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Einwohnerzahl",
+            "a": "عدد السكان"
+          },
+          {
+            "q": "der Kontinent",
+            "a": "القارة"
+          },
+          {
+            "q": "die Erdkugel",
+            "a": "الكرة الأرضية"
+          },
+          {
+            "q": "«الكرة الأرضية مستديرة.»؟",
+            "a": "Die Erdkugel ist rund."
+          },
+          {
+            "q": "«القارة واسعة.»؟",
+            "a": "Der Kontinent ist weit."
+          },
+          {
+            "q": "«عدد السكان كبير.»؟",
+            "a": "Die Einwohnerzahl ist groß."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الكرة الأرضية»؟",
+            "a": "die Erdkugel"
+          },
+          {
+            "q": "«القارة»؟",
+            "a": "der Kontinent"
+          },
+          {
+            "q": "«عدد السكان»؟",
+            "a": "die Einwohnerzahl"
+          },
+          {
+            "q": "die Einwohnerzahl",
+            "a": "عدد السكان"
+          },
+          {
+            "q": "der Kontinent",
+            "a": "القارة"
+          },
+          {
+            "q": "die Erdkugel",
+            "a": "الكرة الأرضية"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Einwohnerzahl ist groß. Der Kontinent ist weit. Die Erdkugel ist rund. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم الأول: عدد السكان والقارة والكرة الأرضية! نتعلّم اليوم: عدد السكان والقارة والكرة الأرضية!"
+    },
+    "srsBundleWordIds": [
+      "einwohnerzahl",
+      "kontinent",
+      "erdkugel"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Einwohnerzahl!",
+          "de": "~~der Einwohnerzahl ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Einwohnerzahl!",
+          "de": "Die Einwohnerzahl ist groß."
+        },
+        "exercise": {
+          "q": "___ Einwohnerzahl ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «العدد» مذكّر! والألمانية: die Einwohnerzahl (die! مركّبة على Zahl!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Kontinent!",
+          "de": "~~die Kontinent ist weit.~~"
+        },
+        "correct": {
+          "ar": "der Kontinent!",
+          "de": "Der Kontinent ist weit."
+        },
+        "exercise": {
+          "q": "___ Kontinent ist weit.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «القارة» مؤنثة! والألمانية: der Kontinent (der! مذكّر!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Erdkugel!",
+          "de": "~~das Erdkugel ist rund.~~"
+        },
+        "correct": {
+          "ar": "die Erdkugel!",
+          "de": "Die Erdkugel ist rund."
+        },
+        "exercise": {
+          "q": "___ Erdkugel ist rund.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Erdkugel (die! مركّبة على Kugel!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Einwohnerzahl",
+      "https://www.duden.de/rechtschreibung/Kontinent",
+      "https://www.duden.de/rechtschreibung/Erdkugel"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-einwohnerzahl",
+    "word-kontinent",
+    "word-erdkugel"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) عدد السكان",
+    "goetheWordListOverlap": [
+      "einwohnerzahl",
+      "kontinent",
+      "erdkugel"
+    ]
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d3",
+  "level": "B2",
+  "unit": 11,
+  "day": 3,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Probezeit ist kurz: die Einarbeitung ist wichtig und die Bezahlung ist gut!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الثالث: فترة الاختبار والتهيئة والأجر!"
+  },
+  "canDoDaily": [
+    "يصف فترة الاختبار! (die Probezeit!)",
+    "يصف التهيئة والأجر! (die Einarbeitung! die Bezahlung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "vertrag",
+      "anstellung",
+      "arbeitgeber"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«فترة الاختبار قصيرة.»؟"
+        },
+        "choices": [
+          "Die Probezeit ist kurz.",
+          "Der Probezeit ist kurz.",
+          "Das Probezeit ist kurz."
+        ],
+        "answer": "Die Probezeit ist kurz.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الأجر جيد.»؟"
+        },
+        "choices": [
+          "Die Bezahlung ist gut.",
+          "Der Bezahlung ist gut.",
+          "Das Bezahlung ist gut."
+        ],
+        "answer": "Die Bezahlung ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "probezeit",
+      "einarbeitung",
+      "bezahlung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s3"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Probezeit, Einarbeitung, Bezahlung: Wir arbeiten zusammen!",
+        "ar": "اليوم الثالث من الوحدة 11! (الاختبار! التهيئة! الأجر!)"
+      },
+      "situation": {
+        "de": "Probezeit, Einarbeitung, Bezahlung — zusammen arbeiten.",
+        "ar": "اختبار! تهيئة! أجر! — نعمل معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Probezeit (die! مركّبة!) وdie Einarbeitung (die! -ung!) وdie Bezahlung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Probezeit haben! die Einarbeitung machen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "vertrag",
+          "anstellung",
+          "arbeitgeber"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Probezeit",
+                "ar": "فترة الاختبار (التجريبية)"
+              },
+              {
+                "de": "die Einarbeitung",
+                "ar": "التهيئة (الإدماج في العمل)"
+              },
+              {
+                "de": "die Bezahlung",
+                "ar": "الأجر (الدفع)"
+              }
+            ],
+            "why": "die Probezeit فترة الاختبار (التجريبية) (die! die!) · die Einarbeitung التهيئة (الإدماج في العمل) (die! -ung مؤنثة!) · die Bezahlung الأجر (الدفع) (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Vertrag",
+                "ar": "عقد"
+              },
+              {
+                "de": "die Anstellung",
+                "ar": "التوظيف"
+              },
+              {
+                "de": "der Arbeitgeber",
+                "ar": "صاحب العمل"
+              }
+            ],
+            "why": "استدعاء سابق: der Vertrag عقد · die Anstellung التوظيف · der Arbeitgeber صاحب العمل"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Probezeit",
+                "ar": "فترة الاختبار (التجريبية)"
+              },
+              {
+                "de": "der Vertrag",
+                "ar": "عقد"
+              },
+              {
+                "de": "die Einarbeitung",
+                "ar": "التهيئة (الإدماج في العمل)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "vertrag",
+          "anstellung",
+          "arbeitgeber"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (فترة الاختبار (التجريبية)!)",
+            "a": "Probezeit",
+            "why": "die Probezeit فترة الاختبار (التجريبية) (die! die!) — Die Probezeit ist kurz."
+          },
+          {
+            "q": "die ___ ist wichtig. (التهيئة (الإدماج في العمل)!)",
+            "a": "Einarbeitung",
+            "why": "die Einarbeitung التهيئة (الإدماج في العمل) (die! -ung مؤنثة!) — Die Einarbeitung ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (الأجر (الدفع)!)",
+            "a": "Bezahlung",
+            "why": "die Bezahlung الأجر (الدفع) (die! -ung مؤنثة!) — Die Bezahlung ist gut."
+          },
+          {
+            "q": "Ich unterschreibe den ___.",
+            "a": "Vertrag",
+            "why": "الكلمة الناقصة «Vertrag» تعني «عقد» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wir finden die ___.",
+            "a": "Anstellung",
+            "why": "الكلمة الناقصة «Anstellung» تعني «التوظيف» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ bezahlt.",
+            "a": "Arbeitgeber",
+            "why": "الكلمة الناقصة «Arbeitgeber» تعني «صاحب العمل» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "vertrag",
+          "anstellung",
+          "arbeitgeber"
+        ],
+        "items": [
+          {
+            "q": "~~der Probezeit!~~",
+            "a": "Die Probezeit ist kurz.",
+            "why": "الألمانية: die Probezeit (die! مركّبة على Zeit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Einarbeitung!~~",
+            "a": "Die Einarbeitung ist wichtig.",
+            "why": "الألمانية: die Einarbeitung (die! -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Bezahlung!~~",
+            "a": "Die Bezahlung ist gut.",
+            "why": "العربية: «الأجر» مذكّر! والألمانية: die Bezahlung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich unterschreibe den vertrag.~~",
+            "a": "Ich unterschreibe den Vertrag.",
+            "why": "الخطأ في «vertrag»! الصواب «Vertrag» — راجع القاعدة (عقد)."
+          },
+          {
+            "q": "~~Wir finden die anstellung.~~",
+            "a": "Wir finden die Anstellung.",
+            "why": "الخطأ في «anstellung»! الصواب «Anstellung» — راجع القاعدة (التوظيف)."
+          },
+          {
+            "q": "~~Der arbeitgeber bezahlt.~~",
+            "a": "Der Arbeitgeber bezahlt.",
+            "why": "الخطأ في «arbeitgeber»! الصواب «Arbeitgeber» — راجع القاعدة (صاحب العمل)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "vertrag",
+          "anstellung",
+          "arbeitgeber"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـفترة الاختبار (التجريبية)! (جملتان!)",
+            "a": "Die Probezeit ist kurz. Die Einarbeitung ist wichtig.",
+            "why": "فترة الاختبار (التجريبية) أولًا!"
+          },
+          {
+            "q": "تحدّث عن التهيئة (الإدماج في العمل)! (جملتان!)",
+            "a": "Die Einarbeitung ist wichtig. Das ist gut.",
+            "why": "التهيئة (الإدماج في العمل) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن الأجر (الدفع)! (جملتان!)",
+            "a": "Die Bezahlung ist gut. die Bezahlung hilft.",
+            "why": "الأجر (الدفع) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Vertrag» («عقد») ثم تحدّث بها.",
+            "a": "Ich unterschreibe den Vertrag.",
+            "why": "استعمل «der Vertrag» («عقد») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Anstellung» («التوظيف») ثم تحدّث بها.",
+            "a": "Wir finden die Anstellung.",
+            "why": "استعمل «die Anstellung» («التوظيف») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Arbeitgeber» («صاحب العمل») ثم تحدّث بها.",
+            "a": "Der Arbeitgeber bezahlt.",
+            "why": "استعمل «der Arbeitgeber» («صاحب العمل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "vertrag",
+          "anstellung",
+          "arbeitgeber"
+        ],
+        "items": [
+          {
+            "audioId": "word-probezeit",
+            "speakText": "die Probezeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "فترة الاختبار (التجريبية)",
+              "التهيئة (الإدماج في العمل)",
+              "الأجر (الدفع)"
+            ],
+            "a": "فترة الاختبار (التجريبية)",
+            "why": "الصوت يقول «die Probezeit» — معناها «فترة الاختبار (التجريبية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-einarbeitung",
+            "speakText": "die Einarbeitung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التهيئة (الإدماج في العمل)",
+              "الأجر (الدفع)",
+              "فترة الاختبار (التجريبية)"
+            ],
+            "a": "التهيئة (الإدماج في العمل)",
+            "why": "الصوت يقول «die Einarbeitung» — معناها «التهيئة (الإدماج في العمل)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-bezahlung",
+            "speakText": "die Bezahlung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأجر (الدفع)",
+              "فترة الاختبار (التجريبية)",
+              "التهيئة (الإدماج في العمل)"
+            ],
+            "a": "الأجر (الدفع)",
+            "why": "الصوت يقول «die Bezahlung» — معناها «الأجر (الدفع)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-vertrag",
+            "speakText": "der Vertrag.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "عقد",
+              "التوظيف",
+              "فترة الاختبار (التجريبية)"
+            ],
+            "a": "عقد",
+            "why": "الكلمة المسموعة «der Vertrag» تعني «عقد». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-anstellung",
+            "speakText": "die Anstellung.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التوظيف",
+              "صاحب العمل",
+              "التهيئة (الإدماج في العمل)"
+            ],
+            "a": "التوظيف",
+            "why": "الكلمة المسموعة «die Anstellung» تعني «التوظيف». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-arbeitgeber",
+            "speakText": "der Arbeitgeber.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "صاحب العمل",
+              "عقد",
+              "الأجر (الدفع)"
+            ],
+            "a": "صاحب العمل",
+            "why": "الكلمة المسموعة «der Arbeitgeber» تعني «صاحب العمل». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-vertrag",
+            "speakText": "der Vertrag.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "عقد",
+              "التوظيف",
+              "فترة الاختبار (التجريبية)"
+            ],
+            "a": "عقد",
+            "why": "الكلمة المسموعة «der Vertrag» تعني «عقد». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "vertrag",
+          "anstellung"
+        ],
+        "items": [
+          {
+            "audioId": "word-probezeit",
+            "speakText": "die Probezeit.",
+            "a": "die Probezeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Probezeit» تعني «فترة الاختبار (التجريبية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einarbeitung",
+            "speakText": "die Einarbeitung.",
+            "a": "die Einarbeitung",
+            "why": "اكتب ما تسمعه حرفياً: «die Einarbeitung» تعني «التهيئة (الإدماج في العمل)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-vertrag",
+            "speakText": "der Vertrag.",
+            "a": "der Vertrag",
+            "why": "اكتب ما تسمعه حرفياً: «der Vertrag» تعني «عقد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anstellung",
+            "speakText": "die Anstellung.",
+            "a": "die Anstellung",
+            "why": "اكتب ما تسمعه حرفياً: «die Anstellung» تعني «التوظيف». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«فترة الاختبار (التجريبية)»؟",
+            "a": "die Probezeit"
+          },
+          {
+            "q": "«التهيئة (الإدماج في العمل)»؟",
+            "a": "die Einarbeitung"
+          },
+          {
+            "q": "«الأجر (الدفع)»؟",
+            "a": "die Bezahlung"
+          },
+          {
+            "q": "«فترة الاختبار قصيرة.»؟",
+            "a": "Die Probezeit ist kurz."
+          },
+          {
+            "q": "«التهيئة مهمة.»؟",
+            "a": "Die Einarbeitung ist wichtig."
+          },
+          {
+            "q": "«الأجر جيد.»؟",
+            "a": "Die Bezahlung ist gut."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Probezeit",
+            "a": "فترة الاختبار (التجريبية)"
+          },
+          {
+            "q": "die Einarbeitung",
+            "a": "التهيئة (الإدماج في العمل)"
+          },
+          {
+            "q": "die Bezahlung",
+            "a": "الأجر (الدفع)"
+          },
+          {
+            "q": "«الأجر جيد.»؟",
+            "a": "Die Bezahlung ist gut."
+          },
+          {
+            "q": "«التهيئة مهمة.»؟",
+            "a": "Die Einarbeitung ist wichtig."
+          },
+          {
+            "q": "«فترة الاختبار قصيرة.»؟",
+            "a": "Die Probezeit ist kurz."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«الأجر (الدفع)»؟",
+            "a": "die Bezahlung"
+          },
+          {
+            "q": "«التهيئة (الإدماج في العمل)»؟",
+            "a": "die Einarbeitung"
+          },
+          {
+            "q": "«فترة الاختبار (التجريبية)»؟",
+            "a": "die Probezeit"
+          },
+          {
+            "q": "die Probezeit",
+            "a": "فترة الاختبار (التجريبية)"
+          },
+          {
+            "q": "die Einarbeitung",
+            "a": "التهيئة (الإدماج في العمل)"
+          },
+          {
+            "q": "die Bezahlung",
+            "a": "الأجر (الدفع)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Probezeit ist kurz. Die Einarbeitung ist wichtig. Die Bezahlung ist gut. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الثالث: فترة الاختبار والتهيئة والأجر! نتعلّم اليوم: فترة الاختبار (التجريبية) والتهيئة (الإدماج في العمل) والأجر (الدفع)!"
+    },
+    "srsBundleWordIds": [
+      "probezeit",
+      "einarbeitung",
+      "bezahlung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Probezeit!",
+          "de": "~~der Probezeit ist kurz.~~"
+        },
+        "correct": {
+          "ar": "die Probezeit!",
+          "de": "Die Probezeit ist kurz."
+        },
+        "exercise": {
+          "q": "___ Probezeit ist kurz.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Probezeit (die! مركّبة على Zeit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Einarbeitung!",
+          "de": "~~das Einarbeitung ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Einarbeitung!",
+          "de": "Die Einarbeitung ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Einarbeitung ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Einarbeitung (die! -ung!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Bezahlung!",
+          "de": "~~der Bezahlung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Bezahlung!",
+          "de": "Die Bezahlung ist gut."
+        },
+        "exercise": {
+          "q": "___ Bezahlung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الأجر» مذكّر! والألمانية: die Bezahlung (die! -ung!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Probezeit",
+      "https://www.duden.de/rechtschreibung/Einarbeitung",
+      "https://www.duden.de/rechtschreibung/Bezahlung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-probezeit",
+    "word-einarbeitung",
+    "word-bezahlung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) فترة الاختبار",
+    "goetheWordListOverlap": [
+      "probezeit",
+      "einarbeitung",
+      "bezahlung"
+    ]
+  }
+}

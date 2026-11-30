@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u11-d5",
+  "level": "B2",
+  "unit": 11,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Stabilität ist wichtig: die Versorgung ist gut und die Erneuerung ist wichtig!",
+    "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الخامس: الاستقرار والتأمين والتجديد!"
+  },
+  "canDoDaily": [
+    "يصف الاستقرار! (die Stabilität!)",
+    "يصف التأمين والتجديد! (die Versorgung! die Erneuerung!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "wirtschaft",
+      "verbraucher",
+      "verschwendung"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الاستقرار مهم.»؟"
+        },
+        "choices": [
+          "Die Stabilität ist wichtig.",
+          "Der Stabilität ist wichtig.",
+          "Das Stabilität ist wichtig."
+        ],
+        "answer": "Die Stabilität ist wichtig.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«التأمين جيد.»؟"
+        },
+        "choices": [
+          "Die Versorgung ist gut.",
+          "Der Versorgung ist gut.",
+          "Das Versorgung ist gut."
+        ],
+        "answer": "Die Versorgung ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "stabilitaet",
+      "versorgung",
+      "erneuerung"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u11-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Stabilität, Versorgung, Erneuerung: Wir machen Pläne!",
+        "ar": "اليوم الخامس من الوحدة 11! (الاستقرار! التأمين! التجديد!)"
+      },
+      "situation": {
+        "de": "Stabilität, Versorgung, Erneuerung — zusammen planen.",
+        "ar": "استقرار! تأمين! تجديد! — نخطّط معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Stabilität (die! على -tät!) وdie Versorgung (die! -ung!) وdie Erneuerung (die! -ung!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Stabilität haben! eine Erneuerung machen!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher",
+          "verschwendung"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Stabilität",
+                "ar": "الاستقرار"
+              },
+              {
+                "de": "die Versorgung",
+                "ar": "التأمين (الرعاية)"
+              },
+              {
+                "de": "die Erneuerung",
+                "ar": "التجديد"
+              }
+            ],
+            "why": "die Stabilität الاستقرار (die! die!) · die Versorgung التأمين (الرعاية) (die! -ung مؤنثة!) · die Erneuerung التجديد (die! -ung مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Wirtschaft",
+                "ar": "الاقتصاد"
+              },
+              {
+                "de": "der Verbraucher",
+                "ar": "المستهلك"
+              },
+              {
+                "de": "die Verschwendung",
+                "ar": "التبذير"
+              }
+            ],
+            "why": "استدعاء سابق: die Wirtschaft الاقتصاد · der Verbraucher المستهلك · die Verschwendung التبذير"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Stabilität",
+                "ar": "الاستقرار"
+              },
+              {
+                "de": "die Wirtschaft",
+                "ar": "الاقتصاد"
+              },
+              {
+                "de": "die Versorgung",
+                "ar": "التأمين (الرعاية)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher",
+          "verschwendung"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الاستقرار!)",
+            "a": "Stabilität",
+            "why": "die Stabilität الاستقرار (die! die!) — Die Stabilität ist wichtig."
+          },
+          {
+            "q": "die ___ ist wichtig. (التأمين (الرعاية)!)",
+            "a": "Versorgung",
+            "why": "die Versorgung التأمين (الرعاية) (die! -ung مؤنثة!) — Die Versorgung ist gut."
+          },
+          {
+            "q": "die ___ ist wichtig. (التجديد!)",
+            "a": "Erneuerung",
+            "why": "die Erneuerung التجديد (die! -ung مؤنثة!) — Die Erneuerung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig.",
+            "a": "Wirtschaft",
+            "why": "الكلمة الناقصة «Wirtschaft» تعني «الاقتصاد» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ kauft.",
+            "a": "Verbraucher",
+            "why": "الكلمة الناقصة «Verbraucher» تعني «المستهلك» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist schlimm.",
+            "a": "Verschwendung",
+            "why": "الكلمة الناقصة «Verschwendung» تعني «التبذير» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher",
+          "verschwendung"
+        ],
+        "items": [
+          {
+            "q": "~~der Stabilität!~~",
+            "a": "Die Stabilität ist wichtig.",
+            "why": "العربية: «الاستقرار» مذكّر! والألمانية: die Stabilität (die! على -tät!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Versorgung!~~",
+            "a": "Die Versorgung ist gut.",
+            "why": "الألمانية: die Versorgung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Erneuerung!~~",
+            "a": "Die Erneuerung ist wichtig.",
+            "why": "العربية: «التجديد» مذكّر! والألمانية: die Erneuerung (die! -ung!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die wirtschaft ist wichtig.~~",
+            "a": "Die Wirtschaft ist wichtig.",
+            "why": "الخطأ في «wirtschaft»! الصواب «Wirtschaft» — راجع القاعدة (الاقتصاد)."
+          },
+          {
+            "q": "~~Der verbraucher kauft.~~",
+            "a": "Der Verbraucher kauft.",
+            "why": "الخطأ في «verbraucher»! الصواب «Verbraucher» — راجع القاعدة (المستهلك)."
+          },
+          {
+            "q": "~~Die verschwendung ist schlimm.~~",
+            "a": "Die Verschwendung ist schlimm.",
+            "why": "الخطأ في «verschwendung»! الصواب «Verschwendung» — راجع القاعدة (التبذير)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher",
+          "verschwendung"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالاستقرار! (جملتان!)",
+            "a": "Die Stabilität ist wichtig. Die Versorgung ist gut.",
+            "why": "الاستقرار أولًا!"
+          },
+          {
+            "q": "تحدّث عن التأمين (الرعاية)! (جملتان!)",
+            "a": "Die Versorgung ist gut. Das ist gut.",
+            "why": "التأمين (الرعاية) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن التجديد! (جملتان!)",
+            "a": "Die Erneuerung ist wichtig. die Erneuerung hilft.",
+            "why": "التجديد — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Wirtschaft» («الاقتصاد») ثم تحدّث بها.",
+            "a": "Die Wirtschaft ist wichtig.",
+            "why": "استعمل «die Wirtschaft» («الاقتصاد») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Verbraucher» («المستهلك») ثم تحدّث بها.",
+            "a": "Der Verbraucher kauft.",
+            "why": "استعمل «der Verbraucher» («المستهلك») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Verschwendung» («التبذير») ثم تحدّث بها.",
+            "a": "Die Verschwendung ist schlimm.",
+            "why": "استعمل «die Verschwendung» («التبذير») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher",
+          "verschwendung"
+        ],
+        "items": [
+          {
+            "audioId": "word-stabilitaet",
+            "speakText": "die Stabilität.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاستقرار",
+              "التأمين (الرعاية)",
+              "التجديد"
+            ],
+            "a": "الاستقرار",
+            "why": "الصوت يقول «die Stabilität» — معناها «الاستقرار». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-versorgung",
+            "speakText": "die Versorgung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التأمين (الرعاية)",
+              "التجديد",
+              "الاستقرار"
+            ],
+            "a": "التأمين (الرعاية)",
+            "why": "الصوت يقول «die Versorgung» — معناها «التأمين (الرعاية)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-erneuerung",
+            "speakText": "die Erneuerung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التجديد",
+              "الاستقرار",
+              "التأمين (الرعاية)"
+            ],
+            "a": "التجديد",
+            "why": "الصوت يقول «die Erneuerung» — معناها «التجديد». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-wirtschaft",
+            "speakText": "die Wirtschaft.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الاقتصاد",
+              "المستهلك",
+              "الاستقرار"
+            ],
+            "a": "الاقتصاد",
+            "why": "الكلمة المسموعة «die Wirtschaft» تعني «الاقتصاد». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-verbraucher",
+            "speakText": "der Verbraucher.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "المستهلك",
+              "التبذير",
+              "التأمين (الرعاية)"
+            ],
+            "a": "المستهلك",
+            "why": "الكلمة المسموعة «der Verbraucher» تعني «المستهلك». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-verschwendung",
+            "speakText": "die Verschwendung.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "التبذير",
+              "الاقتصاد",
+              "التجديد"
+            ],
+            "a": "التبذير",
+            "why": "الكلمة المسموعة «die Verschwendung» تعني «التبذير». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-wirtschaft",
+            "speakText": "die Wirtschaft.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الاقتصاد",
+              "المستهلك",
+              "الاستقرار"
+            ],
+            "a": "الاقتصاد",
+            "why": "الكلمة المسموعة «die Wirtschaft» تعني «الاقتصاد». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "wirtschaft",
+          "verbraucher"
+        ],
+        "items": [
+          {
+            "audioId": "word-stabilitaet",
+            "speakText": "die Stabilität.",
+            "a": "die Stabilität",
+            "why": "اكتب ما تسمعه حرفياً: «die Stabilität» تعني «الاستقرار». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-versorgung",
+            "speakText": "die Versorgung.",
+            "a": "die Versorgung",
+            "why": "اكتب ما تسمعه حرفياً: «die Versorgung» تعني «التأمين (الرعاية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wirtschaft",
+            "speakText": "die Wirtschaft.",
+            "a": "die Wirtschaft",
+            "why": "اكتب ما تسمعه حرفياً: «die Wirtschaft» تعني «الاقتصاد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verbraucher",
+            "speakText": "der Verbraucher.",
+            "a": "der Verbraucher",
+            "why": "اكتب ما تسمعه حرفياً: «der Verbraucher» تعني «المستهلك». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الاستقرار»؟",
+            "a": "die Stabilität"
+          },
+          {
+            "q": "«التأمين (الرعاية)»؟",
+            "a": "die Versorgung"
+          },
+          {
+            "q": "«التجديد»؟",
+            "a": "die Erneuerung"
+          },
+          {
+            "q": "«الاستقرار مهم.»؟",
+            "a": "Die Stabilität ist wichtig."
+          },
+          {
+            "q": "«التأمين جيد.»؟",
+            "a": "Die Versorgung ist gut."
+          },
+          {
+            "q": "«التجديد مهم.»؟",
+            "a": "Die Erneuerung ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Stabilität",
+            "a": "الاستقرار"
+          },
+          {
+            "q": "die Versorgung",
+            "a": "التأمين (الرعاية)"
+          },
+          {
+            "q": "die Erneuerung",
+            "a": "التجديد"
+          },
+          {
+            "q": "«التجديد مهم.»؟",
+            "a": "Die Erneuerung ist wichtig."
+          },
+          {
+            "q": "«التأمين جيد.»؟",
+            "a": "Die Versorgung ist gut."
+          },
+          {
+            "q": "«الاستقرار مهم.»؟",
+            "a": "Die Stabilität ist wichtig."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«التجديد»؟",
+            "a": "die Erneuerung"
+          },
+          {
+            "q": "«التأمين (الرعاية)»؟",
+            "a": "die Versorgung"
+          },
+          {
+            "q": "«الاستقرار»؟",
+            "a": "die Stabilität"
+          },
+          {
+            "q": "die Stabilität",
+            "a": "الاستقرار"
+          },
+          {
+            "q": "die Versorgung",
+            "a": "التأمين (الرعاية)"
+          },
+          {
+            "q": "die Erneuerung",
+            "a": "التجديد"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Stabilität ist wichtig. Die Versorgung ist gut. Die Erneuerung ist wichtig. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 11 (العمل والمستقبل!) اليوم الخامس: الاستقرار والتأمين والتجديد! نتعلّم اليوم: الاستقرار والتأمين (الرعاية) والتجديد!"
+    },
+    "srsBundleWordIds": [
+      "stabilitaet",
+      "versorgung",
+      "erneuerung"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Stabilität!",
+          "de": "~~der Stabilität ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Stabilität!",
+          "de": "Die Stabilität ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Stabilität ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الاستقرار» مذكّر! والألمانية: die Stabilität (die! على -tät!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Versorgung!",
+          "de": "~~das Versorgung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Versorgung!",
+          "de": "Die Versorgung ist gut."
+        },
+        "exercise": {
+          "q": "___ Versorgung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Versorgung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Erneuerung!",
+          "de": "~~der Erneuerung ist wichtig.~~"
+        },
+        "correct": {
+          "ar": "die Erneuerung!",
+          "de": "Die Erneuerung ist wichtig."
+        },
+        "exercise": {
+          "q": "___ Erneuerung ist wichtig.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «التجديد» مذكّر! والألمانية: die Erneuerung (die! -ung!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Stabilitaet",
+      "https://www.duden.de/rechtschreibung/Versorgung",
+      "https://www.duden.de/rechtschreibung/Erneuerung"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-stabilitaet",
+    "word-versorgung",
+    "word-erneuerung"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 11 (العمل والمستقبل!) الاستقرار",
+    "goetheWordListOverlap": [
+      "stabilitaet",
+      "versorgung",
+      "erneuerung"
+    ]
+  }
+}

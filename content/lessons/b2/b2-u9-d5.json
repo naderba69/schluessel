@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u9-d5",
+  "level": "B2",
+  "unit": 9,
+  "day": 5,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Lerngruppe ist groß: der Lernpartner ist nett und die Merkhilfe ist gut!",
+    "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الخامس: مجموعة التعلّم وزميل التعلّم ووسيلة الحفظ!"
+  },
+  "canDoDaily": [
+    "يصف مجموعة التعلّم! (die Lerngruppe!)",
+    "يصف زميل التعلّم ووسيلة الحفظ! (der Lernpartner! die Merkhilfe!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "kurs",
+      "klasse",
+      "partner"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«مجموعة التعلّم كبيرة.»؟"
+        },
+        "choices": [
+          "Die Lerngruppe ist groß.",
+          "Der Lerngruppe ist groß.",
+          "Das Lerngruppe ist groß."
+        ],
+        "answer": "Die Lerngruppe ist groß.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«وسيلة الحفظ جيدة.»؟"
+        },
+        "choices": [
+          "Die Merkhilfe ist gut.",
+          "Der Merkhilfe ist gut.",
+          "Das Merkhilfe ist gut."
+        ],
+        "answer": "Die Merkhilfe ist gut.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "lerngruppe",
+      "lernpartner",
+      "merkhilfe"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u9-s5"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Lerngruppe, Lernpartner, Merkhilfe: Wir helfen uns!",
+        "ar": "اليوم الخامس من الوحدة 9! (المجموعة! الزميل! الحفظ!)"
+      },
+      "situation": {
+        "de": "Lerngruppe, Lernpartner, Merkhilfe — zusammen üben.",
+        "ar": "مجموعة! زميل! حفظ! — نتمرّن معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Lerngruppe (die! مركّبة!) وder Lernpartner (der! مركّب!) وdie Merkhilfe (die! مركّبة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: die Lerngruppe haben! mit dem Lernpartner üben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "kurs",
+          "klasse",
+          "partner"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Lerngruppe",
+                "ar": "مجموعة التعلّم"
+              },
+              {
+                "de": "der Lernpartner",
+                "ar": "زميل التعلّم"
+              },
+              {
+                "de": "die Merkhilfe",
+                "ar": "وسيلة الحفظ (المساعدة على التذكّر)"
+              }
+            ],
+            "why": "die Lerngruppe مجموعة التعلّم (die! -e مؤنثة!) · der Lernpartner زميل التعلّم (der! der!) · die Merkhilfe وسيلة الحفظ (المساعدة على التذكّر) (die! -e مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "der Kurs",
+                "ar": "الدورة"
+              },
+              {
+                "de": "die Klasse",
+                "ar": "الصف"
+              },
+              {
+                "de": "der Partner",
+                "ar": "الشريك"
+              }
+            ],
+            "why": "استدعاء سابق: der Kurs الدورة · die Klasse الصف · der Partner الشريك"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Lerngruppe",
+                "ar": "مجموعة التعلّم"
+              },
+              {
+                "de": "der Kurs",
+                "ar": "الدورة"
+              },
+              {
+                "de": "der Lernpartner",
+                "ar": "زميل التعلّم"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "kurs",
+          "klasse",
+          "partner"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (مجموعة التعلّم!)",
+            "a": "Lerngruppe",
+            "why": "die Lerngruppe مجموعة التعلّم (die! -e مؤنثة!) — Die Lerngruppe ist groß."
+          },
+          {
+            "q": "der ___ ist wichtig. (زميل التعلّم!)",
+            "a": "Lernpartner",
+            "why": "der Lernpartner زميل التعلّم (der! der!) — Der Lernpartner ist nett."
+          },
+          {
+            "q": "die ___ ist wichtig. (وسيلة الحفظ (المساعدة على التذكّر)!)",
+            "a": "Merkhilfe",
+            "why": "die Merkhilfe وسيلة الحفظ (المساعدة على التذكّر) (die! -e مؤنثة!) — Die Merkhilfe ist gut."
+          },
+          {
+            "q": "Ich bin neu im ___.",
+            "a": "Kurs",
+            "why": "الكلمة الناقصة «Kurs» تعني «الدورة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wir sind in einer ___.",
+            "a": "Klasse",
+            "why": "الكلمة الناقصة «Klasse» تعني «الصف» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wie heißt dein ___?",
+            "a": "Partner",
+            "why": "الكلمة الناقصة «Partner» تعني «الشريك» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "kurs",
+          "klasse",
+          "partner"
+        ],
+        "items": [
+          {
+            "q": "~~das Lerngruppe!~~",
+            "a": "Die Lerngruppe ist groß.",
+            "why": "الألمانية: die Lerngruppe (die! مركّبة على Gruppe!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Lernpartner!~~",
+            "a": "Der Lernpartner ist nett.",
+            "why": "الألمانية: der Lernpartner (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Merkhilfe!~~",
+            "a": "Die Merkhilfe ist gut.",
+            "why": "العربية: «الوسيلة» مؤنثة! والألمانية: die Merkhilfe (die! مركّبة على Hilfe!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich bin neu im kurs.~~",
+            "a": "Ich bin neu im Kurs.",
+            "why": "الخطأ في «kurs»! الصواب «Kurs» — راجع القاعدة (الدورة)."
+          },
+          {
+            "q": "~~Wir sind in einer klasse.~~",
+            "a": "Wir sind in einer Klasse.",
+            "why": "الخطأ في «klasse»! الصواب «Klasse» — راجع القاعدة (الصف)."
+          },
+          {
+            "q": "~~Wie heißt dein partner?~~",
+            "a": "Wie heißt dein Partner?",
+            "why": "الخطأ في «partner»! الصواب «Partner» — راجع القاعدة (الشريك)."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "kurs",
+          "klasse",
+          "partner"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـمجموعة التعلّم! (جملتان!)",
+            "a": "Die Lerngruppe ist groß. Der Lernpartner ist nett.",
+            "why": "مجموعة التعلّم أولًا!"
+          },
+          {
+            "q": "تحدّث عن زميل التعلّم! (جملتان!)",
+            "a": "Der Lernpartner ist nett. Das ist gut.",
+            "why": "زميل التعلّم — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن وسيلة الحفظ (المساعدة على التذكّر)! (جملتان!)",
+            "a": "Die Merkhilfe ist gut. die Merkhilfe hilft.",
+            "why": "وسيلة الحفظ (المساعدة على التذكّر) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «der Kurs» («الدورة») ثم تحدّث بها.",
+            "a": "Ich bin neu im Kurs.",
+            "why": "استعمل «der Kurs» («الدورة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Klasse» («الصف») ثم تحدّث بها.",
+            "a": "Wir sind in einer Klasse.",
+            "why": "استعمل «die Klasse» («الصف») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «der Partner» («الشريك») ثم تحدّث بها.",
+            "a": "Wie heißt dein Partner?",
+            "why": "استعمل «der Partner» («الشريك») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "kurs",
+          "klasse",
+          "partner"
+        ],
+        "items": [
+          {
+            "audioId": "word-lerngruppe",
+            "speakText": "die Lerngruppe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مجموعة التعلّم",
+              "زميل التعلّم",
+              "وسيلة الحفظ (المساعدة على التذكّر)"
+            ],
+            "a": "مجموعة التعلّم",
+            "why": "الصوت يقول «die Lerngruppe» — معناها «مجموعة التعلّم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-lernpartner",
+            "speakText": "der Lernpartner.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "زميل التعلّم",
+              "وسيلة الحفظ (المساعدة على التذكّر)",
+              "مجموعة التعلّم"
+            ],
+            "a": "زميل التعلّم",
+            "why": "الصوت يقول «der Lernpartner» — معناها «زميل التعلّم». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-merkhilfe",
+            "speakText": "die Merkhilfe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "وسيلة الحفظ (المساعدة على التذكّر)",
+              "مجموعة التعلّم",
+              "زميل التعلّم"
+            ],
+            "a": "وسيلة الحفظ (المساعدة على التذكّر)",
+            "why": "الصوت يقول «die Merkhilfe» — معناها «وسيلة الحفظ (المساعدة على التذكّر)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-kurs",
+            "speakText": "der Kurs.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الدورة",
+              "الصف",
+              "مجموعة التعلّم"
+            ],
+            "a": "الدورة",
+            "why": "الكلمة المسموعة «der Kurs» تعني «الدورة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-klasse",
+            "speakText": "die Klasse.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الصف",
+              "الشريك",
+              "زميل التعلّم"
+            ],
+            "a": "الصف",
+            "why": "الكلمة المسموعة «die Klasse» تعني «الصف». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-partner",
+            "speakText": "der Partner.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الشريك",
+              "الدورة",
+              "وسيلة الحفظ (المساعدة على التذكّر)"
+            ],
+            "a": "الشريك",
+            "why": "الكلمة المسموعة «der Partner» تعني «الشريك». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-kurs",
+            "speakText": "der Kurs.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الدورة",
+              "الصف",
+              "مجموعة التعلّم"
+            ],
+            "a": "الدورة",
+            "why": "الكلمة المسموعة «der Kurs» تعني «الدورة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "kurs",
+          "klasse"
+        ],
+        "items": [
+          {
+            "audioId": "word-lerngruppe",
+            "speakText": "die Lerngruppe.",
+            "a": "die Lerngruppe",
+            "why": "اكتب ما تسمعه حرفياً: «die Lerngruppe» تعني «مجموعة التعلّم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lernpartner",
+            "speakText": "der Lernpartner.",
+            "a": "der Lernpartner",
+            "why": "اكتب ما تسمعه حرفياً: «der Lernpartner» تعني «زميل التعلّم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kurs",
+            "speakText": "der Kurs.",
+            "a": "der Kurs",
+            "why": "اكتب ما تسمعه حرفياً: «der Kurs» تعني «الدورة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-klasse",
+            "speakText": "die Klasse.",
+            "a": "die Klasse",
+            "why": "اكتب ما تسمعه حرفياً: «die Klasse» تعني «الصف». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«مجموعة التعلّم»؟",
+            "a": "die Lerngruppe"
+          },
+          {
+            "q": "«زميل التعلّم»؟",
+            "a": "der Lernpartner"
+          },
+          {
+            "q": "«وسيلة الحفظ (المساعدة على التذكّر)»؟",
+            "a": "die Merkhilfe"
+          },
+          {
+            "q": "«مجموعة التعلّم كبيرة.»؟",
+            "a": "Die Lerngruppe ist groß."
+          },
+          {
+            "q": "«زميل التعلّم لطيف.»؟",
+            "a": "Der Lernpartner ist nett."
+          },
+          {
+            "q": "«وسيلة الحفظ جيدة.»؟",
+            "a": "Die Merkhilfe ist gut."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Lerngruppe",
+            "a": "مجموعة التعلّم"
+          },
+          {
+            "q": "der Lernpartner",
+            "a": "زميل التعلّم"
+          },
+          {
+            "q": "die Merkhilfe",
+            "a": "وسيلة الحفظ (المساعدة على التذكّر)"
+          },
+          {
+            "q": "«وسيلة الحفظ جيدة.»؟",
+            "a": "Die Merkhilfe ist gut."
+          },
+          {
+            "q": "«زميل التعلّم لطيف.»؟",
+            "a": "Der Lernpartner ist nett."
+          },
+          {
+            "q": "«مجموعة التعلّم كبيرة.»؟",
+            "a": "Die Lerngruppe ist groß."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«وسيلة الحفظ (المساعدة على التذكّر)»؟",
+            "a": "die Merkhilfe"
+          },
+          {
+            "q": "«زميل التعلّم»؟",
+            "a": "der Lernpartner"
+          },
+          {
+            "q": "«مجموعة التعلّم»؟",
+            "a": "die Lerngruppe"
+          },
+          {
+            "q": "die Lerngruppe",
+            "a": "مجموعة التعلّم"
+          },
+          {
+            "q": "der Lernpartner",
+            "a": "زميل التعلّم"
+          },
+          {
+            "q": "die Merkhilfe",
+            "a": "وسيلة الحفظ (المساعدة على التذكّر)"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Lerngruppe ist groß. Der Lernpartner ist nett. Die Merkhilfe ist gut. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 9 (التعليم والتعلم!) اليوم الخامس: مجموعة التعلّم وزميل التعلّم ووسيلة الحفظ! نتعلّم اليوم: مجموعة التعلّم وزميل التعلّم ووسيلة الحفظ (المساعدة على التذكّر)!"
+    },
+    "srsBundleWordIds": [
+      "lerngruppe",
+      "lernpartner",
+      "merkhilfe"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "das Lerngruppe!",
+          "de": "~~das Lerngruppe ist groß.~~"
+        },
+        "correct": {
+          "ar": "die Lerngruppe!",
+          "de": "Die Lerngruppe ist groß."
+        },
+        "exercise": {
+          "q": "___ Lerngruppe ist groß.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Lerngruppe (die! مركّبة على Gruppe!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Lernpartner!",
+          "de": "~~die Lernpartner ist nett.~~"
+        },
+        "correct": {
+          "ar": "der Lernpartner!",
+          "de": "Der Lernpartner ist nett."
+        },
+        "exercise": {
+          "q": "___ Lernpartner ist nett.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Lernpartner (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Merkhilfe!",
+          "de": "~~das Merkhilfe ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Merkhilfe!",
+          "de": "Die Merkhilfe ist gut."
+        },
+        "exercise": {
+          "q": "___ Merkhilfe ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الوسيلة» مؤنثة! والألمانية: die Merkhilfe (die! مركّبة على Hilfe!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Lerngruppe",
+      "https://www.duden.de/rechtschreibung/Lernpartner",
+      "https://www.duden.de/rechtschreibung/Merkhilfe"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-lerngruppe",
+    "word-lernpartner",
+    "word-merkhilfe"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 9 (التعليم والتعلم!) مجموعة التعلّم",
+    "goetheWordListOverlap": [
+      "lerngruppe",
+      "lernpartner",
+      "merkhilfe"
+    ]
+  }
+}

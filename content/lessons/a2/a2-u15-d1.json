@@ -1,0 +1,595 @@
+{
+  "audioManifestRefs": [
+    "word-klassenarbeit",
+    "word-radiergummi",
+    "word-stift"
+  ],
+  "canDoDaily": [
+    "يصف الاختبار المدرسي! (die Klassenarbeit!)",
+    "يصف الممحاة والقلم! (der Radiergummi! der Stift!)"
+  ],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu A2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 15 (الكلمات الرسمية!) الاختبار المدرسي",
+    "goetheWordListOverlap": [
+      "klassenarbeit",
+      "radiergummi",
+      "stift"
+    ]
+  },
+  "day": 1,
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«الاختبار المدرسي غدًا.»؟"
+        },
+        "choices": [
+          "Die Klassenarbeit ist morgen.",
+          "Der Klassenarbeit ist morgen.",
+          "Das Klassenarbeit ist morgen."
+        ],
+        "answer": "Die Klassenarbeit ist morgen.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«الممحاة بيضاء.»؟"
+        },
+        "choices": [
+          "Der Radiergummi ist weiß.",
+          "Das Radiergummi ist weiß.",
+          "Die Radiergummi ist weiß."
+        ],
+        "answer": "Der Radiergummi ist weiß.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Klassenarbeit",
+      "https://www.duden.de/rechtschreibung/Radiergummi",
+      "https://www.duden.de/rechtschreibung/Stift"
+    ]
+  },
+  "id": "a2-u15-d1",
+  "imageManifestRefs": [],
+  "kind": "content",
+  "level": "A2",
+  "praesentation": {
+    "wordIds": [
+      "klassenarbeit",
+      "radiergummi",
+      "stift"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-perfekt"
+    ],
+    "storySentenceIds": [
+      "story-a2-u15-s1"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": [
+      "sp-st-initial"
+    ]
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«الاختبار المدرسي»؟",
+            "a": "die Klassenarbeit"
+          },
+          {
+            "q": "«الممحاة»؟",
+            "a": "der Radiergummi"
+          },
+          {
+            "q": "«قلم (كتابة)»؟",
+            "a": "der Stift"
+          },
+          {
+            "q": "«الاختبار المدرسي غدًا.»؟",
+            "a": "Die Klassenarbeit ist morgen."
+          },
+          {
+            "q": "«الممحاة بيضاء.»؟",
+            "a": "Der Radiergummi ist weiß."
+          },
+          {
+            "q": "«القلم جديد.»؟",
+            "a": "Der Stift ist neu."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Klassenarbeit",
+            "a": "الاختبار المدرسي"
+          },
+          {
+            "q": "der Radiergummi",
+            "a": "الممحاة"
+          },
+          {
+            "q": "der Stift",
+            "a": "قلم (كتابة)"
+          },
+          {
+            "q": "«القلم جديد.»؟",
+            "a": "Der Stift ist neu."
+          },
+          {
+            "q": "«الممحاة بيضاء.»؟",
+            "a": "Der Radiergummi ist weiß."
+          },
+          {
+            "q": "«الاختبار المدرسي غدًا.»؟",
+            "a": "Die Klassenarbeit ist morgen."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«قلم (كتابة)»؟",
+            "a": "der Stift"
+          },
+          {
+            "q": "«الممحاة»؟",
+            "a": "der Radiergummi"
+          },
+          {
+            "q": "«الاختبار المدرسي»؟",
+            "a": "die Klassenarbeit"
+          },
+          {
+            "q": "die Klassenarbeit",
+            "a": "الاختبار المدرسي"
+          },
+          {
+            "q": "der Radiergummi",
+            "a": "الممحاة"
+          },
+          {
+            "q": "der Stift",
+            "a": "قلم (كتابة)"
+          }
+        ]
+      }
+    ]
+  },
+  "schemaVersion": "1.0.0",
+  "slider": {
+    "max": 100,
+    "min": 0,
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "questionDe": "Wie viel Prozent wirst du schaffen?"
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Klassenarbeit, Radiergummi, Stift: Wir schreiben zusammen!",
+        "ar": "اليوم الأول من الوحدة 15 (الكلمات الرسمية!)! (الاختبار! الممحاة! القلم!)"
+      },
+      "situation": {
+        "de": "Klassenarbeit, Radiergummi, Stift — zusammen schreiben.",
+        "ar": "اختبار! ممحاة! قلم! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Klassenarbeit (مؤنثة! والجمع Klassenarbeiten!) وder Radiergummi (مذكّر! والجمع Radiergummis!) وder Stift (مذكّر! والجمع Stifte!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Klassenarbeit schreiben! den Radiergummi haben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "schule",
+          "heft",
+          "tafel"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Klassenarbeit",
+                "ar": "الاختبار المدرسي"
+              },
+              {
+                "de": "der Radiergummi",
+                "ar": "الممحاة"
+              },
+              {
+                "de": "der Stift",
+                "ar": "قلم (كتابة)"
+              }
+            ],
+            "why": "die Klassenarbeit الاختبار المدرسي (die! die!) · der Radiergummi الممحاة (der! der!) · der Stift قلم (كتابة) (der! der!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Schule",
+                "ar": "المدرسة"
+              },
+              {
+                "de": "das Heft",
+                "ar": "كراس"
+              },
+              {
+                "de": "die Tafel",
+                "ar": "لوحة (للكتابة/المعلومات)"
+              }
+            ],
+            "why": "استدعاء سابق: die Schule المدرسة · das Heft كراس · die Tafel لوحة (للكتابة/المعلومات)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Klassenarbeit",
+                "ar": "الاختبار المدرسي"
+              },
+              {
+                "de": "die Schule",
+                "ar": "المدرسة"
+              },
+              {
+                "de": "der Radiergummi",
+                "ar": "الممحاة"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "schule",
+          "heft",
+          "tafel"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (الاختبار المدرسي!)",
+            "a": "Klassenarbeit",
+            "why": "die Klassenarbeit الاختبار المدرسي (die! die!) — Die Klassenarbeit ist morgen."
+          },
+          {
+            "q": "der ___ ist wichtig. (الممحاة!)",
+            "a": "Radiergummi",
+            "why": "der Radiergummi الممحاة (der! der!) — Der Radiergummi ist weiß."
+          },
+          {
+            "q": "der ___ ist wichtig. (قلم (كتابة)!)",
+            "a": "Stift",
+            "why": "der Stift قلم (كتابة) (der! der!) — Der Stift ist neu."
+          },
+          {
+            "q": "Die ___ ist neu für mich.",
+            "a": "Schule",
+            "why": "الكلمة الناقصة «Schule» تعني «المدرسة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Ich habe ins ___ geschrieben.",
+            "a": "Heft",
+            "why": "الكلمة الناقصة «Heft» تعني «كراس» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist groß.",
+            "a": "Tafel",
+            "why": "الكلمة الناقصة «Tafel» تعني «لوحة (للكتابة/المعلومات)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "schule",
+          "heft",
+          "tafel"
+        ],
+        "items": [
+          {
+            "q": "~~der Klassenarbeit!~~",
+            "a": "Die Klassenarbeit ist morgen.",
+            "why": "العربية: «الاختبار» مذكّر! والألمانية: die Klassenarbeit (die! مركّبة!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~die Radiergummi!~~",
+            "a": "Der Radiergummi ist weiß.",
+            "why": "الألمانية: der Radiergummi (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~das Stift!~~",
+            "a": "Der Stift ist neu.",
+            "why": "العربية: «القلم» محايد! والألمانية: der Stift (der! مذكّر!) (خريطة التداخل 10‑ي!)"
+          },
+          {
+            "q": "~~Die schule ist neu für mich.~~",
+            "a": "Die Schule ist neu für mich.",
+            "why": "الخطأ في «schule»! الصواب «Schule» — راجع القاعدة (المدرسة)."
+          },
+          {
+            "q": "~~Ich habe ins heft geschrieben.~~",
+            "a": "Ich habe ins Heft geschrieben.",
+            "why": "الخطأ في «heft»! الصواب «Heft» — راجع القاعدة (كراس)."
+          },
+          {
+            "q": "~~Die tafel ist groß.~~",
+            "a": "Die Tafel ist groß.",
+            "why": "الخطأ في «tafel»! الصواب «Tafel» — راجع القاعدة (لوحة (للكتابة/المعلومات))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "schule",
+          "heft",
+          "tafel"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالاختبار المدرسي! (جملتان!)",
+            "a": "Die Klassenarbeit ist morgen. Der Radiergummi ist weiß.",
+            "why": "الاختبار المدرسي أولًا!"
+          },
+          {
+            "q": "تحدّث عن الممحاة! (جملتان!)",
+            "a": "Der Radiergummi ist weiß. Das ist gut.",
+            "why": "الممحاة — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن قلم (كتابة)! (جملتان!)",
+            "a": "Der Stift ist neu. der Stift hilft.",
+            "why": "قلم (كتابة) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Schule» («المدرسة») ثم تحدّث بها.",
+            "a": "Die Schule ist neu für mich.",
+            "why": "استعمل «die Schule» («المدرسة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «das Heft» («كراس») ثم تحدّث بها.",
+            "a": "Ich habe ins Heft geschrieben.",
+            "why": "استعمل «das Heft» («كراس») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Tafel» («لوحة (للكتابة/المعلومات)») ثم تحدّث بها.",
+            "a": "Die Tafel ist groß.",
+            "why": "استعمل «die Tafel» («لوحة (للكتابة/المعلومات)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "schule",
+          "heft",
+          "tafel"
+        ],
+        "items": [
+          {
+            "audioId": "word-klassenarbeit",
+            "speakText": "die Klassenarbeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاختبار المدرسي",
+              "الممحاة",
+              "قلم (كتابة)"
+            ],
+            "a": "الاختبار المدرسي",
+            "why": "الصوت يقول «die Klassenarbeit» — معناها «الاختبار المدرسي». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-radiergummi",
+            "speakText": "der Radiergummi.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الممحاة",
+              "قلم (كتابة)",
+              "الاختبار المدرسي"
+            ],
+            "a": "الممحاة",
+            "why": "الصوت يقول «der Radiergummi» — معناها «الممحاة». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-stift",
+            "speakText": "der Stift.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "قلم (كتابة)",
+              "الاختبار المدرسي",
+              "الممحاة"
+            ],
+            "a": "قلم (كتابة)",
+            "why": "الصوت يقول «der Stift» — معناها «قلم (كتابة)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-schule",
+            "speakText": "die Schule.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "المدرسة",
+              "كراس",
+              "الاختبار المدرسي"
+            ],
+            "a": "المدرسة",
+            "why": "الكلمة المسموعة «die Schule» تعني «المدرسة». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-heft",
+            "speakText": "das Heft.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "كراس",
+              "لوحة (للكتابة/المعلومات)",
+              "الممحاة"
+            ],
+            "a": "كراس",
+            "why": "الكلمة المسموعة «das Heft» تعني «كراس». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-tafel",
+            "speakText": "die Tafel.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "لوحة (للكتابة/المعلومات)",
+              "المدرسة",
+              "قلم (كتابة)"
+            ],
+            "a": "لوحة (للكتابة/المعلومات)",
+            "why": "الكلمة المسموعة «die Tafel» تعني «لوحة (للكتابة/المعلومات)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-schule",
+            "speakText": "die Schule.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "المدرسة",
+              "كراس",
+              "الاختبار المدرسي"
+            ],
+            "a": "المدرسة",
+            "why": "الكلمة المسموعة «die Schule» تعني «المدرسة». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "schule",
+          "heft"
+        ],
+        "items": [
+          {
+            "audioId": "word-klassenarbeit",
+            "speakText": "die Klassenarbeit.",
+            "a": "die Klassenarbeit.",
+            "why": "اكتب ما تسمعه حرفياً: «die Klassenarbeit» تعني «الاختبار المدرسي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-radiergummi",
+            "speakText": "der Radiergummi.",
+            "a": "der Radiergummi.",
+            "why": "اكتب ما تسمعه حرفياً: «der Radiergummi» تعني «الممحاة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schule",
+            "speakText": "die Schule.",
+            "a": "die Schule.",
+            "why": "اكتب ما تسمعه حرفياً: «die Schule» تعني «المدرسة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-heft",
+            "speakText": "das Heft.",
+            "a": "das Heft.",
+            "why": "اكتب ما تسمعه حرفياً: «das Heft» تعني «كراس». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "unit": 15,
+  "usedArsenalIds": [
+    "ars-perfekt"
+  ],
+  "warmup": {
+    "cardIds": [
+      "schule",
+      "heft",
+      "tafel"
+    ]
+  },
+  "ziel": {
+    "de": "Die Klassenarbeit ist morgen: der Radiergummi ist weiß und der Stift ist neu!",
+    "ar": "الوحدة 15 (الكلمات الرسمية!) اليوم الأول: الاختبار المدرسي والممحاة والقلم!"
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Klassenarbeit ist morgen. Der Radiergummi ist weiß. Der Stift ist neu. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 15 (الكلمات الرسمية!) اليوم الأول: الاختبار المدرسي والممحاة والقلم! نتعلّم اليوم: الاختبار المدرسي والممحاة وقلم (كتابة)!"
+    },
+    "srsBundleWordIds": [
+      "klassenarbeit",
+      "radiergummi",
+      "stift"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Klassenarbeit!",
+          "de": "~~der Klassenarbeit ist morgen.~~"
+        },
+        "correct": {
+          "ar": "die Klassenarbeit!",
+          "de": "Die Klassenarbeit ist morgen."
+        },
+        "exercise": {
+          "q": "___ Klassenarbeit ist morgen.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الاختبار» مذكّر! والألمانية: die Klassenarbeit (die! مركّبة!) (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "die Radiergummi!",
+          "de": "~~die Radiergummi ist weiß.~~"
+        },
+        "correct": {
+          "ar": "der Radiergummi!",
+          "de": "Der Radiergummi ist weiß."
+        },
+        "exercise": {
+          "q": "___ Radiergummi ist weiß.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "الألمانية: der Radiergummi (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10‑ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Stift!",
+          "de": "~~das Stift ist neu.~~"
+        },
+        "correct": {
+          "ar": "der Stift!",
+          "de": "Der Stift ist neu."
+        },
+        "exercise": {
+          "q": "___ Stift ist neu.",
+          "a": "der"
+        },
+        "whyArabicSpeakerFails": "العربية: «القلم» محايد! والألمانية: der Stift (der! مذكّر!) (خريطة التداخل 10‑ي!)"
+      }
+    ]
+  }
+}

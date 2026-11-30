@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "b2-u8-d6",
+  "level": "B2",
+  "unit": 8,
+  "day": 6,
+  "kind": "content",
+  "ziel": {
+    "de": "Die Quote ist hoch: die Schätzung ist gut und die Ausdrucksweise ist klar!",
+    "ar": "الوحدة 8 (النقل والعالم!) اليوم السادس: النسبة والتقدير وأسلوب التعبير!"
+  },
+  "canDoDaily": [
+    "يصف النسبة والتقدير! (die Quote! die Schätzung!)",
+    "يصف أسلوب التعبير! (die Ausdrucksweise!)"
+  ],
+  "warmup": {
+    "cardIds": [
+      "statistik",
+      "prognose",
+      "tendenz"
+    ]
+  },
+  "einstieg": {
+    "pretestItems": [
+      {
+        "prompt": {
+          "ar": "«النسبة مرتفعة.»؟"
+        },
+        "choices": [
+          "Die Quote ist hoch.",
+          "Der Quote ist hoch.",
+          "Das Quote ist hoch."
+        ],
+        "answer": "Die Quote ist hoch.",
+        "revealNextSession": true
+      },
+      {
+        "prompt": {
+          "ar": "«أسلوب التعبير واضح.»؟"
+        },
+        "choices": [
+          "Die Ausdrucksweise ist klar.",
+          "Der Ausdrucksweise ist klar.",
+          "Das Ausdrucksweise ist klar."
+        ],
+        "answer": "Die Ausdrucksweise ist klar.",
+        "revealNextSession": true
+      }
+    ]
+  },
+  "praesentation": {
+    "wordIds": [
+      "quote",
+      "schaetzung",
+      "ausdrucksweise"
+    ],
+    "borrowedWords": [],
+    "grammarArsenalIds": [
+      "ars-praesentation",
+      "ars-fragerunde"
+    ],
+    "storySentenceIds": [
+      "story-b2-u8-s6"
+    ],
+    "dualCodingRequired": true,
+    "riskFlagsShown": []
+  },
+  "uebung": {
+    "communicativeTask": {
+      "goal": {
+        "de": "Quote, Schätzung, Ausdrucksweise: Wir schreiben zusammen!",
+        "ar": "اليوم السادس من الوحدة 8! (النسبة! التقدير! الأسلوب!)"
+      },
+      "situation": {
+        "de": "Quote, Schätzung, Ausdrucksweise — zusammen schreiben.",
+        "ar": "نسبة! تقدير! أسلوب! — نكتب معًا!"
+      },
+      "successCriteria": [
+        "كلمات اليوم الثلاث كلها في التدريب!",
+        "die Quote (die! على -e!) وdie Schätzung (die! -ung!) وdie Ausdrucksweise (die! مركّبة!)",
+        "الكلام أولًا ثم التقييم!",
+        "المفردات الثابتة: eine Schätzung machen! die Ausdrucksweise üben!"
+      ]
+    },
+    "stations": [
+      {
+        "type": "match",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "pairs": [
+              {
+                "de": "die Quote",
+                "ar": "النسبة (المعدل)"
+              },
+              {
+                "de": "die Schätzung",
+                "ar": "التقدير (التخمين)"
+              },
+              {
+                "de": "die Ausdrucksweise",
+                "ar": "أسلوب التعبير"
+              }
+            ],
+            "why": "die Quote النسبة (المعدل) (die! -e مؤنثة!) · die Schätzung التقدير (التخمين) (die! -ung مؤنثة!) · die Ausdrucksweise أسلوب التعبير (die! -e مؤنثة!)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Statistik",
+                "ar": "الإحصاء"
+              },
+              {
+                "de": "die Prognose",
+                "ar": "التوقّع (المستقبلي)"
+              },
+              {
+                "de": "die Tendenz",
+                "ar": "الاتجاه (العام)"
+              }
+            ],
+            "why": "استدعاء سابق: die Statistik الإحصاء · die Prognose التوقّع (المستقبلي) · die Tendenz الاتجاه (العام)"
+          },
+          {
+            "pairs": [
+              {
+                "de": "die Quote",
+                "ar": "النسبة (المعدل)"
+              },
+              {
+                "de": "die Statistik",
+                "ar": "الإحصاء"
+              },
+              {
+                "de": "die Schätzung",
+                "ar": "التقدير (التخمين)"
+              }
+            ],
+            "why": "خلط جديد وقديم: الجديد يُضاف إلى المحفوظ!"
+          }
+        ]
+      },
+      {
+        "type": "gap-fill",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "die ___ ist wichtig. (النسبة (المعدل)!)",
+            "a": "Quote",
+            "why": "die Quote النسبة (المعدل) (die! -e مؤنثة!) — Die Quote ist hoch."
+          },
+          {
+            "q": "die ___ ist wichtig. (التقدير (التخمين)!)",
+            "a": "Schätzung",
+            "why": "die Schätzung التقدير (التخمين) (die! -ung مؤنثة!) — Die Schätzung ist gut."
+          },
+          {
+            "q": "die ___ ist wichtig. (أسلوب التعبير!)",
+            "a": "Ausdrucksweise",
+            "why": "die Ausdrucksweise أسلوب التعبير (die! -e مؤنثة!) — Die Ausdrucksweise ist klar."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Statistik",
+            "why": "الكلمة الناقصة «Statistik» تعني «الإحصاء» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist deutlich.",
+            "a": "Prognose",
+            "why": "الكلمة الناقصة «Prognose» تعني «التوقّع (المستقبلي)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist klar.",
+            "a": "Tendenz",
+            "why": "الكلمة الناقصة «Tendenz» تعني «الاتجاه (العام)» — تذكر صيغتها في السياق."
+          }
+        ]
+      },
+      {
+        "type": "error-hunt",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "~~der Quote!~~",
+            "a": "Die Quote ist hoch.",
+            "why": "العربية: «النسبة» مؤنثة! والألمانية: die Quote (die! على -e!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Schätzung!~~",
+            "a": "Die Schätzung ist gut.",
+            "why": "الألمانية: die Schätzung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Ausdrucksweise!~~",
+            "a": "Die Ausdrucksweise ist klar.",
+            "why": "العربية: «الأسلوب» مذكّر! والألمانية: die Ausdrucksweise (die! مركّبة على Weise!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die statistik ist klar.~~",
+            "a": "Die Statistik ist klar.",
+            "why": "الخطأ في «statistik»! الصواب «Statistik» — راجع القاعدة (الإحصاء)."
+          },
+          {
+            "q": "~~Die prognose ist deutlich.~~",
+            "a": "Die Prognose ist deutlich.",
+            "why": "الخطأ في «prognose»! الصواب «Prognose» — راجع القاعدة (التوقّع (المستقبلي))."
+          },
+          {
+            "q": "~~Die tendenz ist klar.~~",
+            "a": "Die Tendenz ist klar.",
+            "why": "الخطأ في «tendenz»! الصواب «Tendenz» — راجع القاعدة (الاتجاه (العام))."
+          }
+        ]
+      },
+      {
+        "type": "speaking",
+        "explanationRequired": true,
+        "hints": [
+          "الأداة أولاً!",
+          "المعنى بالعربية!"
+        ],
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "q": "ابدأ بـالنسبة (المعدل)! (جملتان!)",
+            "a": "Die Quote ist hoch. Die Schätzung ist gut.",
+            "why": "النسبة (المعدل) أولًا!"
+          },
+          {
+            "q": "تحدّث عن التقدير (التخمين)! (جملتان!)",
+            "a": "Die Schätzung ist gut. Das ist gut.",
+            "why": "التقدير (التخمين) — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "تحدّث عن أسلوب التعبير! (جملتان!)",
+            "a": "Die Ausdrucksweise ist klar. die Ausdrucksweise hilft.",
+            "why": "أسلوب التعبير — تحدّث بجملة كاملة!"
+          },
+          {
+            "q": "كوّن جملة فيها «die Statistik» («الإحصاء») ثم تحدّث بها.",
+            "a": "Die Statistik ist klar.",
+            "why": "استعمل «die Statistik» («الإحصاء») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Prognose» («التوقّع (المستقبلي)») ثم تحدّث بها.",
+            "a": "Die Prognose ist deutlich.",
+            "why": "استعمل «die Prognose» («التوقّع (المستقبلي)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "كوّن جملة فيها «die Tendenz» («الاتجاه (العام)») ثم تحدّث بها.",
+            "a": "Die Tendenz ist klar.",
+            "why": "استعمل «die Tendenz» («الاتجاه (العام)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          }
+        ]
+      },
+      {
+        "type": "listening",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "statistik",
+          "prognose",
+          "tendenz"
+        ],
+        "items": [
+          {
+            "audioId": "word-quote",
+            "speakText": "die Quote.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النسبة (المعدل)",
+              "التقدير (التخمين)",
+              "أسلوب التعبير"
+            ],
+            "a": "النسبة (المعدل)",
+            "why": "الصوت يقول «die Quote» — معناها «النسبة (المعدل)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-schaetzung",
+            "speakText": "die Schätzung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التقدير (التخمين)",
+              "أسلوب التعبير",
+              "النسبة (المعدل)"
+            ],
+            "a": "التقدير (التخمين)",
+            "why": "الصوت يقول «die Schätzung» — معناها «التقدير (التخمين)». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-ausdrucksweise",
+            "speakText": "die Ausdrucksweise.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أسلوب التعبير",
+              "النسبة (المعدل)",
+              "التقدير (التخمين)"
+            ],
+            "a": "أسلوب التعبير",
+            "why": "الصوت يقول «die Ausdrucksweise» — معناها «أسلوب التعبير». ركّز على الصوت لا على الشكل!"
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الإحصاء",
+              "التوقّع (المستقبلي)",
+              "النسبة (المعدل)"
+            ],
+            "a": "الإحصاء",
+            "why": "الكلمة المسموعة «die Statistik» تعني «الإحصاء». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-prognose",
+            "speakText": "die Prognose.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "التوقّع (المستقبلي)",
+              "الاتجاه (العام)",
+              "التقدير (التخمين)"
+            ],
+            "a": "التوقّع (المستقبلي)",
+            "why": "الكلمة المسموعة «die Prognose» تعني «التوقّع (المستقبلي)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-tendenz",
+            "speakText": "die Tendenz.",
+            "q": "استمع: أي معنى صحيح؟",
+            "choices": [
+              "الاتجاه (العام)",
+              "الإحصاء",
+              "أسلوب التعبير"
+            ],
+            "a": "الاتجاه (العام)",
+            "why": "الكلمة المسموعة «die Tendenz» تعني «الاتجاه (العام)». قارنها بالخيارات الأخرى صوتياً."
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "q": "استمع جيداً: ما الكلمة؟",
+            "choices": [
+              "الإحصاء",
+              "التوقّع (المستقبلي)",
+              "النسبة (المعدل)"
+            ],
+            "a": "الإحصاء",
+            "why": "الكلمة المسموعة «die Statistik» تعني «الإحصاء». قارنها بالخيارات الأخرى صوتياً."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "explanationRequired": true,
+        "interleavedWith": [
+          "statistik",
+          "prognose"
+        ],
+        "items": [
+          {
+            "audioId": "word-quote",
+            "speakText": "die Quote.",
+            "a": "die Quote",
+            "why": "اكتب ما تسمعه حرفياً: «die Quote» تعني «النسبة (المعدل)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schaetzung",
+            "speakText": "die Schätzung.",
+            "a": "die Schätzung",
+            "why": "اكتب ما تسمعه حرفياً: «die Schätzung» تعني «التقدير (التخمين)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-statistik",
+            "speakText": "die Statistik.",
+            "a": "die Statistik",
+            "why": "اكتب ما تسمعه حرفياً: «die Statistik» تعني «الإحصاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-prognose",
+            "speakText": "die Prognose.",
+            "a": "die Prognose",
+            "why": "اكتب ما تسمعه حرفياً: «die Prognose» تعني «التوقّع (المستقبلي)». انتبه للحروف الكبيرة!"
+          }
+        ]
+      }
+    ]
+  },
+  "slider": {
+    "questionDe": "Wie viel Prozent wirst du heute schaffen?",
+    "questionAr": "كم نسبة ما تتوقع إنجازه اليوم؟",
+    "min": 0,
+    "max": 100
+  },
+  "quiz": {
+    "variants": [
+      {
+        "items": [
+          {
+            "q": "«النسبة (المعدل)»؟",
+            "a": "die Quote"
+          },
+          {
+            "q": "«التقدير (التخمين)»؟",
+            "a": "die Schätzung"
+          },
+          {
+            "q": "«أسلوب التعبير»؟",
+            "a": "die Ausdrucksweise"
+          },
+          {
+            "q": "«النسبة مرتفعة.»؟",
+            "a": "Die Quote ist hoch."
+          },
+          {
+            "q": "«التقدير جيد.»؟",
+            "a": "Die Schätzung ist gut."
+          },
+          {
+            "q": "«أسلوب التعبير واضح.»؟",
+            "a": "Die Ausdrucksweise ist klar."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "die Quote",
+            "a": "النسبة (المعدل)"
+          },
+          {
+            "q": "die Schätzung",
+            "a": "التقدير (التخمين)"
+          },
+          {
+            "q": "die Ausdrucksweise",
+            "a": "أسلوب التعبير"
+          },
+          {
+            "q": "«أسلوب التعبير واضح.»؟",
+            "a": "Die Ausdrucksweise ist klar."
+          },
+          {
+            "q": "«التقدير جيد.»؟",
+            "a": "Die Schätzung ist gut."
+          },
+          {
+            "q": "«النسبة مرتفعة.»؟",
+            "a": "Die Quote ist hoch."
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "q": "«أسلوب التعبير»؟",
+            "a": "die Ausdrucksweise"
+          },
+          {
+            "q": "«التقدير (التخمين)»؟",
+            "a": "die Schätzung"
+          },
+          {
+            "q": "«النسبة (المعدل)»؟",
+            "a": "die Quote"
+          },
+          {
+            "q": "die Quote",
+            "a": "النسبة (المعدل)"
+          },
+          {
+            "q": "die Schätzung",
+            "a": "التقدير (التخمين)"
+          },
+          {
+            "q": "die Ausdrucksweise",
+            "a": "أسلوب التعبير"
+          }
+        ]
+      }
+    ]
+  },
+  "zusammenfassung": {
+    "summary": {
+      "de": "Die Quote ist hoch. Die Schätzung ist gut. Die Ausdrucksweise ist klar. Die Woche der Prüfung ist gut.",
+      "ar": "الوحدة 8 (النقل والعالم!) اليوم السادس: النسبة والتقدير وأسلوب التعبير! نتعلّم اليوم: النسبة (المعدل) والتقدير (التخمين) وأسلوب التعبير!"
+    },
+    "srsBundleWordIds": [
+      "quote",
+      "schaetzung",
+      "ausdrucksweise"
+    ],
+    "warningCards": [
+      {
+        "commonError": {
+          "ar": "der Quote!",
+          "de": "~~der Quote ist hoch.~~"
+        },
+        "correct": {
+          "ar": "die Quote!",
+          "de": "Die Quote ist hoch."
+        },
+        "exercise": {
+          "q": "___ Quote ist hoch.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «النسبة» مؤنثة! والألمانية: die Quote (die! على -e!) (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "das Schätzung!",
+          "de": "~~das Schätzung ist gut.~~"
+        },
+        "correct": {
+          "ar": "die Schätzung!",
+          "de": "Die Schätzung ist gut."
+        },
+        "exercise": {
+          "q": "___ Schätzung ist gut.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "الألمانية: die Schätzung (die! -ung مؤنثة دائماً!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+      },
+      {
+        "commonError": {
+          "ar": "der Ausdrucksweise!",
+          "de": "~~der Ausdrucksweise ist klar.~~"
+        },
+        "correct": {
+          "ar": "die Ausdrucksweise!",
+          "de": "Die Ausdrucksweise ist klar."
+        },
+        "exercise": {
+          "q": "___ Ausdrucksweise ist klar.",
+          "a": "die"
+        },
+        "whyArabicSpeakerFails": "العربية: «الأسلوب» مذكّر! والألمانية: die Ausdrucksweise (die! مركّبة على Weise!) (خريطة التداخل 10-ي!)"
+      }
+    ]
+  },
+  "gReferences": {
+    "duden": [
+      "https://www.duden.de/rechtschreibung/Quote",
+      "https://www.duden.de/rechtschreibung/Schaetzung",
+      "https://www.duden.de/rechtschreibung/Ausdrucksweise"
+    ]
+  },
+  "usedArsenalIds": [
+    "ars-praesentation",
+    "ars-fragerunde"
+  ],
+  "audioManifestRefs": [
+    "word-quote",
+    "word-schaetzung",
+    "word-ausdrucksweise"
+  ],
+  "imageManifestRefs": [],
+  "curriculumRef": {
+    "netzwerkChapter": "Netzwerk neu B2 — needs-web-verify (D417: لا تخمين حتى مصدر مُتحقَّق!) — مسار B2: الوحدة 8 (النقل والعالم!) النسبة",
+    "goetheWordListOverlap": [
+      "quote",
+      "schaetzung",
+      "ausdrucksweise"
+    ]
+  }
+}

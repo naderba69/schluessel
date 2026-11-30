@@ -254,10 +254,13 @@ describe("D110 — الحارس الدائم على المحتوى الحقيق�
 
   it("كلمات A2 كلها في قائمة A2 الرسمية · وجمعنا لا يخالف أي جمع مطبوع قابل للقراءة", () => {
     // D391 (D185): المستعارة-المعلنة خارج القوائم — lieblings (سابقة-Lieblings-X-الرسمية بلا مدخل-Duden!) · zukunft (خارج-A2!) — معلنة-في-الدرس (خارج-القوائم-معلنة!) ومُثبتة هنا عمداً
-    const DECLARED_OUTSIDE_A2 = new Set(["lieblings", "zukunft"]);
+    const DECLARED_OUTSIDE_A2 = new Set(["lieblings", "zukunft", "klassenarbeit", "radiergummi", "marktplatz", "quatsch", "kakao", "ohrring", "tennis-spielen", "verrueckt", "mail"]); // D602: الدفعة الرسمية — كلمات قوائم A1 (fit1!) تُعلَّم في وحدة a2-u15 «الكلمات الرسمية» (الخانة الأخيرة قبل b1!) — معلنة!
     // D417: مترادف معلَن — «die Bank» مالٌ في محتوانا (Banken) ومقعد في قائمة B1 («die Bank, ¨-e» ← Bänke) — كلا الجمعين صحيح لمعناه
     // D430 (N-278): zeitpunkt — الرسم المطبعي «der Zeitpunkt, -» مختصر (لا جمع مقروء!) والصحيح Duden = die Zeitpunkte
-    const DECLARED_HOMONYM_PLURALS = new Set(["bank", "zeitpunkt"]);
+    // D589 (N-379): fachmann — المدخل الثنائي «der Fachmann / die Fachfrau, -en»: اللاحقة «-en» تعود لـFachfrau (Fachfrauen!)
+    // والمحلّل يلصقها بـFachmann خطأً («Fachmannen»!)؛ الصحيح Duden = die Fachleute — والقائمة نفسها تطبعه مدخلاً منفصلاً
+    // «die Fachleute (Pl.)» في الصفحة نفسها (ص38)!
+    const DECLARED_HOMONYM_PLURALS = new Set(["bank", "zeitpunkt", "fachmann"]);
     for (const w of words.filter((x) => x.level === "A2" && !DECLARED_OUTSIDE_A2.has(x.id))) expect(w.goetheList, w.id).toContain("A2");
     const { plurals } = auditGoethe(words, LISTS);
     expect(plurals.filter((x) => !DECLARED_HOMONYM_PLURALS.has(x.id))).toEqual([]);
