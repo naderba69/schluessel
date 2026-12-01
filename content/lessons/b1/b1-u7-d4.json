@@ -69,7 +69,9 @@
       "politisch",
       "politiker",
       "gewerkschaft",
-      "asyl"
+      "asyl",
+      "klettern",
+      "zelten"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich versuche, die Umwelt zu schützen! Die Politik ist wichtig. Der Politiker spricht, und die Gewerkschaft hilft.",
+        "de": "Ich versuche, die Umwelt zu schützen! Die Politik ist wichtig. Der Politiker spricht, und die Gewerkschaft hilft. Heute haben wir zwei neue Wörter: klettern und zelten. Wir klettern auf den Berg. Wir zelten im Wald.",
         "ar": "يتحدّث عن حماية البيئة بـzu + المصدر!"
       },
       "situation": {
@@ -214,6 +216,23 @@
               }
             ],
             "why": "die Politik السياسة · politisch سياسي · der Politiker السياسيّ (الرجل السياسي) · die Gewerkschaft النقابة · das Asyl اللجوء (الحماية السياسية) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يتسلّق",
+                "de": "klettern"
+              },
+              {
+                "ar": "يقضي في خيمة (تخييم!)",
+                "de": "zelten"
+              },
+              {
+                "ar": "اللجوء (الحماية السياسية)",
+                "de": "das Asyl"
+              }
+            ],
+            "why": "klettern يتسلّق · zelten يقضي في خيمة (تخييم!) · das Asyl اللجوء (الحماية السياسية) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -289,6 +308,16 @@
             "q": "Das ___ ist wichtig. (اللجوء!)",
             "a": "Asyl",
             "why": "das Asyl اللجوء (الحماية السياسية) (das! محايد (das!) وجمعه die Asyle (قياسي — المطبوع بلا علامة) — قرض لاتيني.) — Das Asyl ist wichtig."
+          },
+          {
+            "q": "Wir ___ auf den Berg. (نتسلّق!)",
+            "a": "klettern",
+            "why": "klettern يتسلّق (فعل (klettert, kletterte, ist geklettert) — بلا جمع.) — Wir klettern auf den Berg."
+          },
+          {
+            "q": "Wir ___ im Wald. (نخيّم!)",
+            "a": "zelten",
+            "why": "zelten يقضي في خيمة (تخييم!) (فعل (zeltet, zeltete, hat gezeltet) — بلا جمع.) — Wir zelten im Wald."
           }
         ]
       },
@@ -359,6 +388,16 @@
             "q": "~~der Asyl ist wichtig~~",
             "a": "das Asyl ist wichtig",
             "why": "الألمانية: das Asyl (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir kletterst auf den Berg~~",
+            "a": "Wir klettern auf den Berg",
+            "why": "الفعل klettern: ich klettere · du kletterst · er/sie klettert — مع wir يبقى klettern! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir zeltst im Wald~~",
+            "a": "Wir zelten im Wald",
+            "why": "الفعل zelten: ich zelte · du zeltest · er/sie zeltet — مع wir يبقى zelten! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -403,6 +442,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Politik · politisch · der Politiker · die Gewerkschaft · das Asyl)",
             "a": "Die Politik ist wichtig. Der Politiker spricht, und die Gewerkschaft hilft.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: klettern · zelten)",
+            "a": "Heute haben wir zwei neue Wörter: klettern und zelten. Wir klettern auf den Berg. Wir zelten im Wald.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -557,6 +601,30 @@
             ],
             "a": "اللجوء (الحماية السياسية)",
             "why": "الصوت يقول «das Asyl» — معناها «اللجوء (الحماية السياسية)». ركّز!"
+          },
+          {
+            "audioId": "word-klettern",
+            "speakText": "klettern.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يتسلّق",
+              "يقضي في خيمة (تخييم!)",
+              "يستخدم"
+            ],
+            "a": "يتسلّق",
+            "why": "الصوت يقول «klettern» — معناها «يتسلّق». ركّز!"
+          },
+          {
+            "audioId": "word-zelten",
+            "speakText": "zelten.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يقضي في خيمة (تخييم!)",
+              "يتسلّق",
+              "يستخدم"
+            ],
+            "a": "يقضي في خيمة (تخييم!)",
+            "why": "الصوت يقول «zelten» — معناها «يقضي في خيمة (تخييم!)». ركّز!"
           }
         ]
       },
@@ -620,6 +688,18 @@
             "speakText": "das Asyl.",
             "a": "das Asyl",
             "why": "اكتب ما تسمعه حرفياً: «das Asyl» تعني «اللجوء (الحماية السياسية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-klettern",
+            "speakText": "klettern.",
+            "a": "klettern",
+            "why": "اكتب ما تسمعه حرفياً: «klettern» تعني «يتسلّق». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zelten",
+            "speakText": "zelten.",
+            "a": "zelten",
+            "why": "اكتب ما تسمعه حرفياً: «zelten» تعني «يقضي في خيمة (تخييم!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -683,6 +763,16 @@
             "q": "Das ___ ist wichtig. (اللجوء!)",
             "a": "Asyl",
             "why": "das Asyl اللجوء (الحماية السياسية) (das! محايد (das!) وجمعه die Asyle (قياسي — المطبوع بلا علامة) — قرض لاتيني.) — Das Asyl ist wichtig."
+          },
+          {
+            "q": "Wir ___ auf den Berg. (نتسلّق!)",
+            "a": "klettern",
+            "why": "klettern يتسلّق (فعل (klettert, kletterte, ist geklettert) — بلا جمع.) — Wir klettern auf den Berg."
+          },
+          {
+            "q": "Wir ___ im Wald. (نخيّم!)",
+            "a": "zelten",
+            "why": "zelten يقضي في خيمة (تخييم!) (فعل (zeltet, zeltete, hat gezeltet) — بلا جمع.) — Wir zelten im Wald."
           }
         ],
         "passingScore": 0.75
@@ -737,6 +827,16 @@
             "q": "Das ___ ist wichtig. (اللجوء!)",
             "a": "Asyl",
             "why": "das Asyl اللجوء (الحماية السياسية) (das! محايد (das!) وجمعه die Asyle (قياسي — المطبوع بلا علامة) — قرض لاتيني.) — Das Asyl ist wichtig."
+          },
+          {
+            "q": "Wir ___ auf den Berg. (نتسلّق!)",
+            "a": "klettern",
+            "why": "klettern يتسلّق (فعل (klettert, kletterte, ist geklettert) — بلا جمع.) — Wir klettern auf den Berg."
+          },
+          {
+            "q": "Wir ___ im Wald. (نخيّم!)",
+            "a": "zelten",
+            "why": "zelten يقضي في خيمة (تخييم!) (فعل (zeltet, zeltete, hat gezeltet) — بلا جمع.) — Wir zelten im Wald."
           }
         ],
         "passingScore": 0.75
@@ -791,6 +891,16 @@
             "q": "Das ___ ist wichtig. (اللجوء!)",
             "a": "Asyl",
             "why": "das Asyl اللجوء (الحماية السياسية) (das! محايد (das!) وجمعه die Asyle (قياسي — المطبوع بلا علامة) — قرض لاتيني.) — Das Asyl ist wichtig."
+          },
+          {
+            "q": "Wir ___ auf den Berg. (نتسلّق!)",
+            "a": "klettern",
+            "why": "klettern يتسلّق (فعل (klettert, kletterte, ist geklettert) — بلا جمع.) — Wir klettern auf den Berg."
+          },
+          {
+            "q": "Wir ___ im Wald. (نخيّم!)",
+            "a": "zelten",
+            "why": "zelten يقضي في خيمة (تخييم!) (فعل (zeltet, zeltete, hat gezeltet) — بلا جمع.) — Wir zelten im Wald."
           }
         ],
         "passingScore": 0.75
@@ -799,8 +909,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich versuche, die Umwelt zu schützen. Wir beginnen, das Metall ordentlich zu trennen. Der Müll ist wertvoll und nicht wertlos! Ich höre auf, Plastik zu verwenden. Wir planen eine Versammlung: Der Protest hat Einfluss! Die Unterstützung ist wichtig. Ich fördere die Aktion. Das Mitglied hilft! Die Politik ist wichtig. Das Thema ist politisch. Der Politiker spricht. Die Gewerkschaft hilft. Das Asyl ist wichtig.",
-      "ar": "مرحباً! أحاول أن أحمي البيئة. نبدأ بفصل المعدن بترتيب. النفايات ثمينة وليست بلا قيمة! أتوقّف عن استخدام البلاستيك. نخطّط لتجمّع: الاحتجاج له تأثير! الدعم مهم. أنا أشجّع الحملة. العضو يساعد! السياسة مهمة. الموضوع سياسي. السياسي يتكلّم. النقابة تساعد. اللجوء مهم."
+      "de": "Guten Tag! Ich versuche, die Umwelt zu schützen. Wir beginnen, das Metall ordentlich zu trennen. Der Müll ist wertvoll und nicht wertlos! Ich höre auf, Plastik zu verwenden. Wir planen eine Versammlung: Der Protest hat Einfluss! Die Unterstützung ist wichtig. Ich fördere die Aktion. Das Mitglied hilft! Die Politik ist wichtig. Das Thema ist politisch. Der Politiker spricht. Die Gewerkschaft hilft. Das Asyl ist wichtig. Wir klettern auf den Berg. Wir zelten im Wald.",
+      "ar": "مرحباً! أحاول أن أحمي البيئة. نبدأ بفصل المعدن بترتيب. النفايات ثمينة وليست بلا قيمة! أتوقّف عن استخدام البلاستيك. نخطّط لتجمّع: الاحتجاج له تأثير! الدعم مهم. أنا أشجّع الحملة. العضو يساعد! السياسة مهمة. الموضوع سياسي. السياسي يتكلّم. النقابة تساعد. اللجوء مهم. نتسلّق الجبل. نخيّم في الغابة."
     },
     "srsBundleWordIds": [
       "verwenden",
@@ -818,7 +928,9 @@
       "politisch",
       "politiker",
       "gewerkschaft",
-      "asyl"
+      "asyl",
+      "klettern",
+      "zelten"
     ],
     "warningCards": [
       {
@@ -903,7 +1015,9 @@
     "word-politisch",
     "word-politiker",
     "word-gewerkschaft",
-    "word-asyl"
+    "word-asyl",
+    "word-klettern",
+    "word-zelten"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -924,7 +1038,9 @@
       "politisch",
       "politiker",
       "gewerkschaft",
-      "asyl"
+      "asyl",
+      "klettern",
+      "zelten"
     ]
   }
 }

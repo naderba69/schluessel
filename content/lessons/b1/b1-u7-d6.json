@@ -58,7 +58,8 @@
       "zerstoeren",
       "risiko",
       "konsumieren",
-      "konsum"
+      "konsum",
+      "honig"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -75,7 +76,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Wir zerstören nichts — die Sorge bleibt! Das Risiko ist hoch. Wir konsumieren viel, und der Konsum ist hoch.",
+        "de": "Wir zerstören nichts — die Sorge bleibt! Das Risiko ist hoch. Wir konsumieren viel, und der Konsum ist hoch. Heute haben wir ein neues Wort: der Honig. Der Honig ist neu. Wir essen den Honig zum Frühstück.",
         "ar": "يكتب توليف الوحدة 7 في 8 جمل!"
       },
       "situation": {
@@ -187,6 +188,23 @@
               }
             ],
             "why": "das Risiko المخاطرة (الخطر) · konsumieren يستهلك · der Konsum الاستهلاك (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العسل",
+                "de": "der Honig"
+              },
+              {
+                "ar": "الاستهلاك",
+                "de": "der Konsum"
+              },
+              {
+                "ar": "يستهلك",
+                "de": "konsumieren"
+              }
+            ],
+            "why": "der Honig العسل · der Konsum الاستهلاك · konsumieren يستهلك (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -247,6 +265,11 @@
             "q": "Der ___ ist hoch. (الاستهلاك!)",
             "a": "Konsum",
             "why": "der Konsum الاستهلاك (der! يُستعمل عادةً بلا جمع: der Konsum.) — Der Konsum ist hoch."
+          },
+          {
+            "q": "Wir essen den ___ zum Frühstück. (العسل!)",
+            "a": "Honig",
+            "why": "der Honig العسل (der! يُستعمل عادةً بلا جمع: der Honig.) — Wir essen den Honig zum Frühstück."
           }
         ]
       },
@@ -302,6 +325,11 @@
             "q": "~~die Konsum ist hoch~~",
             "a": "der Konsum ist hoch",
             "why": "الألمانية: der Konsum (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir essen die Honig zum Frühstück~~",
+            "a": "Wir essen den Honig zum Frühstück",
+            "why": "الألمانية: der Honig (der!) — den Honig! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -356,6 +384,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Risiko · konsumieren · der Konsum)",
             "a": "Das Risiko ist hoch. Wir konsumieren viel, und der Konsum ist hoch.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Honig)",
+            "a": "Heute haben wir ein neues Wort: der Honig. Der Honig ist neu. Wir essen den Honig zum Frühstück.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -472,6 +505,18 @@
             ],
             "a": "الاستهلاك",
             "why": "الصوت يقول «der Konsum» — معناها «الاستهلاك». ركّز!"
+          },
+          {
+            "audioId": "word-honig",
+            "speakText": "der Honig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العسل",
+              "القلق",
+              "يُدمّر"
+            ],
+            "a": "العسل",
+            "why": "الصوت يقول «der Honig» — معناها «العسل». ركّز!"
           }
         ]
       },
@@ -517,6 +562,12 @@
             "speakText": "der Konsum.",
             "a": "der Konsum",
             "why": "اكتب ما تسمعه حرفياً: «der Konsum» تعني «الاستهلاك». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-honig",
+            "speakText": "der Honig.",
+            "a": "der Honig",
+            "why": "اكتب ما تسمعه حرفياً: «der Honig» تعني «العسل». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -570,6 +621,11 @@
             "q": "Der ___ ist hoch. (الاستهلاك!)",
             "a": "Konsum",
             "why": "der Konsum الاستهلاك (der! يُستعمل عادةً بلا جمع: der Konsum.) — Der Konsum ist hoch."
+          },
+          {
+            "q": "Wir essen den ___ zum Frühstück. (العسل!)",
+            "a": "Honig",
+            "why": "der Honig العسل (der! يُستعمل عادةً بلا جمع: der Honig.) — Wir essen den Honig zum Frühstück."
           }
         ],
         "passingScore": 0.75
@@ -614,6 +670,11 @@
             "q": "Der ___ ist hoch. (الاستهلاك!)",
             "a": "Konsum",
             "why": "der Konsum الاستهلاك (der! يُستعمل عادةً بلا جمع: der Konsum.) — Der Konsum ist hoch."
+          },
+          {
+            "q": "Wir essen den ___ zum Frühstück. (العسل!)",
+            "a": "Honig",
+            "why": "der Honig العسل (der! يُستعمل عادةً بلا جمع: der Honig.) — Wir essen den Honig zum Frühstück."
           }
         ],
         "passingScore": 0.75
@@ -658,6 +719,11 @@
             "q": "Der ___ ist hoch. (الاستهلاك!)",
             "a": "Konsum",
             "why": "der Konsum الاستهلاك (der! يُستعمل عادةً بلا جمع: der Konsum.) — Der Konsum ist hoch."
+          },
+          {
+            "q": "Wir essen den ___ zum Frühstück. (العسل!)",
+            "a": "Honig",
+            "why": "der Honig العسل (der! يُستعمل عادةً بلا جمع: der Honig.) — Wir essen den Honig zum Frühstück."
           }
         ],
         "passingScore": 0.75
@@ -666,15 +732,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Die Sorge um die Erde ist groß. Nachdem der Feinstaub zugenommen hatte, kamen die Proteste. Wenn die Natur leidet, helfen wir der Umwelt. Sowohl die Natur als auch die Erde sind wichtig. Nicht nur der Gewinn, sondern auch das Recht! Ich habe vor, zu helfen. Wir nutzen die Energie. Wir zerstören nichts — die Sorge bleibt! Das Risiko ist hoch. Wir konsumieren viel. Der Konsum ist hoch.",
-      "ar": "مرحباً! القلق على الأرض كبير. بعدما ازدادت الجسيمات الدقيقة، جاءت الاحتجاجات. عندما تعاني الطبيعة، نساعد البيئة. كلاهما الطبيعة والأرض مهمّتان. ليس فقط الربح، بل الحق أيضاً! أنا أعتزم أن أساعد. نحن نستخدم الطاقة. لا نُدمّر شيئاً — القلق يبقى! المخاطرة كبيرة. نحن نستهلك كثيراً. الاستهلاك مرتفع."
+      "de": "Guten Tag! Die Sorge um die Erde ist groß. Nachdem der Feinstaub zugenommen hatte, kamen die Proteste. Wenn die Natur leidet, helfen wir der Umwelt. Sowohl die Natur als auch die Erde sind wichtig. Nicht nur der Gewinn, sondern auch das Recht! Ich habe vor, zu helfen. Wir nutzen die Energie. Wir zerstören nichts — die Sorge bleibt! Das Risiko ist hoch. Wir konsumieren viel. Der Konsum ist hoch. Wir essen den Honig zum Frühstück.",
+      "ar": "مرحباً! القلق على الأرض كبير. بعدما ازدادت الجسيمات الدقيقة، جاءت الاحتجاجات. عندما تعاني الطبيعة، نساعد البيئة. كلاهما الطبيعة والأرض مهمّتان. ليس فقط الربح، بل الحق أيضاً! أنا أعتزم أن أساعد. نحن نستخدم الطاقة. لا نُدمّر شيئاً — القلق يبقى! المخاطرة كبيرة. نحن نستهلك كثيراً. الاستهلاك مرتفع. نأكل العسل في الفطور."
     },
     "srsBundleWordIds": [
       "sorge",
       "zerstoeren",
       "risiko",
       "konsumieren",
-      "konsum"
+      "konsum",
+      "honig"
     ],
     "warningCards": [
       {
@@ -742,7 +809,8 @@
     "word-zerstoeren",
     "word-risiko",
     "word-konsumieren",
-    "word-konsum"
+    "word-konsum",
+    "word-honig"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -752,7 +820,8 @@
       "zerstoeren",
       "risiko",
       "konsumieren",
-      "konsum"
+      "konsum",
+      "honig"
     ]
   }
 }

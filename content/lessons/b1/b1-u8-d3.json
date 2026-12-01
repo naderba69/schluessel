@@ -69,7 +69,9 @@
       "organisiert",
       "mobilitaet",
       "weiterbildung",
-      "sekretaer"
+      "sekretaer",
+      "handel",
+      "haendler"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -88,7 +90,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich möchte mich vorstellen! Der Sekretär arbeitet hier. Die Arbeitszeit ist wichtig.",
+        "de": "Ich möchte mich vorstellen! Der Sekretär arbeitet hier. Die Arbeitszeit ist wichtig. Heute haben wir zwei neue Wörter: der Handel und der Händler. Der Handel ist wichtig. Der Händler verkauft Obst.",
         "ar": "يُجري مقابلة توظيف تمثيلية كاملة!"
       },
       "situation": {
@@ -212,6 +214,23 @@
               }
             ],
             "why": "der Sekretär السكرتير · die Weiterbildung التطوير المهني · die Mobilität التنقّل (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التجارة",
+                "de": "der Handel"
+              },
+              {
+                "ar": "التاجر",
+                "de": "der Händler"
+              },
+              {
+                "ar": "السكرتير",
+                "de": "der Sekretär"
+              }
+            ],
+            "why": "der Handel التجارة · der Händler التاجر · der Sekretär السكرتير (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -277,6 +296,16 @@
             "q": "Der ___ arbeitet hier. (السكرتير!)",
             "a": "Sekretär",
             "why": "der Sekretär السكرتير (der! اسم n-Deklination (der Sekretär!) وجمعه die Sekretäre — ونظيره المؤنث die Sekretärin.) — Der Sekretär arbeitet hier."
+          },
+          {
+            "q": "Der ___ ist wichtig. (التجارة!)",
+            "a": "Handel",
+            "why": "der Handel التجارة (der! مذكّر (der!) ويُستعمل غالباً بلا جمع: der Handel.) — Der Handel ist wichtig."
+          },
+          {
+            "q": "Der ___ verkauft Obst. (التاجر!)",
+            "a": "Händler",
+            "why": "der Händler التاجر (der! مذكّر (der!) وجمعه die Händler (علامة «-»!) — والمؤنث die Händlerin.) — Der Händler verkauft Obst."
           }
         ]
       },
@@ -327,6 +356,16 @@
             "q": "~~die Sekretär arbeitet hier~~",
             "a": "der Sekretär arbeitet hier",
             "why": "الألمانية: der Sekretär (der! n-Deklination!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Handel ist wichtig~~",
+            "a": "Der Handel ist wichtig",
+            "why": "الألمانية: der Handel (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Händler verkauft Obst~~",
+            "a": "Der Händler verkauft Obst",
+            "why": "الألمانية: der Händler (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -376,6 +415,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Sekretär)",
             "a": "Der Sekretär arbeitet hier. Die Arbeitszeit ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Handel · der Händler)",
+            "a": "Heute haben wir zwei neue Wörter: der Handel und der Händler. Der Handel ist wichtig. Der Händler verkauft Obst.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -482,6 +526,30 @@
             ],
             "a": "السكرتير",
             "why": "الصوت يقول «der Sekretär» — معناها «السكرتير». ركّز!"
+          },
+          {
+            "audioId": "word-handel",
+            "speakText": "der Handel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التجارة",
+              "التاجر",
+              "العامل"
+            ],
+            "a": "التجارة",
+            "why": "الصوت يقول «der Handel» — معناها «التجارة». ركّز!"
+          },
+          {
+            "audioId": "word-haendler",
+            "speakText": "der Händler.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التاجر",
+              "التجارة",
+              "العامل"
+            ],
+            "a": "التاجر",
+            "why": "الصوت يقول «der Händler» — معناها «التاجر». ركّز!"
           }
         ]
       },
@@ -521,6 +589,18 @@
             "speakText": "der Sekretär.",
             "a": "der Sekretär",
             "why": "اكتب ما تسمعه حرفياً: «der Sekretär» تعني «السكرتير». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-handel",
+            "speakText": "der Handel.",
+            "a": "der Handel",
+            "why": "اكتب ما تسمعه حرفياً: «der Handel» تعني «التجارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-haendler",
+            "speakText": "der Händler.",
+            "a": "der Händler",
+            "why": "اكتب ما تسمعه حرفياً: «der Händler» تعني «التاجر». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -564,6 +644,16 @@
             "q": "Der ___ arbeitet hier. (السكرتير!)",
             "a": "Sekretär",
             "why": "der Sekretär السكرتير (der! اسم n-Deklination (der Sekretär!) وجمعه die Sekretäre — ونظيره المؤنث die Sekretärin.) — Der Sekretär arbeitet hier."
+          },
+          {
+            "q": "Der ___ ist wichtig. (التجارة!)",
+            "a": "Handel",
+            "why": "der Handel التجارة (der! مذكّر (der!) ويُستعمل غالباً بلا جمع: der Handel.) — Der Handel ist wichtig."
+          },
+          {
+            "q": "Der ___ verkauft Obst. (التاجر!)",
+            "a": "Händler",
+            "why": "der Händler التاجر (der! مذكّر (der!) وجمعه die Händler (علامة «-»!) — والمؤنث die Händlerin.) — Der Händler verkauft Obst."
           }
         ],
         "passingScore": 0.75
@@ -598,6 +688,16 @@
             "q": "Der ___ arbeitet hier. (السكرتير!)",
             "a": "Sekretär",
             "why": "der Sekretär السكرتير (der! اسم n-Deklination (der Sekretär!) وجمعه die Sekretäre — ونظيره المؤنث die Sekretärin.) — Der Sekretär arbeitet hier."
+          },
+          {
+            "q": "Der ___ ist wichtig. (التجارة!)",
+            "a": "Handel",
+            "why": "der Handel التجارة (der! مذكّر (der!) ويُستعمل غالباً بلا جمع: der Handel.) — Der Handel ist wichtig."
+          },
+          {
+            "q": "Der ___ verkauft Obst. (التاجر!)",
+            "a": "Händler",
+            "why": "der Händler التاجر (der! مذكّر (der!) وجمعه die Händler (علامة «-»!) — والمؤنث die Händlerin.) — Der Händler verkauft Obst."
           }
         ],
         "passingScore": 0.75
@@ -632,6 +732,16 @@
             "q": "Der ___ arbeitet hier. (السكرتير!)",
             "a": "Sekretär",
             "why": "der Sekretär السكرتير (der! اسم n-Deklination (der Sekretär!) وجمعه die Sekretäre — ونظيره المؤنث die Sekretärin.) — Der Sekretär arbeitet hier."
+          },
+          {
+            "q": "Der ___ ist wichtig. (التجارة!)",
+            "a": "Handel",
+            "why": "der Handel التجارة (der! مذكّر (der!) ويُستعمل غالباً بلا جمع: der Handel.) — Der Handel ist wichtig."
+          },
+          {
+            "q": "Der ___ verkauft Obst. (التاجر!)",
+            "a": "Händler",
+            "why": "der Händler التاجر (der! مذكّر (der!) وجمعه die Händler (علامة «-»!) — والمؤنث die Händlerin.) — Der Händler verkauft Obst."
           }
         ],
         "passingScore": 0.75
@@ -640,8 +750,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich bin für das Gespräch da. Ich möchte mich vorstellen. Ich präsentiere mich und meine Erfahrung. Der Bewerber gibt die Präsentation. Die Chefin fragt den Bewerber. Der Arbeitnehmer arbeitet im Büro. Meine Kollegin ist nett. Die Arbeitszeit ist wichtig. Heute mache ich die Überstunden. Die Weiterbildung ist nach der Arbeit. Die Mobilität ist für die Stelle wichtig. Der Bewerber ist organisiert und zuverlässig. Der Bewerber tritt gut auf. Ich bin bei der Firma beschäftigt. Der Praktikant bearbeitet die Texte. Wir verlängern den Vertrag. Der Chef stellt das Zeugnis aus. Wie sind die Arbeitszeit und die Überstunden? Für das Gespräch danke ich Ihnen. Der Sekretär arbeitet hier.",
-      "ar": "طاب يومك! أنا هنا من أجل اللقاء. أُريد أن أُعرّف بنفسي. أُعرّض نفسي وخبرتي. المتقدّم يُلقي العرض التقديمي. المديرة تسأل المتقدّم. العامل يعمل في المكتب. زميلتي لطيفة. ساعات العمل مهمة. اليوم أعمل الساعات الإضافية. التطوير المهني بعد العمل. التنقّل مهمّ للمنصب. المتقدّم منظَّم وجدير بالثقة. المتقدّم يظهر بشكل جيد. أنا موظَّف في الشركة. المتدرّب يُنجز النصوص. نُجدّد العقد. الرئيس يُصدر الشهادة. كيف هي ساعات العمل والساعات الإضافية؟ أشكركم على اللقاء. السكرتير يعمل هنا."
+      "de": "Guten Tag! Ich bin für das Gespräch da. Ich möchte mich vorstellen. Ich präsentiere mich und meine Erfahrung. Der Bewerber gibt die Präsentation. Die Chefin fragt den Bewerber. Der Arbeitnehmer arbeitet im Büro. Meine Kollegin ist nett. Die Arbeitszeit ist wichtig. Heute mache ich die Überstunden. Die Weiterbildung ist nach der Arbeit. Die Mobilität ist für die Stelle wichtig. Der Bewerber ist organisiert und zuverlässig. Der Bewerber tritt gut auf. Ich bin bei der Firma beschäftigt. Der Praktikant bearbeitet die Texte. Wir verlängern den Vertrag. Der Chef stellt das Zeugnis aus. Wie sind die Arbeitszeit und die Überstunden? Für das Gespräch danke ich Ihnen. Der Sekretär arbeitet hier. Der Handel ist wichtig. Der Händler verkauft Obst.",
+      "ar": "طاب يومك! أنا هنا من أجل اللقاء. أُريد أن أُعرّف بنفسي. أُعرّض نفسي وخبرتي. المتقدّم يُلقي العرض التقديمي. المديرة تسأل المتقدّم. العامل يعمل في المكتب. زميلتي لطيفة. ساعات العمل مهمة. اليوم أعمل الساعات الإضافية. التطوير المهني بعد العمل. التنقّل مهمّ للمنصب. المتقدّم منظَّم وجدير بالثقة. المتقدّم يظهر بشكل جيد. أنا موظَّف في الشركة. المتدرّب يُنجز النصوص. نُجدّد العقد. الرئيس يُصدر الشهادة. كيف هي ساعات العمل والساعات الإضافية؟ أشكركم على اللقاء. السكرتير يعمل هنا. التجارة مهمة. التاجر يبيع الفاكهة."
     },
     "srsBundleWordIds": [
       "arbeitnehmer",
@@ -659,7 +769,9 @@
       "organisiert",
       "mobilitaet",
       "weiterbildung",
-      "sekretaer"
+      "sekretaer",
+      "handel",
+      "haendler"
     ],
     "warningCards": [
       {
@@ -749,7 +861,9 @@
     "word-organisiert",
     "word-mobilitaet",
     "word-weiterbildung",
-    "word-sekretaer"
+    "word-sekretaer",
+    "word-handel",
+    "word-haendler"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -770,7 +884,9 @@
       "organisiert",
       "mobilitaet",
       "weiterbildung",
-      "sekretaer"
+      "sekretaer",
+      "handel",
+      "haendler"
     ]
   }
 }

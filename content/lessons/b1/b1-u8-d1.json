@@ -69,7 +69,9 @@
       "lehre",
       "kopie",
       "lehrstelle",
-      "fachmann"
+      "fachmann",
+      "anstellen",
+      "entlassen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich suche eine gute Lehrstelle! Der Fachmann arbeitet hier. Die Qualifikation ist wichtig.",
+        "de": "Ich suche eine gute Lehrstelle! Der Fachmann arbeitet hier. Die Qualifikation ist wichtig. Heute haben wir zwei neue Wörter: anstellen und entlassen. Wir möchten einen Koch anstellen. Wir möchten den Mann entlassen.",
         "ar": "يتحدّث عن الترشح والعمل بالصفات الصحيحة!"
       },
       "situation": {
@@ -210,6 +212,23 @@
               }
             ],
             "why": "der Fachmann الخبير · الفني · die Lehrstelle مكان التلمذة · die Kopie النسخة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُوظّف (يستأجر!)",
+                "de": "anstellen"
+              },
+              {
+                "ar": "يُفصَل (من العمل!)",
+                "de": "entlassen"
+              },
+              {
+                "ar": "الخبير · الفني",
+                "de": "der Fachmann"
+              }
+            ],
+            "why": "anstellen يُوظّف (يستأجر!) · entlassen يُفصَل (من العمل!) · der Fachmann الخبير · الفني (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -275,6 +294,16 @@
             "q": "Der ___ hilft. (الخبير!)",
             "a": "Fachmann",
             "why": "der Fachmann الخبير · الفني (der! مذكّر (der!) وجمعه الشاذّ die Fachleute (لا Fachmänner!). ونظيره المؤنث die Fachfrau.) — Der Fachmann hilft."
+          },
+          {
+            "q": "Wir möchten einen Koch ___. (نوظّف!)",
+            "a": "anstellen",
+            "why": "anstellen يُوظّف (يستأجر!) (فعل منفصل (stellt an, stellte an, hat angestellt) — بلا جمع.) — Wir möchten einen Koch anstellen."
+          },
+          {
+            "q": "Wir möchten den Mann ___. (نُفصَل!)",
+            "a": "entlassen",
+            "why": "entlassen يُفصَل (من العمل!) (فعل (entlässt, entließ, hat entlassen) — بلا جمع.) — Wir möchten den Mann entlassen."
           }
         ]
       },
@@ -325,6 +354,16 @@
             "q": "~~die Fachmann hilft~~",
             "a": "der Fachmann hilft",
             "why": "الألمانية: der Fachmann (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir stellen einen Koch an möchten~~",
+            "a": "Wir möchten einen Koch anstellen",
+            "why": "الفعل المنفصل anstellen: مع möchte يبقى infinitive في النهاية! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir entlassenst den Mann~~",
+            "a": "Wir möchten den Mann entlassen",
+            "why": "الفعل entlassen: ich entlasse · du entlässt · er/sie entlässt — مع möchten يبقى entlassen في النهاية! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -374,6 +413,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Fachmann)",
             "a": "Der Fachmann arbeitet hier. Die Qualifikation ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: anstellen · entlassen)",
+            "a": "Heute haben wir zwei neue Wörter: anstellen und entlassen. Wir möchten einen Koch anstellen. Wir möchten den Mann entlassen.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -480,6 +524,30 @@
             ],
             "a": "الخبير · الفني",
             "why": "الصوت يقول «der Fachmann» — معناها «الخبير · الفني». ركّز!"
+          },
+          {
+            "audioId": "word-anstellen",
+            "speakText": "anstellen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُوظّف (يستأجر!)",
+              "يُفصَل (من العمل!)",
+              "النشاط"
+            ],
+            "a": "يُوظّف (يستأجر!)",
+            "why": "الصوت يقول «anstellen» — معناها «يُوظّف (يستأجر!)». ركّز!"
+          },
+          {
+            "audioId": "word-entlassen",
+            "speakText": "entlassen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُفصَل (من العمل!)",
+              "يُوظّف (يستأجر!)",
+              "النشاط"
+            ],
+            "a": "يُفصَل (من العمل!)",
+            "why": "الصوت يقول «entlassen» — معناها «يُفصَل (من العمل!)». ركّز!"
           }
         ]
       },
@@ -519,6 +587,18 @@
             "speakText": "der Fachmann.",
             "a": "der Fachmann",
             "why": "اكتب ما تسمعه حرفياً: «der Fachmann» تعني «الخبير · الفني». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anstellen",
+            "speakText": "anstellen.",
+            "a": "anstellen",
+            "why": "اكتب ما تسمعه حرفياً: «anstellen» تعني «يُوظّف (يستأجر!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-entlassen",
+            "speakText": "entlassen.",
+            "a": "entlassen",
+            "why": "اكتب ما تسمعه حرفياً: «entlassen» تعني «يُفصَل (من العمل!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -562,6 +642,16 @@
             "q": "Der ___ hilft. (الخبير!)",
             "a": "Fachmann",
             "why": "der Fachmann الخبير · الفني (der! مذكّر (der!) وجمعه الشاذّ die Fachleute (لا Fachmänner!). ونظيره المؤنث die Fachfrau.) — Der Fachmann hilft."
+          },
+          {
+            "q": "Wir möchten einen Koch ___. (نوظّف!)",
+            "a": "anstellen",
+            "why": "anstellen يُوظّف (يستأجر!) (فعل منفصل (stellt an, stellte an, hat angestellt) — بلا جمع.) — Wir möchten einen Koch anstellen."
+          },
+          {
+            "q": "Wir möchten den Mann ___. (نُفصَل!)",
+            "a": "entlassen",
+            "why": "entlassen يُفصَل (من العمل!) (فعل (entlässt, entließ, hat entlassen) — بلا جمع.) — Wir möchten den Mann entlassen."
           }
         ],
         "passingScore": 0.75
@@ -596,6 +686,16 @@
             "q": "Der ___ hilft. (الخبير!)",
             "a": "Fachmann",
             "why": "der Fachmann الخبير · الفني (der! مذكّر (der!) وجمعه الشاذّ die Fachleute (لا Fachmänner!). ونظيره المؤنث die Fachfrau.) — Der Fachmann hilft."
+          },
+          {
+            "q": "Wir möchten einen Koch ___. (نوظّف!)",
+            "a": "anstellen",
+            "why": "anstellen يُوظّف (يستأجر!) (فعل منفصل (stellt an, stellte an, hat angestellt) — بلا جمع.) — Wir möchten einen Koch anstellen."
+          },
+          {
+            "q": "Wir möchten den Mann ___. (نُفصَل!)",
+            "a": "entlassen",
+            "why": "entlassen يُفصَل (من العمل!) (فعل (entlässt, entließ, hat entlassen) — بلا جمع.) — Wir möchten den Mann entlassen."
           }
         ],
         "passingScore": 0.75
@@ -630,6 +730,16 @@
             "q": "Der ___ hilft. (الخبير!)",
             "a": "Fachmann",
             "why": "der Fachmann الخبير · الفني (der! مذكّر (der!) وجمعه الشاذّ die Fachleute (لا Fachmänner!). ونظيره المؤنث die Fachfrau.) — Der Fachmann hilft."
+          },
+          {
+            "q": "Wir möchten einen Koch ___. (نوظّف!)",
+            "a": "anstellen",
+            "why": "anstellen يُوظّف (يستأجر!) (فعل منفصل (stellt an, stellte an, hat angestellt) — بلا جمع.) — Wir möchten einen Koch anstellen."
+          },
+          {
+            "q": "Wir möchten den Mann ___. (نُفصَل!)",
+            "a": "entlassen",
+            "why": "entlassen يُفصَل (من العمل!) (فعل (entlässt, entließ, hat entlassen) — بلا جمع.) — Wir möchten den Mann entlassen."
           }
         ],
         "passingScore": 0.75
@@ -638,8 +748,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich bin berufstätig. Ich suche eine gute Lehrstelle — mit einer guten Qualifikation! Der Bewerber kommt morgen. Das ist beruflich wichtig. Ich habe ein neues Zeugnis und eine Kopie. Er ist ein guter Kollege. Er ist gut ausgebildet. Er leitet das Team. Wir setzen die Energie ein. Der Chef erkennt die Erfahrung an. Mit einem guten Lohn! Die Lehre beginnt im Sommer. Ich arbeite in Vollzeit. Sie arbeitet in Teilzeit. Der Fachmann hilft.",
-      "ar": "مرحباً! أنا على رأس العمل. أبحث عن مكان تلمذة جيد — بتأهيل جيد! المتقدّم للعمل يأتي غداً. هذا مهم مهنياً. لديّ شهادة جديدة ونسخة. هو زميل جيد. هو مدرَّب جيداً. هو يدير الفريق. نحن نستخدم الطاقة. الرئيس يعترف بالخبرة. بأجر جيد! التلمذة المهنية تبدأ في الصيف. أنا أعمل بدوام كامل. هي تعمل بدوام جزئي. الخبير يساعد."
+      "de": "Guten Tag! Ich bin berufstätig. Ich suche eine gute Lehrstelle — mit einer guten Qualifikation! Der Bewerber kommt morgen. Das ist beruflich wichtig. Ich habe ein neues Zeugnis und eine Kopie. Er ist ein guter Kollege. Er ist gut ausgebildet. Er leitet das Team. Wir setzen die Energie ein. Der Chef erkennt die Erfahrung an. Mit einem guten Lohn! Die Lehre beginnt im Sommer. Ich arbeite in Vollzeit. Sie arbeitet in Teilzeit. Der Fachmann hilft. Wir möchten einen Koch anstellen. Wir möchten den Mann entlassen.",
+      "ar": "مرحباً! أنا على رأس العمل. أبحث عن مكان تلمذة جيد — بتأهيل جيد! المتقدّم للعمل يأتي غداً. هذا مهم مهنياً. لديّ شهادة جديدة ونسخة. هو زميل جيد. هو مدرَّب جيداً. هو يدير الفريق. نحن نستخدم الطاقة. الرئيس يعترف بالخبرة. بأجر جيد! التلمذة المهنية تبدأ في الصيف. أنا أعمل بدوام كامل. هي تعمل بدوام جزئي. الخبير يساعد. نريد أن نوظّف طاهياً. نريد أن نُفصَل الرجل."
     },
     "srsBundleWordIds": [
       "taetigkeit",
@@ -657,7 +767,9 @@
       "lehre",
       "kopie",
       "lehrstelle",
-      "fachmann"
+      "fachmann",
+      "anstellen",
+      "entlassen"
     ],
     "warningCards": [
       {
@@ -746,7 +858,9 @@
     "word-lehre",
     "word-kopie",
     "word-lehrstelle",
-    "word-fachmann"
+    "word-fachmann",
+    "word-anstellen",
+    "word-entlassen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -767,7 +881,9 @@
       "lehre",
       "kopie",
       "lehrstelle",
-      "fachmann"
+      "fachmann",
+      "anstellen",
+      "entlassen"
     ]
   }
 }

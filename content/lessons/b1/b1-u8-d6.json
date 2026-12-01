@@ -54,7 +54,8 @@
       "besetzen",
       "entlassung",
       "vertretung",
-      "rente"
+      "rente",
+      "architekt"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +72,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Das Interview war gut — und jetzt die Zusage! Die Entlassung ist schlimm. Die Vertretung hilft, und die Rente kommt später.",
+        "de": "Das Interview war gut — und jetzt die Zusage! Die Entlassung ist schlimm. Die Vertretung hilft, und die Rente kommt später. Heute haben wir ein neues Wort: der Architekt. Der Architekt ist neu. Der Architekt baut ein Haus.",
         "ar": "يكتب توليف الوحدة 8 في 8 جمل!"
       },
       "situation": {
@@ -183,6 +184,23 @@
               }
             ],
             "why": "die Entlassung الطرد من العمل · die Vertretung النيابة · التمثيل · die Rente المعاش التقاعدي (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "مهندس معماري",
+                "de": "der Architekt"
+              },
+              {
+                "ar": "المعاش التقاعدي",
+                "de": "die Rente"
+              },
+              {
+                "ar": "النيابة · التمثيل",
+                "de": "die Vertretung"
+              }
+            ],
+            "why": "der Architekt مهندس معماري · die Rente المعاش التقاعدي · die Vertretung النيابة · التمثيل (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -233,6 +251,11 @@
             "q": "Die ___ ist wichtig. (المعاش التقاعدي!)",
             "a": "Rente",
             "why": "die Rente المعاش التقاعدي (die! مؤنثة (die!) وجمعها die Renten — وفي النمسا/سويسرا: die Pension.) — Die Rente ist wichtig."
+          },
+          {
+            "q": "Der ___ baut ein Haus. (المهندس المعماري!)",
+            "a": "Architekt",
+            "why": "der Architekt مهندس معماري (der! مذكّر (der!) وجمعه die Architekten (علامة -en! — n-Deklination!) — والمؤنث die Architektin.) — Der Architekt baut ein Haus."
           }
         ]
       },
@@ -293,6 +316,11 @@
             "q": "~~der Rente ist wichtig~~",
             "a": "die Rente ist wichtig",
             "why": "الألمانية: die Rente (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Architekt baut ein Haus~~",
+            "a": "Der Architekt baut ein Haus",
+            "why": "الألمانية: der Architekt (der! — n-Deklination!) — لا die أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -347,6 +375,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Entlassung · die Vertretung · die Rente)",
             "a": "Die Entlassung ist schlimm. Die Vertretung hilft, und die Rente kommt später.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Architekt)",
+            "a": "Heute haben wir ein neues Wort: der Architekt. Der Architekt ist neu. Der Architekt baut ein Haus.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -463,6 +496,18 @@
             ],
             "a": "المعاش التقاعدي",
             "why": "الصوت يقول «die Rente» — معناها «المعاش التقاعدي». ركّز!"
+          },
+          {
+            "audioId": "word-architekt",
+            "speakText": "der Architekt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مهندس معماري",
+              "القبول",
+              "يشغل (الوظيفة)"
+            ],
+            "a": "مهندس معماري",
+            "why": "الصوت يقول «der Architekt» — معناها «مهندس معماري». ركّز!"
           }
         ]
       },
@@ -508,6 +553,12 @@
             "speakText": "die Rente.",
             "a": "die Rente",
             "why": "اكتب ما تسمعه حرفياً: «die Rente» تعني «المعاش التقاعدي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-architekt",
+            "speakText": "der Architekt.",
+            "a": "der Architekt",
+            "why": "اكتب ما تسمعه حرفياً: «der Architekt» تعني «مهندس معماري». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -561,6 +612,11 @@
             "q": "Die ___ ist wichtig. (المعاش التقاعدي!)",
             "a": "Rente",
             "why": "die Rente المعاش التقاعدي (die! مؤنثة (die!) وجمعها die Renten — وفي النمسا/سويسرا: die Pension.) — Die Rente ist wichtig."
+          },
+          {
+            "q": "Der ___ baut ein Haus. (المهندس المعماري!)",
+            "a": "Architekt",
+            "why": "der Architekt مهندس معماري (der! مذكّر (der!) وجمعه die Architekten (علامة -en! — n-Deklination!) — والمؤنث die Architektin.) — Der Architekt baut ein Haus."
           }
         ]
       },
@@ -604,6 +660,11 @@
             "q": "Die ___ ist wichtig. (المعاش التقاعدي!)",
             "a": "Rente",
             "why": "die Rente المعاش التقاعدي (die! مؤنثة (die!) وجمعها die Renten — وفي النمسا/سويسرا: die Pension.) — Die Rente ist wichtig."
+          },
+          {
+            "q": "Der ___ baut ein Haus. (المهندس المعماري!)",
+            "a": "Architekt",
+            "why": "der Architekt مهندس معماري (der! مذكّر (der!) وجمعه die Architekten (علامة -en! — n-Deklination!) — والمؤنث die Architektin.) — Der Architekt baut ein Haus."
           }
         ]
       },
@@ -647,6 +708,11 @@
             "q": "Die ___ ist wichtig. (المعاش التقاعدي!)",
             "a": "Rente",
             "why": "die Rente المعاش التقاعدي (die! مؤنثة (die!) وجمعها die Renten — وفي النمسا/سويسرا: die Pension.) — Die Rente ist wichtig."
+          },
+          {
+            "q": "Der ___ baut ein Haus. (المهندس المعماري!)",
+            "a": "Architekt",
+            "why": "der Architekt مهندس معماري (der! مذكّر (der!) وجمعه die Architekten (علامة -en! — n-Deklination!) — والمؤنث die Architektin.) — Der Architekt baut ein Haus."
           }
         ]
       }
@@ -654,15 +720,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Meine Bewerbung für die Stelle ist fertig: der Lebenslauf mit den persönlichen Daten und die Zeugnisse. Im Interview spreche ich die Leitung an. Ich bin Azubi und arbeite geschickt: Der Meister gibt eine Anleitung, und ich übernehme die Betreuung. Ich löse die Probleme und sichere den Arbeitsplatz. Nach dem Interview besetzt die Firma die Stelle. Ich bekomme eine Zusage — und keine Absage! Die Entlassung ist schlimm. Die Vertretung kommt heute. Die Rente ist wichtig.",
-      "ar": "مرحباً! ترشحي للوظيفة جاهز: السيرة الذاتية بالبيانات الشخصية والشهادات. في المقابلة أخاطب الإدارة. أنا متدرّب وأعمل بمهارة: المعلّم يُعطي تعليمات وأتولّى الرعاية. أحلّ المشاكل وأؤمّن مكان العمل. بعد المقابلة تشغل الشركة الوظيفة. أحصل على قبول — لا رفض! الطرد من العمل سيّئ. النيابة تأتي اليوم. المعاش التقاعدي مهم."
+      "de": "Guten Tag! Meine Bewerbung für die Stelle ist fertig: der Lebenslauf mit den persönlichen Daten und die Zeugnisse. Im Interview spreche ich die Leitung an. Ich bin Azubi und arbeite geschickt: Der Meister gibt eine Anleitung, und ich übernehme die Betreuung. Ich löse die Probleme und sichere den Arbeitsplatz. Nach dem Interview besetzt die Firma die Stelle. Ich bekomme eine Zusage — und keine Absage! Die Entlassung ist schlimm. Die Vertretung kommt heute. Die Rente ist wichtig. Der Architekt baut ein Haus.",
+      "ar": "مرحباً! ترشحي للوظيفة جاهز: السيرة الذاتية بالبيانات الشخصية والشهادات. في المقابلة أخاطب الإدارة. أنا متدرّب وأعمل بمهارة: المعلّم يُعطي تعليمات وأتولّى الرعاية. أحلّ المشاكل وأؤمّن مكان العمل. بعد المقابلة تشغل الشركة الوظيفة. أحصل على قبول — لا رفض! الطرد من العمل سيّئ. النيابة تأتي اليوم. المعاش التقاعدي مهم. المهندس المعماري يبني بيتاً."
     },
     "srsBundleWordIds": [
       "zusage",
       "besetzen",
       "entlassung",
       "vertretung",
-      "rente"
+      "rente",
+      "architekt"
     ],
     "warningCards": [
       {
@@ -730,7 +797,8 @@
     "word-besetzen",
     "word-entlassung",
     "word-vertretung",
-    "word-rente"
+    "word-rente",
+    "word-architekt"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -740,7 +808,8 @@
       "besetzen",
       "entlassung",
       "vertretung",
-      "rente"
+      "rente",
+      "architekt"
     ]
   }
 }

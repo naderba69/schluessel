@@ -69,7 +69,9 @@
       "fabrik",
       "industrie",
       "benzin",
-      "krise"
+      "krise",
+      "blitz",
+      "donner"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Als die Überschwemmung kam, sammelten wir das Altglas! Der Sturm ist stark. Die Industrie ist wichtig, und die Krise ist schwer.",
+        "de": "Als die Überschwemmung kam, sammelten wir das Altglas! Der Sturm ist stark. Die Industrie ist wichtig, und die Krise ist schwer. Heute haben wir zwei neue Wörter: der Blitz und der Donner. Es blitzt am Himmel. Wir hören den Donner.",
         "ar": "يروي يوم الفيضان بأدوات الزمان الثلاث!"
       },
       "situation": {
@@ -214,6 +216,23 @@
               }
             ],
             "why": "der Sturm العاصفة · die Fabrik المصنع · die Industrie الصناعة · das Benzin البنزين · die Krise الأزمة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "البرق",
+                "de": "der Blitz"
+              },
+              {
+                "ar": "الرعد",
+                "de": "der Donner"
+              },
+              {
+                "ar": "الأزمة",
+                "de": "die Krise"
+              }
+            ],
+            "why": "der Blitz البرق · der Donner الرعد · die Krise الأزمة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -283,6 +302,16 @@
             "q": "Die ___ ist schwer. (الأزمة!)",
             "a": "Krise",
             "why": "die Krise الأزمة (die! مؤنثة (die!) وجمعها die Krisen — قرض يوناني (الأزمة!).) — Die Krise ist schwer."
+          },
+          {
+            "q": "Der ___ ist hell. (البرق!)",
+            "a": "Blitz",
+            "why": "der Blitz البرق (der! مذكّر (der!) وجمعه die Blitze (علامة -e!).) — Der Blitz ist hell."
+          },
+          {
+            "q": "Wir hören den ___. (الرعد!)",
+            "a": "Donner",
+            "why": "der Donner الرعد (der! يُستعمل عادةً بلا جمع: der Donner.) — Wir hören den Donner."
           }
         ]
       },
@@ -353,6 +382,16 @@
             "q": "~~der Krise ist schwer~~",
             "a": "die Krise ist schwer",
             "why": "الألمانية: die Krise (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Blitz ist hell~~",
+            "a": "Der Blitz ist hell",
+            "why": "الألمانية: der Blitz (der!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir hören das Donner~~",
+            "a": "Wir hören den Donner",
+            "why": "الألمانية: der Donner (der!) — den Donner! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -396,6 +435,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Sturm · die Fabrik · die Industrie · das Benzin · die Krise)",
             "a": "Der Sturm ist stark. Die Industrie ist wichtig, und die Krise ist schwer.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Blitz · der Donner)",
+            "a": "Heute haben wir zwei neue Wörter: der Blitz und der Donner. Es blitzt am Himmel. Wir hören den Donner.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -550,6 +594,30 @@
             ],
             "a": "الأزمة",
             "why": "الصوت يقول «die Krise» — معناها «الأزمة». ركّز!"
+          },
+          {
+            "audioId": "word-blitz",
+            "speakText": "der Blitz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البرق",
+              "الرعد",
+              "التغليف"
+            ],
+            "a": "البرق",
+            "why": "الصوت يقول «der Blitz» — معناها «البرق». ركّز!"
+          },
+          {
+            "audioId": "word-donner",
+            "speakText": "der Donner.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرعد",
+              "البرق",
+              "التغليف"
+            ],
+            "a": "الرعد",
+            "why": "الصوت يقول «der Donner» — معناها «الرعد». ركّز!"
           }
         ]
       },
@@ -613,6 +681,18 @@
             "speakText": "die Krise.",
             "a": "die Krise",
             "why": "اكتب ما تسمعه حرفياً: «die Krise» تعني «الأزمة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-blitz",
+            "speakText": "der Blitz.",
+            "a": "der Blitz",
+            "why": "اكتب ما تسمعه حرفياً: «der Blitz» تعني «البرق». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-donner",
+            "speakText": "der Donner.",
+            "a": "der Donner",
+            "why": "اكتب ما تسمعه حرفياً: «der Donner» تعني «الرعد». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -676,6 +756,16 @@
             "q": "Die ___ ist schwer. (الأزمة!)",
             "a": "Krise",
             "why": "die Krise الأزمة (die! مؤنثة (die!) وجمعها die Krisen — قرض يوناني (الأزمة!).) — Die Krise ist schwer."
+          },
+          {
+            "q": "Der ___ ist hell. (البرق!)",
+            "a": "Blitz",
+            "why": "der Blitz البرق (der! مذكّر (der!) وجمعه die Blitze (علامة -e!).) — Der Blitz ist hell."
+          },
+          {
+            "q": "Wir hören den ___. (الرعد!)",
+            "a": "Donner",
+            "why": "der Donner الرعد (der! يُستعمل عادةً بلا جمع: der Donner.) — Wir hören den Donner."
           }
         ],
         "passingScore": 0.75
@@ -730,6 +820,16 @@
             "q": "Die ___ ist schwer. (الأزمة!)",
             "a": "Krise",
             "why": "die Krise الأزمة (die! مؤنثة (die!) وجمعها die Krisen — قرض يوناني (الأزمة!).) — Die Krise ist schwer."
+          },
+          {
+            "q": "Der ___ ist hell. (البرق!)",
+            "a": "Blitz",
+            "why": "der Blitz البرق (der! مذكّر (der!) وجمعه die Blitze (علامة -e!).) — Der Blitz ist hell."
+          },
+          {
+            "q": "Wir hören den ___. (الرعد!)",
+            "a": "Donner",
+            "why": "der Donner الرعد (der! يُستعمل عادةً بلا جمع: der Donner.) — Wir hören den Donner."
           }
         ],
         "passingScore": 0.75
@@ -784,6 +884,16 @@
             "q": "Die ___ ist schwer. (الأزمة!)",
             "a": "Krise",
             "why": "die Krise الأزمة (die! مؤنثة (die!) وجمعها die Krisen — قرض يوناني (الأزمة!).) — Die Krise ist schwer."
+          },
+          {
+            "q": "Der ___ ist hell. (البرق!)",
+            "a": "Blitz",
+            "why": "der Blitz البرق (der! مذكّر (der!) وجمعه die Blitze (علامة -e!).) — Der Blitz ist hell."
+          },
+          {
+            "q": "Wir hören den ___. (الرعد!)",
+            "a": "Donner",
+            "why": "der Donner الرعد (der! يُستعمل عادةً بلا جمع: der Donner.) — Wir hören den Donner."
           }
         ],
         "passingScore": 0.75
@@ -792,8 +902,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Als die Überschwemmung kam, war das eine Katastrophe. Der Feinstaub und das Ozon sind giftig. Wenn wir die Mülltrennung machen, ist das umweltfreundlich. Wir sammeln das Altglas und die Verpackung. Der Wertstoff ist wichtig. Bevor wir die Blumen gossen, war die Demonstration. Der Sturm ist stark! Die Fabrik ist groß. Die Industrie ist wichtig. Das Benzin ist teuer. Die Krise ist schwer.",
-      "ar": "مرحباً! عندما جاء الفيضان (مرة واحدة!)، كانت تلك كارثة. الجسيمات الدقيقة والأوزون سامّان. كلما فرزنا النفايات، كان ذلك صديقاً للبيئة. نحن نجمع الزجاج القديم والتغليف. المادة القابلة لإعادة التدوير مهمة. قبل أن نسقي الزهور، كانت المظاهرة. العاصفة قوية! المصنع كبير. الصناعة مهمة. البنزين غالٍ. الأزمة صعبة."
+      "de": "Guten Tag! Als die Überschwemmung kam, war das eine Katastrophe. Der Feinstaub und das Ozon sind giftig. Wenn wir die Mülltrennung machen, ist das umweltfreundlich. Wir sammeln das Altglas und die Verpackung. Der Wertstoff ist wichtig. Bevor wir die Blumen gossen, war die Demonstration. Der Sturm ist stark! Die Fabrik ist groß. Die Industrie ist wichtig. Das Benzin ist teuer. Die Krise ist schwer. Der Blitz ist hell. Wir hören den Donner.",
+      "ar": "مرحباً! عندما جاء الفيضان (مرة واحدة!)، كانت تلك كارثة. الجسيمات الدقيقة والأوزون سامّان. كلما فرزنا النفايات، كان ذلك صديقاً للبيئة. نحن نجمع الزجاج القديم والتغليف. المادة القابلة لإعادة التدوير مهمة. قبل أن نسقي الزهور، كانت المظاهرة. العاصفة قوية! المصنع كبير. الصناعة مهمة. البنزين غالٍ. الأزمة صعبة. البرق ساطع. نسمع الرعد."
     },
     "srsBundleWordIds": [
       "verpackung",
@@ -811,7 +921,9 @@
       "fabrik",
       "industrie",
       "benzin",
-      "krise"
+      "krise",
+      "blitz",
+      "donner"
     ],
     "warningCards": [
       {
@@ -896,7 +1008,9 @@
     "word-fabrik",
     "word-industrie",
     "word-benzin",
-    "word-krise"
+    "word-krise",
+    "word-blitz",
+    "word-donner"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -917,7 +1031,9 @@
       "fabrik",
       "industrie",
       "benzin",
-      "krise"
+      "krise",
+      "blitz",
+      "donner"
     ]
   }
 }

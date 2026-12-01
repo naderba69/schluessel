@@ -69,7 +69,9 @@
       "entweder",
       "jugend",
       "senioren",
-      "einwohner"
+      "einwohner",
+      "nebel",
+      "mond"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Sowohl die Natur als auch die Erde sind wichtig! Die Jugend ist schön. Die Senioren sind hier, und der Einwohner wohnt hier.",
+        "de": "Sowohl die Natur als auch die Erde sind wichtig! Die Jugend ist schön. Die Senioren sind hier, und der Einwohner wohnt hier. Heute haben wir zwei neue Wörter: der Nebel und der Mond. Der Nebel ist heute stark. Der Mond ist hell.",
         "ar": "يتحدّث عن البيئة بالأزواج المتلازمة!"
       },
       "situation": {
@@ -206,6 +208,23 @@
               }
             ],
             "why": "die Jugend الشباب (مرحلة الشباب) · die Senioren كبار السنّ · der Einwohner السكّان (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الضباب",
+                "de": "der Nebel"
+              },
+              {
+                "ar": "القمر",
+                "de": "der Mond"
+              },
+              {
+                "ar": "السكّان",
+                "de": "der Einwohner"
+              }
+            ],
+            "why": "der Nebel الضباب · der Mond القمر · der Einwohner السكّان (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -271,6 +290,16 @@
             "q": "Der ___ wohnt hier. (السكّان!)",
             "a": "Einwohner",
             "why": "der Einwohner السكّان (der! مركّب (Ein+wohnen) مذكّر (der!) وجمعه die Einwohner (علامة «-» = مطابق!) — والمؤنث die Einwohnerin.) — Der Einwohner wohnt hier."
+          },
+          {
+            "q": "Der ___ ist heute stark. (الضباب!)",
+            "a": "Nebel",
+            "why": "der Nebel الضباب (der! يُستعمل عادةً بلا جمع: der Nebel.) — Der Nebel ist heute stark."
+          },
+          {
+            "q": "Der ___ ist hell. (القمر!)",
+            "a": "Mond",
+            "why": "der Mond القمر (der! مذكّر (der!) وجمعه die Monde (علامة -e!).) — Der Mond ist hell."
           }
         ]
       },
@@ -326,6 +355,16 @@
             "q": "~~die Einwohner wohnt hier~~",
             "a": "der Einwohner wohnt hier",
             "why": "الألمانية: der Einwohner (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Nebel ist heute stark~~",
+            "a": "Der Nebel ist heute stark",
+            "why": "الألمانية: der Nebel (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Mond ist hell~~",
+            "a": "Der Mond ist hell",
+            "why": "الألمانية: der Mond (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -370,6 +409,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Jugend · die Senioren · der Einwohner)",
             "a": "Die Jugend ist schön. Die Senioren sind hier, und der Einwohner wohnt hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Nebel · der Mond)",
+            "a": "Heute haben wir zwei neue Wörter: der Nebel und der Mond. Der Nebel ist heute stark. Der Mond ist hell.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -500,6 +544,30 @@
             ],
             "a": "السكّان",
             "why": "الصوت يقول «der Einwohner» — معناها «السكّان». ركّز!"
+          },
+          {
+            "audioId": "word-nebel",
+            "speakText": "der Nebel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الضباب",
+              "القمر",
+              "يستفيد"
+            ],
+            "a": "الضباب",
+            "why": "الصوت يقول «der Nebel» — معناها «الضباب». ركّز!"
+          },
+          {
+            "audioId": "word-mond",
+            "speakText": "der Mond.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القمر",
+              "الضباب",
+              "يستفيد"
+            ],
+            "a": "القمر",
+            "why": "الصوت يقول «der Mond» — معناها «القمر». ركّز!"
           }
         ]
       },
@@ -551,6 +619,18 @@
             "speakText": "der Einwohner.",
             "a": "der Einwohner",
             "why": "اكتب ما تسمعه حرفياً: «der Einwohner» تعني «السكّان». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-nebel",
+            "speakText": "der Nebel.",
+            "a": "der Nebel",
+            "why": "اكتب ما تسمعه حرفياً: «der Nebel» تعني «الضباب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mond",
+            "speakText": "der Mond.",
+            "a": "der Mond",
+            "why": "اكتب ما تسمعه حرفياً: «der Mond» تعني «القمر». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -604,6 +684,16 @@
             "q": "Der ___ wohnt hier. (السكّان!)",
             "a": "Einwohner",
             "why": "der Einwohner السكّان (der! مركّب (Ein+wohnen) مذكّر (der!) وجمعه die Einwohner (علامة «-» = مطابق!) — والمؤنث die Einwohnerin.) — Der Einwohner wohnt hier."
+          },
+          {
+            "q": "Der ___ ist heute stark. (الضباب!)",
+            "a": "Nebel",
+            "why": "der Nebel الضباب (der! يُستعمل عادةً بلا جمع: der Nebel.) — Der Nebel ist heute stark."
+          },
+          {
+            "q": "Der ___ ist hell. (القمر!)",
+            "a": "Mond",
+            "why": "der Mond القمر (der! مذكّر (der!) وجمعه die Monde (علامة -e!).) — Der Mond ist hell."
           }
         ],
         "passingScore": 0.75
@@ -648,6 +738,16 @@
             "q": "Der ___ wohnt hier. (السكّان!)",
             "a": "Einwohner",
             "why": "der Einwohner السكّان (der! مركّب (Ein+wohnen) مذكّر (der!) وجمعه die Einwohner (علامة «-» = مطابق!) — والمؤنث die Einwohnerin.) — Der Einwohner wohnt hier."
+          },
+          {
+            "q": "Der ___ ist heute stark. (الضباب!)",
+            "a": "Nebel",
+            "why": "der Nebel الضباب (der! يُستعمل عادةً بلا جمع: der Nebel.) — Der Nebel ist heute stark."
+          },
+          {
+            "q": "Der ___ ist hell. (القمر!)",
+            "a": "Mond",
+            "why": "der Mond القمر (der! مذكّر (der!) وجمعه die Monde (علامة -e!).) — Der Mond ist hell."
           }
         ],
         "passingScore": 0.75
@@ -692,6 +792,16 @@
             "q": "Der ___ wohnt hier. (السكّان!)",
             "a": "Einwohner",
             "why": "der Einwohner السكّان (der! مركّب (Ein+wohnen) مذكّر (der!) وجمعه die Einwohner (علامة «-» = مطابق!) — والمؤنث die Einwohnerin.) — Der Einwohner wohnt hier."
+          },
+          {
+            "q": "Der ___ ist heute stark. (الضباب!)",
+            "a": "Nebel",
+            "why": "der Nebel الضباب (der! يُستعمل عادةً بلا جمع: der Nebel.) — Der Nebel ist heute stark."
+          },
+          {
+            "q": "Der ___ ist hell. (القمر!)",
+            "a": "Mond",
+            "why": "der Mond القمر (der! مذكّر (der!) وجمعه die Monde (علامة -e!).) — Der Mond ist hell."
           }
         ],
         "passingScore": 0.75
@@ -700,8 +810,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Sowohl die Natur als auch die Erde sind wichtig. Das Modell ist nicht nur gut, sondern auch wichtig. Nicht nur der Gewinn, sondern auch das Recht! Entweder das Verbot oder die Aktion. Das Gewissen ist wichtig: keine Schuld! Wir nutzen das Verbot. Die Vergangenheit ist wichtig. Ich habe vor, zu helfen. Die Zeit ist reif! Die Jugend ist schön. Die Senioren sind hier. Der Einwohner wohnt hier.",
-      "ar": "مرحباً! كلاهما الطبيعة والأرض مهمّتان. النموذج ليس فقط جيّداً، بل مهماً أيضاً. ليس فقط الربح، بل الحق أيضاً! إمّا الحظر أو الحملة. الضمير مهم: لا ذنب! نحن نستخدم الحظر. الماضي مهم. أنا أعتزم أن أساعد. الوقت ناضج (حان الوقت!) الشباب جميل. كبار السنّ هنا. الساكن يسكن هنا."
+      "de": "Guten Tag! Sowohl die Natur als auch die Erde sind wichtig. Das Modell ist nicht nur gut, sondern auch wichtig. Nicht nur der Gewinn, sondern auch das Recht! Entweder das Verbot oder die Aktion. Das Gewissen ist wichtig: keine Schuld! Wir nutzen das Verbot. Die Vergangenheit ist wichtig. Ich habe vor, zu helfen. Die Zeit ist reif! Die Jugend ist schön. Die Senioren sind hier. Der Einwohner wohnt hier. Der Nebel ist heute stark. Der Mond ist hell.",
+      "ar": "مرحباً! كلاهما الطبيعة والأرض مهمّتان. النموذج ليس فقط جيّداً، بل مهماً أيضاً. ليس فقط الربح، بل الحق أيضاً! إمّا الحظر أو الحملة. الضمير مهم: لا ذنب! نحن نستخدم الحظر. الماضي مهم. أنا أعتزم أن أساعد. الوقت ناضج (حان الوقت!) الشباب جميل. كبار السنّ هنا. الساكن يسكن هنا. الضباب اليوم كثيف. القمر ساطع."
     },
     "srsBundleWordIds": [
       "nutzen",
@@ -719,7 +829,9 @@
       "entweder",
       "jugend",
       "senioren",
-      "einwohner"
+      "einwohner",
+      "nebel",
+      "mond"
     ],
     "warningCards": [
       {
@@ -806,7 +918,9 @@
     "word-entweder",
     "word-jugend",
     "word-senioren",
-    "word-einwohner"
+    "word-einwohner",
+    "word-nebel",
+    "word-mond"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -827,7 +941,9 @@
       "entweder",
       "jugend",
       "senioren",
-      "einwohner"
+      "einwohner",
+      "nebel",
+      "mond"
     ]
   }
 }

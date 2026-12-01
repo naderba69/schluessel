@@ -69,7 +69,9 @@
       "senden",
       "ansprechen",
       "unterschrieben",
-      "ordner"
+      "ordner",
+      "gruenden",
+      "finanziell"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -87,7 +89,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Persönliche Daten: Name, Alter, Adresse. Der Ordner ist neu. Die Daten sind wichtig.",
+        "de": "Persönliche Daten: Name, Alter, Adresse. Der Ordner ist neu. Die Daten sind wichtig. Heute haben wir zwei neue Wörter: gründen und finanziell. Er möchte eine Firma gründen. Die Situation ist finanziell gut.",
         "ar": "يكتب سيرته الذاتية كاملة + خطاب الترشح!"
       },
       "situation": {
@@ -211,6 +213,23 @@
               }
             ],
             "why": "der Ordner المجلّد · unterschrieben موقَّع · ansprechen يخاطب (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يؤسّس (شركة!)",
+                "de": "gründen"
+              },
+              {
+                "ar": "مالي",
+                "de": "finanziell"
+              },
+              {
+                "ar": "المجلّد",
+                "de": "der Ordner"
+              }
+            ],
+            "why": "gründen يؤسّس (شركة!) · finanziell مالي · der Ordner المجلّد (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -276,6 +295,16 @@
             "q": "Der ___ ist neu. (المجلّد!)",
             "a": "Ordner",
             "why": "der Ordner المجلّد (der! مذكّر (der!) وجمعه die Ordner (بلا تغيير!).) — Der Ordner ist neu."
+          },
+          {
+            "q": "Er möchte eine Firma ___. (يؤسّس!)",
+            "a": "gründen",
+            "why": "gründen يؤسّس (شركة!) (فعل (gründet, gründete, hat gegründet) — بلا جمع.) — Er möchte eine Firma gründen."
+          },
+          {
+            "q": "Die Situation ist ___ gut. (مالياً!)",
+            "a": "finanziell",
+            "why": "finanziell مالي (صفة (finanziell) — بلا جمع.) — Die Situation ist finanziell gut."
           }
         ]
       },
@@ -326,6 +355,16 @@
             "q": "~~die Ordner ist neu~~",
             "a": "der Ordner ist neu",
             "why": "الألمانية: der Ordner (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Er gründet eine Firma möchte~~",
+            "a": "Er möchte eine Firma gründen",
+            "why": "الفعل gründen: مع möchte يبقى infinitive في النهاية! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Situation ist finanzielles gut~~",
+            "a": "Die Situation ist finanziell gut",
+            "why": "الصفة finanziell تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -375,6 +414,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Ordner)",
             "a": "Der Ordner ist neu. Die Daten sind wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: gründen · finanziell)",
+            "a": "Heute haben wir zwei neue Wörter: gründen und finanziell. Er möchte eine Firma gründen. Die Situation ist finanziell gut.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -481,6 +525,30 @@
             ],
             "a": "المجلّد",
             "why": "الصوت يقول «der Ordner» — معناها «المجلّد». ركّز!"
+          },
+          {
+            "audioId": "word-gruenden",
+            "speakText": "gründen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يؤسّس (شركة!)",
+              "مالي",
+              "تاريخ الميلاد"
+            ],
+            "a": "يؤسّس (شركة!)",
+            "why": "الصوت يقول «gründen» — معناها «يؤسّس (شركة!)». ركّز!"
+          },
+          {
+            "audioId": "word-finanziell",
+            "speakText": "finanziell.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مالي",
+              "يؤسّس (شركة!)",
+              "تاريخ الميلاد"
+            ],
+            "a": "مالي",
+            "why": "الصوت يقول «finanziell» — معناها «مالي». ركّز!"
           }
         ]
       },
@@ -520,6 +588,18 @@
             "speakText": "der Ordner.",
             "a": "der Ordner",
             "why": "اكتب ما تسمعه حرفياً: «der Ordner» تعني «المجلّد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gruenden",
+            "speakText": "gründen.",
+            "a": "gründen",
+            "why": "اكتب ما تسمعه حرفياً: «gründen» تعني «يؤسّس (شركة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-finanziell",
+            "speakText": "finanziell.",
+            "a": "finanziell",
+            "why": "اكتب ما تسمعه حرفياً: «finanziell» تعني «مالي». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -563,6 +643,16 @@
             "q": "Der ___ ist neu. (المجلّد!)",
             "a": "Ordner",
             "why": "der Ordner المجلّد (der! مذكّر (der!) وجمعه die Ordner (بلا تغيير!).) — Der Ordner ist neu."
+          },
+          {
+            "q": "Er möchte eine Firma ___. (يؤسّس!)",
+            "a": "gründen",
+            "why": "gründen يؤسّس (شركة!) (فعل (gründet, gründete, hat gegründet) — بلا جمع.) — Er möchte eine Firma gründen."
+          },
+          {
+            "q": "Die Situation ist ___ gut. (مالياً!)",
+            "a": "finanziell",
+            "why": "finanziell مالي (صفة (finanziell) — بلا جمع.) — Die Situation ist finanziell gut."
           }
         ],
         "passingScore": 0.75
@@ -597,6 +687,16 @@
             "q": "Der ___ ist neu. (المجلّد!)",
             "a": "Ordner",
             "why": "der Ordner المجلّد (der! مذكّر (der!) وجمعه die Ordner (بلا تغيير!).) — Der Ordner ist neu."
+          },
+          {
+            "q": "Er möchte eine Firma ___. (يؤسّس!)",
+            "a": "gründen",
+            "why": "gründen يؤسّس (شركة!) (فعل (gründet, gründete, hat gegründet) — بلا جمع.) — Er möchte eine Firma gründen."
+          },
+          {
+            "q": "Die Situation ist ___ gut. (مالياً!)",
+            "a": "finanziell",
+            "why": "finanziell مالي (صفة (finanziell) — بلا جمع.) — Die Situation ist finanziell gut."
           }
         ],
         "passingScore": 0.75
@@ -631,6 +731,16 @@
             "q": "Der ___ ist neu. (المجلّد!)",
             "a": "Ordner",
             "why": "der Ordner المجلّد (der! مذكّر (der!) وجمعه die Ordner (بلا تغيير!).) — Der Ordner ist neu."
+          },
+          {
+            "q": "Er möchte eine Firma ___. (يؤسّس!)",
+            "a": "gründen",
+            "why": "gründen يؤسّس (شركة!) (فعل (gründet, gründete, hat gegründet) — بلا جمع.) — Er möchte eine Firma gründen."
+          },
+          {
+            "q": "Die Situation ist ___ gut. (مالياً!)",
+            "a": "finanziell",
+            "why": "finanziell مالي (صفة (finanziell) — بلا جمع.) — Die Situation ist finanziell gut."
           }
         ],
         "passingScore": 0.75
@@ -654,7 +764,9 @@
       "senden",
       "ansprechen",
       "unterschrieben",
-      "ordner"
+      "ordner",
+      "gruenden",
+      "finanziell"
     ],
     "warningCards": [
       {
@@ -704,8 +816,8 @@
       }
     ],
     "summary": {
-      "de": "Persönliche Daten: Name, Alter, Adresse. Das sind meine persönlichen Daten. Ich schreibe mein Geburtsdatum. Der Wohnort ist wichtig. Die Daten sind wichtig. Ich lese die Angaben. Ausbildung: Grundschule und Lehre. Die Grundschule ist klein. Erfahrung: Praktikum und Tätigkeit. Ich stelle meine Erfahrung dar. Ich führe die Tätigkeit auf. Kenntnisse und Fähigkeiten. Sprachen: Deutsch und Arabisch. Interessen: Musik und Sport. Die Einleitung ist kurz. Der Abschnitt über die Arbeit ist wichtig. Mit Verweis auf Ihre Anzeige schreibe ich Ihnen. Ich kopiere die Zeugnisse. Ich sende die Bewerbung. Sprechen Sie mich an! Die Bewerbung ist unterschrieben. Der Ordner ist neu.",
-      "ar": "البيانات الشخصية: الاسم! العمر! العنوان! هذه بياناتي الشخصية. أكتب تاريخ ميلادي. مكان السكن مهمّ. البيانات مهمّة. أقرأ المعلومات. التعليم: المدرسة الابتدائية والتلمذة المهنية! المدرسة الابتدائية صغيرة. الخبرة: التدريب والنشاط! أعرض خبرتي. أذكر النشاط في القائمة. المعرفة والمهارات. اللغات: الألمانية والعربية. الاهتمامات: الموسيقى والرياضة. المقدمة قصيرة. القسم عن العمل مهمّ. في إشارة إلى إعلانكم أكتب إليكم. أُصوّر الشهادات. أُرسل الترشح. راسلوني! الترشح موقَّع. المجلّد جديد."
+      "de": "Persönliche Daten: Name, Alter, Adresse. Das sind meine persönlichen Daten. Ich schreibe mein Geburtsdatum. Der Wohnort ist wichtig. Die Daten sind wichtig. Ich lese die Angaben. Ausbildung: Grundschule und Lehre. Die Grundschule ist klein. Erfahrung: Praktikum und Tätigkeit. Ich stelle meine Erfahrung dar. Ich führe die Tätigkeit auf. Kenntnisse und Fähigkeiten. Sprachen: Deutsch und Arabisch. Interessen: Musik und Sport. Die Einleitung ist kurz. Der Abschnitt über die Arbeit ist wichtig. Mit Verweis auf Ihre Anzeige schreibe ich Ihnen. Ich kopiere die Zeugnisse. Ich sende die Bewerbung. Sprechen Sie mich an! Die Bewerbung ist unterschrieben. Der Ordner ist neu. Er möchte eine Firma gründen. Die Situation ist finanziell gut.",
+      "ar": "البيانات الشخصية: الاسم! العمر! العنوان! هذه بياناتي الشخصية. أكتب تاريخ ميلادي. مكان السكن مهمّ. البيانات مهمّة. أقرأ المعلومات. التعليم: المدرسة الابتدائية والتلمذة المهنية! المدرسة الابتدائية صغيرة. الخبرة: التدريب والنشاط! أعرض خبرتي. أذكر النشاط في القائمة. المعرفة والمهارات. اللغات: الألمانية والعربية. الاهتمامات: الموسيقى والرياضة. المقدمة قصيرة. القسم عن العمل مهمّ. في إشارة إلى إعلانكم أكتب إليكم. أُصوّر الشهادات. أُرسل الترشح. راسلوني! الترشح موقَّع. المجلّد جديد. يريد أن يؤسّس شركة. الوضع مالي جيد."
     }
   },
   "gReferences": {
@@ -748,7 +860,9 @@
     "word-senden",
     "word-ansprechen",
     "word-unterschrieben",
-    "word-ordner"
+    "word-ordner",
+    "word-gruenden",
+    "word-finanziell"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -769,7 +883,9 @@
       "senden",
       "ansprechen",
       "unterschrieben",
-      "ordner"
+      "ordner",
+      "gruenden",
+      "finanziell"
     ]
   }
 }

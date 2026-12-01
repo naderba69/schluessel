@@ -69,7 +69,9 @@
       "loesen",
       "festlegen",
       "geschickt",
-      "vertreter"
+      "vertreter",
+      "bedarf",
+      "fordern"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -87,7 +89,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Meister gibt eine Anleitung. Der Vertreter kommt morgen. Der Auftrag ist wichtig.",
+        "de": "Der Meister gibt eine Anleitung. Der Vertreter kommt morgen. Der Auftrag ist wichtig. Heute haben wir zwei neue Wörter: der Bedarf und fordern. Der Bedarf ist hoch. Wir fordern eine Antwort.",
         "ar": "يصف مهنته بالكلمات المصاحبة الثابتة!"
       },
       "situation": {
@@ -211,6 +213,23 @@
               }
             ],
             "why": "der Vertreter المندوب · الوكيل · geschickt بارعاة · festlegen يحدّد (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الحاجة (الطلب!)",
+                "de": "der Bedarf"
+              },
+              {
+                "ar": "يطالب (يطلب!)",
+                "de": "fordern"
+              },
+              {
+                "ar": "المندوب · الوكيل",
+                "de": "der Vertreter"
+              }
+            ],
+            "why": "der Bedarf الحاجة (الطلب!) · fordern يطالب (يطلب!) · der Vertreter المندوب · الوكيل (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -276,6 +295,16 @@
             "q": "Der ___ kommt morgen. (المندوب!)",
             "a": "Vertreter",
             "why": "der Vertreter المندوب · الوكيل (der! مذكّر (der!) وجمعه die Vertreter (بلا تغيير!) — والمؤنث die Vertreterin.) — Der Vertreter kommt morgen."
+          },
+          {
+            "q": "Der ___ ist hoch. (الحاجة!)",
+            "a": "Bedarf",
+            "why": "der Bedarf الحاجة (الطلب!) (der! مذكّر (der!) وجمعه die Bedarfe (نادر!) — غالباً مفرد.) — Der Bedarf ist hoch."
+          },
+          {
+            "q": "Wir ___ eine Antwort. (نطالب!)",
+            "a": "fordern",
+            "why": "fordern يطالب (يطلب!) (فعل (fordert, forderte, hat gefordert) — بلا جمع.) — Wir fordern eine Antwort."
           }
         ]
       },
@@ -326,6 +355,16 @@
             "q": "~~die Vertreter kommt morgen~~",
             "a": "der Vertreter kommt morgen",
             "why": "الألمانية: der Vertreter (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Bedarf ist hoch~~",
+            "a": "Der Bedarf ist hoch",
+            "why": "الألمانية: der Bedarf (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir fordernst eine Antwort~~",
+            "a": "Wir fordern eine Antwort",
+            "why": "الفعل fordern: ich fordere · du forderst · er/sie fordert — مع wir يبقى fordern! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -375,6 +414,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Vertreter)",
             "a": "Der Vertreter kommt morgen. Der Auftrag ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Bedarf · fordern)",
+            "a": "Heute haben wir zwei neue Wörter: der Bedarf und fordern. Der Bedarf ist hoch. Wir fordern eine Antwort.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -481,6 +525,30 @@
             ],
             "a": "المندوب · الوكيل",
             "why": "الصوت يقول «der Vertreter» — معناها «المندوب · الوكيل». ركّز!"
+          },
+          {
+            "audioId": "word-bedarf",
+            "speakText": "der Bedarf.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحاجة (الطلب!)",
+              "يطالب (يطلب!)",
+              "الطلب (المهمة!)"
+            ],
+            "a": "الحاجة (الطلب!)",
+            "why": "الصوت يقول «der Bedarf» — معناها «الحاجة (الطلب!)». ركّز!"
+          },
+          {
+            "audioId": "word-fordern",
+            "speakText": "fordern.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يطالب (يطلب!)",
+              "الحاجة (الطلب!)",
+              "الطلب (المهمة!)"
+            ],
+            "a": "يطالب (يطلب!)",
+            "why": "الصوت يقول «fordern» — معناها «يطالب (يطلب!)». ركّز!"
           }
         ]
       },
@@ -520,6 +588,18 @@
             "speakText": "der Vertreter.",
             "a": "der Vertreter",
             "why": "اكتب ما تسمعه حرفياً: «der Vertreter» تعني «المندوب · الوكيل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bedarf",
+            "speakText": "der Bedarf.",
+            "a": "der Bedarf",
+            "why": "اكتب ما تسمعه حرفياً: «der Bedarf» تعني «الحاجة (الطلب!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fordern",
+            "speakText": "fordern.",
+            "a": "fordern",
+            "why": "اكتب ما تسمعه حرفياً: «fordern» تعني «يطالب (يطلب!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -563,6 +643,16 @@
             "q": "Der ___ kommt morgen. (المندوب!)",
             "a": "Vertreter",
             "why": "der Vertreter المندوب · الوكيل (der! مذكّر (der!) وجمعه die Vertreter (بلا تغيير!) — والمؤنث die Vertreterin.) — Der Vertreter kommt morgen."
+          },
+          {
+            "q": "Der ___ ist hoch. (الحاجة!)",
+            "a": "Bedarf",
+            "why": "der Bedarf الحاجة (الطلب!) (der! مذكّر (der!) وجمعه die Bedarfe (نادر!) — غالباً مفرد.) — Der Bedarf ist hoch."
+          },
+          {
+            "q": "Wir ___ eine Antwort. (نطالب!)",
+            "a": "fordern",
+            "why": "fordern يطالب (يطلب!) (فعل (fordert, forderte, hat gefordert) — بلا جمع.) — Wir fordern eine Antwort."
           }
         ],
         "passingScore": 0.75
@@ -597,6 +687,16 @@
             "q": "Der ___ kommt morgen. (المندوب!)",
             "a": "Vertreter",
             "why": "der Vertreter المندوب · الوكيل (der! مذكّر (der!) وجمعه die Vertreter (بلا تغيير!) — والمؤنث die Vertreterin.) — Der Vertreter kommt morgen."
+          },
+          {
+            "q": "Der ___ ist hoch. (الحاجة!)",
+            "a": "Bedarf",
+            "why": "der Bedarf الحاجة (الطلب!) (der! مذكّر (der!) وجمعه die Bedarfe (نادر!) — غالباً مفرد.) — Der Bedarf ist hoch."
+          },
+          {
+            "q": "Wir ___ eine Antwort. (نطالب!)",
+            "a": "fordern",
+            "why": "fordern يطالب (يطلب!) (فعل (fordert, forderte, hat gefordert) — بلا جمع.) — Wir fordern eine Antwort."
           }
         ],
         "passingScore": 0.75
@@ -631,6 +731,16 @@
             "q": "Der ___ kommt morgen. (المندوب!)",
             "a": "Vertreter",
             "why": "der Vertreter المندوب · الوكيل (der! مذكّر (der!) وجمعه die Vertreter (بلا تغيير!) — والمؤنث die Vertreterin.) — Der Vertreter kommt morgen."
+          },
+          {
+            "q": "Der ___ ist hoch. (الحاجة!)",
+            "a": "Bedarf",
+            "why": "der Bedarf الحاجة (الطلب!) (der! مذكّر (der!) وجمعه die Bedarfe (نادر!) — غالباً مفرد.) — Der Bedarf ist hoch."
+          },
+          {
+            "q": "Wir ___ eine Antwort. (نطالب!)",
+            "a": "fordern",
+            "why": "fordern يطالب (يطلب!) (فعل (fordert, forderte, hat gefordert) — بلا جمع.) — Wir fordern eine Antwort."
           }
         ],
         "passingScore": 0.75
@@ -654,7 +764,9 @@
       "loesen",
       "festlegen",
       "geschickt",
-      "vertreter"
+      "vertreter",
+      "bedarf",
+      "fordern"
     ],
     "warningCards": [
       {
@@ -704,8 +816,8 @@
       }
     ],
     "summary": {
-      "de": "Der Meister gibt eine Anleitung. Der Lehrling löst das Problem. Der Azubi arbeitet geschickt. Ich lege den Termin fest. Ich übernehme die Betreuung und ich betreue die Azubis. Wir sichern den Arbeitsplatz und verhindern den Fehler. Der Auftrag ist wichtig. Die Leitung ist gut. Das Verhältnis zu den Kollegen ist gut. Der Meister unterrichtet den Lehrling. Die Betreuung ist wichtig! Der Vertreter kommt morgen.",
-      "ar": "المعلّم يُعطي تعليمات. المتدرّب يحلّ المشكلة. المتدرّب يعمل بمهارة. أحدّد الموعد. أتولّى الرعاية وأُشرف على المتدرّبين. نُؤمّن مكان العمل ونمنع الخطأ. الطلب مهمّ. الإدارة جيدة. العلاقة مع الزملاء جيدة. المعلّم يُدرّس المتدرّب. الرعاية مهمّة! المندوب يأتي غداً."
+      "de": "Der Meister gibt eine Anleitung. Der Lehrling löst das Problem. Der Azubi arbeitet geschickt. Ich lege den Termin fest. Ich übernehme die Betreuung und ich betreue die Azubis. Wir sichern den Arbeitsplatz und verhindern den Fehler. Der Auftrag ist wichtig. Die Leitung ist gut. Das Verhältnis zu den Kollegen ist gut. Der Meister unterrichtet den Lehrling. Die Betreuung ist wichtig! Der Vertreter kommt morgen. Der Bedarf ist hoch. Wir fordern eine Antwort.",
+      "ar": "المعلّم يُعطي تعليمات. المتدرّب يحلّ المشكلة. المتدرّب يعمل بمهارة. أحدّد الموعد. أتولّى الرعاية وأُشرف على المتدرّبين. نُؤمّن مكان العمل ونمنع الخطأ. الطلب مهمّ. الإدارة جيدة. العلاقة مع الزملاء جيدة. المعلّم يُدرّس المتدرّب. الرعاية مهمّة! المندوب يأتي غداً. الحاجة كبيرة. نطالب بجواب."
     }
   },
   "gReferences": {
@@ -748,7 +860,9 @@
     "word-loesen",
     "word-festlegen",
     "word-geschickt",
-    "word-vertreter"
+    "word-vertreter",
+    "word-bedarf",
+    "word-fordern"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -769,7 +883,9 @@
       "loesen",
       "festlegen",
       "geschickt",
-      "vertreter"
+      "vertreter",
+      "bedarf",
+      "fordern"
     ]
   }
 }

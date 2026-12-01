@@ -69,7 +69,9 @@
       "gift",
       "landwirtschaft",
       "bauer",
-      "ernte"
+      "ernte",
+      "kuenstlich",
+      "biologisch"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich freue mich auf die Aktion! Die Müllabfuhr kommt. Das Gift ist gefährlich, und die Landwirtschaft ist wichtig.",
+        "de": "Ich freue mich auf die Aktion! Die Müllabfuhr kommt. Das Gift ist gefährlich, und die Landwirtschaft ist wichtig. Heute haben wir zwei neue Wörter: künstlich und biologisch. Die Blume ist künstlich. Das Essen ist biologisch.",
         "ar": "يتحدّث عن البيئة بجرّات الأفعال الثابتة!"
       },
       "situation": {
@@ -214,6 +216,23 @@
               }
             ],
             "why": "die Müllabfuhr مصلحة القمّامة · das Gift السمّ · die Landwirtschaft الفلاحة (الزراعة) · der Bauer الفلاح · die Ernte الحصاد (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "اصطناعي",
+                "de": "künstlich"
+              },
+              {
+                "ar": "عضوي (بيولوجي!)",
+                "de": "biologisch"
+              },
+              {
+                "ar": "الحصاد",
+                "de": "die Ernte"
+              }
+            ],
+            "why": "künstlich اصطناعي · biologisch عضوي (بيولوجي!) · die Ernte الحصاد (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -289,6 +308,16 @@
             "q": "Die ___ ist gut. (الحصاد!)",
             "a": "Ernte",
             "why": "die Ernte الحصاد (die! مؤنثة (die!) وجمعها die Ernten.) — Die Ernte ist gut."
+          },
+          {
+            "q": "Die Blume ist ___. (اصطناعية!)",
+            "a": "künstlich",
+            "why": "künstlich اصطناعي (صفة (künstlich) — بلا جمع.) — Die Blume ist künstlich."
+          },
+          {
+            "q": "Das Essen ist ___. (عضوي!)",
+            "a": "biologisch",
+            "why": "biologisch عضوي (بيولوجي!) (صفة (biologisch) — بلا جمع.) — Das Essen ist biologisch."
           }
         ]
       },
@@ -349,6 +378,16 @@
             "q": "~~der Ernte ist gut~~",
             "a": "die Ernte ist gut",
             "why": "الألمانية: die Ernte (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Blume ist künstliches~~",
+            "a": "Die Blume ist künstlich",
+            "why": "الصفة künstlich تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Essen ist biologisches~~",
+            "a": "Das Essen ist biologisch",
+            "why": "الصفة biologisch تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -388,6 +427,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Müllabfuhr · das Gift · die Landwirtschaft · der Bauer · die Ernte)",
             "a": "Die Müllabfuhr kommt. Das Gift ist gefährlich, und die Landwirtschaft ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: künstlich · biologisch)",
+            "a": "Heute haben wir zwei neue Wörter: künstlich und biologisch. Die Blume ist künstlich. Das Essen ist biologisch.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -542,6 +586,30 @@
             ],
             "a": "الحصاد",
             "why": "الصوت يقول «die Ernte» — معناها «الحصاد». ركّز!"
+          },
+          {
+            "audioId": "word-kuenstlich",
+            "speakText": "künstlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اصطناعي",
+              "عضوي (بيولوجي!)",
+              "الجفاف"
+            ],
+            "a": "اصطناعي",
+            "why": "الصوت يقول «künstlich» — معناها «اصطناعي». ركّز!"
+          },
+          {
+            "audioId": "word-biologisch",
+            "speakText": "biologisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عضوي (بيولوجي!)",
+              "اصطناعي",
+              "الجفاف"
+            ],
+            "a": "عضوي (بيولوجي!)",
+            "why": "الصوت يقول «biologisch» — معناها «عضوي (بيولوجي!)». ركّز!"
           }
         ]
       },
@@ -605,6 +673,18 @@
             "speakText": "die Ernte.",
             "a": "die Ernte",
             "why": "اكتب ما تسمعه حرفياً: «die Ernte» تعني «الحصاد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kuenstlich",
+            "speakText": "künstlich.",
+            "a": "künstlich",
+            "why": "اكتب ما تسمعه حرفياً: «künstlich» تعني «اصطناعي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-biologisch",
+            "speakText": "biologisch.",
+            "a": "biologisch",
+            "why": "اكتب ما تسمعه حرفياً: «biologisch» تعني «عضوي (بيولوجي!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -668,6 +748,16 @@
             "q": "Die ___ ist gut. (الحصاد!)",
             "a": "Ernte",
             "why": "die Ernte الحصاد (die! مؤنثة (die!) وجمعها die Ernten.) — Die Ernte ist gut."
+          },
+          {
+            "q": "Die Blume ist ___. (اصطناعية!)",
+            "a": "künstlich",
+            "why": "künstlich اصطناعي (صفة (künstlich) — بلا جمع.) — Die Blume ist künstlich."
+          },
+          {
+            "q": "Das Essen ist ___. (عضوي!)",
+            "a": "biologisch",
+            "why": "biologisch عضوي (بيولوجي!) (صفة (biologisch) — بلا جمع.) — Das Essen ist biologisch."
           }
         ],
         "passingScore": 0.75
@@ -722,6 +812,16 @@
             "q": "Die ___ ist gut. (الحصاد!)",
             "a": "Ernte",
             "why": "die Ernte الحصاد (die! مؤنثة (die!) وجمعها die Ernten.) — Die Ernte ist gut."
+          },
+          {
+            "q": "Die Blume ist ___. (اصطناعية!)",
+            "a": "künstlich",
+            "why": "künstlich اصطناعي (صفة (künstlich) — بلا جمع.) — Die Blume ist künstlich."
+          },
+          {
+            "q": "Das Essen ist ___. (عضوي!)",
+            "a": "biologisch",
+            "why": "biologisch عضوي (بيولوجي!) (صفة (biologisch) — بلا جمع.) — Das Essen ist biologisch."
           }
         ],
         "passingScore": 0.75
@@ -776,6 +876,16 @@
             "q": "Die ___ ist gut. (الحصاد!)",
             "a": "Ernte",
             "why": "die Ernte الحصاد (die! مؤنثة (die!) وجمعها die Ernten.) — Die Ernte ist gut."
+          },
+          {
+            "q": "Die Blume ist ___. (اصطناعية!)",
+            "a": "künstlich",
+            "why": "künstlich اصطناعي (صفة (künstlich) — بلا جمع.) — Die Blume ist künstlich."
+          },
+          {
+            "q": "Das Essen ist ___. (عضوي!)",
+            "a": "biologisch",
+            "why": "biologisch عضوي (بيولوجي!) (صفة (biologisch) — بلا جمع.) — Das Essen ist biologisch."
           }
         ],
         "passingScore": 0.75
@@ -784,8 +894,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Die Dürre ist ein Problem. Der Lärm ist auch ein Problem. Wir sorgen für die Umwelt. Der Umweltschutz ist wichtig. Das Plastik und der Kunststoff sind giftig für die Natur. Die Dose ist neu. Wir verbrauchen viel Energie. Ich freue mich auf die Forschung. Wir entwickeln eine neue Aktion! Ich denke an die Blumen. Die Müllabfuhr kommt. Das Gift ist gefährlich! Die Landwirtschaft ist wichtig. Der Bauer arbeitet. Die Ernte ist gut.",
-      "ar": "مرحباً! الجفاف مشكلة. الضجيج أيضاً مشكلة. نحن نهتمّ بالبيئة. حماية البيئة مهمة. البلاستيك والمادة الاصطناعية سامّان للطبيعة. العلبة جديدة. نحن نستهلك طاقةً كثيرة. أنا أتطلّع بفرح إلى البحث العلمي. نحن نطوّر حملةً جديدة! أنا أفكّر في الزهور. مصلحة القمّامة تأتي. السمّ خطير! الفلاحة مهمة. الفلاح يعمل. الحصاد جيد."
+      "de": "Guten Tag! Die Dürre ist ein Problem. Der Lärm ist auch ein Problem. Wir sorgen für die Umwelt. Der Umweltschutz ist wichtig. Das Plastik und der Kunststoff sind giftig für die Natur. Die Dose ist neu. Wir verbrauchen viel Energie. Ich freue mich auf die Forschung. Wir entwickeln eine neue Aktion! Ich denke an die Blumen. Die Müllabfuhr kommt. Das Gift ist gefährlich! Die Landwirtschaft ist wichtig. Der Bauer arbeitet. Die Ernte ist gut. Die Blume ist künstlich. Das Essen ist biologisch.",
+      "ar": "مرحباً! الجفاف مشكلة. الضجيج أيضاً مشكلة. نحن نهتمّ بالبيئة. حماية البيئة مهمة. البلاستيك والمادة الاصطناعية سامّان للطبيعة. العلبة جديدة. نحن نستهلك طاقةً كثيرة. أنا أتطلّع بفرح إلى البحث العلمي. نحن نطوّر حملةً جديدة! أنا أفكّر في الزهور. مصلحة القمّامة تأتي. السمّ خطير! الفلاحة مهمة. الفلاح يعمل. الحصاد جيد. الزهرة اصطناعية. الطعام عضوي."
     },
     "srsBundleWordIds": [
       "duerre",
@@ -803,7 +913,9 @@
       "gift",
       "landwirtschaft",
       "bauer",
-      "ernte"
+      "ernte",
+      "kuenstlich",
+      "biologisch"
     ],
     "warningCards": [
       {
@@ -888,7 +1000,9 @@
     "word-gift",
     "word-landwirtschaft",
     "word-bauer",
-    "word-ernte"
+    "word-ernte",
+    "word-kuenstlich",
+    "word-biologisch"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -909,7 +1023,9 @@
       "gift",
       "landwirtschaft",
       "bauer",
-      "ernte"
+      "ernte",
+      "kuenstlich",
+      "biologisch"
     ]
   }
 }

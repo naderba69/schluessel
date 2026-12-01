@@ -69,7 +69,9 @@
       "praktikant",
       "einstellen",
       "gruessen",
-      "personal"
+      "personal",
+      "arbeitserlaubnis",
+      "halbtags"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Bewerbung um die Stelle als Koch! Das Personal ist freundlich. Die Nachfrage ist groß.",
+        "de": "Bewerbung um die Stelle als Koch! Das Personal ist freundlich. Die Nachfrage ist groß. Heute haben wir zwei neue Wörter: die Arbeitserlaubnis und halbtags. Die Arbeitserlaubnis ist wichtig. Sie arbeitet halbtags.",
         "ar": "يكتب قالب الترشح كاملاً!"
       },
       "situation": {
@@ -210,6 +212,23 @@
               }
             ],
             "why": "das Personal الموظفون · الطاقم · grüßen يحيّي · einstellen يوظّف (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "تصريح العمل",
+                "de": "die Arbeitserlaubnis"
+              },
+              {
+                "ar": "بنصف يوم (دوام جزئي!)",
+                "de": "halbtags"
+              },
+              {
+                "ar": "الموظفون · الطاقم",
+                "de": "das Personal"
+              }
+            ],
+            "why": "die Arbeitserlaubnis تصريح العمل · halbtags بنصف يوم (دوام جزئي!) · das Personal الموظفون · الطاقم (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -275,6 +294,16 @@
             "q": "Das ___ ist freundlich. (الموظفون!)",
             "a": "Personal",
             "why": "das Personal الموظفون · الطاقم (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Personal (الموظفون جماعة!).) — Das Personal ist freundlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تصريح العمل!)",
+            "a": "Arbeitserlaubnis",
+            "why": "die Arbeitserlaubnis تصريح العمل (die! مؤنثة (die!) وجمعها die Arbeitserlaubnisse (علامة -e!).) — Die Arbeitserlaubnis ist wichtig."
+          },
+          {
+            "q": "Sie arbeitet ___. (بنصف يوم!)",
+            "a": "halbtags",
+            "why": "halbtags بنصف يوم (دوام جزئي!) (ظرف (halbtags) — بلا جمع.) — Sie arbeitet halbtags."
           }
         ]
       },
@@ -325,6 +354,16 @@
             "q": "~~der Personal ist freundlich~~",
             "a": "das Personal ist freundlich",
             "why": "الألمانية: das Personal (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Arbeitserlaubnis ist wichtig~~",
+            "a": "Die Arbeitserlaubnis ist wichtig",
+            "why": "الألمانية: die Arbeitserlaubnis (die!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Sie arbeitet halbtag~~",
+            "a": "Sie arbeitet halbtags",
+            "why": "الظرف halbtags ينتهي بـ-s! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -374,6 +413,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Personal)",
             "a": "Das Personal ist freundlich. Die Nachfrage ist groß.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Arbeitserlaubnis · halbtags)",
+            "a": "Heute haben wir zwei neue Wörter: die Arbeitserlaubnis und halbtags. Die Arbeitserlaubnis ist wichtig. Sie arbeitet halbtags.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -480,6 +524,30 @@
             ],
             "a": "الموظفون · الطاقم",
             "why": "الصوت يقول «das Personal» — معناها «الموظفون · الطاقم». ركّز!"
+          },
+          {
+            "audioId": "word-arbeitserlaubnis",
+            "speakText": "die Arbeitserlaubnis.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تصريح العمل",
+              "بنصف يوم (دوام جزئي!)",
+              "الاستفسار"
+            ],
+            "a": "تصريح العمل",
+            "why": "الصوت يقول «die Arbeitserlaubnis» — معناها «تصريح العمل». ركّز!"
+          },
+          {
+            "audioId": "word-halbtags",
+            "speakText": "halbtags.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "بنصف يوم (دوام جزئي!)",
+              "تصريح العمل",
+              "الاستفسار"
+            ],
+            "a": "بنصف يوم (دوام جزئي!)",
+            "why": "الصوت يقول «halbtags» — معناها «بنصف يوم (دوام جزئي!)». ركّز!"
           }
         ]
       },
@@ -519,6 +587,18 @@
             "speakText": "das Personal.",
             "a": "das Personal",
             "why": "اكتب ما تسمعه حرفياً: «das Personal» تعني «الموظفون · الطاقم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-arbeitserlaubnis",
+            "speakText": "die Arbeitserlaubnis.",
+            "a": "die Arbeitserlaubnis",
+            "why": "اكتب ما تسمعه حرفياً: «die Arbeitserlaubnis» تعني «تصريح العمل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-halbtags",
+            "speakText": "halbtags.",
+            "a": "halbtags",
+            "why": "اكتب ما تسمعه حرفياً: «halbtags» تعني «بنصف يوم (دوام جزئي!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -562,6 +642,16 @@
             "q": "Das ___ ist freundlich. (الموظفون!)",
             "a": "Personal",
             "why": "das Personal الموظفون · الطاقم (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Personal (الموظفون جماعة!).) — Das Personal ist freundlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تصريح العمل!)",
+            "a": "Arbeitserlaubnis",
+            "why": "die Arbeitserlaubnis تصريح العمل (die! مؤنثة (die!) وجمعها die Arbeitserlaubnisse (علامة -e!).) — Die Arbeitserlaubnis ist wichtig."
+          },
+          {
+            "q": "Sie arbeitet ___. (بنصف يوم!)",
+            "a": "halbtags",
+            "why": "halbtags بنصف يوم (دوام جزئي!) (ظرف (halbtags) — بلا جمع.) — Sie arbeitet halbtags."
           }
         ],
         "passingScore": 0.75
@@ -596,6 +686,16 @@
             "q": "Das ___ ist freundlich. (الموظفون!)",
             "a": "Personal",
             "why": "das Personal الموظفون · الطاقم (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Personal (الموظفون جماعة!).) — Das Personal ist freundlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تصريح العمل!)",
+            "a": "Arbeitserlaubnis",
+            "why": "die Arbeitserlaubnis تصريح العمل (die! مؤنثة (die!) وجمعها die Arbeitserlaubnisse (علامة -e!).) — Die Arbeitserlaubnis ist wichtig."
+          },
+          {
+            "q": "Sie arbeitet ___. (بنصف يوم!)",
+            "a": "halbtags",
+            "why": "halbtags بنصف يوم (دوام جزئي!) (ظرف (halbtags) — بلا جمع.) — Sie arbeitet halbtags."
           }
         ],
         "passingScore": 0.75
@@ -630,6 +730,16 @@
             "q": "Das ___ ist freundlich. (الموظفون!)",
             "a": "Personal",
             "why": "das Personal الموظفون · الطاقم (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Personal (الموظفون جماعة!).) — Das Personal ist freundlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تصريح العمل!)",
+            "a": "Arbeitserlaubnis",
+            "why": "die Arbeitserlaubnis تصريح العمل (die! مؤنثة (die!) وجمعها die Arbeitserlaubnisse (علامة -e!).) — Die Arbeitserlaubnis ist wichtig."
+          },
+          {
+            "q": "Sie arbeitet ___. (بنصف يوم!)",
+            "a": "halbtags",
+            "why": "halbtags بنصف يوم (دوام جزئي!) (ظرف (halbtags) — بلا جمع.) — Sie arbeitet halbtags."
           }
         ],
         "passingScore": 0.75
@@ -638,8 +748,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Bewerbung um die Stelle als Koch. Sehr geehrte Damen und Herren! Mit Interesse habe ich Ihre Anzeige gelesen. Ich erstelle den Lebenslauf. Wir erwarten den Lebenslauf. Der Chef erhält die Bewerbung. Nach der Bewerbung kommt die Nachfrage. Der Test ist mündlich. Die Teilnahme am Seminar ist gut. Nach der Lehre kommt die Fortbildung. Ich brauche einen Briefumschlag. Der Inhalt der Bewerbung ist gut. Ich lese die Beschreibung. Der Praktikant lernt viel. Der Chef erfüllt die Wünsche. Der Chef stellt den Bewerber ein. Der Chef nimmt den Bewerber an. Für Ihre Antwort danke ich Ihnen. Mit freundlichen Grüßen Mit Lebenslauf und Zeugnis. Das Personal ist freundlich.",
-      "ar": "مرحباً! ترشح لمنصب طباخ. أيها السادة والسيدات المحترمون! قرأتُ إعلانكم باهتمام. أُنشئ السيرة الذاتية. نترقّب السيرة الذاتية. الرئيس يستلم الترشح. بعد الترشح يأتي الاستفسار. الاختبار شفهي. المشاركة في الندوة جيدة. بعد التلمذة المهنية يأتي التدريب المستمر. أحتاج إلى ظرف. محتوى الترشح جيد. أقرأ الوصف. المتدرّب يتعلّم كثيراً. الرئيس يحقّق الرغبات. الرئيس يوظّف المتقدّم. الرئيس يقبل المتقدّم. أشكركم على ردّكم. مع تحياتي المخلصة! مع السيرة والشهادة. الموظفون ودودون."
+      "de": "Guten Tag! Bewerbung um die Stelle als Koch. Sehr geehrte Damen und Herren! Mit Interesse habe ich Ihre Anzeige gelesen. Ich erstelle den Lebenslauf. Wir erwarten den Lebenslauf. Der Chef erhält die Bewerbung. Nach der Bewerbung kommt die Nachfrage. Der Test ist mündlich. Die Teilnahme am Seminar ist gut. Nach der Lehre kommt die Fortbildung. Ich brauche einen Briefumschlag. Der Inhalt der Bewerbung ist gut. Ich lese die Beschreibung. Der Praktikant lernt viel. Der Chef erfüllt die Wünsche. Der Chef stellt den Bewerber ein. Der Chef nimmt den Bewerber an. Für Ihre Antwort danke ich Ihnen. Mit freundlichen Grüßen Mit Lebenslauf und Zeugnis. Das Personal ist freundlich. Die Arbeitserlaubnis ist wichtig. Sie arbeitet halbtags.",
+      "ar": "مرحباً! ترشح لمنصب طباخ. أيها السادة والسيدات المحترمون! قرأتُ إعلانكم باهتمام. أُنشئ السيرة الذاتية. نترقّب السيرة الذاتية. الرئيس يستلم الترشح. بعد الترشح يأتي الاستفسار. الاختبار شفهي. المشاركة في الندوة جيدة. بعد التلمذة المهنية يأتي التدريب المستمر. أحتاج إلى ظرف. محتوى الترشح جيد. أقرأ الوصف. المتدرّب يتعلّم كثيراً. الرئيس يحقّق الرغبات. الرئيس يوظّف المتقدّم. الرئيس يقبل المتقدّم. أشكركم على ردّكم. مع تحياتي المخلصة! مع السيرة والشهادة. الموظفون ودودون. تصريح العمل مهم. هي تعمل بنصف يوم."
     },
     "srsBundleWordIds": [
       "nachfrage",
@@ -657,7 +767,9 @@
       "praktikant",
       "einstellen",
       "gruessen",
-      "personal"
+      "personal",
+      "arbeitserlaubnis",
+      "halbtags"
     ],
     "warningCards": [
       {
@@ -747,7 +859,9 @@
     "word-praktikant",
     "word-einstellen",
     "word-gruessen",
-    "word-personal"
+    "word-personal",
+    "word-arbeitserlaubnis",
+    "word-halbtags"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -768,7 +882,9 @@
       "praktikant",
       "einstellen",
       "gruessen",
-      "personal"
+      "personal",
+      "arbeitserlaubnis",
+      "halbtags"
     ]
   }
 }

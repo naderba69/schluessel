@@ -69,7 +69,9 @@
       "nachdem",
       "trennen",
       "umweltverschmutzung",
-      "kraftwerk"
+      "kraftwerk",
+      "abgase",
+      "entsorgen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Nachdem wir den Abfall getrennt hatten, wanderten wir los! Die Umweltverschmutzung ist groß, und das Kraftwerk ist hier.",
+        "de": "Nachdem wir den Abfall getrennt hatten, wanderten wir los! Die Umweltverschmutzung ist groß, und das Kraftwerk ist hier. Heute haben wir zwei neue Wörter: die Abgase und entsorgen. Die Abgase sind schlecht für die Umwelt. Wir entsorgen den Abfall richtig.",
         "ar": "يروي أحداث الرحلة بالترتيب في 8 جمل!"
       },
       "situation": {
@@ -214,6 +216,23 @@
               }
             ],
             "why": "die Umweltverschmutzung تلّوث البيئة · das Kraftwerk محطة الطاقة · trennen يفصل (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الغازات (العادم!)",
+                "de": "die Abgase"
+              },
+              {
+                "ar": "يتخلّص من (النفايات!)",
+                "de": "entsorgen"
+              },
+              {
+                "ar": "محطة الطاقة",
+                "de": "das Kraftwerk"
+              }
+            ],
+            "why": "die Abgase الغازات (العادم!) · entsorgen يتخلّص من (النفايات!) · das Kraftwerk محطة الطاقة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -273,6 +292,16 @@
             "q": "Das ___ ist hier. (محطة الطاقة!)",
             "a": "Kraftwerk",
             "why": "das Kraftwerk محطة الطاقة (das! مركّب (Kraft+Werk) محايد (das!) وجمعه die Kraftwerke.) — Das Kraftwerk ist hier."
+          },
+          {
+            "q": "Die ___ sind schlecht für die Umwelt. (الغازات!)",
+            "a": "Abgase",
+            "why": "die Abgase الغازات (العادم!) (die! يُستعمل جمعاً فقط: die Abgase (غازات العادم!).) — Die Abgase sind schlecht für die Umwelt."
+          },
+          {
+            "q": "Wir ___ den Abfall. (نتخلّص!)",
+            "a": "entsorgen",
+            "why": "entsorgen يتخلّص من (النفايات!) (فعل (entsorgt, entsorgte, hat entsorgt) — بلا جمع.) — Wir entsorgen den Abfall."
           }
         ]
       },
@@ -327,6 +356,16 @@
             "q": "~~der Kraftwerk ist hier~~",
             "a": "das Kraftwerk ist hier",
             "why": "الألمانية: das Kraftwerk (das! مركّب محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das Abgase sind schlecht für die Umwelt~~",
+            "a": "Die Abgase sind schlecht für die Umwelt",
+            "why": "الألمانية: die Abgase (جمع فقط!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir entsorgst den Abfall~~",
+            "a": "Wir entsorgen den Abfall",
+            "why": "الفعل entsorgen: ich entsorge · du entsorgst · er/sie entsorgt — مع wir يبقى entsorgen! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -370,6 +409,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Umweltverschmutzung · das Kraftwerk)",
             "a": "Die Umweltverschmutzung ist groß, und das Kraftwerk ist hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Abgase · entsorgen)",
+            "a": "Heute haben wir zwei neue Wörter: die Abgase und entsorgen. Die Abgase sind schlecht für die Umwelt. Wir entsorgen den Abfall richtig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -488,6 +532,30 @@
             ],
             "a": "محطة الطاقة",
             "why": "الصوت يقول «das Kraftwerk» — معناها «محطة الطاقة». ركّز!"
+          },
+          {
+            "audioId": "word-abgase",
+            "speakText": "die Abgase.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغازات (العادم!)",
+              "يتخلّص من (النفايات!)",
+              "البيئة"
+            ],
+            "a": "الغازات (العادم!)",
+            "why": "الصوت يقول «die Abgase» — معناها «الغازات (العادم!)». ركّز!"
+          },
+          {
+            "audioId": "word-entsorgen",
+            "speakText": "entsorgen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يتخلّص من (النفايات!)",
+              "الغازات (العادم!)",
+              "البيئة"
+            ],
+            "a": "يتخلّص من (النفايات!)",
+            "why": "الصوت يقول «entsorgen» — معناها «يتخلّص من (النفايات!)». ركّز!"
           }
         ]
       },
@@ -533,6 +601,18 @@
             "speakText": "das Kraftwerk.",
             "a": "das Kraftwerk",
             "why": "اكتب ما تسمعه حرفياً: «das Kraftwerk» تعني «محطة الطاقة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-abgase",
+            "speakText": "die Abgase.",
+            "a": "die Abgase",
+            "why": "اكتب ما تسمعه حرفياً: «die Abgase» تعني «الغازات (العادم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-entsorgen",
+            "speakText": "entsorgen.",
+            "a": "entsorgen",
+            "why": "اكتب ما تسمعه حرفياً: «entsorgen» تعني «يتخلّص من (النفايات!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -581,6 +661,16 @@
             "q": "Das ___ ist hier. (محطة الطاقة!)",
             "a": "Kraftwerk",
             "why": "das Kraftwerk محطة الطاقة (das! مركّب (Kraft+Werk) محايد (das!) وجمعه die Kraftwerke.) — Das Kraftwerk ist hier."
+          },
+          {
+            "q": "Die ___ sind schlecht für die Umwelt. (الغازات!)",
+            "a": "Abgase",
+            "why": "die Abgase الغازات (العادم!) (die! يُستعمل جمعاً فقط: die Abgase (غازات العادم!).) — Die Abgase sind schlecht für die Umwelt."
+          },
+          {
+            "q": "Wir ___ den Abfall. (نتخلّص!)",
+            "a": "entsorgen",
+            "why": "entsorgen يتخلّص من (النفايات!) (فعل (entsorgt, entsorgte, hat entsorgt) — بلا جمع.) — Wir entsorgen den Abfall."
           }
         ],
         "passingScore": 0.75
@@ -620,6 +710,16 @@
             "q": "Das ___ ist hier. (محطة الطاقة!)",
             "a": "Kraftwerk",
             "why": "das Kraftwerk محطة الطاقة (das! مركّب (Kraft+Werk) محايد (das!) وجمعه die Kraftwerke.) — Das Kraftwerk ist hier."
+          },
+          {
+            "q": "Die ___ sind schlecht für die Umwelt. (الغازات!)",
+            "a": "Abgase",
+            "why": "die Abgase الغازات (العادم!) (die! يُستعمل جمعاً فقط: die Abgase (غازات العادم!).) — Die Abgase sind schlecht für die Umwelt."
+          },
+          {
+            "q": "Wir ___ den Abfall. (نتخلّص!)",
+            "a": "entsorgen",
+            "why": "entsorgen يتخلّص من (النفايات!) (فعل (entsorgt, entsorgte, hat entsorgt) — بلا جمع.) — Wir entsorgen den Abfall."
           }
         ],
         "passingScore": 0.75
@@ -659,6 +759,16 @@
             "q": "Das ___ ist hier. (محطة الطاقة!)",
             "a": "Kraftwerk",
             "why": "das Kraftwerk محطة الطاقة (das! مركّب (Kraft+Werk) محايد (das!) وجمعه die Kraftwerke.) — Das Kraftwerk ist hier."
+          },
+          {
+            "q": "Die ___ sind schlecht für die Umwelt. (الغازات!)",
+            "a": "Abgase",
+            "why": "die Abgase الغازات (العادم!) (die! يُستعمل جمعاً فقط: die Abgase (غازات العادم!).) — Die Abgase sind schlecht für die Umwelt."
+          },
+          {
+            "q": "Wir ___ den Abfall. (نتخلّص!)",
+            "a": "entsorgen",
+            "why": "entsorgen يتخلّص من (النفايات!) (فعل (entsorgt, entsorgte, hat entsorgt) — بلا جمع.) — Wir entsorgen den Abfall."
           }
         ],
         "passingScore": 0.75
@@ -667,8 +777,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Die Umwelt ist wichtig. Nachdem wir den Abfall getrennt hatten, wanderten wir über die Wiese. Die Wanderung war schön. Nachdem wir gepflanzt hatten, gossen wir die Blumen. Wir leben auf der Erde. Wir sparen Energie für das Klima. Nachdem die Blumen gewachsen waren, genossen wir die Ruhe. Wir schützen die Umwelt! Die Umweltverschmutzung ist groß. Das Kraftwerk ist hier.",
-      "ar": "مرحباً! البيئة مهمة. بعد أن فصلنا النفايات، تجوّلنا عبر المرج. الرحلة التنزّهية كانت جميلة. بعد أن زرعنا، سقينا الزهور. نحن نعيش على الأرض. نوفّر الطاقة من أجل المناخ. بعد أن نمت الزهور، استمتعنا بالهدوء. نحن نحمي البيئة! التلوث كبير. محطة الطاقة هنا."
+      "de": "Guten Tag! Die Umwelt ist wichtig. Nachdem wir den Abfall getrennt hatten, wanderten wir über die Wiese. Die Wanderung war schön. Nachdem wir gepflanzt hatten, gossen wir die Blumen. Wir leben auf der Erde. Wir sparen Energie für das Klima. Nachdem die Blumen gewachsen waren, genossen wir die Ruhe. Wir schützen die Umwelt! Die Umweltverschmutzung ist groß. Das Kraftwerk ist hier. Die Abgase sind schlecht für die Umwelt. Wir entsorgen den Abfall.",
+      "ar": "مرحباً! البيئة مهمة. بعد أن فصلنا النفايات، تجوّلنا عبر المرج. الرحلة التنزّهية كانت جميلة. بعد أن زرعنا، سقينا الزهور. نحن نعيش على الأرض. نوفّر الطاقة من أجل المناخ. بعد أن نمت الزهور، استمتعنا بالهدوء. نحن نحمي البيئة! التلوث كبير. محطة الطاقة هنا. الغازات الضارة سيئة للبيئة. نتخلّص من النفايات."
     },
     "srsBundleWordIds": [
       "umwelt",
@@ -686,7 +796,9 @@
       "nachdem",
       "trennen",
       "umweltverschmutzung",
-      "kraftwerk"
+      "kraftwerk",
+      "abgase",
+      "entsorgen"
     ],
     "warningCards": [
       {
@@ -774,7 +886,9 @@
     "word-nachdem",
     "word-trennen",
     "word-umweltverschmutzung",
-    "word-kraftwerk"
+    "word-kraftwerk",
+    "word-abgase",
+    "word-entsorgen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -795,7 +909,9 @@
       "nachdem",
       "trennen",
       "umweltverschmutzung",
-      "kraftwerk"
+      "kraftwerk",
+      "abgase",
+      "entsorgen"
     ]
   }
 }
