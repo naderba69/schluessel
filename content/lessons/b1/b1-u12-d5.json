@@ -62,7 +62,12 @@
       "broschuere",
       "infektion",
       "temperatur",
-      "langeweile"
+      "langeweile",
+      "doktorin",
+      "perfekt",
+      "geehrt",
+      "voellig",
+      "ideal"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -81,7 +86,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Anerkennung ist wichtig und das Niveau B1 ist da! Das Ergebnis ist ausgezeichnet — und das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt, und das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch, und ich habe Langeweile.",
+        "de": "Die Anerkennung ist wichtig und das Niveau B1 ist da! Das Ergebnis ist ausgezeichnet — und das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt, und das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch, und ich habe Langeweile. Heute haben wir fünf neue Wörter: die Doktorin, perfekt, geehrt, völlig und ideal. Die Doktorin ist hier. Das ist perfekt. Der Lehrer ist geehrt. Das ist völlig richtig. Das ist ideal.",
         "ar": "يحكي عن رحلة B1: ثقافة + شهادة + تقييم!"
       },
       "situation": {
@@ -260,6 +265,31 @@
               }
             ],
             "why": "die Infektion العدوى · die Temperatur درجة الحرارة · die Langeweile الملل (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الدكتورة",
+                "de": "die Doktorin"
+              },
+              {
+                "ar": "مثالي (كمال!)",
+                "de": "perfekt"
+              },
+              {
+                "ar": "محترَم (مُكرَّم!)",
+                "de": "geehrt"
+              },
+              {
+                "ar": "تماماً (كلياً!)",
+                "de": "völlig"
+              },
+              {
+                "ar": "مثالي (مثالي!)",
+                "de": "ideal"
+              }
+            ],
+            "why": "die Doktorin الدكتورة · perfekt مثالي (كمال!) · geehrt محترَم (مُكرَّم!) · völlig تماماً (كلياً!) · ideal مثالي (مثالي!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -359,6 +389,31 @@
             "q": "Ich habe ___. (أشعر بالملل!)",
             "a": "Langeweile",
             "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
+          },
+          {
+            "q": "Die ___ ist hier. (الدكتورة!)",
+            "a": "Doktorin",
+            "why": "die Doktorin الدكتورة (die! مؤنثة (die!) وجمعها die Doktorinnen (علامة -nen!).) — Die Doktorin ist hier."
+          },
+          {
+            "q": "Das ist ___. (مثالي!)",
+            "a": "perfekt",
+            "why": "perfekt مثالي (كمال!) (صفة (perfekt) — بلا جمع.) — Das ist perfekt."
+          },
+          {
+            "q": "Der Lehrer ist ___. (محترَم!)",
+            "a": "geehrt",
+            "why": "geehrt محترَم (مُكرَّم!) (صفة (geehrt) — بلا جمع.) — Der Lehrer ist geehrt."
+          },
+          {
+            "q": "Das ist ___ richtig. (تماماً!)",
+            "a": "völlig",
+            "why": "völlig تماماً (كلياً!) (صفة/ظرف (völlig) — بلا جمع.) — Das ist völlig richtig."
+          },
+          {
+            "q": "Das ist ___. (مثالي!)",
+            "a": "ideal",
+            "why": "ideal مثالي (مثالي!) (صفة (ideal) — بلا جمع.) — Das ist ideal."
           }
         ]
       },
@@ -444,6 +499,31 @@
             "q": "~~ich habe der Langeweile~~",
             "a": "Ich habe Langeweile.",
             "why": "haben + نصب بلا أداة: Langeweile (لا der Langeweile!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Doktorin ist hier~~",
+            "a": "Die Doktorin ist hier",
+            "why": "الألمانية: die Doktorin (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist perfektes~~",
+            "a": "Das ist perfekt",
+            "why": "الصفة perfekt تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Lehrer ist geehrtes~~",
+            "a": "Der Lehrer ist geehrt",
+            "why": "الصفة geehrt تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist völliges richtig~~",
+            "a": "Das ist völlig richtig",
+            "why": "الصفة völlig تبقى كما هي قبل الصفة! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist ideales~~",
+            "a": "Das ist ideal",
+            "why": "الصفة ideal تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -493,6 +573,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Infektion · die Temperatur · die Langeweile)",
             "a": "Die Infektion ist schlimm. Die Temperatur ist hoch, und ich habe Langeweile.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Doktorin · perfekt · geehrt · völlig · ideal)",
+            "a": "Heute haben wir fünf neue Wörter: die Doktorin, perfekt, geehrt, völlig und ideal. Die Doktorin ist hier. Das ist perfekt. Der Lehrer ist geehrt. Das ist völlig richtig. Das ist ideal.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -707,6 +792,66 @@
             ],
             "a": "الملل",
             "why": "الصوت يقول «die Langeweile» — معناها «الملل». ركّز!"
+          },
+          {
+            "audioId": "word-doktorin",
+            "speakText": "die Doktorin.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الدكتورة",
+              "مثالي (كمال!)",
+              "محترَم (مُكرَّم!)"
+            ],
+            "a": "الدكتورة",
+            "why": "الصوت يقول «die Doktorin» — معناها «الدكتورة». ركّز!"
+          },
+          {
+            "audioId": "word-perfekt",
+            "speakText": "perfekt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مثالي (كمال!)",
+              "الدكتورة",
+              "محترَم (مُكرَّم!)"
+            ],
+            "a": "مثالي (كمال!)",
+            "why": "الصوت يقول «perfekt» — معناها «مثالي (كمال!)». ركّز!"
+          },
+          {
+            "audioId": "word-geehrt",
+            "speakText": "geehrt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "محترَم (مُكرَّم!)",
+              "الدكتورة",
+              "مثالي (كمال!)"
+            ],
+            "a": "محترَم (مُكرَّم!)",
+            "why": "الصوت يقول «geehrt» — معناها «محترَم (مُكرَّم!)». ركّز!"
+          },
+          {
+            "audioId": "word-voellig",
+            "speakText": "völlig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تماماً (كلياً!)",
+              "الدكتورة",
+              "مثالي (كمال!)"
+            ],
+            "a": "تماماً (كلياً!)",
+            "why": "الصوت يقول «völlig» — معناها «تماماً (كلياً!)». ركّز!"
+          },
+          {
+            "audioId": "word-ideal",
+            "speakText": "ideal.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مثالي (مثالي!)",
+              "الدكتورة",
+              "مثالي (كمال!)"
+            ],
+            "a": "مثالي (مثالي!)",
+            "why": "الصوت يقول «ideal» — معناها «مثالي (مثالي!)». ركّز!"
           }
         ]
       },
@@ -800,6 +945,36 @@
             "speakText": "die Langeweile.",
             "a": "die Langeweile",
             "why": "اكتب ما تسمعه حرفياً: «die Langeweile» تعني «الملل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-doktorin",
+            "speakText": "die Doktorin.",
+            "a": "die Doktorin",
+            "why": "اكتب ما تسمعه حرفياً: «die Doktorin» تعني «الدكتورة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-perfekt",
+            "speakText": "perfekt.",
+            "a": "perfekt",
+            "why": "اكتب ما تسمعه حرفياً: «perfekt» تعني «مثالي (كمال!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geehrt",
+            "speakText": "geehrt.",
+            "a": "geehrt",
+            "why": "اكتب ما تسمعه حرفياً: «geehrt» تعني «محترَم (مُكرَّم!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-voellig",
+            "speakText": "völlig.",
+            "a": "völlig",
+            "why": "اكتب ما تسمعه حرفياً: «völlig» تعني «تماماً (كلياً!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ideal",
+            "speakText": "ideal.",
+            "a": "ideal",
+            "why": "اكتب ما تسمعه حرفياً: «ideal» تعني «مثالي (مثالي!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -888,6 +1063,31 @@
             "q": "Ich habe ___. (أشعر بالملل!)",
             "a": "Langeweile",
             "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
+          },
+          {
+            "q": "Die ___ ist hier. (الدكتورة!)",
+            "a": "Doktorin",
+            "why": "die Doktorin الدكتورة (die! مؤنثة (die!) وجمعها die Doktorinnen (علامة -nen!).) — Die Doktorin ist hier."
+          },
+          {
+            "q": "Das ist ___. (مثالي!)",
+            "a": "perfekt",
+            "why": "perfekt مثالي (كمال!) (صفة (perfekt) — بلا جمع.) — Das ist perfekt."
+          },
+          {
+            "q": "Der Lehrer ist ___. (محترَم!)",
+            "a": "geehrt",
+            "why": "geehrt محترَم (مُكرَّم!) (صفة (geehrt) — بلا جمع.) — Der Lehrer ist geehrt."
+          },
+          {
+            "q": "Das ist ___ richtig. (تماماً!)",
+            "a": "völlig",
+            "why": "völlig تماماً (كلياً!) (صفة/ظرف (völlig) — بلا جمع.) — Das ist völlig richtig."
+          },
+          {
+            "q": "Der Ort ist ___. (مثالي!)",
+            "a": "ideal",
+            "why": "ideal مثالي (مثالي!) (صفة (ideal) — بلا جمع.) — Das ist ideal."
           }
         ]
       },
@@ -966,6 +1166,31 @@
             "q": "Ich habe ___. (أشعر بالملل!)",
             "a": "Langeweile",
             "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
+          },
+          {
+            "q": "Die ___ ist hier. (الدكتورة!)",
+            "a": "Doktorin",
+            "why": "die Doktorin الدكتورة (die! مؤنثة (die!) وجمعها die Doktorinnen (علامة -nen!).) — Die Doktorin ist hier."
+          },
+          {
+            "q": "Das ist ___. (مثالي!)",
+            "a": "perfekt",
+            "why": "perfekt مثالي (كمال!) (صفة (perfekt) — بلا جمع.) — Das ist perfekt."
+          },
+          {
+            "q": "Der Lehrer ist ___. (محترَم!)",
+            "a": "geehrt",
+            "why": "geehrt محترَم (مُكرَّم!) (صفة (geehrt) — بلا جمع.) — Der Lehrer ist geehrt."
+          },
+          {
+            "q": "Das ist ___ richtig. (تماماً!)",
+            "a": "völlig",
+            "why": "völlig تماماً (كلياً!) (صفة/ظرف (völlig) — بلا جمع.) — Das ist völlig richtig."
+          },
+          {
+            "q": "Der Ort ist ___. (مثالي!)",
+            "a": "ideal",
+            "why": "ideal مثالي (مثالي!) (صفة (ideal) — بلا جمع.) — Das ist ideal."
           }
         ]
       },
@@ -1044,6 +1269,31 @@
             "q": "Ich habe ___. (أشعر بالملل!)",
             "a": "Langeweile",
             "why": "die Langeweile الملل (die! تُستعمل عادةً بلا جمع: die Langeweile.) — Ich habe Langeweile."
+          },
+          {
+            "q": "Die ___ ist hier. (الدكتورة!)",
+            "a": "Doktorin",
+            "why": "die Doktorin الدكتورة (die! مؤنثة (die!) وجمعها die Doktorinnen (علامة -nen!).) — Die Doktorin ist hier."
+          },
+          {
+            "q": "Das ist ___. (مثالي!)",
+            "a": "perfekt",
+            "why": "perfekt مثالي (كمال!) (صفة (perfekt) — بلا جمع.) — Das ist perfekt."
+          },
+          {
+            "q": "Der Lehrer ist ___. (محترَم!)",
+            "a": "geehrt",
+            "why": "geehrt محترَم (مُكرَّم!) (صفة (geehrt) — بلا جمع.) — Der Lehrer ist geehrt."
+          },
+          {
+            "q": "Das ist ___ richtig. (تماماً!)",
+            "a": "völlig",
+            "why": "völlig تماماً (كلياً!) (صفة/ظرف (völlig) — بلا جمع.) — Das ist völlig richtig."
+          },
+          {
+            "q": "Der Ort ist ___. (مثالي!)",
+            "a": "ideal",
+            "why": "ideal مثالي (مثالي!) (صفة (ideal) — بلا جمع.) — Das ist ideal."
           }
         ]
       }
@@ -1051,8 +1301,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Anerkennung ist wichtig und die Prüfung ist offiziell. Er weist das Zertifikat nach und der Lehrer benotet die Prüfung. Das Niveau B1 ist da und die Note ist gut. Die Kultur ist bekannt und die Tradition ist international. Die Erfahrung ist wichtig und die Prüfung hat eine Note. Die Anerkennung bekommt man mit dem Zertifikat! Das Ergebnis ist ausgezeichnet. Das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt. Das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch. Ich habe Langeweile.",
-      "ar": "الاعتراف مهم والامتحان رسمي. هو يُثبت الشهادة والمعلّم يُقيّم الامتحان بدرجة. المستوى B1 حاضر والدرجة جيدة. الثقافة معروفة والتقليد دولي. الخبرة مهمة والامتحان له درجة. الاعتراف يُنال بالشهادة! النتيجة ممتازة. هذا مُرضٍ. هذا يحتاج وقتاً. الخبير حاضر. الزيادة تأتي. هذا مستحق. الكتيب جديد. العدوى سيئة. درجة الحرارة مرتفعة. أشعر بالملل."
+      "de": "Die Anerkennung ist wichtig und die Prüfung ist offiziell. Er weist das Zertifikat nach und der Lehrer benotet die Prüfung. Das Niveau B1 ist da und die Note ist gut. Die Kultur ist bekannt und die Tradition ist international. Die Erfahrung ist wichtig und die Prüfung hat eine Note. Die Anerkennung bekommt man mit dem Zertifikat! Das Ergebnis ist ausgezeichnet. Das ist befriedigend. Das benötigt Zeit. Der Experte ist da. Die Erhöhung kommt. Das ist fällig. Die Broschüre ist neu. Die Infektion ist schlimm. Die Temperatur ist hoch. Ich habe Langeweile. Die Doktorin ist hier. Das ist perfekt. Der Lehrer ist geehrt. Das ist völlig richtig. Das ist ideal.",
+      "ar": "الاعتراف مهم والامتحان رسمي. هو يُثبت الشهادة والمعلّم يُقيّم الامتحان بدرجة. المستوى B1 حاضر والدرجة جيدة. الثقافة معروفة والتقليد دولي. الخبرة مهمة والامتحان له درجة. الاعتراف يُنال بالشهادة! النتيجة ممتازة. هذا مُرضٍ. هذا يحتاج وقتاً. الخبير حاضر. الزيادة تأتي. هذا مستحق. الكتيب جديد. العدوى سيئة. درجة الحرارة مرتفعة. أشعر بالملل. الدكتورة هنا. هذا مثالي. الأستاذ محترَم. هذا صحيح تماماً. هذا مثالي."
     },
     "srsBundleWordIds": [
       "anerkennung",
@@ -1067,7 +1317,12 @@
       "broschuere",
       "infektion",
       "temperatur",
-      "langeweile"
+      "langeweile",
+      "doktorin",
+      "perfekt",
+      "geehrt",
+      "voellig",
+      "ideal"
     ],
     "warningCards": [
       {
@@ -1141,7 +1396,12 @@
     "word-broschuere",
     "word-infektion",
     "word-temperatur",
-    "word-langeweile"
+    "word-langeweile",
+    "word-doktorin",
+    "word-perfekt",
+    "word-geehrt",
+    "word-voellig",
+    "word-ideal"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -1159,7 +1419,12 @@
       "broschuere",
       "infektion",
       "temperatur",
-      "langeweile"
+      "langeweile",
+      "doktorin",
+      "perfekt",
+      "geehrt",
+      "voellig",
+      "ideal"
     ]
   }
 }

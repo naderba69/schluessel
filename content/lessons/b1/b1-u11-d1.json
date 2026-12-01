@@ -64,7 +64,10 @@
       "gesellschaft",
       "engagieren",
       "ehrenamtlich",
-      "gemeinschaft"
+      "gemeinschaft",
+      "einfall",
+      "geheimnis",
+      "detail"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Problem — die Strategie ist klar und die Hauptaussage auch!",
+        "de": "Kein Problem — die Strategie ist klar und die Hauptaussage auch! Heute haben wir drei neue Wörter: der Einfall, das Geheimnis und das Detail. Der Einfall ist gut. Das Geheimnis ist groß. Das Detail ist wichtig.",
         "ar": "يقرأ نصاً بالاستراتيجيات الأربع في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "نص! تفحّص! بحث! استنتاج! وتحقّق!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في القراءة!",
+        "كلمات اليوم الثمانية عشرة كلها في القراءة!",
         "المراحل الأربع: überfliegen ← gezielt ← Kontext ← Vermutung!",
         "الانفصال والقوة: fliegt … über! hat überflogen! erschließt erschloss!",
         "المجتمع: sich engagieren FÜR! ehrenamtlich!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Bilanz = «الحصيلة» · das Fazit = «الخلاصة» · die Genauigkeit = «الدقّة»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الفكرة (الإلهام!)",
+                "de": "der Einfall"
+              },
+              {
+                "ar": "السر",
+                "de": "das Geheimnis"
+              },
+              {
+                "ar": "التفصيلة",
+                "de": "das Detail"
+              }
+            ],
+            "why": "der Einfall الفكرة (الإلهام!) · das Geheimnis السر · das Detail التفصيلة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Das ___ ist klar.",
             "a": "Fazit",
             "why": "الكلمة الناقصة «Fazit» تعني «الخلاصة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist gut. (الفكرة!)",
+            "a": "Einfall",
+            "why": "der Einfall الفكرة (الإلهام!) (der! مذكّر (der!) وجمعه die Einfälle (umlaut + علامة -e!).) — Der Einfall ist gut."
+          },
+          {
+            "q": "Das ___ ist groß. (السر!)",
+            "a": "Geheimnis",
+            "why": "das Geheimnis السر (das! محايد (das!) وجمعه die Geheimnisse (علامة -e!).) — Das Geheimnis ist groß."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التفصيلة!)",
+            "a": "Detail",
+            "why": "das Detail التفصيلة (das! محايد (das!) وجمعه die Details (علامة -s!).) — Das Detail ist wichtig."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Das fazit ist klar.~~",
             "a": "Das Fazit ist klar.",
             "why": "الخطأ في «fazit»! الصواب «Fazit» — راجع القاعدة (الخلاصة)."
+          },
+          {
+            "q": "~~der Einfall ist gut~~",
+            "a": "Der Einfall ist gut",
+            "why": "الألمانية: der Einfall (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Geheimnis ist groß~~",
+            "a": "Das Geheimnis ist groß",
+            "why": "الألمانية: das Geheimnis (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Detail ist wichtig~~",
+            "a": "Das Detail ist wichtig",
+            "why": "الألمانية: das Detail (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «das Fazit» («الخلاصة») ثم تحدّث بها.",
             "a": "Das Fazit ist klar.",
             "why": "استعمل «das Fazit» («الخلاصة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Einfall · das Geheimnis · das Detail)",
+            "a": "Heute haben wir drei neue Wörter: der Einfall, das Geheimnis und das Detail. Der Einfall ist gut. Das Geheimnis ist groß. Das Detail ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Gute Strategie. Ich probiere es!",
             "why": "«يوسف» في الحوار: إغلاق عملي"
+          },
+          {
+            "audioId": "word-einfall",
+            "speakText": "der Einfall.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الفكرة (الإلهام!)",
+              "السر",
+              "التفصيلة"
+            ],
+            "a": "الفكرة (الإلهام!)",
+            "why": "الصوت يقول «der Einfall» — معناها «الفكرة (الإلهام!)». ركّز!"
+          },
+          {
+            "audioId": "word-geheimnis",
+            "speakText": "das Geheimnis.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السر",
+              "الفكرة (الإلهام!)",
+              "التفصيلة"
+            ],
+            "a": "السر",
+            "why": "الصوت يقول «das Geheimnis» — معناها «السر». ركّز!"
+          },
+          {
+            "audioId": "word-detail",
+            "speakText": "das Detail.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التفصيلة",
+              "الفكرة (الإلهام!)",
+              "السر"
+            ],
+            "a": "التفصيلة",
+            "why": "الصوت يقول «das Detail» — معناها «التفصيلة». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "das Fazit.",
             "a": "das Fazit",
             "why": "اكتب ما تسمعه حرفياً: «das Fazit» تعني «الخلاصة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einfall",
+            "speakText": "der Einfall.",
+            "a": "der Einfall",
+            "why": "اكتب ما تسمعه حرفياً: «der Einfall» تعني «الفكرة (الإلهام!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geheimnis",
+            "speakText": "das Geheimnis.",
+            "a": "das Geheimnis",
+            "why": "اكتب ما تسمعه حرفياً: «das Geheimnis» تعني «السر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-detail",
+            "speakText": "das Detail.",
+            "a": "das Detail",
+            "why": "اكتب ما تسمعه حرفياً: «das Detail» تعني «التفصيلة». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«يتفحّص (بسرعة)»؟",
             "a": "überfliegen"
+          },
+          {
+            "q": "Der ___ ist gut. (الفكرة!)",
+            "a": "Einfall",
+            "why": "der Einfall الفكرة (الإلهام!) (der! مذكّر (der!) وجمعه die Einfälle (umlaut + علامة -e!).) — Der Einfall ist gut."
+          },
+          {
+            "q": "Das ___ ist groß. (السر!)",
+            "a": "Geheimnis",
+            "why": "das Geheimnis السر (das! محايد (das!) وجمعه die Geheimnisse (علامة -e!).) — Das Geheimnis ist groß."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التفصيلة!)",
+            "a": "Detail",
+            "why": "das Detail التفصيلة (das! محايد (das!) وجمعه die Details (علامة -s!).) — Das Detail ist wichtig."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«يتفحّص (بسرعة)»؟",
             "a": "überfliegen"
+          },
+          {
+            "q": "Der ___ ist gut. (الفكرة!)",
+            "a": "Einfall",
+            "why": "der Einfall الفكرة (الإلهام!) (der! مذكّر (der!) وجمعه die Einfälle (umlaut + علامة -e!).) — Der Einfall ist gut."
+          },
+          {
+            "q": "Das ___ ist groß. (السر!)",
+            "a": "Geheimnis",
+            "why": "das Geheimnis السر (das! محايد (das!) وجمعه die Geheimnisse (علامة -e!).) — Das Geheimnis ist groß."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التفصيلة!)",
+            "a": "Detail",
+            "why": "das Detail التفصيلة (das! محايد (das!) وجمعه die Details (علامة -s!).) — Das Detail ist wichtig."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«يتفحّص (بسرعة)»؟",
             "a": "überfliegen"
+          },
+          {
+            "q": "Der ___ ist gut. (الفكرة!)",
+            "a": "Einfall",
+            "why": "der Einfall الفكرة (الإلهام!) (der! مذكّر (der!) وجمعه die Einfälle (umlaut + علامة -e!).) — Der Einfall ist gut."
+          },
+          {
+            "q": "Das ___ ist groß. (السر!)",
+            "a": "Geheimnis",
+            "why": "das Geheimnis السر (das! محايد (das!) وجمعه die Geheimnisse (علامة -e!).) — Das Geheimnis ist groß."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التفصيلة!)",
+            "a": "Detail",
+            "why": "das Detail التفصيلة (das! محايد (das!) وجمعه die Details (علامة -s!).) — Das Detail ist wichtig."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Strategie ist klar: Er fliegt den Text über. Die Hauptaussage ist wichtig und der Schlüsselbegriff auch. Er sucht gezielt und der Kontext hilft. Er erschließt die Bedeutung und die Vermutung ist klar. Der Absatz ist kurz und die Fragestellung ist deutlich. Die Gesellschaft ist wichtig und die Gemeinschaft ist stark. Er engagiert sich für die Gemeinschaft und die Arbeit ist ehrenamtlich!",
-      "ar": "الاستراتيجية واضحة: يفحص النص سريعاً. الرسالة الرئيسية مهمّة والمصطلح المفتاحي أيضاً. يبحث موجَّهاً والسياق يُعين. يستنتج المعنى والافتراض واضح. الفقرة قصيرة وطريقة طرح السؤال واضحة. المجتمع مهمّ والجماعة قويّة. يتطوّع للمجتمع والعمل تطوّعي!"
+      "de": "Die Strategie ist klar: Er fliegt den Text über. Die Hauptaussage ist wichtig und der Schlüsselbegriff auch. Er sucht gezielt und der Kontext hilft. Er erschließt die Bedeutung und die Vermutung ist klar. Der Absatz ist kurz und die Fragestellung ist deutlich. Die Gesellschaft ist wichtig und die Gemeinschaft ist stark. Er engagiert sich für die Gemeinschaft und die Arbeit ist ehrenamtlich! Der Einfall ist gut. Das Geheimnis ist groß. Das Detail ist wichtig.",
+      "ar": "الاستراتيجية واضحة: يفحص النص سريعاً. الرسالة الرئيسية مهمّة والمصطلح المفتاحي أيضاً. يبحث موجَّهاً والسياق يُعين. يستنتج المعنى والافتراض واضح. الفقرة قصيرة وطريقة طرح السؤال واضحة. المجتمع مهمّ والجماعة قويّة. يتطوّع للمجتمع والعمل تطوّعي! الفكرة جيدة. السر كبير. التفصيلة مهمة."
     },
     "srsBundleWordIds": [
       "strategie",
@@ -566,7 +720,10 @@
       "gesellschaft",
       "engagieren",
       "ehrenamtlich",
-      "gemeinschaft"
+      "gemeinschaft",
+      "einfall",
+      "geheimnis",
+      "detail"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-gesellschaft",
     "word-engagieren",
     "word-ehrenamtlich",
-    "word-gemeinschaft"
+    "word-gemeinschaft",
+    "word-einfall",
+    "word-geheimnis",
+    "word-detail"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "gesellschaft",
       "engagieren",
       "ehrenamtlich",
-      "gemeinschaft"
+      "gemeinschaft",
+      "einfall",
+      "geheimnis",
+      "detail"
     ]
   }
 }

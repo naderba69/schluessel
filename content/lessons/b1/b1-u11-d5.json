@@ -64,7 +64,10 @@
       "praezise",
       "beeindrucken",
       "faszinieren",
-      "vertiefen"
+      "vertiefen",
+      "ueblich",
+      "symbol",
+      "umgekehrt"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Antwort ist verständlich und der Schwerpunkt ist klar!",
+        "de": "Die Antwort ist verständlich und der Schwerpunkt ist klar! Heute haben wir drei neue Wörter: üblich, das Symbol und umgekehrt. Das ist üblich. Das Symbol ist wichtig. Das ist umgekehrt.",
         "ar": "يجيب عن ٦ أسئلة حول هوايته بإجابات مفهومة!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "ستة أسئلة! ستة إجابات! محور واحد! (جولة الأسئلة!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الإجابات!",
+        "كلمات اليوم الثمانية عشرة كلها في الإجابات!",
         "الركان: Frage ← Antwort ← Beispiel!",
         "المرتبة الثانية بعد الظرف: Beispielsweise LIEST er!",
         "الأفعال الثلاثة ضعيفة (hat beeindruckt/fasziniert/vertieft!)"
@@ -206,6 +209,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: der Roman = «الرواية» · der Hauptteil = «الجزء الرئيسي» · der Entwurf = «المسودة»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "متعارَف (معتاد!)",
+                "de": "üblich"
+              },
+              {
+                "ar": "الرمز",
+                "de": "das Symbol"
+              },
+              {
+                "ar": "بالعكس (معكوس!)",
+                "de": "umgekehrt"
+              }
+            ],
+            "why": "üblich متعارَف (معتاد!) · das Symbol الرمز · umgekehrt بالعكس (معكوس!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -255,6 +275,21 @@
             "q": "Das ___ ist wichtig.",
             "a": "Ehrenamt",
             "why": "الكلمة الناقصة «Ehrenamt» تعني «العمل التطوعي» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist ___. (متعارَف!)",
+            "a": "üblich",
+            "why": "üblich متعارَف (معتاد!) (صفة (üblich) — بلا جمع.) — Das ist üblich."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الرمز!)",
+            "a": "Symbol",
+            "why": "das Symbol الرمز (das! محايد (das!) وجمعه die Symbole (علامة -e!).) — Das Symbol ist wichtig."
+          },
+          {
+            "q": "Das ist ___. (بالعكس!)",
+            "a": "umgekehrt",
+            "why": "umgekehrt بالعكس (معكوس!) (صفة/ظرف (umgekehrt) — بلا جمع.) — Das ist umgekehrt."
           }
         ]
       },
@@ -294,6 +329,21 @@
             "q": "~~Das ehrenamt ist wichtig.~~",
             "a": "Das Ehrenamt ist wichtig.",
             "why": "الخطأ في «ehrenamt»! الصواب «Ehrenamt» — راجع القاعدة (العمل التطوعي)."
+          },
+          {
+            "q": "~~Das ist übliches~~",
+            "a": "Das ist üblich",
+            "why": "الصفة üblich تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Symbol ist wichtig~~",
+            "a": "Das Symbol ist wichtig",
+            "why": "الألمانية: das Symbol (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist umgekehrtes~~",
+            "a": "Das ist umgekehrt",
+            "why": "الصفة umgekehrt تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -333,6 +383,11 @@
             "q": "كوّن جملة فيها «das Ehrenamt» («العمل التطوعي») ثم تحدّث بها.",
             "a": "Das Ehrenamt ist wichtig.",
             "why": "استعمل «das Ehrenamt» («العمل التطوعي») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: üblich · das Symbol · umgekehrt)",
+            "a": "Heute haben wir drei neue Wörter: üblich, das Symbol und umgekehrt. Das ist üblich. Das Symbol ist wichtig. Das ist umgekehrt.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -426,6 +481,42 @@
             ],
             "a": "Ich mache das im nächsten Gespräch.",
             "why": "«يوسف» في الحوار: عزم"
+          },
+          {
+            "audioId": "word-ueblich",
+            "speakText": "üblich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "متعارَف (معتاد!)",
+              "الرمز",
+              "بالعكس (معكوس!)"
+            ],
+            "a": "متعارَف (معتاد!)",
+            "why": "الصوت يقول «üblich» — معناها «متعارَف (معتاد!)». ركّز!"
+          },
+          {
+            "audioId": "word-symbol",
+            "speakText": "das Symbol.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرمز",
+              "متعارَف (معتاد!)",
+              "بالعكس (معكوس!)"
+            ],
+            "a": "الرمز",
+            "why": "الصوت يقول «das Symbol» — معناها «الرمز». ركّز!"
+          },
+          {
+            "audioId": "word-umgekehrt",
+            "speakText": "umgekehrt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "بالعكس (معكوس!)",
+              "متعارَف (معتاد!)",
+              "الرمز"
+            ],
+            "a": "بالعكس (معكوس!)",
+            "why": "الصوت يقول «umgekehrt» — معناها «بالعكس (معكوس!)». ركّز!"
           }
         ]
       },
@@ -459,6 +550,24 @@
             "speakText": "das Ehrenamt.",
             "a": "das Ehrenamt",
             "why": "اكتب ما تسمعه حرفياً: «das Ehrenamt» تعني «العمل التطوعي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ueblich",
+            "speakText": "üblich.",
+            "a": "üblich",
+            "why": "اكتب ما تسمعه حرفياً: «üblich» تعني «متعارَف (معتاد!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-symbol",
+            "speakText": "das Symbol.",
+            "a": "das Symbol",
+            "why": "اكتب ما تسمعه حرفياً: «das Symbol» تعني «الرمز». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-umgekehrt",
+            "speakText": "umgekehrt.",
+            "a": "umgekehrt",
+            "why": "اكتب ما تسمعه حرفياً: «umgekehrt» تعني «بالعكس (معكوس!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -497,6 +606,21 @@
           {
             "q": "«على سبيل المثال»؟",
             "a": "beispielsweise"
+          },
+          {
+            "q": "Das ist ___. (متعارَف!)",
+            "a": "üblich",
+            "why": "üblich متعارَف (معتاد!) (صفة (üblich) — بلا جمع.) — Das ist üblich."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الرمز!)",
+            "a": "Symbol",
+            "why": "das Symbol الرمز (das! محايد (das!) وجمعه die Symbole (علامة -e!).) — Das Symbol ist wichtig."
+          },
+          {
+            "q": "Das ist ___. (بالعكس!)",
+            "a": "umgekehrt",
+            "why": "umgekehrt بالعكس (معكوس!) (صفة/ظرف (umgekehrt) — بلا جمع.) — Das ist umgekehrt."
           }
         ]
       },
@@ -525,6 +649,21 @@
           {
             "q": "«محور التركيز»؟",
             "a": "der Schwerpunkt"
+          },
+          {
+            "q": "Das ist ___. (متعارَف!)",
+            "a": "üblich",
+            "why": "üblich متعارَف (معتاد!) (صفة (üblich) — بلا جمع.) — Das ist üblich."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الرمز!)",
+            "a": "Symbol",
+            "why": "das Symbol الرمز (das! محايد (das!) وجمعه die Symbole (علامة -e!).) — Das Symbol ist wichtig."
+          },
+          {
+            "q": "Das ist ___. (بالعكس!)",
+            "a": "umgekehrt",
+            "why": "umgekehrt بالعكس (معكوس!) (صفة/ظرف (umgekehrt) — بلا جمع.) — Das ist umgekehrt."
           }
         ]
       },
@@ -553,6 +692,21 @@
           {
             "q": "«محور التركيز»؟",
             "a": "der Schwerpunkt"
+          },
+          {
+            "q": "Das ist ___. (متعارَف!)",
+            "a": "üblich",
+            "why": "üblich متعارَف (معتاد!) (صفة (üblich) — بلا جمع.) — Das ist üblich."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الرمز!)",
+            "a": "Symbol",
+            "why": "das Symbol الرمز (das! محايد (das!) وجمعه die Symbole (علامة -e!).) — Das Symbol ist wichtig."
+          },
+          {
+            "q": "Das ist ___. (بالعكس!)",
+            "a": "umgekehrt",
+            "why": "umgekehrt بالعكس (معكوس!) (صفة/ظرف (umgekehrt) — بلا جمع.) — Das ist umgekehrt."
           }
         ]
       }
@@ -560,8 +714,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Sichtweise ist wichtig und der Schwerpunkt ist klar. Die Wertschätzung ist groß und die Antwort ist verständlich. Er antwortet ausführlich und beispielsweise liest er Romane. Er ist gespannt und geduldig und aufmerksam. Der Tipp ist hilfreich und selbstverständlich hilft er. Er antwortet präzise. Die Frage beeindruckt ihn und das Hobby fasziniert ihn. Er vertieft die Antwort!",
-      "ar": "زاوية النظر مهمة ومحور التركيز واضح. التقدير كبير والإجابة مفهومة. هو يجيب بالتفصيل وعلى سبيل المثال يقرأ الروايات. هو متشوّق وصبور ومنتبه. النصيحة نافعة وبالتأكيد هو يساعد. يجيب بدقة. السؤال يُبهره والهواية تجذبه بشدة. هو يُعمّق الإجابة!"
+      "de": "Die Sichtweise ist wichtig und der Schwerpunkt ist klar. Die Wertschätzung ist groß und die Antwort ist verständlich. Er antwortet ausführlich und beispielsweise liest er Romane. Er ist gespannt und geduldig und aufmerksam. Der Tipp ist hilfreich und selbstverständlich hilft er. Er antwortet präzise. Die Frage beeindruckt ihn und das Hobby fasziniert ihn. Er vertieft die Antwort! Das ist üblich. Das Symbol ist wichtig. Das ist umgekehrt.",
+      "ar": "زاوية النظر مهمة ومحور التركيز واضح. التقدير كبير والإجابة مفهومة. هو يجيب بالتفصيل وعلى سبيل المثال يقرأ الروايات. هو متشوّق وصبور ومنتبه. النصيحة نافعة وبالتأكيد هو يساعد. يجيب بدقة. السؤال يُبهره والهواية تجذبه بشدة. هو يُعمّق الإجابة! هذا متعارَف عليه. الرمز مهم. هذا بالعكس."
     },
     "srsBundleWordIds": [
       "sichtweise",
@@ -578,7 +732,10 @@
       "praezise",
       "beeindrucken",
       "faszinieren",
-      "vertiefen"
+      "vertiefen",
+      "ueblich",
+      "symbol",
+      "umgekehrt"
     ],
     "warningCards": [
       {
@@ -665,7 +822,10 @@
     "word-praezise",
     "word-beeindrucken",
     "word-faszinieren",
-    "word-vertiefen"
+    "word-vertiefen",
+    "word-ueblich",
+    "word-symbol",
+    "word-umgekehrt"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -685,7 +845,10 @@
       "praezise",
       "beeindrucken",
       "faszinieren",
-      "vertiefen"
+      "vertiefen",
+      "ueblich",
+      "symbol",
+      "umgekehrt"
     ]
   }
 }

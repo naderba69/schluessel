@@ -64,7 +64,10 @@
       "begeisterung",
       "ausleihen",
       "unterhaltsam",
-      "beruehrend"
+      "beruehrend",
+      "schriftsteller",
+      "verlag",
+      "buchhandlung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Problem — der Roman ist spannend und die Begeisterung ist groß!",
+        "de": "Kein Problem — der Roman ist spannend und die Begeisterung ist groß! Heute haben wir drei neue Wörter: der Schriftsteller, der Verlag und die Buchhandlung. Der Schriftsteller schreibt ein Buch. Der Verlag ist wichtig. Die Buchhandlung ist hier.",
         "ar": "يصف كتاباً قرأه في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "رواية! فصل! حبكة! (القراءة الممتدة!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الوصف!",
+        "كلمات اليوم الثمانية عشرة كلها في الوصف!",
         "البناء: Roman ← Kapitel ← Handlung ← Atmosphäre!",
         "الصفات مراتب: spannend! unterhaltsam! berührend!",
         "الانفصال والقوة: leiht … aus! hat ausgeliehen! erfand erfunden!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Strategie = «الاستراتيجية» · der Kontext = «السياق» · der Absatz = «الفقرة (في النص)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الكاتب (المؤلف!)",
+                "de": "der Schriftsteller"
+              },
+              {
+                "ar": "دار النشر",
+                "de": "der Verlag"
+              },
+              {
+                "ar": "مكتبة (لبيع الكتب!)",
+                "de": "die Buchhandlung"
+              }
+            ],
+            "why": "der Schriftsteller الكاتب (المؤلف!) · der Verlag دار النشر · die Buchhandlung مكتبة (لبيع الكتب!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Die Arbeit ist ___.",
             "a": "ehrenamtlich",
             "why": "الكلمة الناقصة «ehrenamtlich» تعني «تطوّعي (بلا أجر)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ schreibt ein Buch. (الكاتب!)",
+            "a": "Schriftsteller",
+            "why": "der Schriftsteller الكاتب (المؤلف!) (der! مذكّر (der!) وجمعه die Schriftsteller (علامة «-» = مطابق!) — والمؤنث die Schriftstellerin.) — Der Schriftsteller schreibt ein Buch."
+          },
+          {
+            "q": "Der ___ ist wichtig. (دار النشر!)",
+            "a": "Verlag",
+            "why": "der Verlag دار النشر (der! مذكّر (der!) وجمعه die Verlage (علامة -e!).) — Der Verlag ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hier. (المكتبة!)",
+            "a": "Buchhandlung",
+            "why": "die Buchhandlung مكتبة (لبيع الكتب!) (die! مؤنثة (die! -ung!) وجمعها die Buchhandlungen (علامة -n!).) — Die Buchhandlung ist hier."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Die Arbeit ist Ehrenamtlich.~~",
             "a": "Die Arbeit ist ehrenamtlich.",
             "why": "الخطأ في «Ehrenamtlich»! الصواب «ehrenamtlich» — راجع القاعدة (تطوّعي (بلا أجر))."
+          },
+          {
+            "q": "~~der Schriftsteller schreibt ein Buch~~",
+            "a": "Der Schriftsteller schreibt ein Buch",
+            "why": "الألمانية: der Schriftsteller (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Verlag ist wichtig~~",
+            "a": "Der Verlag ist wichtig",
+            "why": "الألمانية: der Verlag (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Buchhandlung ist hier~~",
+            "a": "Die Buchhandlung ist hier",
+            "why": "الألمانية: die Buchhandlung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «ehrenamtlich» («تطوّعي (بلا أجر)») ثم تحدّث بها.",
             "a": "Die Arbeit ist ehrenamtlich.",
             "why": "استعمل «ehrenamtlich» («تطوّعي (بلا أجر)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Schriftsteller · der Verlag · die Buchhandlung)",
+            "a": "Heute haben wir drei neue Wörter: der Schriftsteller, der Verlag und die Buchhandlung. Der Schriftsteller schreibt ein Buch. Der Verlag ist wichtig. Die Buchhandlung ist hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Danke! Ich lese das erste Kapitel heute.",
             "why": "«يوسف» في الحوار: امتنان"
+          },
+          {
+            "audioId": "word-schriftsteller",
+            "speakText": "der Schriftsteller.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكاتب (المؤلف!)",
+              "دار النشر",
+              "مكتبة (لبيع الكتب!)"
+            ],
+            "a": "الكاتب (المؤلف!)",
+            "why": "الصوت يقول «der Schriftsteller» — معناها «الكاتب (المؤلف!)». ركّز!"
+          },
+          {
+            "audioId": "word-verlag",
+            "speakText": "der Verlag.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "دار النشر",
+              "الكاتب (المؤلف!)",
+              "مكتبة (لبيع الكتب!)"
+            ],
+            "a": "دار النشر",
+            "why": "الصوت يقول «der Verlag» — معناها «دار النشر». ركّز!"
+          },
+          {
+            "audioId": "word-buchhandlung",
+            "speakText": "die Buchhandlung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مكتبة (لبيع الكتب!)",
+              "الكاتب (المؤلف!)",
+              "دار النشر"
+            ],
+            "a": "مكتبة (لبيع الكتب!)",
+            "why": "الصوت يقول «die Buchhandlung» — معناها «مكتبة (لبيع الكتب!)». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "ehrenamtlich.",
             "a": "ehrenamtlich",
             "why": "اكتب ما تسمعه حرفياً: «ehrenamtlich» تعني «تطوّعي (بلا أجر)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schriftsteller",
+            "speakText": "der Schriftsteller.",
+            "a": "der Schriftsteller",
+            "why": "اكتب ما تسمعه حرفياً: «der Schriftsteller» تعني «الكاتب (المؤلف!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verlag",
+            "speakText": "der Verlag.",
+            "a": "der Verlag",
+            "why": "اكتب ما تسمعه حرفياً: «der Verlag» تعني «دار النشر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-buchhandlung",
+            "speakText": "die Buchhandlung.",
+            "a": "die Buchhandlung",
+            "why": "اكتب ما تسمعه حرفياً: «die Buchhandlung» تعني «مكتبة (لبيع الكتب!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«الرواية»؟",
             "a": "der Roman"
+          },
+          {
+            "q": "Der ___ schreibt ein Buch. (الكاتب!)",
+            "a": "Schriftsteller",
+            "why": "der Schriftsteller الكاتب (المؤلف!) (der! مذكّر (der!) وجمعه die Schriftsteller (علامة «-» = مطابق!) — والمؤنث die Schriftstellerin.) — Der Schriftsteller schreibt ein Buch."
+          },
+          {
+            "q": "Der ___ ist wichtig. (دار النشر!)",
+            "a": "Verlag",
+            "why": "der Verlag دار النشر (der! مذكّر (der!) وجمعه die Verlage (علامة -e!).) — Der Verlag ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hier. (المكتبة!)",
+            "a": "Buchhandlung",
+            "why": "die Buchhandlung مكتبة (لبيع الكتب!) (die! مؤنثة (die! -ung!) وجمعها die Buchhandlungen (علامة -n!).) — Die Buchhandlung ist hier."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«الرواية»؟",
             "a": "der Roman"
+          },
+          {
+            "q": "Der ___ schreibt ein Buch. (الكاتب!)",
+            "a": "Schriftsteller",
+            "why": "der Schriftsteller الكاتب (المؤلف!) (der! مذكّر (der!) وجمعه die Schriftsteller (علامة «-» = مطابق!) — والمؤنث die Schriftstellerin.) — Der Schriftsteller schreibt ein Buch."
+          },
+          {
+            "q": "Der ___ ist wichtig. (دار النشر!)",
+            "a": "Verlag",
+            "why": "der Verlag دار النشر (der! مذكّر (der!) وجمعه die Verlage (علامة -e!).) — Der Verlag ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hier. (المكتبة!)",
+            "a": "Buchhandlung",
+            "why": "die Buchhandlung مكتبة (لبيع الكتب!) (die! مؤنثة (die! -ung!) وجمعها die Buchhandlungen (علامة -n!).) — Die Buchhandlung ist hier."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«الرواية»؟",
             "a": "der Roman"
+          },
+          {
+            "q": "Der ___ schreibt ein Buch. (الكاتب!)",
+            "a": "Schriftsteller",
+            "why": "der Schriftsteller الكاتب (المؤلف!) (der! مذكّر (der!) وجمعه die Schriftsteller (علامة «-» = مطابق!) — والمؤنث die Schriftstellerin.) — Der Schriftsteller schreibt ein Buch."
+          },
+          {
+            "q": "Der ___ ist wichtig. (دار النشر!)",
+            "a": "Verlag",
+            "why": "der Verlag دار النشر (der! مذكّر (der!) وجمعه die Verlage (علامة -e!).) — Der Verlag ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hier. (المكتبة!)",
+            "a": "Buchhandlung",
+            "why": "die Buchhandlung مكتبة (لبيع الكتب!) (die! مؤنثة (die! -ung!) وجمعها die Buchhandlungen (علامة -n!).) — Die Buchhandlung ist hier."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Roman ist spannend und die Handlung ist klar. Das Kapitel ist lang und die Atmosphäre ist gut. Das Märchen ist schön und die Spannung ist groß. Er erfindet die Geschichte und die Erfindung ist wichtig. Der Genuss ist groß und er ist neugierig. Das Buch begeistert ihn und die Begeisterung ist groß. Er leiht das Buch aus. Das Buch ist unterhaltsam und die Geschichte ist berührend!",
-      "ar": "الرواية مثيرة والحبكة واضحة. الفصل طويل والأجواء جيّدة. الحكاية جميلة والإثارة كبيرة. يبتكر القصة والاختراع مهمّ. المتعة كبيرة وهو فضولي. الكتاب يُلهِمه والحماس كبير. يستعير الكتاب. الكتاب ممتع والقصة مؤثّرة!"
+      "de": "Der Roman ist spannend und die Handlung ist klar. Das Kapitel ist lang und die Atmosphäre ist gut. Das Märchen ist schön und die Spannung ist groß. Er erfindet die Geschichte und die Erfindung ist wichtig. Der Genuss ist groß und er ist neugierig. Das Buch begeistert ihn und die Begeisterung ist groß. Er leiht das Buch aus. Das Buch ist unterhaltsam und die Geschichte ist berührend! Der Schriftsteller schreibt ein Buch. Der Verlag ist wichtig. Die Buchhandlung ist hier.",
+      "ar": "الرواية مثيرة والحبكة واضحة. الفصل طويل والأجواء جيّدة. الحكاية جميلة والإثارة كبيرة. يبتكر القصة والاختراع مهمّ. المتعة كبيرة وهو فضولي. الكتاب يُلهِمه والحماس كبير. يستعير الكتاب. الكتاب ممتع والقصة مؤثّرة! الكاتب يكتب كتاباً. دار النشر مهمة. المكتبة هنا."
     },
     "srsBundleWordIds": [
       "roman",
@@ -566,7 +720,10 @@
       "begeisterung",
       "ausleihen",
       "unterhaltsam",
-      "beruehrend"
+      "beruehrend",
+      "schriftsteller",
+      "verlag",
+      "buchhandlung"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-begeisterung",
     "word-ausleihen",
     "word-unterhaltsam",
-    "word-beruehrend"
+    "word-beruehrend",
+    "word-schriftsteller",
+    "word-verlag",
+    "word-buchhandlung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "begeisterung",
       "ausleihen",
       "unterhaltsam",
-      "beruehrend"
+      "beruehrend",
+      "schriftsteller",
+      "verlag",
+      "buchhandlung"
     ]
   }
 }

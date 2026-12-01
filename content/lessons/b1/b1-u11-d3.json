@@ -64,7 +64,10 @@
       "haeufig",
       "aufmerksamkeit",
       "erwaehnen",
-      "gestalten"
+      "gestalten",
+      "held",
+      "heldin",
+      "mutig"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Hauptteil ist wichtig und die Aufmerksamkeit der Zuhörer ist groß!",
+        "de": "Der Hauptteil ist wichtig und die Aufmerksamkeit der Zuhörer ist groß! Heute haben wir drei neue Wörter: der Held, die Heldin und mutig. Der Held ist mutig. Die Heldin ist mutig. Das Kind ist mutig.",
         "ar": "يُقدّم عرضاً قصيراً (٢–٣ دقائق) عن هوايته!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "موضوع واحد! ثلاثة أجزاء! دقيقتان! (العرض الأول!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في العرض!",
+        "كلمات اليوم الثمانية عشرة كلها في العرض!",
         "الأقسام الثلاثة: Einleitung ← Hauptteil ← Schluss!",
         "الظرف في الصدر والفعل ثانياً: Hauptsächlich LIEST er!",
         "vorführen منفصل (führt … vor!) وerwähnen ضعيف (hat erwähnt!)"
@@ -206,6 +209,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Strategie = «الاستراتيجية» · der Roman = «الرواية» · das Kapitel = «الفصل (في الكتاب)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "البطل",
+                "de": "der Held"
+              },
+              {
+                "ar": "البطلة",
+                "de": "die Heldin"
+              },
+              {
+                "ar": "شجاع",
+                "de": "mutig"
+              }
+            ],
+            "why": "der Held البطل · die Heldin البطلة · mutig شجاع (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -255,6 +275,21 @@
             "q": "Das Buch ist ___.",
             "a": "unterhaltsam",
             "why": "الكلمة الناقصة «unterhaltsam» تعني «ممتع» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist mutig. (البطل!)",
+            "a": "Held",
+            "why": "der Held البطل (der! مذكّر (der!) وجمعه die Helden (علامة -en! — n-Deklination!) — والمؤنث die Heldin.) — Der Held ist mutig."
+          },
+          {
+            "q": "Die ___ ist mutig. (البطلة!)",
+            "a": "Heldin",
+            "why": "die Heldin البطلة (die! مؤنثة (die!) وجمعها die Heldinnen (علامة -nen!).) — Die Heldin ist mutig."
+          },
+          {
+            "q": "Das Kind ist ___. (شجاع!)",
+            "a": "mutig",
+            "why": "mutig شجاع (صفة (mutig) — بلا جمع.) — Das Kind ist mutig."
           }
         ]
       },
@@ -294,6 +329,21 @@
             "q": "~~Das Buch ist Unterhaltsam.~~",
             "a": "Das Buch ist unterhaltsam.",
             "why": "الخطأ في «Unterhaltsam»! الصواب «unterhaltsam» — راجع القاعدة (ممتع)."
+          },
+          {
+            "q": "~~der Held ist mutig~~",
+            "a": "Der Held ist mutig",
+            "why": "الألمانية: der Held (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Heldin ist mutig~~",
+            "a": "Die Heldin ist mutig",
+            "why": "الألمانية: die Heldin (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Kind ist mutiges~~",
+            "a": "Das Kind ist mutig",
+            "why": "الصفة mutig تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -333,6 +383,11 @@
             "q": "كوّن جملة فيها «unterhaltsam» («ممتع») ثم تحدّث بها.",
             "a": "Das Buch ist unterhaltsam.",
             "why": "استعمل «unterhaltsam» («ممتع») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Held · die Heldin · mutig)",
+            "a": "Heute haben wir drei neue Wörter: der Held, die Heldin und mutig. Der Held ist mutig. Die Heldin ist mutig. Das Kind ist mutig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -426,6 +481,42 @@
             ],
             "a": "Sehr klar! Das war gut gemacht.",
             "why": "«لينا» في الحوار: تعزيز"
+          },
+          {
+            "audioId": "word-held",
+            "speakText": "der Held.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البطل",
+              "البطلة",
+              "شجاع"
+            ],
+            "a": "البطل",
+            "why": "الصوت يقول «der Held» — معناها «البطل». ركّز!"
+          },
+          {
+            "audioId": "word-heldin",
+            "speakText": "die Heldin.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البطلة",
+              "البطل",
+              "شجاع"
+            ],
+            "a": "البطلة",
+            "why": "الصوت يقول «die Heldin» — معناها «البطلة». ركّز!"
+          },
+          {
+            "audioId": "word-mutig",
+            "speakText": "mutig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "شجاع",
+              "البطل",
+              "البطلة"
+            ],
+            "a": "شجاع",
+            "why": "الصوت يقول «mutig» — معناها «شجاع». ركّز!"
           }
         ]
       },
@@ -459,6 +550,24 @@
             "speakText": "unterhaltsam.",
             "a": "unterhaltsam",
             "why": "اكتب ما تسمعه حرفياً: «unterhaltsam» تعني «ممتع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-held",
+            "speakText": "der Held.",
+            "a": "der Held",
+            "why": "اكتب ما تسمعه حرفياً: «der Held» تعني «البطل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-heldin",
+            "speakText": "die Heldin.",
+            "a": "die Heldin",
+            "why": "اكتب ما تسمعه حرفياً: «die Heldin» تعني «البطلة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mutig",
+            "speakText": "mutig.",
+            "a": "mutig",
+            "why": "اكتب ما تسمعه حرفياً: «mutig» تعني «شجاع». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -497,6 +606,21 @@
           {
             "q": "«اجتماعي»؟",
             "a": "sozial"
+          },
+          {
+            "q": "Der ___ ist mutig. (البطل!)",
+            "a": "Held",
+            "why": "der Held البطل (der! مذكّر (der!) وجمعه die Helden (علامة -en! — n-Deklination!) — والمؤنث die Heldin.) — Der Held ist mutig."
+          },
+          {
+            "q": "Die ___ ist mutig. (البطلة!)",
+            "a": "Heldin",
+            "why": "die Heldin البطلة (die! مؤنثة (die!) وجمعها die Heldinnen (علامة -nen!).) — Die Heldin ist mutig."
+          },
+          {
+            "q": "Das Kind ist ___. (شجاع!)",
+            "a": "mutig",
+            "why": "mutig شجاع (صفة (mutig) — بلا جمع.) — Das Kind ist mutig."
           }
         ]
       },
@@ -525,6 +649,21 @@
           {
             "q": "«بطاقة الملاحظات»؟",
             "a": "die Karteikarte"
+          },
+          {
+            "q": "Der ___ ist mutig. (البطل!)",
+            "a": "Held",
+            "why": "der Held البطل (der! مذكّر (der!) وجمعه die Helden (علامة -en! — n-Deklination!) — والمؤنث die Heldin.) — Der Held ist mutig."
+          },
+          {
+            "q": "Die ___ ist mutig. (البطلة!)",
+            "a": "Heldin",
+            "why": "die Heldin البطلة (die! مؤنثة (die!) وجمعها die Heldinnen (علامة -nen!).) — Die Heldin ist mutig."
+          },
+          {
+            "q": "Das Kind ist ___. (شجاع!)",
+            "a": "mutig",
+            "why": "mutig شجاع (صفة (mutig) — بلا جمع.) — Das Kind ist mutig."
           }
         ]
       },
@@ -553,6 +692,21 @@
           {
             "q": "«بطاقة الملاحظات»؟",
             "a": "die Karteikarte"
+          },
+          {
+            "q": "Der ___ ist mutig. (البطل!)",
+            "a": "Held",
+            "why": "der Held البطل (der! مذكّر (der!) وجمعه die Helden (علامة -en! — n-Deklination!) — والمؤنث die Heldin.) — Der Held ist mutig."
+          },
+          {
+            "q": "Die ___ ist mutig. (البطلة!)",
+            "a": "Heldin",
+            "why": "die Heldin البطلة (die! مؤنثة (die!) وجمعها die Heldinnen (علامة -nen!).) — Die Heldin ist mutig."
+          },
+          {
+            "q": "Das Kind ist ___. (شجاع!)",
+            "a": "mutig",
+            "why": "mutig شجاع (صفة (mutig) — بلا جمع.) — Das Kind ist mutig."
           }
         ]
       }
@@ -560,8 +714,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Hauptteil ist wichtig und die Karteikarte ist kurz. Er führt das Modell vor und erwähnt das Buch. Die Leidenschaft ist groß und die Motivation ist wichtig. Die Arbeit ist sozial und die Mitmenschen sind wichtig. Nebenbei liest er und häufig liest er Romane. Hauptsächlich liest er und insbesondere die Spannung ist wichtig. Das Kapitel ist bereits fertig. Die Aufmerksamkeit der Zuhörer ist wichtig und er gestaltet die Freizeit!",
-      "ar": "الجزء الرئيسي مهم وبطاقة الملاحظات قصيرة. هو يعرض النموذج ويذكر الكتاب. الشغف كبير والدافع مهم. العمل اجتماعي والناس المحيطون مهمون. بالإضافة لذلك يقرأ وكثيراً يقرأ الروايات. بشكل رئيسي يقرأ وخصوصاً التشويق مهم. الفصل منتهٍ بالفعل. انتباه المستمعين مهم وهو يصمّم وقت الفراغ!"
+      "de": "Der Hauptteil ist wichtig und die Karteikarte ist kurz. Er führt das Modell vor und erwähnt das Buch. Die Leidenschaft ist groß und die Motivation ist wichtig. Die Arbeit ist sozial und die Mitmenschen sind wichtig. Nebenbei liest er und häufig liest er Romane. Hauptsächlich liest er und insbesondere die Spannung ist wichtig. Das Kapitel ist bereits fertig. Die Aufmerksamkeit der Zuhörer ist wichtig und er gestaltet die Freizeit! Der Held ist mutig. Die Heldin ist mutig. Das Kind ist mutig.",
+      "ar": "الجزء الرئيسي مهم وبطاقة الملاحظات قصيرة. هو يعرض النموذج ويذكر الكتاب. الشغف كبير والدافع مهم. العمل اجتماعي والناس المحيطون مهمون. بالإضافة لذلك يقرأ وكثيراً يقرأ الروايات. بشكل رئيسي يقرأ وخصوصاً التشويق مهم. الفصل منتهٍ بالفعل. انتباه المستمعين مهم وهو يصمّم وقت الفراغ! البطل شجاع. البطلة شجاعة. الطفل شجاع."
     },
     "srsBundleWordIds": [
       "hauptteil",
@@ -578,7 +732,10 @@
       "haeufig",
       "aufmerksamkeit",
       "erwaehnen",
-      "gestalten"
+      "gestalten",
+      "held",
+      "heldin",
+      "mutig"
     ],
     "warningCards": [
       {
@@ -665,7 +822,10 @@
     "word-haeufig",
     "word-aufmerksamkeit",
     "word-erwaehnen",
-    "word-gestalten"
+    "word-gestalten",
+    "word-held",
+    "word-heldin",
+    "word-mutig"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -685,7 +845,10 @@
       "haeufig",
       "aufmerksamkeit",
       "erwaehnen",
-      "gestalten"
+      "gestalten",
+      "held",
+      "heldin",
+      "mutig"
     ]
   }
 }

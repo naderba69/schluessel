@@ -64,7 +64,10 @@
       "ziemlich",
       "nachhaltig",
       "ehrenamt",
-      "vielfalt"
+      "vielfalt",
+      "figur",
+      "farbig",
+      "zeichnung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Der Überblick ist gut und die Darstellung ist klar!",
+        "de": "Der Überblick ist gut und die Darstellung ist klar! Heute haben wir drei neue Wörter: die Figur, farbig und die Zeichnung. Die Figur ist neu. Die Zeichnung ist farbig. Die Zeichnung ist hier.",
         "ar": "يكتب نص عرض قصيراً (٨ جُمل) عن هوايته!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "مسودة! ثماني جُمل! نظرة عامة! (نص العرض!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في النص!",
+        "كلمات اليوم الثمانية عشرة كلها في النص!",
         "الطبقات الثلاث: Entwurf ← Sätze ← Überblick!",
         "الجُمل القصيرة: الظرف أولاً والفعل ثانياً!",
         "pflegen ماضيه hat gepflegt! وformulieren ضعيف (hat formuliert!)"
@@ -206,6 +209,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Strategie = «الاستراتيجية» · der Roman = «الرواية» · der Hauptteil = «الجزء الرئيسي»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الشخصية (الشكل!)",
+                "de": "die Figur"
+              },
+              {
+                "ar": "ملوّن",
+                "de": "farbig"
+              },
+              {
+                "ar": "الرسم (الصورة!)",
+                "de": "die Zeichnung"
+              }
+            ],
+            "why": "die Figur الشخصية (الشكل!) · farbig ملوّن · die Zeichnung الرسم (الصورة!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -255,6 +275,21 @@
             "q": "Er ___ das Buch.",
             "a": "erwähnt",
             "why": "الكلمة الناقصة «erwähnt» تعني «يذكر» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist neu. (الشخصية!)",
+            "a": "Figur",
+            "why": "die Figur الشخصية (الشكل!) (die! مؤنثة (die!) وجمعها die Figuren (علامة -n!).) — Die Figur ist neu."
+          },
+          {
+            "q": "Die Zeichnung ist ___. (ملوّن!)",
+            "a": "farbig",
+            "why": "farbig ملوّن (صفة (farbig) — بلا جمع.) — Die Zeichnung ist farbig."
+          },
+          {
+            "q": "Die ___ ist hier. (الرسم!)",
+            "a": "Zeichnung",
+            "why": "die Zeichnung الرسم (الصورة!) (die! مؤنثة (die! -ung!) وجمعها die Zeichnungen (علامة -n!).) — Die Zeichnung ist hier."
           }
         ]
       },
@@ -294,6 +329,21 @@
             "q": "~~Er Erwähnt das Buch.~~",
             "a": "Er erwähnt das Buch.",
             "why": "الخطأ في «Erwähnt»! الصواب «erwähnt» — راجع القاعدة (يذكر)."
+          },
+          {
+            "q": "~~der Figur ist neu~~",
+            "a": "Die Figur ist neu",
+            "why": "الألمانية: die Figur (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Zeichnung ist farbiges~~",
+            "a": "Die Zeichnung ist farbig",
+            "why": "الصفة farbig تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Zeichnung ist hier~~",
+            "a": "Die Zeichnung ist hier",
+            "why": "الألمانية: die Zeichnung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -333,6 +383,11 @@
             "q": "كوّن جملة فيها «erwähnen» («يذكر») ثم تحدّث بها.",
             "a": "Er erwähnt das Buch.",
             "why": "استعمل «erwähnen» («يذكر») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Figur · farbig · die Zeichnung)",
+            "a": "Heute haben wir drei neue Wörter: die Figur, farbig und die Zeichnung. Die Figur ist neu. Die Zeichnung ist farbig. Die Zeichnung ist hier.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -426,6 +481,42 @@
             ],
             "a": "Danke! Jetzt schreibe ich die ganze Arbeit.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-figur",
+            "speakText": "die Figur.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الشخصية (الشكل!)",
+              "ملوّن",
+              "الرسم (الصورة!)"
+            ],
+            "a": "الشخصية (الشكل!)",
+            "why": "الصوت يقول «die Figur» — معناها «الشخصية (الشكل!)». ركّز!"
+          },
+          {
+            "audioId": "word-farbig",
+            "speakText": "farbig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ملوّن",
+              "الشخصية (الشكل!)",
+              "الرسم (الصورة!)"
+            ],
+            "a": "ملوّن",
+            "why": "الصوت يقول «farbig» — معناها «ملوّن». ركّز!"
+          },
+          {
+            "audioId": "word-zeichnung",
+            "speakText": "die Zeichnung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرسم (الصورة!)",
+              "الشخصية (الشكل!)",
+              "ملوّن"
+            ],
+            "a": "الرسم (الصورة!)",
+            "why": "الصوت يقول «die Zeichnung» — معناها «الرسم (الصورة!)». ركّز!"
           }
         ]
       },
@@ -459,6 +550,24 @@
             "speakText": "erwähnen.",
             "a": "erwähnen",
             "why": "اكتب ما تسمعه حرفياً: «erwähnen» تعني «يذكر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-figur",
+            "speakText": "die Figur.",
+            "a": "die Figur",
+            "why": "اكتب ما تسمعه حرفياً: «die Figur» تعني «الشخصية (الشكل!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-farbig",
+            "speakText": "farbig.",
+            "a": "farbig",
+            "why": "اكتب ما تسمعه حرفياً: «farbig» تعني «ملوّن». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zeichnung",
+            "speakText": "die Zeichnung.",
+            "a": "die Zeichnung",
+            "why": "اكتب ما تسمعه حرفياً: «die Zeichnung» تعني «الرسم (الصورة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -497,6 +606,21 @@
           {
             "q": "«الحرفة اليدوية»؟",
             "a": "das Handwerk"
+          },
+          {
+            "q": "Die ___ ist neu. (الشخصية!)",
+            "a": "Figur",
+            "why": "die Figur الشخصية (الشكل!) (die! مؤنثة (die!) وجمعها die Figuren (علامة -n!).) — Die Figur ist neu."
+          },
+          {
+            "q": "Die Zeichnung ist ___. (ملوّن!)",
+            "a": "farbig",
+            "why": "farbig ملوّن (صفة (farbig) — بلا جمع.) — Die Zeichnung ist farbig."
+          },
+          {
+            "q": "Die ___ ist hier. (الرسم!)",
+            "a": "Zeichnung",
+            "why": "die Zeichnung الرسم (الصورة!) (die! مؤنثة (die! -ung!) وجمعها die Zeichnungen (علامة -n!).) — Die Zeichnung ist hier."
           }
         ]
       },
@@ -525,6 +649,21 @@
           {
             "q": "«يصيغ»؟",
             "a": "formulieren"
+          },
+          {
+            "q": "Die ___ ist neu. (الشخصية!)",
+            "a": "Figur",
+            "why": "die Figur الشخصية (الشكل!) (die! مؤنثة (die!) وجمعها die Figuren (علامة -n!).) — Die Figur ist neu."
+          },
+          {
+            "q": "Die Zeichnung ist ___. (ملوّن!)",
+            "a": "farbig",
+            "why": "farbig ملوّن (صفة (farbig) — بلا جمع.) — Die Zeichnung ist farbig."
+          },
+          {
+            "q": "Die ___ ist hier. (الرسم!)",
+            "a": "Zeichnung",
+            "why": "die Zeichnung الرسم (الصورة!) (die! مؤنثة (die! -ung!) وجمعها die Zeichnungen (علامة -n!).) — Die Zeichnung ist hier."
           }
         ]
       },
@@ -553,6 +692,21 @@
           {
             "q": "«يصيغ»؟",
             "a": "formulieren"
+          },
+          {
+            "q": "Die ___ ist neu. (الشخصية!)",
+            "a": "Figur",
+            "why": "die Figur الشخصية (الشكل!) (die! مؤنثة (die!) وجمعها die Figuren (علامة -n!).) — Die Figur ist neu."
+          },
+          {
+            "q": "Die Zeichnung ist ___. (ملوّن!)",
+            "a": "farbig",
+            "why": "farbig ملوّن (صفة (farbig) — بلا جمع.) — Die Zeichnung ist farbig."
+          },
+          {
+            "q": "Die ___ ist hier. (الرسم!)",
+            "a": "Zeichnung",
+            "why": "die Zeichnung الرسم (الصورة!) (die! مؤنثة (die! -ung!) وجمعها die Zeichnungen (علامة -n!).) — Die Zeichnung ist hier."
           }
         ]
       }
@@ -560,8 +714,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Entwurf ist kurz und die Darstellung ist klar. Er formuliert den Satz und der Überblick ist gut. Die Kreativität ist wichtig und das Handwerk ist schön. Er musiziert gern und pflegt den Garten. Er kommt wöchentlich und monatlich, aber selten liest er Romane. Das Buch ist ziemlich lang. Die Lösung ist nachhaltig. Das Ehrenamt ist wichtig und die Vielfalt ist groß!",
-      "ar": "المسودة قصيرة والعرض واضح. هو يصيغ الجملة والنظرة العامة جيدة. الإبداع مهم والحرفة جميلة. هو يعزّف بسرور ويعتني بالحديقة. يأتي أسبوعياً وشهرياً، لكنه يقرأ الروايات نادراً. الكتاب طويل إلى حد كبير. الحل مستدام. العمل التطوعي مهم والتنوع كبير!"
+      "de": "Der Entwurf ist kurz und die Darstellung ist klar. Er formuliert den Satz und der Überblick ist gut. Die Kreativität ist wichtig und das Handwerk ist schön. Er musiziert gern und pflegt den Garten. Er kommt wöchentlich und monatlich, aber selten liest er Romane. Das Buch ist ziemlich lang. Die Lösung ist nachhaltig. Das Ehrenamt ist wichtig und die Vielfalt ist groß! Die Figur ist neu. Die Zeichnung ist farbig. Die Zeichnung ist hier.",
+      "ar": "المسودة قصيرة والعرض واضح. هو يصيغ الجملة والنظرة العامة جيدة. الإبداع مهم والحرفة جميلة. هو يعزّف بسرور ويعتني بالحديقة. يأتي أسبوعياً وشهرياً، لكنه يقرأ الروايات نادراً. الكتاب طويل إلى حد كبير. الحل مستدام. العمل التطوعي مهم والتنوع كبير! الشخصية جديدة. الرسم ملوّن. الرسم هنا."
     },
     "srsBundleWordIds": [
       "entwurf",
@@ -578,7 +732,10 @@
       "ziemlich",
       "nachhaltig",
       "ehrenamt",
-      "vielfalt"
+      "vielfalt",
+      "figur",
+      "farbig",
+      "zeichnung"
     ],
     "warningCards": [
       {
@@ -665,7 +822,10 @@
     "word-ziemlich",
     "word-nachhaltig",
     "word-ehrenamt",
-    "word-vielfalt"
+    "word-vielfalt",
+    "word-figur",
+    "word-farbig",
+    "word-zeichnung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -685,7 +845,10 @@
       "ziemlich",
       "nachhaltig",
       "ehrenamt",
-      "vielfalt"
+      "vielfalt",
+      "figur",
+      "farbig",
+      "zeichnung"
     ]
   }
 }

@@ -63,7 +63,11 @@
       "kommunikation",
       "konferenz",
       "reaktion",
-      "referat"
+      "referat",
+      "schreien",
+      "stumm",
+      "klingen",
+      "taub"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +86,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Er spricht fließend und die Aussprache ist klar! Ich begrüße Sie und wir besprechen den Text. Das beruhigt mich. Die Botschaft ist klar. Die Rede ist lang, und der Dialekt ist schwer. Wir duzen ihn. Die Kommunikation ist wichtig. Die Konferenz ist heute, und die Reaktion ist positiv. Das Referat ist fertig.",
+        "de": "Er spricht fließend und die Aussprache ist klar! Ich begrüße Sie und wir besprechen den Text. Das beruhigt mich. Die Botschaft ist klar. Die Rede ist lang, und der Dialekt ist schwer. Wir duzen ihn. Die Kommunikation ist wichtig. Die Konferenz ist heute, und die Reaktion ist positiv. Das Referat ist fertig. Heute haben wir vier neue Wörter: schreien, stumm, klingen und taub. Das Kind schreit. Der Mann ist stumm. Das klingt gut. Der Mann ist taub.",
         "ar": "يجري محاكاة كلام (٣ دقائق!): وصف + رأي + خاتمة!"
       },
       "situation": {
@@ -257,6 +261,27 @@
               }
             ],
             "why": "die Kommunikation التواصل · die Konferenz المؤتمّر · الاجتماع الكبير · die Reaktion الاستجابة · الردّ الفوري · das Referat العرض (المحاضرة القصيرة) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يصرخ",
+                "de": "schreien"
+              },
+              {
+                "ar": "أبكم (صامت!)",
+                "de": "stumm"
+              },
+              {
+                "ar": "يبدو (صوتاً!)",
+                "de": "klingen"
+              },
+              {
+                "ar": "أصمّ",
+                "de": "taub"
+              }
+            ],
+            "why": "schreien يصرخ · stumm أبكم (صامت!) · klingen يبدو (صوتاً!) · taub أصمّ (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -361,6 +386,26 @@
             "q": "Das ___ ist fertig. (العرض!)",
             "a": "Referat",
             "why": "das Referat العرض (المحاضرة القصيرة) (das! محايد (das!) وجمعه die Referate.) — Das Referat ist fertig."
+          },
+          {
+            "q": "Das Kind ___. (يصرخ!)",
+            "a": "schreit",
+            "why": "schreien يصرخ (فعل (schreit, schrie, hat geschrien) — بلا جمع.) — Das Kind schreit."
+          },
+          {
+            "q": "Der Mann ist ___. (صامت!)",
+            "a": "stumm",
+            "why": "stumm أبكم (صامت!) (صفة (stumm) — بلا جمع.) — Der Mann ist stumm."
+          },
+          {
+            "q": "Das ___ gut. (يبدو!)",
+            "a": "klingt",
+            "why": "klingen يبدو (صوتاً!) (فعل (klingt, klang, hat geklungen) — بلا جمع.) — Das klingt gut."
+          },
+          {
+            "q": "Der Mann ist ___. (أصمّ!)",
+            "a": "taub",
+            "why": "taub أصمّ (صفة (taub) — بلا جمع.) — Der Mann ist taub."
           }
         ]
       },
@@ -451,6 +496,26 @@
             "q": "~~der Referat ist fertig~~",
             "a": "das Referat ist fertig",
             "why": "الألمانية: das Referat (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Kind schreien~~",
+            "a": "Das Kind schreit",
+            "why": "الفعل schreien: er/sie schreit (وليس schreien!) — مع das Kind يبقى schreit! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann ist stummes~~",
+            "a": "Der Mann ist stumm",
+            "why": "الصفة stumm تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das klingen gut~~",
+            "a": "Das klingt gut",
+            "why": "الفعل klingen: er/sie klingt (وليس klingen!) — مع das يبقى klingt! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann ist taubes~~",
+            "a": "Der Mann ist taub",
+            "why": "الصفة taub تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -505,6 +570,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Kommunikation · die Konferenz · die Reaktion · das Referat)",
             "a": "Die Kommunikation ist wichtig. Die Konferenz ist heute, und die Reaktion ist positiv. Das Referat ist fertig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: schreien · stumm · klingen · taub)",
+            "a": "Heute haben wir vier neue Wörter: schreien, stumm, klingen und taub. Das Kind schreit. Der Mann ist stumm. Das klingt gut. Der Mann ist taub.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -731,6 +801,54 @@
             ],
             "a": "العرض (المحاضرة القصيرة)",
             "why": "الصوت يقول «das Referat» — معناها «العرض (المحاضرة القصيرة)». ركّز!"
+          },
+          {
+            "audioId": "word-schreien",
+            "speakText": "schreien.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يصرخ",
+              "أبكم (صامت!)",
+              "يبدو (صوتاً!)"
+            ],
+            "a": "يصرخ",
+            "why": "الصوت يقول «schreien» — معناها «يصرخ». ركّز!"
+          },
+          {
+            "audioId": "word-stumm",
+            "speakText": "stumm.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أبكم (صامت!)",
+              "يصرخ",
+              "يبدو (صوتاً!)"
+            ],
+            "a": "أبكم (صامت!)",
+            "why": "الصوت يقول «stumm» — معناها «أبكم (صامت!)». ركّز!"
+          },
+          {
+            "audioId": "word-klingen",
+            "speakText": "klingen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يبدو (صوتاً!)",
+              "يصرخ",
+              "أبكم (صامت!)"
+            ],
+            "a": "يبدو (صوتاً!)",
+            "why": "الصوت يقول «klingen» — معناها «يبدو (صوتاً!)». ركّز!"
+          },
+          {
+            "audioId": "word-taub",
+            "speakText": "taub.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أصمّ",
+              "يصرخ",
+              "أبكم (صامت!)"
+            ],
+            "a": "أصمّ",
+            "why": "الصوت يقول «taub» — معناها «أصمّ». ركّز!"
           }
         ]
       },
@@ -830,6 +948,30 @@
             "speakText": "das Referat.",
             "a": "das Referat",
             "why": "اكتب ما تسمعه حرفياً: «das Referat» تعني «العرض (المحاضرة القصيرة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schreien",
+            "speakText": "schreien.",
+            "a": "schreien",
+            "why": "اكتب ما تسمعه حرفياً: «schreien» تعني «يصرخ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-stumm",
+            "speakText": "stumm.",
+            "a": "stumm",
+            "why": "اكتب ما تسمعه حرفياً: «stumm» تعني «أبكم (صامت!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-klingen",
+            "speakText": "klingen.",
+            "a": "klingen",
+            "why": "اكتب ما تسمعه حرفياً: «klingen» تعني «يبدو (صوتاً!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-taub",
+            "speakText": "taub.",
+            "a": "taub",
+            "why": "اكتب ما تسمعه حرفياً: «taub» تعني «أصمّ». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -923,6 +1065,26 @@
             "q": "Das ___ ist fertig. (العرض!)",
             "a": "Referat",
             "why": "das Referat العرض (المحاضرة القصيرة) (das! محايد (das!) وجمعه die Referate.) — Das Referat ist fertig."
+          },
+          {
+            "q": "Das Kind ___. (يصرخ!)",
+            "a": "schreit",
+            "why": "schreien يصرخ (فعل (schreit, schrie, hat geschrien) — بلا جمع.) — Das Kind schreit."
+          },
+          {
+            "q": "Der Mann ist ___. (صامت!)",
+            "a": "stumm",
+            "why": "stumm أبكم (صامت!) (صفة (stumm) — بلا جمع.) — Der Mann ist stumm."
+          },
+          {
+            "q": "Das ___ gut. (يبدو!)",
+            "a": "klingt",
+            "why": "klingen يبدو (صوتاً!) (فعل (klingt, klang, hat geklungen) — بلا جمع.) — Das klingt gut."
+          },
+          {
+            "q": "Der Mann ist ___. (أصمّ!)",
+            "a": "taub",
+            "why": "taub أصمّ (صفة (taub) — بلا جمع.) — Der Mann ist taub."
           }
         ]
       },
@@ -1006,6 +1168,26 @@
             "q": "Das ___ ist fertig. (العرض!)",
             "a": "Referat",
             "why": "das Referat العرض (المحاضرة القصيرة) (das! محايد (das!) وجمعه die Referate.) — Das Referat ist fertig."
+          },
+          {
+            "q": "Das Kind ___. (يصرخ!)",
+            "a": "schreit",
+            "why": "schreien يصرخ (فعل (schreit, schrie, hat geschrien) — بلا جمع.) — Das Kind schreit."
+          },
+          {
+            "q": "Der Mann ist ___. (صامت!)",
+            "a": "stumm",
+            "why": "stumm أبكم (صامت!) (صفة (stumm) — بلا جمع.) — Der Mann ist stumm."
+          },
+          {
+            "q": "Das ___ gut. (يبدو!)",
+            "a": "klingt",
+            "why": "klingen يبدو (صوتاً!) (فعل (klingt, klang, hat geklungen) — بلا جمع.) — Das klingt gut."
+          },
+          {
+            "q": "Der Mann ist ___. (أصمّ!)",
+            "a": "taub",
+            "why": "taub أصمّ (صفة (taub) — بلا جمع.) — Der Mann ist taub."
           }
         ]
       },
@@ -1089,6 +1271,26 @@
             "q": "Das ___ ist fertig. (العرض!)",
             "a": "Referat",
             "why": "das Referat العرض (المحاضرة القصيرة) (das! محايد (das!) وجمعه die Referate.) — Das Referat ist fertig."
+          },
+          {
+            "q": "Das Kind ___. (يصرخ!)",
+            "a": "schreit",
+            "why": "schreien يصرخ (فعل (schreit, schrie, hat geschrien) — بلا جمع.) — Das Kind schreit."
+          },
+          {
+            "q": "Der Mann ist ___. (صامت!)",
+            "a": "stumm",
+            "why": "stumm أبكم (صامت!) (صفة (stumm) — بلا جمع.) — Der Mann ist stumm."
+          },
+          {
+            "q": "Das ___ gut. (يبدو!)",
+            "a": "klingt",
+            "why": "klingen يبدو (صوتاً!) (فعل (klingt, klang, hat geklungen) — بلا جمع.) — Das klingt gut."
+          },
+          {
+            "q": "Der Mann ist ___. (أصمّ!)",
+            "a": "taub",
+            "why": "taub أصمّ (صفة (taub) — بلا جمع.) — Der Mann ist taub."
           }
         ]
       }
@@ -1096,8 +1298,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Er spricht fließend und die Aussprache ist klar. Er antwortet spontan. Er spricht gut und erzählt gern. Er beschreibt die Situation und der Ausdruck ist deutlich. Die Betonung ist wichtig. Das Publikum hört zu und die Sicherheit ist da. Die Ruhe ist gut. Spontan antwortet er und die Antwort ist verständlich! Wir besprechen den Text. Das beruhigt mich. Ich begrüße Sie. Die Rede ist lang. Der Dialekt ist schwer. Wir duzen ihn. Die Botschaft ist klar. Die Kommunikation ist wichtig. Die Konferenz ist heute. Die Reaktion ist positiv. Das Referat ist fertig.",
-      "ar": "هو يتحدث ببطولة والنطق واضح. يجيب عفوياً. يتحدث جيداً ويسرد بسرور. يصف الموقف والأداء واضح. التأكيد مهم. المستمعون يصغون والأمان موجود. الراحة جيدة. عفوياً يجيب والإجابة مفهومة! نحن نناقش النصّ. هذا يهدّئني. أُحيّي سيادتكم (أهلاً!). الخطاب طويل. اللهجة صعبة. نخاطبه بـ«du». الرسالة واضحة. التواصل مهم. المؤتمّر اليوم. الاستجابة إيجابية. العرض جاهز."
+      "de": "Er spricht fließend und die Aussprache ist klar. Er antwortet spontan. Er spricht gut und erzählt gern. Er beschreibt die Situation und der Ausdruck ist deutlich. Die Betonung ist wichtig. Das Publikum hört zu und die Sicherheit ist da. Die Ruhe ist gut. Spontan antwortet er und die Antwort ist verständlich! Wir besprechen den Text. Das beruhigt mich. Ich begrüße Sie. Die Rede ist lang. Der Dialekt ist schwer. Wir duzen ihn. Die Botschaft ist klar. Die Kommunikation ist wichtig. Die Konferenz ist heute. Die Reaktion ist positiv. Das Referat ist fertig. Das Kind schreit. Der Mann ist stumm. Das klingt gut. Der Mann ist taub.",
+      "ar": "هو يتحدث ببطولة والنطق واضح. يجيب عفوياً. يتحدث جيداً ويسرد بسرور. يصف الموقف والأداء واضح. التأكيد مهم. المستمعون يصغون والأمان موجود. الراحة جيدة. عفوياً يجيب والإجابة مفهومة! نحن نناقش النصّ. هذا يهدّئني. أُحيّي سيادتكم (أهلاً!). الخطاب طويل. اللهجة صعبة. نخاطبه بـ«du». الرسالة واضحة. التواصل مهم. المؤتمّر اليوم. الاستجابة إيجابية. العرض جاهز. الطفل يصرخ. الرجل صامت. هذا يبدو جيداً. الرجل أصمّ."
     },
     "srsBundleWordIds": [
       "fliessend",
@@ -1113,7 +1315,11 @@
       "kommunikation",
       "konferenz",
       "reaktion",
-      "referat"
+      "referat",
+      "schreien",
+      "stumm",
+      "klingen",
+      "taub"
     ],
     "warningCards": [
       {
@@ -1188,7 +1394,11 @@
     "word-kommunikation",
     "word-konferenz",
     "word-reaktion",
-    "word-referat"
+    "word-referat",
+    "word-schreien",
+    "word-stumm",
+    "word-klingen",
+    "word-taub"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -1207,7 +1417,11 @@
       "kommunikation",
       "konferenz",
       "reaktion",
-      "referat"
+      "referat",
+      "schreien",
+      "stumm",
+      "klingen",
+      "taub"
     ]
   }
 }
