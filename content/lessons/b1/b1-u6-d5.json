@@ -69,7 +69,9 @@
       "gering",
       "huegel",
       "landung",
-      "metropole"
+      "metropole",
+      "marke",
+      "region"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Wenn ich Zeit hätte, könnte ich mehr entdecken! Der Hügel ist grün. Die Landung ist gut, und die Metropole ist laut.",
+        "de": "Wenn ich Zeit hätte, könnte ich mehr entdecken! Der Hügel ist grün. Die Landung ist gut, und die Metropole ist laut. Die Marke ist neu, und die Region ist schön.",
         "ar": "يتسوّق ويعبر عن الأمنيات في 8 جمل!"
       },
       "situation": {
@@ -94,7 +96,7 @@
         "ar": "السوق: الشراء! النقود! التذكار!"
       },
       "successCriteria": [
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "«wenn + حرف كان + الفعل آخراً» في جملة الشرط!",
         "الجملة الرئيسية: könnte/wäre!",
         "wenn + ist/hat واقعي ≠ wenn + hätte/wäre غير واقع!"
@@ -214,6 +216,23 @@
               }
             ],
             "why": "der Hügel التل · die Landung الهبوط (الطائرة) · die Metropole المدينة الكبرى (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العلامة (الماركة!)",
+                "de": "die Marke"
+              },
+              {
+                "ar": "المنطقة",
+                "de": "die Region"
+              },
+              {
+                "ar": "المدينة الكبرى",
+                "de": "die Metropole"
+              }
+            ],
+            "why": "die Marke العلامة (الماركة!) · die Region المنطقة · die Metropole المدينة الكبرى (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -289,6 +308,16 @@
             "q": "Die ___ ist laut. (المدينة الكبرى!)",
             "a": "Metropole",
             "why": "die Metropole المدينة الكبرى (die! مؤنثة (die!) وجمعها die Metropolen — قرض يوناني (المدينة الكبرى!).) — Die Metropole ist laut."
+          },
+          {
+            "q": "Die ___ ist neu. (العلامة!)",
+            "a": "Marke",
+            "why": "die Marke العلامة (الماركة!) (die! مؤنثة (die! -e!) وجمعها die Marken (علامة -n!).) — Die Marke ist neu."
+          },
+          {
+            "q": "Die ___ ist schön. (المنطقة!)",
+            "a": "Region",
+            "why": "die Region المنطقة (die! مؤنثة (die!) وجمعها die Regionen (علامة -n!) — قرض لاتيني.) — Die Region ist schön."
           }
         ]
       },
@@ -350,6 +379,16 @@
             "q": "~~der Metropole ist laut~~",
             "a": "die Metropole ist laut",
             "why": "الألمانية: die Metropole (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Marke ist neu~~",
+            "a": "die Marke ist neu",
+            "why": "الألمانية: die Marke (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Region ist schön~~",
+            "a": "die Region ist schön",
+            "why": "الألمانية: die Region (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -404,6 +443,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Hügel · die Landung · die Metropole)",
             "a": "Der Hügel ist grün. Die Landung ist gut, und die Metropole ist laut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Marke · die Region)",
+            "a": "Die Marke ist neu, und die Region ist schön.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -534,6 +578,30 @@
             ],
             "a": "المدينة الكبرى",
             "why": "الصوت يقول «die Metropole» — معناها «المدينة الكبرى». ركّز!"
+          },
+          {
+            "audioId": "word-marke",
+            "speakText": "die Marke.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العلامة (الماركة!)",
+              "المنطقة",
+              "الشراء"
+            ],
+            "a": "العلامة (الماركة!)",
+            "why": "الصوت يقول «die Marke» — معناها «العلامة (الماركة!)». ركّز!"
+          },
+          {
+            "audioId": "word-region",
+            "speakText": "die Region.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المنطقة",
+              "العلامة (الماركة!)",
+              "الشراء"
+            ],
+            "a": "المنطقة",
+            "why": "الصوت يقول «die Region» — معناها «المنطقة». ركّز!"
           }
         ]
       },
@@ -585,6 +653,18 @@
             "speakText": "die Metropole.",
             "a": "die Metropole",
             "why": "اكتب ما تسمعه حرفياً: «die Metropole» تعني «المدينة الكبرى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-marke",
+            "speakText": "die Marke.",
+            "a": "die Marke",
+            "why": "اكتب ما تسمعه حرفياً: «die Marke» تعني «العلامة (الماركة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-region",
+            "speakText": "die Region.",
+            "a": "die Region",
+            "why": "اكتب ما تسمعه حرفياً: «die Region» تعني «المنطقة». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -638,6 +718,16 @@
             "q": "Die ___ ist laut. (المدينة الكبرى!)",
             "a": "Metropole",
             "why": "die Metropole المدينة الكبرى (die! مؤنثة (die!) وجمعها die Metropolen — قرض يوناني (المدينة الكبرى!).) — Die Metropole ist laut."
+          },
+          {
+            "q": "Die ___ ist neu. (العلامة!)",
+            "a": "Marke",
+            "why": "die Marke العلامة (الماركة!) (die! مؤنثة (die! -e!) وجمعها die Marken (علامة -n!).) — Die Marke ist neu."
+          },
+          {
+            "q": "Die ___ ist schön. (المنطقة!)",
+            "a": "Region",
+            "why": "die Region المنطقة (die! مؤنثة (die!) وجمعها die Regionen (علامة -n!) — قرض لاتيني.) — Die Region ist schön."
           }
         ],
         "passingScore": 0.75
@@ -682,6 +772,16 @@
             "q": "Die ___ ist laut. (المدينة الكبرى!)",
             "a": "Metropole",
             "why": "die Metropole المدينة الكبرى (die! مؤنثة (die!) وجمعها die Metropolen — قرض يوناني (المدينة الكبرى!).) — Die Metropole ist laut."
+          },
+          {
+            "q": "Die ___ ist neu. (العلامة!)",
+            "a": "Marke",
+            "why": "die Marke العلامة (الماركة!) (die! مؤنثة (die! -e!) وجمعها die Marken (علامة -n!).) — Die Marke ist neu."
+          },
+          {
+            "q": "Die ___ ist schön. (المنطقة!)",
+            "a": "Region",
+            "why": "die Region المنطقة (die! مؤنثة (die!) وجمعها die Regionen (علامة -n!) — قرض لاتيني.) — Die Region ist schön."
           }
         ],
         "passingScore": 0.75
@@ -726,6 +826,16 @@
             "q": "Die ___ ist laut. (المدينة الكبرى!)",
             "a": "Metropole",
             "why": "die Metropole المدينة الكبرى (die! مؤنثة (die!) وجمعها die Metropolen — قرض يوناني (المدينة الكبرى!).) — Die Metropole ist laut."
+          },
+          {
+            "q": "Die ___ ist neu. (العلامة!)",
+            "a": "Marke",
+            "why": "die Marke العلامة (الماركة!) (die! مؤنثة (die! -e!) وجمعها die Marken (علامة -n!).) — Die Marke ist neu."
+          },
+          {
+            "q": "Die ___ ist schön. (المنطقة!)",
+            "a": "Region",
+            "why": "die Region المنطقة (die! مؤنثة (die!) وجمعها die Regionen (علامة -n!) — قرض لاتيني.) — Die Region ist schön."
           }
         ],
         "passingScore": 0.75
@@ -734,8 +844,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich möchte ein Souvenir kaufen. Wenn ich mehr Bargeld hätte, könnte ich das kaufen. Der Kauf war falsch: Ich habe etwas verwechselt! Der Käufer hat den falschen Schein. Die Anzahlung ist bezahlt. Das Bargeld ist gering, aber der Geldautomat ist weit: Die Entfernung ist groß. Wenn ich Zeit hätte, könnte ich mehr Abenteuer entdecken. Wir verbringen den Tag hier. Danke! Der Hügel ist grün. Die Landung ist gut. Die Metropole ist laut.",
-      "ar": "مرحباً! أريد شراء تذكار. لو كان لديّ نقود أكثر، لاستطعت شراء ذلك. الشراء كان خاطئاً: لقد خلطتُ بين شيء ما! المشتري معه الورقة النقدية الخاطئة. العربون مدفوع. النقود قليلة، لكن الصرّاف الآلي بعيد: المسافة كبيرة. لو كان لديّ وقت، لاكتشفتُ مغامرات أكثر. نقضي اليوم هنا. شكراً! التل أخضر. الهبوط جيد. المدينة الكبرى صاخبة."
+      "de": "Guten Tag! Ich möchte ein Souvenir kaufen. Wenn ich mehr Bargeld hätte, könnte ich das kaufen. Der Kauf war falsch: Ich habe etwas verwechselt! Der Käufer hat den falschen Schein. Die Anzahlung ist bezahlt. Das Bargeld ist gering, aber der Geldautomat ist weit: Die Entfernung ist groß. Wenn ich Zeit hätte, könnte ich mehr Abenteuer entdecken. Wir verbringen den Tag hier. Danke! Der Hügel ist grün. Die Landung ist gut. Die Metropole ist laut. Die Marke ist neu. Die Region ist schön.",
+      "ar": "مرحباً! أريد شراء تذكار. لو كان لديّ نقود أكثر، لاستطعت شراء ذلك. الشراء كان خاطئاً: لقد خلطتُ بين شيء ما! المشتري معه الورقة النقدية الخاطئة. العربون مدفوع. النقود قليلة، لكن الصرّاف الآلي بعيد: المسافة كبيرة. لو كان لديّ وقت، لاكتشفتُ مغامرات أكثر. نقضي اليوم هنا. شكراً! التل أخضر. الهبوط جيد. المدينة الكبرى صاخبة. العلامة جديدة. المنطقة جميلة."
     },
     "srsBundleWordIds": [
       "kauf",
@@ -753,7 +863,9 @@
       "gering",
       "huegel",
       "landung",
-      "metropole"
+      "metropole",
+      "marke",
+      "region"
     ],
     "warningCards": [
       {
@@ -839,7 +951,9 @@
     "word-gering",
     "word-huegel",
     "word-landung",
-    "word-metropole"
+    "word-metropole",
+    "word-marke",
+    "word-region"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -860,7 +974,9 @@
       "gering",
       "huegel",
       "landung",
-      "metropole"
+      "metropole",
+      "marke",
+      "region"
     ]
   }
 }

@@ -68,7 +68,10 @@
       "widersprechen",
       "zweifel",
       "serie",
-      "studio"
+      "studio",
+      "kritisieren",
+      "produktion",
+      "profi"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Das ist doch klar: die Kritik ist wichtig! Die Serie ist spannend. Das Studio ist groß.",
+        "de": "Das ist doch klar: die Kritik ist wichtig! Die Serie ist spannend. Das Studio ist groß. Wir kritisieren den Bericht. Die Produktion ist wichtig, und der Profi ist hier.",
         "ar": "يعبّر عن رأيه بنبرة صحيحة!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "الجسيمات الأربع: doch! ja! mal! schon!",
         "النبرة لا المعنى!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "نبرة مهذبة في الطلب!"
       ]
     },
@@ -213,6 +216,23 @@
               }
             ],
             "why": "die Serie المسلسل · السلسلة · das Studio الاستوديو · der Zweifel الشك (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "ينتقد",
+                "de": "kritisieren"
+              },
+              {
+                "ar": "الإنتاج",
+                "de": "die Produktion"
+              },
+              {
+                "ar": "المحترف",
+                "de": "der Profi"
+              }
+            ],
+            "why": "kritisieren ينتقد · die Produktion الإنتاج · der Profi المحترف (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -268,6 +288,21 @@
             "q": "Das ___ ist groß. (الاستوديو!)",
             "a": "Studio",
             "why": "das Studio الاستوديو (das! محايد (das!) وجمعه die Studios (s!).) — Das Studio ist groß."
+          },
+          {
+            "q": "Wir ___ den Bericht. (ننتقد!)",
+            "a": "kritisieren",
+            "why": "kritisieren ينتقد (فعل (kritisiert, kritisierte, hat kritisiert) — بلا جمع.) — Wir kritisieren den Bericht."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإنتاج!)",
+            "a": "Produktion",
+            "why": "die Produktion الإنتاج (die! مؤنثة (die! -ung!) وجمعها die Produktionen (علامة -n!).) — Die Produktion ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (المحترف!)",
+            "a": "Profi",
+            "why": "der Profi المحترف (der! مذكّر (der!) وجمعه die Profis (علامة -s!) — قرض قصير.) — Der Profi ist hier."
           }
         ]
       },
@@ -323,6 +358,21 @@
             "q": "~~der Studio ist groß~~",
             "a": "das Studio ist groß",
             "why": "الألمانية: das Studio (das! محايد!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir kritisierst den Bericht~~",
+            "a": "Wir kritisieren den Bericht",
+            "why": "الفعل kritisieren: ich kritisiere · du kritisierst · er/sie kritisiert — مع wir يبقى kritisieren! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Produktion ist wichtig~~",
+            "a": "die Produktion ist wichtig",
+            "why": "الألمانية: die Produktion (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Profi ist hier~~",
+            "a": "der Profi ist hier",
+            "why": "الألمانية: der Profi (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -362,6 +412,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Serie · das Studio)",
             "a": "Die Serie ist spannend. Das Studio ist groß.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: kritisieren · die Produktion · der Profi)",
+            "a": "Wir kritisieren den Bericht. Die Produktion ist wichtig, und der Profi ist hier.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -480,6 +535,42 @@
             ],
             "a": "الاستوديو",
             "why": "الصوت يقول «das Studio» — معناها «الاستوديو». ركّز!"
+          },
+          {
+            "audioId": "word-kritisieren",
+            "speakText": "kritisieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ينتقد",
+              "الإنتاج",
+              "المحترف"
+            ],
+            "a": "ينتقد",
+            "why": "الصوت يقول «kritisieren» — معناها «ينتقد». ركّز!"
+          },
+          {
+            "audioId": "word-produktion",
+            "speakText": "die Produktion.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإنتاج",
+              "ينتقد",
+              "المحترف"
+            ],
+            "a": "الإنتاج",
+            "why": "الصوت يقول «die Produktion» — معناها «الإنتاج». ركّز!"
+          },
+          {
+            "audioId": "word-profi",
+            "speakText": "der Profi.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المحترف",
+              "ينتقد",
+              "الإنتاج"
+            ],
+            "a": "المحترف",
+            "why": "الصوت يقول «der Profi» — معناها «المحترف». ركّز!"
           }
         ]
       },
@@ -525,6 +616,24 @@
             "speakText": "das Studio.",
             "a": "das Studio",
             "why": "اكتب ما تسمعه حرفياً: «das Studio» تعني «الاستوديو». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kritisieren",
+            "speakText": "kritisieren.",
+            "a": "kritisieren",
+            "why": "اكتب ما تسمعه حرفياً: «kritisieren» تعني «ينتقد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-produktion",
+            "speakText": "die Produktion.",
+            "a": "die Produktion",
+            "why": "اكتب ما تسمعه حرفياً: «die Produktion» تعني «الإنتاج». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-profi",
+            "speakText": "der Profi.",
+            "a": "der Profi",
+            "why": "اكتب ما تسمعه حرفياً: «der Profi» تعني «المحترف». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -573,6 +682,21 @@
             "q": "Das ___ ist groß. (الاستوديو!)",
             "a": "Studio",
             "why": "das Studio الاستوديو (das! محايد (das!) وجمعه die Studios (s!).) — Das Studio ist groß."
+          },
+          {
+            "q": "Wir ___ den Bericht. (ننتقد!)",
+            "a": "kritisieren",
+            "why": "kritisieren ينتقد (فعل (kritisiert, kritisierte, hat kritisiert) — بلا جمع.) — Wir kritisieren den Bericht."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإنتاج!)",
+            "a": "Produktion",
+            "why": "die Produktion الإنتاج (die! مؤنثة (die! -ung!) وجمعها die Produktionen (علامة -n!).) — Die Produktion ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (المحترف!)",
+            "a": "Profi",
+            "why": "der Profi المحترف (der! مذكّر (der!) وجمعه die Profis (علامة -s!) — قرض قصير.) — Der Profi ist hier."
           }
         ],
         "passingScore": 0.75
@@ -612,6 +736,21 @@
             "q": "Das ___ ist groß. (الاستوديو!)",
             "a": "Studio",
             "why": "das Studio الاستوديو (das! محايد (das!) وجمعه die Studios (s!).) — Das Studio ist groß."
+          },
+          {
+            "q": "Wir ___ den Bericht. (ننتقد!)",
+            "a": "kritisieren",
+            "why": "kritisieren ينتقد (فعل (kritisiert, kritisierte, hat kritisiert) — بلا جمع.) — Wir kritisieren den Bericht."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإنتاج!)",
+            "a": "Produktion",
+            "why": "die Produktion الإنتاج (die! مؤنثة (die! -ung!) وجمعها die Produktionen (علامة -n!).) — Die Produktion ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (المحترف!)",
+            "a": "Profi",
+            "why": "der Profi المحترف (der! مذكّر (der!) وجمعه die Profis (علامة -s!) — قرض قصير.) — Der Profi ist hier."
           }
         ],
         "passingScore": 0.75
@@ -651,6 +790,21 @@
             "q": "Das ___ ist groß. (الاستوديو!)",
             "a": "Studio",
             "why": "das Studio الاستوديو (das! محايد (das!) وجمعه die Studios (s!).) — Das Studio ist groß."
+          },
+          {
+            "q": "Wir ___ den Bericht. (ننتقد!)",
+            "a": "kritisieren",
+            "why": "kritisieren ينتقد (فعل (kritisiert, kritisierte, hat kritisiert) — بلا جمع.) — Wir kritisieren den Bericht."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإنتاج!)",
+            "a": "Produktion",
+            "why": "die Produktion الإنتاج (die! مؤنثة (die! -ung!) وجمعها die Produktionen (علامة -n!).) — Die Produktion ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hier. (المحترف!)",
+            "a": "Profi",
+            "why": "der Profi المحترف (der! مذكّر (der!) وجمعه die Profis (علامة -s!) — قرض قصير.) — Der Profi ist hier."
           }
         ],
         "passingScore": 0.75
@@ -659,8 +813,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Das ist doch klar! Die Kritik ist wichtig. Der Leser liest die Erzählung. Der Hörer hat Zweifel. Der Ratschlag ist gut. Das war schon richtig. Er warnt uns. Sagen Sie mal! Die Serie ist spannend. Das Studio ist groß.",
-      "ar": "هذا واضح بالتأكيد! النقد مهم. القارئ يقرأ الحكاية. المستمع لديه شك. النصيحة جيدة. كان هذا صحيحاً فعلاً. هو يحذّرنا. قل لي! المسلسل مشوّق. الاستوديو كبير."
+      "de": "Das ist doch klar! Die Kritik ist wichtig. Der Leser liest die Erzählung. Der Hörer hat Zweifel. Der Ratschlag ist gut. Das war schon richtig. Er warnt uns. Sagen Sie mal! Die Serie ist spannend. Das Studio ist groß. Wir kritisieren den Bericht. Die Produktion ist wichtig. Der Profi ist hier.",
+      "ar": "هذا واضح بالتأكيد! النقد مهم. القارئ يقرأ الحكاية. المستمع لديه شك. النصيحة جيدة. كان هذا صحيحاً فعلاً. هو يحذّرنا. قل لي! المسلسل مشوّق. الاستوديو كبير. ننتقد الخبر. الإنتاج مهم. المحترف هنا."
     },
     "srsBundleWordIds": [
       "ausdruck",
@@ -677,7 +831,10 @@
       "widersprechen",
       "zweifel",
       "serie",
-      "studio"
+      "studio",
+      "kritisieren",
+      "produktion",
+      "profi"
     ],
     "warningCards": [
       {
@@ -763,7 +920,10 @@
     "word-widersprechen",
     "word-zweifel",
     "word-serie",
-    "word-studio"
+    "word-studio",
+    "word-kritisieren",
+    "word-produktion",
+    "word-profi"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -783,7 +943,10 @@
       "widersprechen",
       "zweifel",
       "serie",
-      "studio"
+      "studio",
+      "kritisieren",
+      "produktion",
+      "profi"
     ]
   }
 }

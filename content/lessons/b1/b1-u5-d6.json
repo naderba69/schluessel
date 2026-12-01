@@ -58,7 +58,8 @@
       "publikum",
       "fotografie",
       "kassette",
-      "festplatte"
+      "festplatte",
+      "hochladen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -75,7 +76,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ganz im Ernst: Die Medien und das Publikum! Die Fotografie ist schön. Die Kassette ist alt, und die Festplatte ist voll.",
+        "de": "Ganz im Ernst: Die Medien und das Publikum! Die Fotografie ist schön. Die Kassette ist alt, und die Festplatte ist voll. Wir möchten das Video hochladen!",
         "ar": "يكتب توليف الأسبوع في 8 جمل!"
       },
       "situation": {
@@ -211,6 +212,23 @@
               }
             ],
             "why": "die Fotografie التصوير · die Kassette الشريط (الصوتي) · die Festplatte القرص الصلب (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُحمّل (إلى الشبكة!)",
+                "de": "hochladen"
+              },
+              {
+                "ar": "القرص الصلب",
+                "de": "die Festplatte"
+              },
+              {
+                "ar": "الشريط (الصوتي)",
+                "de": "die Kassette"
+              }
+            ],
+            "why": "hochladen يُحمّل (إلى الشبكة!) · die Festplatte القرص الصلب · die Kassette الشريط (الصوتي) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -286,6 +304,11 @@
             "q": "Die ___ ist voll. (القرص الصلب!)",
             "a": "Festplatte",
             "why": "die Festplatte القرص الصلب (die! مركّبة (Fest+Platte) مؤنثة (die!) وجمعها die Festplatten.) — Die Festplatte ist voll."
+          },
+          {
+            "q": "Wir möchten das Video ___. (نُحمّل!)",
+            "a": "hochladen",
+            "why": "hochladen يُحمّل (إلى الشبكة!) (فعل منفصل (lädt hoch, lud hoch, hat hochgeladen) — بلا جمع.) — Wir möchten das Video hochladen."
           }
         ]
       },
@@ -346,6 +369,11 @@
             "q": "~~der Festplatte ist voll~~",
             "a": "die Festplatte ist voll",
             "why": "الألمانية: die Festplatte (die! مركّبة مؤنثة!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir möchten das Video hochladen hoch~~",
+            "a": "Wir möchten das Video hochladen",
+            "why": "الفعل hochladen منفصل — مع möchte يبقى في آخر الجملة: möchte ... hochladen! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -385,6 +413,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Fotografie · die Kassette · die Festplatte)",
             "a": "Die Fotografie ist schön. Die Kassette ist alt, und die Festplatte ist voll.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: hochladen)",
+            "a": "Wir möchten das Video hochladen!",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -501,6 +534,18 @@
             ],
             "a": "القرص الصلب",
             "why": "الصوت يقول «die Festplatte» — معناها «القرص الصلب». ركّز!"
+          },
+          {
+            "audioId": "word-hochladen",
+            "speakText": "hochladen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُحمّل (إلى الشبكة!)",
+              "الإعلام",
+              "الجمهور"
+            ],
+            "a": "يُحمّل (إلى الشبكة!)",
+            "why": "الصوت يقول «hochladen» — معناها «يُحمّل (إلى الشبكة!)». ركّز!"
           }
         ]
       },
@@ -546,6 +591,12 @@
             "speakText": "die Festplatte.",
             "a": "die Festplatte",
             "why": "اكتب ما تسمعه حرفياً: «die Festplatte» تعني «القرص الصلب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hochladen",
+            "speakText": "hochladen.",
+            "a": "hochladen",
+            "why": "اكتب ما تسمعه حرفياً: «hochladen» تعني «يُحمّل (إلى الشبكة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -599,6 +650,11 @@
             "q": "Die ___ ist voll. (القرص الصلب!)",
             "a": "Festplatte",
             "why": "die Festplatte القرص الصلب (die! مركّبة (Fest+Platte) مؤنثة (die!) وجمعها die Festplatten.) — Die Festplatte ist voll."
+          },
+          {
+            "q": "Wir möchten das Video ___. (نُحمّل!)",
+            "a": "hochladen",
+            "why": "hochladen يُحمّل (إلى الشبكة!) (فعل منفصل (lädt hoch, lud hoch, hat hochgeladen) — بلا جمع.) — Wir möchten das Video hochladen."
           }
         ],
         "passingScore": 0.75
@@ -643,6 +699,11 @@
             "q": "Die ___ ist voll. (القرص الصلب!)",
             "a": "Festplatte",
             "why": "die Festplatte القرص الصلب (die! مركّبة (Fest+Platte) مؤنثة (die!) وجمعها die Festplatten.) — Die Festplatte ist voll."
+          },
+          {
+            "q": "Wir möchten das Video ___. (نُحمّل!)",
+            "a": "hochladen",
+            "why": "hochladen يُحمّل (إلى الشبكة!) (فعل منفصل (lädt hoch, lud hoch, hat hochgeladen) — بلا جمع.) — Wir möchten das Video hochladen."
           }
         ],
         "passingScore": 0.75
@@ -687,6 +748,11 @@
             "q": "Die ___ ist voll. (القرص الصلب!)",
             "a": "Festplatte",
             "why": "die Festplatte القرص الصلب (die! مركّبة (Fest+Platte) مؤنثة (die!) وجمعها die Festplatten.) — Die Festplatte ist voll."
+          },
+          {
+            "q": "Wir möchten das Video ___. (نُحمّل!)",
+            "a": "hochladen",
+            "why": "hochladen يُحمّل (إلى الشبكة!) (فعل منفصل (lädt hoch, lud hoch, hat hochgeladen) — بلا جمع.) — Wir möchten das Video hochladen."
           }
         ],
         "passingScore": 0.75
@@ -695,15 +761,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ganz im Ernst: Die Medien sind wichtig. Meiner Meinung nach ist das Publikum wichtig, denn es liest. Ich möchte wissen, ob die Zeitung das veröffentlicht. Das ist doch klar! Ach, toll! Zum Abschluss möchte ich über die Medien und das Publikum schreiben. Mit freundlichen Grüßen Die Fotografie ist schön. Die Kassette ist alt. Die Festplatte ist voll.",
-      "ar": "بجدّية تامّة: الإعلام مهم. من رأيي الجمهور مهم لأنه يقرأ. أودّ أن أعرف هل تنشر الصحيفة ذلك. هذا مفروض من الواضح! يا للروعة! في الختام أودّ أن أكتب عن الإعلام والجمهور. مع تحياتي الخالصة. التصوير جميل. الشريط قديم. القرص الصلب ممتلئ."
+      "de": "Ganz im Ernst: Die Medien sind wichtig. Meiner Meinung nach ist das Publikum wichtig, denn es liest. Ich möchte wissen, ob die Zeitung das veröffentlicht. Das ist doch klar! Ach, toll! Zum Abschluss möchte ich über die Medien und das Publikum schreiben. Mit freundlichen Grüßen Die Fotografie ist schön. Die Kassette ist alt. Die Festplatte ist voll. Wir möchten das Video hochladen.",
+      "ar": "بجدّية تامّة: الإعلام مهم. من رأيي الجمهور مهم لأنه يقرأ. أودّ أن أعرف هل تنشر الصحيفة ذلك. هذا مفروض من الواضح! يا للروعة! في الختام أودّ أن أكتب عن الإعلام والجمهور. مع تحياتي الخالصة. التصوير جميل. الشريط قديم. القرص الصلب ممتلئ. نريد تحميل الفيديو."
     },
     "srsBundleWordIds": [
       "medien",
       "publikum",
       "fotografie",
       "kassette",
-      "festplatte"
+      "festplatte",
+      "hochladen"
     ],
     "warningCards": [
       {
@@ -771,7 +838,8 @@
     "word-publikum",
     "word-fotografie",
     "word-kassette",
-    "word-festplatte"
+    "word-festplatte",
+    "word-hochladen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -781,7 +849,8 @@
       "publikum",
       "fotografie",
       "kassette",
-      "festplatte"
+      "festplatte",
+      "hochladen"
     ]
   }
 }

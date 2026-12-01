@@ -68,7 +68,10 @@
       "zuschauer",
       "wirkung",
       "magazin",
-      "reklame"
+      "reklame",
+      "reporter",
+      "neuigkeit",
+      "oeffentlichkeit"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich möchte wissen, woher die Nachricht kommt: die Quelle ist wichtig! Das Magazin ist neu. Die Reklame ist laut.",
+        "de": "Ich möchte wissen, woher die Nachricht kommt: die Quelle ist wichtig! Das Magazin ist neu. Die Reklame ist laut. Der Reporter ist hier. Die Neuigkeit ist gut, und die Öffentlichkeit liest die Zeitung.",
         "ar": "يسأل عن الخبر بلباقة بغير المباشر!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "غير مباشر: الفعل آخراً! + ob للسؤال بنعم/لا!",
         "الفاصلة قبل أداة السؤال!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "أسئلة مهذبة: أريد أن أعرف…!"
       ]
     },
@@ -213,6 +216,23 @@
               }
             ],
             "why": "das Magazin المجلة · die Reklame الدعاية · die Wirkung الأثر (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المراسل",
+                "de": "der Reporter"
+              },
+              {
+                "ar": "الجديد (الخبر!)",
+                "de": "die Neuigkeit"
+              },
+              {
+                "ar": "الجمهور (الرأي العام!)",
+                "de": "die Öffentlichkeit"
+              }
+            ],
+            "why": "der Reporter المراسل · die Neuigkeit الجديد (الخبر!) · die Öffentlichkeit الجمهور (الرأي العام!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -273,6 +293,21 @@
             "q": "Die ___ ist laut. (الدعاية!)",
             "a": "Reklame",
             "why": "die Reklame الدعاية (die! مؤنثة (die!) وجمعها die Reklamen.) — Die Reklame ist laut."
+          },
+          {
+            "q": "Der ___ ist hier. (المراسل!)",
+            "a": "Reporter",
+            "why": "der Reporter المراسل (der! مذكّر (der!) وجمعه die Reporter (علامة «-» = مطابق!) — والمؤنث die Reporterin.) — Der Reporter ist hier."
+          },
+          {
+            "q": "Die ___ ist gut. (الجديد!)",
+            "a": "Neuigkeit",
+            "why": "die Neuigkeit الجديد (الخبر!) (die! مؤنثة (die! -keit!) وجمعها die Neuigkeiten (علامة -n!).) — Die Neuigkeit ist gut."
+          },
+          {
+            "q": "Die ___ liest die Zeitung. (الجمهور!)",
+            "a": "Öffentlichkeit",
+            "why": "die Öffentlichkeit الجمهور (الرأي العام!) (die! يُستعمل عادةً بلا جمع: die Öffentlichkeit.) — Die Öffentlichkeit liest die Zeitung."
           }
         ]
       },
@@ -328,6 +363,21 @@
             "q": "~~der Reklame ist laut~~",
             "a": "die Reklame ist laut",
             "why": "الألمانية: die Reklame (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~die Reporter ist hier~~",
+            "a": "der Reporter ist hier",
+            "why": "الألمانية: der Reporter (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Neuigkeit ist gut~~",
+            "a": "die Neuigkeit ist gut",
+            "why": "الألمانية: die Neuigkeit (die! -keit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Öffentlichkeit liest die Zeitung~~",
+            "a": "Die Öffentlichkeit liest die Zeitung",
+            "why": "الألمانية: die Öffentlichkeit (die! -keit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -367,6 +417,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Magazin · die Reklame)",
             "a": "Das Magazin ist neu. Die Reklame ist laut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Reporter · die Neuigkeit · die Öffentlichkeit)",
+            "a": "Der Reporter ist hier. Die Neuigkeit ist gut, und die Öffentlichkeit liest die Zeitung.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -485,6 +540,42 @@
             ],
             "a": "الدعاية",
             "why": "الصوت يقول «die Reklame» — معناها «الدعاية». ركّز!"
+          },
+          {
+            "audioId": "word-reporter",
+            "speakText": "der Reporter.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المراسل",
+              "الجديد (الخبر!)",
+              "الجمهور (الرأي العام!)"
+            ],
+            "a": "المراسل",
+            "why": "الصوت يقول «der Reporter» — معناها «المراسل». ركّز!"
+          },
+          {
+            "audioId": "word-neuigkeit",
+            "speakText": "die Neuigkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الجديد (الخبر!)",
+              "المراسل",
+              "الجمهور (الرأي العام!)"
+            ],
+            "a": "الجديد (الخبر!)",
+            "why": "الصوت يقول «die Neuigkeit» — معناها «الجديد (الخبر!)». ركّز!"
+          },
+          {
+            "audioId": "word-oeffentlichkeit",
+            "speakText": "die Öffentlichkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الجمهور (الرأي العام!)",
+              "المراسل",
+              "الجديد (الخبر!)"
+            ],
+            "a": "الجمهور (الرأي العام!)",
+            "why": "الصوت يقول «die Öffentlichkeit» — معناها «الجمهور (الرأي العام!)». ركّز!"
           }
         ]
       },
@@ -530,6 +621,24 @@
             "speakText": "die Reklame.",
             "a": "die Reklame",
             "why": "اكتب ما تسمعه حرفياً: «die Reklame» تعني «الدعاية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-reporter",
+            "speakText": "der Reporter.",
+            "a": "der Reporter",
+            "why": "اكتب ما تسمعه حرفياً: «der Reporter» تعني «المراسل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-neuigkeit",
+            "speakText": "die Neuigkeit.",
+            "a": "die Neuigkeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Neuigkeit» تعني «الجديد (الخبر!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-oeffentlichkeit",
+            "speakText": "die Öffentlichkeit.",
+            "a": "die Öffentlichkeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Öffentlichkeit» تعني «الجمهور (الرأي العام!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -578,6 +687,21 @@
             "q": "Die ___ ist laut. (الدعاية!)",
             "a": "Reklame",
             "why": "die Reklame الدعاية (die! مؤنثة (die!) وجمعها die Reklamen.) — Die Reklame ist laut."
+          },
+          {
+            "q": "Der ___ ist hier. (المراسل!)",
+            "a": "Reporter",
+            "why": "der Reporter المراسل (der! مذكّر (der!) وجمعه die Reporter (علامة «-» = مطابق!) — والمؤنث die Reporterin.) — Der Reporter ist hier."
+          },
+          {
+            "q": "Die ___ ist gut. (الجديد!)",
+            "a": "Neuigkeit",
+            "why": "die Neuigkeit الجديد (الخبر!) (die! مؤنثة (die! -keit!) وجمعها die Neuigkeiten (علامة -n!).) — Die Neuigkeit ist gut."
+          },
+          {
+            "q": "Die ___ liest die Zeitung. (الجمهور!)",
+            "a": "Öffentlichkeit",
+            "why": "die Öffentlichkeit الجمهور (الرأي العام!) (die! يُستعمل عادةً بلا جمع: die Öffentlichkeit.) — Die Öffentlichkeit liest die Zeitung."
           }
         ],
         "passingScore": 0.75
@@ -617,6 +741,21 @@
             "q": "Die ___ ist laut. (الدعاية!)",
             "a": "Reklame",
             "why": "die Reklame الدعاية (die! مؤنثة (die!) وجمعها die Reklamen.) — Die Reklame ist laut."
+          },
+          {
+            "q": "Der ___ ist hier. (المراسل!)",
+            "a": "Reporter",
+            "why": "der Reporter المراسل (der! مذكّر (der!) وجمعه die Reporter (علامة «-» = مطابق!) — والمؤنث die Reporterin.) — Der Reporter ist hier."
+          },
+          {
+            "q": "Die ___ ist gut. (الجديد!)",
+            "a": "Neuigkeit",
+            "why": "die Neuigkeit الجديد (الخبر!) (die! مؤنثة (die! -keit!) وجمعها die Neuigkeiten (علامة -n!).) — Die Neuigkeit ist gut."
+          },
+          {
+            "q": "Die ___ liest die Zeitung. (الجمهور!)",
+            "a": "Öffentlichkeit",
+            "why": "die Öffentlichkeit الجمهور (الرأي العام!) (die! يُستعمل عادةً بلا جمع: die Öffentlichkeit.) — Die Öffentlichkeit liest die Zeitung."
           }
         ],
         "passingScore": 0.75
@@ -656,6 +795,21 @@
             "q": "Die ___ ist laut. (الدعاية!)",
             "a": "Reklame",
             "why": "die Reklame الدعاية (die! مؤنثة (die!) وجمعها die Reklamen.) — Die Reklame ist laut."
+          },
+          {
+            "q": "Der ___ ist hier. (المراسل!)",
+            "a": "Reporter",
+            "why": "der Reporter المراسل (der! مذكّر (der!) وجمعه die Reporter (علامة «-» = مطابق!) — والمؤنث die Reporterin.) — Der Reporter ist hier."
+          },
+          {
+            "q": "Die ___ ist gut. (الجديد!)",
+            "a": "Neuigkeit",
+            "why": "die Neuigkeit الجديد (الخبر!) (die! مؤنثة (die! -keit!) وجمعها die Neuigkeiten (علامة -n!).) — Die Neuigkeit ist gut."
+          },
+          {
+            "q": "Die ___ liest die Zeitung. (الجمهور!)",
+            "a": "Öffentlichkeit",
+            "why": "die Öffentlichkeit الجمهور (الرأي العام!) (die! يُستعمل عادةً بلا جمع: die Öffentlichkeit.) — Die Öffentlichkeit liest die Zeitung."
           }
         ],
         "passingScore": 0.75
@@ -664,8 +818,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Bericht ist neu. Ich möchte wissen, woher die Nachricht kommt. Ich möchte wissen, ob die Meldung wahr ist. Die Quelle ist wichtig. Die Wahrheit ist wichtig. Er veröffentlicht den Bericht. Die Wirkung ist groß. Die Presse ist frei. Das Magazin ist neu. Die Reklame ist laut.",
-      "ar": "التقرير جديد. أريد أن أعرف من أين يأتي الخبر. أريد أن أعرف هل الخبر صحيح. المصدر مهم. الحقيقة مهمة. هو ينشر التقرير. الأثر كبير. الصحافة حرّة. المجلة جديدة. الدعاية صاخبة."
+      "de": "Der Bericht ist neu. Ich möchte wissen, woher die Nachricht kommt. Ich möchte wissen, ob die Meldung wahr ist. Die Quelle ist wichtig. Die Wahrheit ist wichtig. Er veröffentlicht den Bericht. Die Wirkung ist groß. Die Presse ist frei. Das Magazin ist neu. Die Reklame ist laut. Der Reporter ist hier. Die Neuigkeit ist gut. Die Öffentlichkeit liest die Zeitung.",
+      "ar": "التقرير جديد. أريد أن أعرف من أين يأتي الخبر. أريد أن أعرف هل الخبر صحيح. المصدر مهم. الحقيقة مهمة. هو ينشر التقرير. الأثر كبير. الصحافة حرّة. المجلة جديدة. الدعاية صاخبة. المراسل هنا. الجديد جيد. الجمهور يقرأ الجريدة."
     },
     "srsBundleWordIds": [
       "meldung",
@@ -682,7 +836,10 @@
       "zuschauer",
       "wirkung",
       "magazin",
-      "reklame"
+      "reklame",
+      "reporter",
+      "neuigkeit",
+      "oeffentlichkeit"
     ],
     "warningCards": [
       {
@@ -768,7 +925,10 @@
     "word-zuschauer",
     "word-wirkung",
     "word-magazin",
-    "word-reklame"
+    "word-reklame",
+    "word-reporter",
+    "word-neuigkeit",
+    "word-oeffentlichkeit"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -788,7 +948,10 @@
       "zuschauer",
       "wirkung",
       "magazin",
-      "reklame"
+      "reklame",
+      "reporter",
+      "neuigkeit",
+      "oeffentlichkeit"
     ]
   }
 }

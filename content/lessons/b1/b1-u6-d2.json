@@ -69,7 +69,9 @@
       "kompromiss",
       "kueste",
       "ozean",
-      "tourismus"
+      "tourismus",
+      "lecker",
+      "kneipe"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Wären Sie so freundlich, mir zu helfen? Die Küste ist lang. Der Ozean ist blau, und der Tourismus ist wichtig.",
+        "de": "Wären Sie so freundlich, mir zu helfen? Die Küste ist lang. Der Ozean ist blau, und der Tourismus ist wichtig. Das Essen ist lecker, und die Kneipe ist hier.",
         "ar": "يطلب بأربع درجات في حوار المطعم!"
       },
       "situation": {
@@ -94,7 +96,7 @@
         "ar": "المطعم والفندق: القائمة! الحلوى! النادلة! المبيت!"
       },
       "successCriteria": [
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "السلّم: …, bitte! ← Könnte ich …? ← Hätten Sie …? ← Wären Sie so freundlich …!",
         "«zu» + الفعل آخراً بعد Wären Sie so freundlich!",
         "Geben Sie …! = بلا تهذيب!"
@@ -214,6 +216,23 @@
               }
             ],
             "why": "die Küste الساحل · der Ozean المحيط · der Tourismus السياحة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "لذيذ",
+                "de": "lecker"
+              },
+              {
+                "ar": "الحانة (الخمارة!)",
+                "de": "die Kneipe"
+              },
+              {
+                "ar": "السياحة",
+                "de": "der Tourismus"
+              }
+            ],
+            "why": "lecker لذيذ · die Kneipe الحانة (الخمارة!) · der Tourismus السياحة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -289,6 +308,16 @@
             "q": "Der ___ ist wichtig. (السياحة!)",
             "a": "Tourismus",
             "why": "der Tourismus السياحة (der! يُستعمل عادةً بلا جمع: der Tourismus.) — Der Tourismus ist wichtig."
+          },
+          {
+            "q": "Das Essen ist ___. (لذيذ!)",
+            "a": "lecker",
+            "why": "lecker لذيذ (صفة (lecker) — تُنوَّن مثل كل الصفات.) — Das Essen ist lecker."
+          },
+          {
+            "q": "Die ___ ist hier. (الحانة!)",
+            "a": "Kneipe",
+            "why": "die Kneipe الحانة (الخمارة!) (die! مؤنثة (die! -e!) وجمعها die Kneipen (علامة -n!).) — Die Kneipe ist hier."
           }
         ]
       },
@@ -350,6 +379,16 @@
             "q": "~~die Tourismus ist wichtig~~",
             "a": "der Tourismus ist wichtig",
             "why": "الألمانية: der Tourismus (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das lecker Essen~~",
+            "a": "das leckere Essen",
+            "why": "«lecker» صفة — تتغيّن قبل الاسم: das leckere Essen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kneipe ist hier~~",
+            "a": "die Kneipe ist hier",
+            "why": "الألمانية: die Kneipe (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -399,6 +438,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Küste · der Ozean · der Tourismus)",
             "a": "Die Küste ist lang. Der Ozean ist blau, und der Tourismus ist wichtig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: lecker · die Kneipe)",
+            "a": "Das Essen ist lecker, und die Kneipe ist hier.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -529,6 +573,30 @@
             ],
             "a": "السياحة",
             "why": "الصوت يقول «der Tourismus» — معناها «السياحة». ركّز!"
+          },
+          {
+            "audioId": "word-lecker",
+            "speakText": "lecker.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "لذيذ",
+              "الحانة (الخمارة!)",
+              "ممتن"
+            ],
+            "a": "لذيذ",
+            "why": "الصوت يقول «lecker» — معناها «لذيذ». ركّز!"
+          },
+          {
+            "audioId": "word-kneipe",
+            "speakText": "die Kneipe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحانة (الخمارة!)",
+              "لذيذ",
+              "ممتن"
+            ],
+            "a": "الحانة (الخمارة!)",
+            "why": "الصوت يقول «die Kneipe» — معناها «الحانة (الخمارة!)». ركّز!"
           }
         ]
       },
@@ -580,6 +648,18 @@
             "speakText": "der Tourismus.",
             "a": "der Tourismus",
             "why": "اكتب ما تسمعه حرفياً: «der Tourismus» تعني «السياحة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lecker",
+            "speakText": "lecker.",
+            "a": "lecker",
+            "why": "اكتب ما تسمعه حرفياً: «lecker» تعني «لذيذ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kneipe",
+            "speakText": "die Kneipe.",
+            "a": "die Kneipe",
+            "why": "اكتب ما تسمعه حرفياً: «die Kneipe» تعني «الحانة (الخمارة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -633,6 +713,16 @@
             "q": "Der ___ ist wichtig. (السياحة!)",
             "a": "Tourismus",
             "why": "der Tourismus السياحة (der! يُستعمل عادةً بلا جمع: der Tourismus.) — Der Tourismus ist wichtig."
+          },
+          {
+            "q": "Das Essen ist ___. (لذيذ!)",
+            "a": "lecker",
+            "why": "lecker لذيذ (صفة (lecker) — تُنوَّن مثل كل الصفات.) — Das Essen ist lecker."
+          },
+          {
+            "q": "Die ___ ist hier. (الحانة!)",
+            "a": "Kneipe",
+            "why": "die Kneipe الحانة (الخمارة!) (die! مؤنثة (die! -e!) وجمعها die Kneipen (علامة -n!).) — Die Kneipe ist hier."
           }
         ],
         "passingScore": 0.75
@@ -677,6 +767,16 @@
             "q": "Der ___ ist wichtig. (السياحة!)",
             "a": "Tourismus",
             "why": "der Tourismus السياحة (der! يُستعمل عادةً بلا جمع: der Tourismus.) — Der Tourismus ist wichtig."
+          },
+          {
+            "q": "Das Essen ist ___. (لذيذ!)",
+            "a": "lecker",
+            "why": "lecker لذيذ (صفة (lecker) — تُنوَّن مثل كل الصفات.) — Das Essen ist lecker."
+          },
+          {
+            "q": "Die ___ ist hier. (الحانة!)",
+            "a": "Kneipe",
+            "why": "die Kneipe الحانة (الخمارة!) (die! مؤنثة (die! -e!) وجمعها die Kneipen (علامة -n!).) — Die Kneipe ist hier."
           }
         ],
         "passingScore": 0.75
@@ -721,6 +821,16 @@
             "q": "Der ___ ist wichtig. (السياحة!)",
             "a": "Tourismus",
             "why": "der Tourismus السياحة (der! يُستعمل عادةً بلا جمع: der Tourismus.) — Der Tourismus ist wichtig."
+          },
+          {
+            "q": "Das Essen ist ___. (لذيذ!)",
+            "a": "lecker",
+            "why": "lecker لذيذ (صفة (lecker) — تُنوَّن مثل كل الصفات.) — Das Essen ist lecker."
+          },
+          {
+            "q": "Die ___ ist hier. (الحانة!)",
+            "a": "Kneipe",
+            "why": "die Kneipe الحانة (الخمارة!) (die! مؤنثة (die! -e!) وجمعها die Kneipen (علامة -n!).) — Die Kneipe ist hier."
           }
         ],
         "passingScore": 0.75
@@ -729,8 +839,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Das Menü, bitte. Könnte ich bitte die Nachspeise haben? Hätten Sie vielleicht eine Übernachtung? Wären Sie so freundlich, mir zu helfen? Die Kellnerin bedient uns. Das ist angenehm und macht Freude. Der Respekt ist wichtig. Er kommt mir entgegen: Das ist ein Kompromiss. Ich verlange nichts. Ich fordere Sie nicht auf. Er ist dankbar. Vielen Dank! Die Küste ist lang. Der Ozean ist blau. Der Tourismus ist wichtig.",
-      "ar": "مرحباً! القائمة، من فضلك. هل يمكنني الحصول على الحلوى؟ هل عندكم مبيت؟ هل تساعدني من لطفك؟ النادلة تخدمنا. هذا لطيف ويُفرِح. الاحترام مهم. هو يتساهل معي: هذه تسوية. أنا لا أطالب بشيء. أنا لا أطلب من أحد. هو ممتن. شكراً جزيلاً! الساحل طويل. المحيط أزرق. السياحة مهمة."
+      "de": "Guten Tag! Das Menü, bitte. Könnte ich bitte die Nachspeise haben? Hätten Sie vielleicht eine Übernachtung? Wären Sie so freundlich, mir zu helfen? Die Kellnerin bedient uns. Das ist angenehm und macht Freude. Der Respekt ist wichtig. Er kommt mir entgegen: Das ist ein Kompromiss. Ich verlange nichts. Ich fordere Sie nicht auf. Er ist dankbar. Vielen Dank! Die Küste ist lang. Der Ozean ist blau. Der Tourismus ist wichtig. Das Essen ist lecker. Die Kneipe ist hier.",
+      "ar": "مرحباً! القائمة، من فضلك. هل يمكنني الحصول على الحلوى؟ هل عندكم مبيت؟ هل تساعدني من لطفك؟ النادلة تخدمنا. هذا لطيف ويُفرِح. الاحترام مهم. هو يتساهل معي: هذه تسوية. أنا لا أطالب بشيء. أنا لا أطلب من أحد. هو ممتن. شكراً جزيلاً! الساحل طويل. المحيط أزرق. السياحة مهمة. الطعام لذيذ. الحانة هنا."
     },
     "srsBundleWordIds": [
       "dankbar",
@@ -748,7 +858,9 @@
       "kompromiss",
       "kueste",
       "ozean",
-      "tourismus"
+      "tourismus",
+      "lecker",
+      "kneipe"
     ],
     "warningCards": [
       {
@@ -834,7 +946,9 @@
     "word-kompromiss",
     "word-kueste",
     "word-ozean",
-    "word-tourismus"
+    "word-tourismus",
+    "word-lecker",
+    "word-kneipe"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -855,7 +969,9 @@
       "kompromiss",
       "kueste",
       "ozean",
-      "tourismus"
+      "tourismus",
+      "lecker",
+      "kneipe"
     ]
   }
 }

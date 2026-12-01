@@ -68,7 +68,10 @@
       "negativ",
       "offiziell",
       "kabel",
-      "lautsprecher"
+      "lautsprecher",
+      "protestieren",
+      "oeffentlich",
+      "reform"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Zum Abschluss schreibe ich den Kommentar! Das Kabel ist lang. Der Lautsprecher ist laut.",
+        "de": "Zum Abschluss schreibe ich den Kommentar! Das Kabel ist lang. Der Lautsprecher ist laut. Wir protestieren. Das ist öffentlich, und die Reform ist wichtig.",
         "ar": "يكتب تعليقاً كاملاً في 8 جمل!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "المقدّمة أولاً (Sehr geehrte …)! والخاتمة آخراً (Zum Abschluss …)!",
         "الرأي + السبب في الوسط (Meiner Meinung nach + weshalb)!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "trotz تتبعها كلمة مضاف! («Trotz der Kritik» لا «Trotz die Kritik»!)"
       ]
     },
@@ -213,6 +216,23 @@
               }
             ],
             "why": "das Kabel الكابل · السلك · der Lautsprecher مكبر الصوت · offiziell رسمي (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يحتجّ",
+                "de": "protestieren"
+              },
+              {
+                "ar": "عمومي (علني!)",
+                "de": "öffentlich"
+              },
+              {
+                "ar": "الإصلاح (الإصلاج!)",
+                "de": "die Reform"
+              }
+            ],
+            "why": "protestieren يحتجّ · öffentlich عمومي (علني!) · die Reform الإصلاح (الإصلاج!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -283,6 +303,21 @@
             "q": "Der ___ ist laut. (مكبر الصوت!)",
             "a": "Lautsprecher",
             "why": "der Lautsprecher مكبر الصوت (der! مركّب (Laut+Sprecher) مذكّر (der!) وجمعه die Lautsprecher.) — Der Lautsprecher ist laut."
+          },
+          {
+            "q": "Wir ___. (نحتجّ!)",
+            "a": "protestieren",
+            "why": "protestieren يحتجّ (فعل (protestiert, protestierte, hat protestiert) — بلا جمع.) — Wir protestieren."
+          },
+          {
+            "q": "Das ist ___. (علني!)",
+            "a": "öffentlich",
+            "why": "öffentlich عمومي (علني!) (صفة (öffentlich) — تُنوَّن مثل كل الصفات.) — Das ist öffentlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإصلاح!)",
+            "a": "Reform",
+            "why": "die Reform الإصلاح (الإصلاج!) (die! مؤنثة (die!) وجمعها die Reformen (علامة -n!).) — Die Reform ist wichtig."
           }
         ]
       },
@@ -338,6 +373,21 @@
             "q": "~~die Lautsprecher ist laut~~",
             "a": "der Lautsprecher ist laut",
             "why": "الألمانية: der Lautsprecher (der! مركّب مذكّر!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir protestierst~~",
+            "a": "Wir protestieren",
+            "why": "الفعل protestieren: ich protestiere · du protestierst · er/sie protestiert — مع wir يبقى protestieren! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das öffentlich ist~~",
+            "a": "Das ist öffentlich",
+            "why": "«öffentlich» صفة/ظرف — لا أداة! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Reform ist wichtig~~",
+            "a": "die Reform ist wichtig",
+            "why": "الألمانية: die Reform (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -377,6 +427,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Kabel · der Lautsprecher)",
             "a": "Das Kabel ist lang. Der Lautsprecher ist laut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: protestieren · öffentlich · die Reform)",
+            "a": "Wir protestieren. Das ist öffentlich, und die Reform ist wichtig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -495,6 +550,42 @@
             ],
             "a": "مكبر الصوت",
             "why": "الصوت يقول «der Lautsprecher» — معناها «مكبر الصوت». ركّز!"
+          },
+          {
+            "audioId": "word-protestieren",
+            "speakText": "protestieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يحتجّ",
+              "عمومي (علني!)",
+              "الإصلاح (الإصلاج!)"
+            ],
+            "a": "يحتجّ",
+            "why": "الصوت يقول «protestieren» — معناها «يحتجّ». ركّز!"
+          },
+          {
+            "audioId": "word-oeffentlich",
+            "speakText": "öffentlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عمومي (علني!)",
+              "يحتجّ",
+              "الإصلاح (الإصلاج!)"
+            ],
+            "a": "عمومي (علني!)",
+            "why": "الصوت يقول «öffentlich» — معناها «عمومي (علني!)». ركّز!"
+          },
+          {
+            "audioId": "word-reform",
+            "speakText": "die Reform.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإصلاح (الإصلاج!)",
+              "يحتجّ",
+              "عمومي (علني!)"
+            ],
+            "a": "الإصلاح (الإصلاج!)",
+            "why": "الصوت يقول «die Reform» — معناها «الإصلاح (الإصلاج!)». ركّز!"
           }
         ]
       },
@@ -540,6 +631,24 @@
             "speakText": "der Lautsprecher.",
             "a": "der Lautsprecher",
             "why": "اكتب ما تسمعه حرفياً: «der Lautsprecher» تعني «مكبر الصوت». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-protestieren",
+            "speakText": "protestieren.",
+            "a": "protestieren",
+            "why": "اكتب ما تسمعه حرفياً: «protestieren» تعني «يحتجّ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-oeffentlich",
+            "speakText": "öffentlich.",
+            "a": "öffentlich",
+            "why": "اكتب ما تسمعه حرفياً: «öffentlich» تعني «عمومي (علني!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-reform",
+            "speakText": "die Reform.",
+            "a": "die Reform",
+            "why": "اكتب ما تسمعه حرفياً: «die Reform» تعني «الإصلاح (الإصلاج!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -588,6 +697,21 @@
             "q": "Der ___ ist laut. (مكبر الصوت!)",
             "a": "Lautsprecher",
             "why": "der Lautsprecher مكبر الصوت (der! مركّب (Laut+Sprecher) مذكّر (der!) وجمعه die Lautsprecher.) — Der Lautsprecher ist laut."
+          },
+          {
+            "q": "Wir ___. (نحتجّ!)",
+            "a": "protestieren",
+            "why": "protestieren يحتجّ (فعل (protestiert, protestierte, hat protestiert) — بلا جمع.) — Wir protestieren."
+          },
+          {
+            "q": "Das ist ___. (علني!)",
+            "a": "öffentlich",
+            "why": "öffentlich عمومي (علني!) (صفة (öffentlich) — تُنوَّن مثل كل الصفات.) — Das ist öffentlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإصلاح!)",
+            "a": "Reform",
+            "why": "die Reform الإصلاح (الإصلاج!) (die! مؤنثة (die!) وجمعها die Reformen (علامة -n!).) — Die Reform ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -627,6 +751,21 @@
             "q": "Der ___ ist laut. (مكبر الصوت!)",
             "a": "Lautsprecher",
             "why": "der Lautsprecher مكبر الصوت (der! مركّب (Laut+Sprecher) مذكّر (der!) وجمعه die Lautsprecher.) — Der Lautsprecher ist laut."
+          },
+          {
+            "q": "Wir ___. (نحتجّ!)",
+            "a": "protestieren",
+            "why": "protestieren يحتجّ (فعل (protestiert, protestierte, hat protestiert) — بلا جمع.) — Wir protestieren."
+          },
+          {
+            "q": "Das ist ___. (علني!)",
+            "a": "öffentlich",
+            "why": "öffentlich عمومي (علني!) (صفة (öffentlich) — تُنوَّن مثل كل الصفات.) — Das ist öffentlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإصلاح!)",
+            "a": "Reform",
+            "why": "die Reform الإصلاح (الإصلاج!) (die! مؤنثة (die!) وجمعها die Reformen (علامة -n!).) — Die Reform ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -666,6 +805,21 @@
             "q": "Der ___ ist laut. (مكبر الصوت!)",
             "a": "Lautsprecher",
             "why": "der Lautsprecher مكبر الصوت (der! مركّب (Laut+Sprecher) مذكّر (der!) وجمعه die Lautsprecher.) — Der Lautsprecher ist laut."
+          },
+          {
+            "q": "Wir ___. (نحتجّ!)",
+            "a": "protestieren",
+            "why": "protestieren يحتجّ (فعل (protestiert, protestierte, hat protestiert) — بلا جمع.) — Wir protestieren."
+          },
+          {
+            "q": "Das ist ___. (علني!)",
+            "a": "öffentlich",
+            "why": "öffentlich عمومي (علني!) (صفة (öffentlich) — تُنوَّن مثل كل الصفات.) — Das ist öffentlich."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإصلاح!)",
+            "a": "Reform",
+            "why": "die Reform الإصلاح (الإصلاج!) (die! مؤنثة (die!) وجمعها die Reformen (علامة -n!).) — Die Reform ist wichtig."
           }
         ],
         "passingScore": 0.75
@@ -674,8 +828,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Sehr geehrte Damen und Herren, ich möchte zum Thema Verhalten schreiben. Meiner Meinung nach ist das Verhalten wichtig. Jedoch beeinflusst die Presse die Menschen negativ, weshalb ich die offiziellen Vorschriften wichtig finde. Ich möchte Folgendes festhalten: Wir nehmen Rücksicht auf die Kinder. Zum Abschluss möchte ich auf die Kritik hinweisen. Mit freundlichen Grüßen Das Kabel ist lang. Der Lautsprecher ist laut.",
-      "ar": "سيداتي وسادتي الأفاضل، أودّ أن أكتب عن موضوع السلوك. من رأيي أن السلوك مهم. لكن الصحافة تؤثّر على الناس سلبياً، ومن ثمّ أرى اللوائح الرسمية مهمة. وأودّ أن أثبّت ما يلي: نراعي الأطفال. وفي الختام أودّ أن أشير إلى النقد. مع تحياتي الخالصة. السلك طويل. مكبر الصوت صاخب."
+      "de": "Sehr geehrte Damen und Herren, ich möchte zum Thema Verhalten schreiben. Meiner Meinung nach ist das Verhalten wichtig. Jedoch beeinflusst die Presse die Menschen negativ, weshalb ich die offiziellen Vorschriften wichtig finde. Ich möchte Folgendes festhalten: Wir nehmen Rücksicht auf die Kinder. Zum Abschluss möchte ich auf die Kritik hinweisen. Mit freundlichen Grüßen Das Kabel ist lang. Der Lautsprecher ist laut. Wir protestieren. Das ist öffentlich. Die Reform ist wichtig.",
+      "ar": "سيداتي وسادتي الأفاضل، أودّ أن أكتب عن موضوع السلوك. من رأيي أن السلوك مهم. لكن الصحافة تؤثّر على الناس سلبياً، ومن ثمّ أرى اللوائح الرسمية مهمة. وأودّ أن أثبّت ما يلي: نراعي الأطفال. وفي الختام أودّ أن أشير إلى النقد. مع تحياتي الخالصة. السلك طويل. مكبر الصوت صاخب. نحتجّ. هذا علني. الإصلاح مهم."
     },
     "srsBundleWordIds": [
       "weshalb",
@@ -692,7 +846,10 @@
       "negativ",
       "offiziell",
       "kabel",
-      "lautsprecher"
+      "lautsprecher",
+      "protestieren",
+      "oeffentlich",
+      "reform"
     ],
     "warningCards": [
       {
@@ -778,7 +935,10 @@
     "word-negativ",
     "word-offiziell",
     "word-kabel",
-    "word-lautsprecher"
+    "word-lautsprecher",
+    "word-protestieren",
+    "word-oeffentlich",
+    "word-reform"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -798,7 +958,10 @@
       "negativ",
       "offiziell",
       "kabel",
-      "lautsprecher"
+      "lautsprecher",
+      "protestieren",
+      "oeffentlich",
+      "reform"
     ]
   }
 }

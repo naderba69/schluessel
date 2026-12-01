@@ -68,7 +68,10 @@
       "ueberhaupt",
       "ironisch",
       "video",
-      "monitor"
+      "monitor",
+      "optimistisch",
+      "peinlich",
+      "merkwuerdig"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Toll! — echt oder ironisch? Das Video ist kurz. Der Monitor ist groß.",
+        "de": "Toll! — echt oder ironisch? Das Video ist kurz. Der Monitor ist groß. Er ist optimistisch. Das ist peinlich, und das ist merkwürdig.",
         "ar": "يفرّق بين النبرتين في 8 جمل!"
       },
       "situation": {
@@ -93,7 +96,7 @@
         "ar": "النبرة: المعجزة! اللوم! الجوّ!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "«Toll!» ساخراً = المعنى عكسي! (نبرة الصوت!)",
         "«Ganz im Ernst!» + «Ehrlich gesagt» = جادّ!",
         "Das wirkt …! لوصف النبرة!"
@@ -213,6 +216,23 @@
               }
             ],
             "why": "das Video الفيديو · der Monitor الشاشة (الرقمية) · ironisch ساخر (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "متفائل",
+                "de": "optimistisch"
+              },
+              {
+                "ar": "محرج (مخزٍ!)",
+                "de": "peinlich"
+              },
+              {
+                "ar": "غريب (عجيب!)",
+                "de": "merkwürdig"
+              }
+            ],
+            "why": "optimistisch متفائل · peinlich محرج (مخزٍ!) · merkwürdig غريب (عجيب!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -283,6 +303,21 @@
             "q": "Der ___ ist groß. (الشاشة!)",
             "a": "Monitor",
             "why": "der Monitor الشاشة (الرقمية) (der! مذكّر (der!) وجمعه die Monitore.) — Der Monitor ist groß."
+          },
+          {
+            "q": "Er ist ___. (متفائل!)",
+            "a": "optimistisch",
+            "why": "optimistisch متفائل (صفة (optimistisch) — تُنوَّن مثل كل الصفات.) — Er ist optimistisch."
+          },
+          {
+            "q": "Das ist ___. (محرج!)",
+            "a": "peinlich",
+            "why": "peinlich محرج (مخزٍ!) (صفة (peinlich) — تُنوَّن مثل كل الصفات.) — Das ist peinlich."
+          },
+          {
+            "q": "Das ist ___. (غريب!)",
+            "a": "merkwürdig",
+            "why": "merkwürdig غريب (عجيب!) (صفة (merkwürdig) — تُنوَّن مثل كل الصفات.) — Das ist merkwürdig."
           }
         ]
       },
@@ -338,6 +373,21 @@
             "q": "~~die Monitor ist groß~~",
             "a": "der Monitor ist groß",
             "why": "الألمانية: der Monitor (der!) — لا die أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der optimistisch Mann~~",
+            "a": "der optimistische Mann",
+            "why": "«optimistisch» صفة — تتغيّن قبل الاسم: der optimistische Mann! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das peinlich ist~~",
+            "a": "Das ist peinlich",
+            "why": "«peinlich» صفة — تبقى بعد ist كما هي! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das merkwürdig ist~~",
+            "a": "Das ist merkwürdig",
+            "why": "«merkwürdig» صفة — تبقى بعد ist كما هي! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -377,6 +427,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Video · der Monitor)",
             "a": "Das Video ist kurz. Der Monitor ist groß.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: optimistisch · peinlich · merkwürdig)",
+            "a": "Er ist optimistisch. Das ist peinlich, und das ist merkwürdig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -495,6 +550,42 @@
             ],
             "a": "الشاشة (الرقمية)",
             "why": "الصوت يقول «der Monitor» — معناها «الشاشة (الرقمية)». ركّز!"
+          },
+          {
+            "audioId": "word-optimistisch",
+            "speakText": "optimistisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "متفائل",
+              "محرج (مخزٍ!)",
+              "غريب (عجيب!)"
+            ],
+            "a": "متفائل",
+            "why": "الصوت يقول «optimistisch» — معناها «متفائل». ركّز!"
+          },
+          {
+            "audioId": "word-peinlich",
+            "speakText": "peinlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "محرج (مخزٍ!)",
+              "متفائل",
+              "غريب (عجيب!)"
+            ],
+            "a": "محرج (مخزٍ!)",
+            "why": "الصوت يقول «peinlich» — معناها «محرج (مخزٍ!)». ركّز!"
+          },
+          {
+            "audioId": "word-merkwuerdig",
+            "speakText": "merkwürdig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "غريب (عجيب!)",
+              "متفائل",
+              "محرج (مخزٍ!)"
+            ],
+            "a": "غريب (عجيب!)",
+            "why": "الصوت يقول «merkwürdig» — معناها «غريب (عجيب!)». ركّز!"
           }
         ]
       },
@@ -540,6 +631,24 @@
             "speakText": "der Monitor.",
             "a": "der Monitor",
             "why": "اكتب ما تسمعه حرفياً: «der Monitor» تعني «الشاشة (الرقمية)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-optimistisch",
+            "speakText": "optimistisch.",
+            "a": "optimistisch",
+            "why": "اكتب ما تسمعه حرفياً: «optimistisch» تعني «متفائل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-peinlich",
+            "speakText": "peinlich.",
+            "a": "peinlich",
+            "why": "اكتب ما تسمعه حرفياً: «peinlich» تعني «محرج (مخزٍ!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-merkwuerdig",
+            "speakText": "merkwürdig.",
+            "a": "merkwürdig",
+            "why": "اكتب ما تسمعه حرفياً: «merkwürdig» تعني «غريب (عجيب!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -588,6 +697,21 @@
             "q": "Der ___ ist groß. (الشاشة!)",
             "a": "Monitor",
             "why": "der Monitor الشاشة (الرقمية) (der! مذكّر (der!) وجمعه die Monitore.) — Der Monitor ist groß."
+          },
+          {
+            "q": "Er ist ___. (متفائل!)",
+            "a": "optimistisch",
+            "why": "optimistisch متفائل (صفة (optimistisch) — تُنوَّن مثل كل الصفات.) — Er ist optimistisch."
+          },
+          {
+            "q": "Das ist ___. (محرج!)",
+            "a": "peinlich",
+            "why": "peinlich محرج (مخزٍ!) (صفة (peinlich) — تُنوَّن مثل كل الصفات.) — Das ist peinlich."
+          },
+          {
+            "q": "Das ist ___. (غريب!)",
+            "a": "merkwürdig",
+            "why": "merkwürdig غريب (عجيب!) (صفة (merkwürdig) — تُنوَّن مثل كل الصفات.) — Das ist merkwürdig."
           }
         ],
         "passingScore": 0.75
@@ -627,6 +751,21 @@
             "q": "Der ___ ist groß. (الشاشة!)",
             "a": "Monitor",
             "why": "der Monitor الشاشة (الرقمية) (der! مذكّر (der!) وجمعه die Monitore.) — Der Monitor ist groß."
+          },
+          {
+            "q": "Er ist ___. (متفائل!)",
+            "a": "optimistisch",
+            "why": "optimistisch متفائل (صفة (optimistisch) — تُنوَّن مثل كل الصفات.) — Er ist optimistisch."
+          },
+          {
+            "q": "Das ist ___. (محرج!)",
+            "a": "peinlich",
+            "why": "peinlich محرج (مخزٍ!) (صفة (peinlich) — تُنوَّن مثل كل الصفات.) — Das ist peinlich."
+          },
+          {
+            "q": "Das ist ___. (غريب!)",
+            "a": "merkwürdig",
+            "why": "merkwürdig غريب (عجيب!) (صفة (merkwürdig) — تُنوَّن مثل كل الصفات.) — Das ist merkwürdig."
           }
         ],
         "passingScore": 0.75
@@ -666,6 +805,21 @@
             "q": "Der ___ ist groß. (الشاشة!)",
             "a": "Monitor",
             "why": "der Monitor الشاشة (الرقمية) (der! مذكّر (der!) وجمعه die Monitore.) — Der Monitor ist groß."
+          },
+          {
+            "q": "Er ist ___. (متفائل!)",
+            "a": "optimistisch",
+            "why": "optimistisch متفائل (صفة (optimistisch) — تُنوَّن مثل كل الصفات.) — Er ist optimistisch."
+          },
+          {
+            "q": "Das ist ___. (محرج!)",
+            "a": "peinlich",
+            "why": "peinlich محرج (مخزٍ!) (صفة (peinlich) — تُنوَّن مثل كل الصفات.) — Das ist peinlich."
+          },
+          {
+            "q": "Das ist ___. (غريب!)",
+            "a": "merkwürdig",
+            "why": "merkwürdig غريب (عجيب!) (صفة (merkwürdig) — تُنوَّن مثل كل الصفات.) — Das ist merkwürdig."
           }
         ],
         "passingScore": 0.75
@@ -674,8 +828,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ach, toll! Das Wetter ist wunderschön! Ein Wunder! Ganz im Ernst: Die Lage ist ernst. Ehrlich gesagt ist die Stimmung schlecht. Der Vorwurf wirkt frech. Das ist ernsthaft. Überhaupt kein Wunder! Das ist kein Humor! Die Laune ist schlecht. Das wirkt ironisch. Das Video ist kurz. Der Monitor ist groß.",
-      "ar": "يا للروعة! الطقس بديع! معجزة! — (السخرية!) — بجدّية تامّة: الوضع جادّ. بصراحة الجوّ سيّئ. اللوم يبدو وقحاً. هذا جدّي. أبداً ليست معجزة! هذا ليس فكاهة! المزاج سيّئ. هذا يبدو ساخراً. الفيديو قصير. الشاشة كبيرة."
+      "de": "Ach, toll! Das Wetter ist wunderschön! Ein Wunder! Ganz im Ernst: Die Lage ist ernst. Ehrlich gesagt ist die Stimmung schlecht. Der Vorwurf wirkt frech. Das ist ernsthaft. Überhaupt kein Wunder! Das ist kein Humor! Die Laune ist schlecht. Das wirkt ironisch. Das Video ist kurz. Der Monitor ist groß. Er ist optimistisch. Das ist peinlich. Das ist merkwürdig.",
+      "ar": "يا للروعة! الطقس بديع! معجزة! — (السخرية!) — بجدّية تامّة: الوضع جادّ. بصراحة الجوّ سيّئ. اللوم يبدو وقحاً. هذا جدّي. أبداً ليست معجزة! هذا ليس فكاهة! المزاج سيّئ. هذا يبدو ساخراً. الفيديو قصير. الشاشة كبيرة. هو متفائل. هذا محرج. هذا غريب."
     },
     "srsBundleWordIds": [
       "ehrlich",
@@ -692,7 +846,10 @@
       "ueberhaupt",
       "ironisch",
       "video",
-      "monitor"
+      "monitor",
+      "optimistisch",
+      "peinlich",
+      "merkwuerdig"
     ],
     "warningCards": [
       {
@@ -778,7 +935,10 @@
     "word-ueberhaupt",
     "word-ironisch",
     "word-video",
-    "word-monitor"
+    "word-monitor",
+    "word-optimistisch",
+    "word-peinlich",
+    "word-merkwuerdig"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -797,7 +957,10 @@
       "wunder",
       "ueberhaupt",
       "video",
-      "monitor"
+      "monitor",
+      "optimistisch",
+      "peinlich",
+      "merkwuerdig"
     ]
   }
 }

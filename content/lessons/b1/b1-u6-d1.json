@@ -69,7 +69,9 @@
       "galerie",
       "rundfahrt",
       "gebirge",
-      "burg"
+      "burg",
+      "historisch",
+      "huette"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -86,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ich hätte gern einen Ausflug ins Tal! Die Rundfahrt ist schön. Das Gebirge ist hoch, und die Burg ist alt.",
+        "de": "Ich hätte gern einen Ausflug ins Tal! Die Rundfahrt ist schön. Das Gebirge ist hoch, und die Burg ist alt. Das Denkmal ist historisch, und die Hütte ist hoch.",
         "ar": "يطلب بلطف في 8 جمل!"
       },
       "situation": {
@@ -94,7 +96,7 @@
         "ar": "الرحلة: الراكب! الوادي! بيت الضيافة!"
       },
       "successCriteria": [
-        "كلمات اليوم الست عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "«hätte gern» للطلب! «Könnte ich …?» للسؤال! «Wäre …?» للافتراض!",
         "الفعل الآخر آخراً بعد Könnte ich!",
         "Könnte أشدّ تهذيباً من Kann!"
@@ -214,6 +216,23 @@
               }
             ],
             "why": "die Rundfahrt الجولة (السياحية) · das Gebirge الجبال (سلسلة) · die Burg القلعة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "تاريخي",
+                "de": "historisch"
+              },
+              {
+                "ar": "الكوخ (المرصد الجبلي!)",
+                "de": "die Hütte"
+              },
+              {
+                "ar": "القلعة",
+                "de": "die Burg"
+              }
+            ],
+            "why": "historisch تاريخي · die Hütte الكوخ (المرصد الجبلي!) · die Burg القلعة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -289,6 +308,16 @@
             "q": "Die ___ ist alt. (القلعة!)",
             "a": "Burg",
             "why": "die Burg القلعة (die! مؤنثة (die!) وجمعها die Burgen — القلعة (der Schloss = القصر!).) — Die Burg ist alt."
+          },
+          {
+            "q": "Das Denkmal ist ___. (تاريخي!)",
+            "a": "historisch",
+            "why": "historisch تاريخي (صفة (historisch) — تُنوَّن مثل كل الصفات.) — Das Denkmal ist historisch."
+          },
+          {
+            "q": "Die ___ ist hoch. (الكوخ!)",
+            "a": "Hütte",
+            "why": "die Hütte الكوخ (المرصد الجبلي!) (die! مؤنثة (die! -e!) وجمعها die Hütten (علامة -n!).) — Die Hütte ist hoch."
           }
         ]
       },
@@ -349,6 +378,16 @@
             "q": "~~der Burg ist alt~~",
             "a": "die Burg ist alt",
             "why": "الألمانية: die Burg (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das historisch Denkmal~~",
+            "a": "das historische Denkmal",
+            "why": "«historisch» صفة — تتغيّن قبل الاسم: das historische Denkmal! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Hütte ist hoch~~",
+            "a": "die Hütte ist hoch",
+            "why": "الألمانية: die Hütte (die! -e!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -388,6 +427,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Rundfahrt · das Gebirge · die Burg)",
             "a": "Die Rundfahrt ist schön. Das Gebirge ist hoch, und die Burg ist alt.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: historisch · die Hütte)",
+            "a": "Das Denkmal ist historisch, und die Hütte ist hoch.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -518,6 +562,30 @@
             ],
             "a": "القلعة",
             "why": "الصوت يقول «die Burg» — معناها «القلعة». ركّز!"
+          },
+          {
+            "audioId": "word-historisch",
+            "speakText": "historisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تاريخي",
+              "الكوخ (المرصد الجبلي!)",
+              "الوداع"
+            ],
+            "a": "تاريخي",
+            "why": "الصوت يقول «historisch» — معناها «تاريخي». ركّز!"
+          },
+          {
+            "audioId": "word-huette",
+            "speakText": "die Hütte.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكوخ (المرصد الجبلي!)",
+              "تاريخي",
+              "الوداع"
+            ],
+            "a": "الكوخ (المرصد الجبلي!)",
+            "why": "الصوت يقول «die Hütte» — معناها «الكوخ (المرصد الجبلي!)». ركّز!"
           }
         ]
       },
@@ -569,6 +637,18 @@
             "speakText": "die Burg.",
             "a": "die Burg",
             "why": "اكتب ما تسمعه حرفياً: «die Burg» تعني «القلعة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-historisch",
+            "speakText": "historisch.",
+            "a": "historisch",
+            "why": "اكتب ما تسمعه حرفياً: «historisch» تعني «تاريخي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-huette",
+            "speakText": "die Hütte.",
+            "a": "die Hütte",
+            "why": "اكتب ما تسمعه حرفياً: «die Hütte» تعني «الكوخ (المرصد الجبلي!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -622,6 +702,16 @@
             "q": "Die ___ ist alt. (القلعة!)",
             "a": "Burg",
             "why": "die Burg القلعة (die! مؤنثة (die!) وجمعها die Burgen — القلعة (der Schloss = القصر!).) — Die Burg ist alt."
+          },
+          {
+            "q": "Das Denkmal ist ___. (تاريخي!)",
+            "a": "historisch",
+            "why": "historisch تاريخي (صفة (historisch) — تُنوَّن مثل كل الصفات.) — Das Denkmal ist historisch."
+          },
+          {
+            "q": "Die ___ ist hoch. (الكوخ!)",
+            "a": "Hütte",
+            "why": "die Hütte الكوخ (المرصد الجبلي!) (die! مؤنثة (die! -e!) وجمعها die Hütten (علامة -n!).) — Die Hütte ist hoch."
           }
         ],
         "passingScore": 0.75
@@ -666,6 +756,16 @@
             "q": "Die ___ ist alt. (القلعة!)",
             "a": "Burg",
             "why": "die Burg القلعة (die! مؤنثة (die!) وجمعها die Burgen — القلعة (der Schloss = القصر!).) — Die Burg ist alt."
+          },
+          {
+            "q": "Das Denkmal ist ___. (تاريخي!)",
+            "a": "historisch",
+            "why": "historisch تاريخي (صفة (historisch) — تُنوَّن مثل كل الصفات.) — Das Denkmal ist historisch."
+          },
+          {
+            "q": "Die ___ ist hoch. (الكوخ!)",
+            "a": "Hütte",
+            "why": "die Hütte الكوخ (المرصد الجبلي!) (die! مؤنثة (die! -e!) وجمعها die Hütten (علامة -n!).) — Die Hütte ist hoch."
           }
         ],
         "passingScore": 0.75
@@ -710,6 +810,16 @@
             "q": "Die ___ ist alt. (القلعة!)",
             "a": "Burg",
             "why": "die Burg القلعة (die! مؤنثة (die!) وجمعها die Burgen — القلعة (der Schloss = القصر!).) — Die Burg ist alt."
+          },
+          {
+            "q": "Das Denkmal ist ___. (تاريخي!)",
+            "a": "historisch",
+            "why": "historisch تاريخي (صفة (historisch) — تُنوَّن مثل كل الصفات.) — Das Denkmal ist historisch."
+          },
+          {
+            "q": "Die ___ ist hoch. (الكوخ!)",
+            "a": "Hütte",
+            "why": "die Hütte الكوخ (المرصد الجبلي!) (die! مؤنثة (die! -e!) وجمعها die Hütten (علامة -n!).) — Die Hütte ist hoch."
           }
         ],
         "passingScore": 0.75
@@ -718,8 +828,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich hätte gern einen Ausflug. Könnte ich das Denkmal und die Galerie besuchen? Der Passagier reist ins Tal und erlebt das Gasthaus. Das Erlebnis ist wichtig: Tradition und Kultur! Der Katalog ist in der Galerie. Das Essen ist traditionell. Ich verabschiede mich, aber ich habe Heimweh. Der Abschied ist schwer: Auf Wiedersehen! Die Rundfahrt ist schön. Das Gebirge ist hoch. Die Burg ist alt.",
-      "ar": "مرحباً! أودّ رحلةً. هل يمكنني زيارة النصب التذكاري والمعرض؟ الراكب يسافر إلى الوادي ويعيش بيت الضيافة. التجربة مهمة: التقاليد والثقافة! الكتالوج في المعرض. الطعام تقليدي. أودّع، لكنني أشتاق إلى الوطن. الوداع صعب: إلى اللقاء! الجولة جميلة. الجبال مرتفعة. القلعة قديمة."
+      "de": "Guten Tag! Ich hätte gern einen Ausflug. Könnte ich das Denkmal und die Galerie besuchen? Der Passagier reist ins Tal und erlebt das Gasthaus. Das Erlebnis ist wichtig: Tradition und Kultur! Der Katalog ist in der Galerie. Das Essen ist traditionell. Ich verabschiede mich, aber ich habe Heimweh. Der Abschied ist schwer: Auf Wiedersehen! Die Rundfahrt ist schön. Das Gebirge ist hoch. Die Burg ist alt. Das Denkmal ist historisch. Die Hütte ist hoch.",
+      "ar": "مرحباً! أودّ رحلةً. هل يمكنني زيارة النصب التذكاري والمعرض؟ الراكب يسافر إلى الوادي ويعيش بيت الضيافة. التجربة مهمة: التقاليد والثقافة! الكتالوج في المعرض. الطعام تقليدي. أودّع، لكنني أشتاق إلى الوطن. الوداع صعب: إلى اللقاء! الجولة جميلة. الجبال مرتفعة. القلعة قديمة. النصب تاريخي. الكوخ مرتفع."
     },
     "srsBundleWordIds": [
       "abschied",
@@ -737,7 +847,9 @@
       "galerie",
       "rundfahrt",
       "gebirge",
-      "burg"
+      "burg",
+      "historisch",
+      "huette"
     ],
     "warningCards": [
       {
@@ -824,7 +936,9 @@
     "word-galerie",
     "word-rundfahrt",
     "word-gebirge",
-    "word-burg"
+    "word-burg",
+    "word-historisch",
+    "word-huette"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -845,7 +959,9 @@
       "galerie",
       "rundfahrt",
       "gebirge",
-      "burg"
+      "burg",
+      "historisch",
+      "huette"
     ]
   }
 }

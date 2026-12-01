@@ -68,7 +68,10 @@
       "ueberlegen",
       "reihenfolge",
       "kanal",
-      "annonce"
+      "annonce",
+      "realitaet",
+      "realistisch",
+      "offenbar"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -85,7 +88,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Kritik ist wichtig, denn der Beweis ist klar! Der Kanal zeigt Filme. Die Annonce ist kurz.",
+        "de": "Die Kritik ist wichtig, denn der Beweis ist klar! Der Kanal zeigt Filme. Die Annonce ist kurz. Die Realität ist wichtig. Der Bericht ist realistisch, und das ist offenbar korrekt.",
         "ar": "يحاجج برأيٍ وأسبابه في 8 جمل!"
       },
       "situation": {
@@ -95,7 +98,7 @@
       "successCriteria": [
         "الرأي أولاً ثم السبب!",
         "weil: الفعل آخراً! denn: الفعل ثانياً!",
-        "كلمات اليوم الخمس عشرة كلها!",
+        "كلمات اليوم الثمانية عشرة كلها!",
         "Meiner Meinung nach ثابتة!"
       ]
     },
@@ -213,6 +216,23 @@
               }
             ],
             "why": "der Kanal القناة · die Annonce الإعلان (في الصحيفة) · die Reihenfolge الترتيب (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الواقع",
+                "de": "die Realität"
+              },
+              {
+                "ar": "واقعي",
+                "de": "realistisch"
+              },
+              {
+                "ar": "ظاهريًا (بوضوح!)",
+                "de": "offenbar"
+              }
+            ],
+            "why": "die Realität الواقع · realistisch واقعي · offenbar ظاهريًا (بوضوح!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -273,6 +293,21 @@
             "q": "Die ___ ist kurz. (الإعلان!)",
             "a": "Annonce",
             "why": "die Annonce الإعلان (في الصحيفة) (die! مؤنثة (die!) وجمعها die Annoncen — قرض فرنسي (الإعلان في الصحيفة).) — Die Annonce ist kurz."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الواقع!)",
+            "a": "Realität",
+            "why": "die Realität الواقع (die! مؤنثة (die!) وجمعها die Realitäten (علامة -n!) — قرض فرنسي.) — Die Realität ist wichtig."
+          },
+          {
+            "q": "Der Bericht ist ___. (واقعي!)",
+            "a": "realistisch",
+            "why": "realistisch واقعي (صفة (realistisch) — تُنوَّن مثل كل الصفات.) — Der Bericht ist realistisch."
+          },
+          {
+            "q": "Das ist ___ korrekt. (ظاهريًا!)",
+            "a": "offenbar",
+            "why": "offenbar ظاهريًا (بوضوح!) (ظرف (offenbar) — بلا أداة ولا جمع.) — Das ist offenbar korrekt."
           }
         ]
       },
@@ -328,6 +363,21 @@
             "q": "~~der Annonce ist kurz~~",
             "a": "die Annonce ist kurz",
             "why": "الألمانية: die Annonce (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Realität ist wichtig~~",
+            "a": "die Realität ist wichtig",
+            "why": "الألمانية: die Realität (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der realistisch Bericht~~",
+            "a": "der realistische Bericht",
+            "why": "«realistisch» صفة — تتغيّن قبل الاسم: der realistische Bericht! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~das offenbar ist korrekt~~",
+            "a": "Das ist offenbar korrekt",
+            "why": "«offenbar» ظرف — يأتي قرب الفعل/الصفة! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -367,6 +417,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Kanal · die Annonce)",
             "a": "Der Kanal zeigt Filme. Die Annonce ist kurz.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Realität · realistisch · offenbar)",
+            "a": "Die Realität ist wichtig. Der Bericht ist realistisch, und das ist offenbar korrekt.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -485,6 +540,42 @@
             ],
             "a": "الإعلان (في الصحيفة)",
             "why": "الصوت يقول «die Annonce» — معناها «الإعلان (في الصحيفة)». ركّز!"
+          },
+          {
+            "audioId": "word-realitaet",
+            "speakText": "die Realität.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الواقع",
+              "واقعي",
+              "ظاهريًا (بوضوح!)"
+            ],
+            "a": "الواقع",
+            "why": "الصوت يقول «die Realität» — معناها «الواقع». ركّز!"
+          },
+          {
+            "audioId": "word-realistisch",
+            "speakText": "realistisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "واقعي",
+              "الواقع",
+              "ظاهريًا (بوضوح!)"
+            ],
+            "a": "واقعي",
+            "why": "الصوت يقول «realistisch» — معناها «واقعي». ركّز!"
+          },
+          {
+            "audioId": "word-offenbar",
+            "speakText": "offenbar.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ظاهريًا (بوضوح!)",
+              "الواقع",
+              "واقعي"
+            ],
+            "a": "ظاهريًا (بوضوح!)",
+            "why": "الصوت يقول «offenbar» — معناها «ظاهريًا (بوضوح!)». ركّز!"
           }
         ]
       },
@@ -530,6 +621,24 @@
             "speakText": "die Annonce.",
             "a": "die Annonce",
             "why": "اكتب ما تسمعه حرفياً: «die Annonce» تعني «الإعلان (في الصحيفة)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-realitaet",
+            "speakText": "die Realität.",
+            "a": "die Realität",
+            "why": "اكتب ما تسمعه حرفياً: «die Realität» تعني «الواقع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-realistisch",
+            "speakText": "realistisch.",
+            "a": "realistisch",
+            "why": "اكتب ما تسمعه حرفياً: «realistisch» تعني «واقعي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-offenbar",
+            "speakText": "offenbar.",
+            "a": "offenbar",
+            "why": "اكتب ما تسمعه حرفياً: «offenbar» تعني «ظاهريًا (بوضوح!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -578,6 +687,21 @@
             "q": "Die ___ ist kurz. (الإعلان!)",
             "a": "Annonce",
             "why": "die Annonce الإعلان (في الصحيفة) (die! مؤنثة (die!) وجمعها die Annoncen — قرض فرنسي (الإعلان في الصحيفة).) — Die Annonce ist kurz."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الواقع!)",
+            "a": "Realität",
+            "why": "die Realität الواقع (die! مؤنثة (die!) وجمعها die Realitäten (علامة -n!) — قرض فرنسي.) — Die Realität ist wichtig."
+          },
+          {
+            "q": "Der Bericht ist ___. (واقعي!)",
+            "a": "realistisch",
+            "why": "realistisch واقعي (صفة (realistisch) — تُنوَّن مثل كل الصفات.) — Der Bericht ist realistisch."
+          },
+          {
+            "q": "Das ist ___ korrekt. (ظاهريًا!)",
+            "a": "offenbar",
+            "why": "offenbar ظاهريًا (بوضوح!) (ظرف (offenbar) — بلا أداة ولا جمع.) — Das ist offenbar korrekt."
           }
         ],
         "passingScore": 0.75
@@ -617,6 +741,21 @@
             "q": "Die ___ ist kurz. (الإعلان!)",
             "a": "Annonce",
             "why": "die Annonce الإعلان (في الصحيفة) (die! مؤنثة (die!) وجمعها die Annoncen — قرض فرنسي (الإعلان في الصحيفة).) — Die Annonce ist kurz."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الواقع!)",
+            "a": "Realität",
+            "why": "die Realität الواقع (die! مؤنثة (die!) وجمعها die Realitäten (علامة -n!) — قرض فرنسي.) — Die Realität ist wichtig."
+          },
+          {
+            "q": "Der Bericht ist ___. (واقعي!)",
+            "a": "realistisch",
+            "why": "realistisch واقعي (صفة (realistisch) — تُنوَّن مثل كل الصفات.) — Der Bericht ist realistisch."
+          },
+          {
+            "q": "Das ist ___ korrekt. (ظاهريًا!)",
+            "a": "offenbar",
+            "why": "offenbar ظاهريًا (بوضوح!) (ظرف (offenbar) — بلا أداة ولا جمع.) — Das ist offenbar korrekt."
           }
         ],
         "passingScore": 0.75
@@ -656,6 +795,21 @@
             "q": "Die ___ ist kurz. (الإعلان!)",
             "a": "Annonce",
             "why": "die Annonce الإعلان (في الصحيفة) (die! مؤنثة (die!) وجمعها die Annoncen — قرض فرنسي (الإعلان في الصحيفة).) — Die Annonce ist kurz."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الواقع!)",
+            "a": "Realität",
+            "why": "die Realität الواقع (die! مؤنثة (die!) وجمعها die Realitäten (علامة -n!) — قرض فرنسي.) — Die Realität ist wichtig."
+          },
+          {
+            "q": "Der Bericht ist ___. (واقعي!)",
+            "a": "realistisch",
+            "why": "realistisch واقعي (صفة (realistisch) — تُنوَّن مثل كل الصفات.) — Der Bericht ist realistisch."
+          },
+          {
+            "q": "Das ist ___ korrekt. (ظاهريًا!)",
+            "a": "offenbar",
+            "why": "offenbar ظاهريًا (بوضوح!) (ظرف (offenbar) — بلا أداة ولا جمع.) — Das ist offenbar korrekt."
           }
         ],
         "passingScore": 0.75
@@ -664,8 +818,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Meiner Meinung nach ist die Kritik wichtig. Der Beweis ist klar. Die Wirklichkeit ist eindeutig. Der Ratschlag ist sinnvoll, weil er hilft. Die Sicherheit ist wichtig. Die Zeit ist ausreichend. Das ist fair. Mit freundlichen Grüßen Der Kanal zeigt Filme. Die Annonce ist kurz.",
-      "ar": "من رأيي أن النقد مهم. البرهان واضح. الواقع قاطع. النصيحة مفيدة لأنه يساعد. اليقين مهم. الوقت كافٍ. هذا عادل. مع تحياتي الخالصة. القناة تعرض أفلاماً. الإعلان قصير."
+      "de": "Meiner Meinung nach ist die Kritik wichtig. Der Beweis ist klar. Die Wirklichkeit ist eindeutig. Der Ratschlag ist sinnvoll, weil er hilft. Die Sicherheit ist wichtig. Die Zeit ist ausreichend. Das ist fair. Mit freundlichen Grüßen Der Kanal zeigt Filme. Die Annonce ist kurz. Die Realität ist wichtig. Der Bericht ist realistisch. Das ist offenbar korrekt.",
+      "ar": "من رأيي أن النقد مهم. البرهان واضح. الواقع قاطع. النصيحة مفيدة لأنه يساعد. اليقين مهم. الوقت كافٍ. هذا عادل. مع تحياتي الخالصة. القناة تعرض أفلاماً. الإعلان قصير. الواقع مهم. الخبر واقعي. هذا صحيح ظاهريًا."
     },
     "srsBundleWordIds": [
       "beweis",
@@ -682,7 +836,10 @@
       "ueberlegen",
       "reihenfolge",
       "kanal",
-      "annonce"
+      "annonce",
+      "realitaet",
+      "realistisch",
+      "offenbar"
     ],
     "warningCards": [
       {
@@ -768,7 +925,10 @@
     "word-ueberlegen",
     "word-reihenfolge",
     "word-kanal",
-    "word-annonce"
+    "word-annonce",
+    "word-realitaet",
+    "word-realistisch",
+    "word-offenbar"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -788,7 +948,10 @@
       "ueberlegen",
       "reihenfolge",
       "kanal",
-      "annonce"
+      "annonce",
+      "realitaet",
+      "realistisch",
+      "offenbar"
     ]
   }
 }
