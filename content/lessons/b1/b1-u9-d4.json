@@ -64,7 +64,10 @@
       "angelegenheit",
       "anliegen",
       "beilegen",
-      "zufriedenheit"
+      "zufriedenheit",
+      "ueberreden",
+      "vermittlung",
+      "versprechen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Keine Unannehmlichkeit bleibt — die Zufriedenheit kommt!",
+        "de": "Keine Unannehmlichkeit bleibt — die Zufriedenheit kommt! Heute haben wir drei neue Wörter: überreden, die Vermittlung und versprechen. Wir überreden den Mann. Die Vermittlung ist wichtig. Ich möchte etwas versprechen.",
         "ar": "يكتب رسالة تسوية في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "شكوى في المقهى! حلّ! وقسيمة! والرضا في النهاية!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الرسالة!",
+        "كلمات اليوم الثمانية عشرة كلها في الرسالة!",
         "الاعتذار أولاً: für die Unannehmlichkeit! (لا الطلب!)",
         "الأفعال الثابتة: Kosten erstatten! Streit schlichten! Streit beilegen!",
         "الخاتمة: Die Zufriedenheit ist wichtig!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: das Protokoll = «البروتوكول» · die Absprache = «الاتفاق المسبق» · die Übersicht = «نظرة عامة»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يقنع (يُحاوِل!)",
+                "de": "überreden"
+              },
+              {
+                "ar": "الوساطة",
+                "de": "die Vermittlung"
+              },
+              {
+                "ar": "يَعِد",
+                "de": "versprechen"
+              }
+            ],
+            "why": "überreden يقنع (يُحاوِل!) · die Vermittlung الوساطة · versprechen يَعِد (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Wir ___ durch die Stadt.",
             "a": "bummeln",
             "why": "الكلمة الناقصة «bummeln» تعني «يتجوّل» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wir ___ den Mann. (نقنع!)",
+            "a": "überreden",
+            "why": "überreden يقنع (يُحاوِل!) (فعل (überredet, überredete, hat überredet) — بلا جمع.) — Wir überreden den Mann."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوساطة!)",
+            "a": "Vermittlung",
+            "why": "die Vermittlung الوساطة (die! مؤنثة (die! -ung!) وجمعها die Vermittlungen (علامة -n!).) — Die Vermittlung ist wichtig."
+          },
+          {
+            "q": "Ich möchte etwas ___. (أَعِد!)",
+            "a": "versprechen",
+            "why": "versprechen يَعِد (فعل (verspricht, versprach, hat versprochen) — بلا جمع.) — Ich möchte etwas versprechen."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Wir Bummeln durch die Stadt.~~",
             "a": "Wir bummeln durch die Stadt.",
             "why": "الخطأ في «Bummeln»! الصواب «bummeln» — راجع القاعدة (يتجوّل)."
+          },
+          {
+            "q": "~~Wir überredest den Mann~~",
+            "a": "Wir überreden den Mann",
+            "why": "الفعل überreden: ich überrede · du überredest · er/sie überredet — مع wir يبقى überreden! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Vermittlung ist wichtig~~",
+            "a": "Die Vermittlung ist wichtig",
+            "why": "الألمانية: die Vermittlung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich verspreche etwas möchte~~",
+            "a": "Ich möchte etwas versprechen",
+            "why": "الفعل versprechen: مع möchte يبقى infinitive في النهاية! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «bummeln» («يتجوّل») ثم تحدّث بها.",
             "a": "Wir bummeln durch die Stadt.",
             "why": "استعمل «bummeln» («يتجوّل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: überreden · die Vermittlung · versprechen)",
+            "a": "Heute haben wir drei neue Wörter: überreden, die Vermittlung und versprechen. Wir überreden den Mann. Die Vermittlung ist wichtig. Ich möchte etwas versprechen.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Kein Problem. Entschuldigung noch einmal.",
             "why": "«مولر» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-ueberreden",
+            "speakText": "überreden.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يقنع (يُحاوِل!)",
+              "الوساطة",
+              "يَعِد"
+            ],
+            "a": "يقنع (يُحاوِل!)",
+            "why": "الصوت يقول «überreden» — معناها «يقنع (يُحاوِل!)». ركّز!"
+          },
+          {
+            "audioId": "word-vermittlung",
+            "speakText": "die Vermittlung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الوساطة",
+              "يقنع (يُحاوِل!)",
+              "يَعِد"
+            ],
+            "a": "الوساطة",
+            "why": "الصوت يقول «die Vermittlung» — معناها «الوساطة». ركّز!"
+          },
+          {
+            "audioId": "word-versprechen",
+            "speakText": "versprechen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يَعِد",
+              "يقنع (يُحاوِل!)",
+              "الوساطة"
+            ],
+            "a": "يَعِد",
+            "why": "الصوت يقول «versprechen» — معناها «يَعِد». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "bummeln.",
             "a": "bummeln",
             "why": "اكتب ما تسمعه حرفياً: «bummeln» تعني «يتجوّل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ueberreden",
+            "speakText": "überreden.",
+            "a": "überreden",
+            "why": "اكتب ما تسمعه حرفياً: «überreden» تعني «يقنع (يُحاوِل!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-vermittlung",
+            "speakText": "die Vermittlung.",
+            "a": "die Vermittlung",
+            "why": "اكتب ما تسمعه حرفياً: «die Vermittlung» تعني «الوساطة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-versprechen",
+            "speakText": "versprechen.",
+            "a": "versprechen",
+            "why": "اكتب ما تسمعه حرفياً: «versprechen» تعني «يَعِد». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«ردّ المبلغ»؟",
             "a": "die Erstattung"
+          },
+          {
+            "q": "Wir ___ den Mann. (نقنع!)",
+            "a": "überreden",
+            "why": "überreden يقنع (يُحاوِل!) (فعل (überredet, überredete, hat überredet) — بلا جمع.) — Wir überreden den Mann."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوساطة!)",
+            "a": "Vermittlung",
+            "why": "die Vermittlung الوساطة (die! مؤنثة (die! -ung!) وجمعها die Vermittlungen (علامة -n!).) — Die Vermittlung ist wichtig."
+          },
+          {
+            "q": "Ich möchte etwas ___. (أَعِد!)",
+            "a": "versprechen",
+            "why": "versprechen يَعِد (فعل (verspricht, versprach, hat versprochen) — بلا جمع.) — Ich möchte etwas versprechen."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«يُعيد (المصاريف)»؟",
             "a": "erstatten"
+          },
+          {
+            "q": "Wir ___ den Mann. (نقنع!)",
+            "a": "überreden",
+            "why": "überreden يقنع (يُحاوِل!) (فعل (überredet, überredete, hat überredet) — بلا جمع.) — Wir überreden den Mann."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوساطة!)",
+            "a": "Vermittlung",
+            "why": "die Vermittlung الوساطة (die! مؤنثة (die! -ung!) وجمعها die Vermittlungen (علامة -n!).) — Die Vermittlung ist wichtig."
+          },
+          {
+            "q": "Ich möchte etwas ___. (أَعِد!)",
+            "a": "versprechen",
+            "why": "versprechen يَعِد (فعل (verspricht, versprach, hat versprochen) — بلا جمع.) — Ich möchte etwas versprechen."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«يُعيد (المصاريف)»؟",
             "a": "erstatten"
+          },
+          {
+            "q": "Wir ___ den Mann. (نقنع!)",
+            "a": "überreden",
+            "why": "überreden يقنع (يُحاوِل!) (فعل (überredet, überredete, hat überredet) — بلا جمع.) — Wir überreden den Mann."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوساطة!)",
+            "a": "Vermittlung",
+            "why": "die Vermittlung الوساطة (die! مؤنثة (die! -ung!) وجمعها die Vermittlungen (علامة -n!).) — Die Vermittlung ist wichtig."
+          },
+          {
+            "q": "Ich möchte etwas ___. (أَعِد!)",
+            "a": "versprechen",
+            "why": "versprechen يَعِد (فعل (verspricht, versprach, hat versprochen) — بلا جمع.) — Ich möchte etwas versprechen."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Guten Tag! Ich entschuldige mich für die Unannehmlichkeit. Das ist meine Reklamation: Die Ware war nicht gut. Das ist die Angelegenheit — und das ist mein Anliegen. Wir schlichten den Streit und legen den Streit bei. Wir erstatten die Kosten. Das ist Kulanz — und ein Gutschein! Das ist eine Ausnahme. Die Regelung ist gut. Die Zufriedenheit ist wichtig!",
-      "ar": "مرحباً! أعتذر عن الإزعاج. هذه شكواي: البضاعة لم تكن جيّدة. هذه هي المسألة — وهذا طلبي. نسوّي النزاع ونُنهيه. نُعيد المصاريف. هذا تفضّل — وقسيمة! هذه استثناء. التسوية جيّدة. الرضا مهم!"
+      "de": "Guten Tag! Ich entschuldige mich für die Unannehmlichkeit. Das ist meine Reklamation: Die Ware war nicht gut. Das ist die Angelegenheit — und das ist mein Anliegen. Wir schlichten den Streit und legen den Streit bei. Wir erstatten die Kosten. Das ist Kulanz — und ein Gutschein! Das ist eine Ausnahme. Die Regelung ist gut. Die Zufriedenheit ist wichtig! Wir überreden den Mann. Die Vermittlung ist wichtig. Ich möchte etwas versprechen.",
+      "ar": "مرحباً! أعتذر عن الإزعاج. هذه شكواي: البضاعة لم تكن جيّدة. هذه هي المسألة — وهذا طلبي. نسوّي النزاع ونُنهيه. نُعيد المصاريف. هذا تفضّل — وقسيمة! هذه استثناء. التسوية جيّدة. الرضا مهم! نقنع الرجل. الوساطة مهمة. أريد أن أَعِد بشيء."
     },
     "srsBundleWordIds": [
       "entschaedigung",
@@ -566,7 +720,10 @@
       "angelegenheit",
       "anliegen",
       "beilegen",
-      "zufriedenheit"
+      "zufriedenheit",
+      "ueberreden",
+      "vermittlung",
+      "versprechen"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-angelegenheit",
     "word-anliegen",
     "word-beilegen",
-    "word-zufriedenheit"
+    "word-zufriedenheit",
+    "word-ueberreden",
+    "word-vermittlung",
+    "word-versprechen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "angelegenheit",
       "anliegen",
       "beilegen",
-      "zufriedenheit"
+      "zufriedenheit",
+      "ueberreden",
+      "vermittlung",
+      "versprechen"
     ]
   }
 }

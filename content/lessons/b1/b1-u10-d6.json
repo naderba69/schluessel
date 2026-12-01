@@ -53,7 +53,9 @@
       "bilanz",
       "fazit",
       "genauigkeit",
-      "faktor"
+      "faktor",
+      "weltweit",
+      "zukuenftig"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -70,7 +72,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Am Ende: die Bilanz — und das Fazit ist klar! Der Faktor ist wichtig. Die Zahlen sind klar.",
+        "de": "Am Ende: die Bilanz — und das Fazit ist klar! Der Faktor ist wichtig. Die Zahlen sind klar. Heute haben wir zwei neue Wörter: weltweit und zukünftig. Wir verkaufen weltweit. Das ist zukünftig wichtig.",
         "ar": "يُلخّص الوحدة في 8 جمل وصولاً إلى الحصيلة!"
       },
       "situation": {
@@ -78,7 +80,7 @@
         "ar": "حصيلة! خلاصة! ودقّة! (الوحدة كلها في خاتمة واحدة!)"
       },
       "successCriteria": [
-        "كلمات اليوم الأربع + مراجعة كلمات الوحدة كلها!",
+        "كلمات اليوم الست + مراجعة كلمات الوحدة كلها!",
         "الترتيب الكامل: Prozent ← Grafik ← Vortrag ← Bericht ← Drittel ← Bilanz!",
         "الشريك الثابت: Bilanz ziehen! (لا machen!)",
         "الخاتمة: das Fazit ist klar und die Genauigkeit ist wichtig!"
@@ -194,6 +196,23 @@
               }
             ],
             "why": "der Faktor العامل (الرقمي) · die Genauigkeit الدقّة · das Fazit الخلاصة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "على مستوى العالم",
+                "de": "weltweit"
+              },
+              {
+                "ar": "مستقبلي (في المستقبل!)",
+                "de": "zukünftig"
+              },
+              {
+                "ar": "العامل (الرقمي)",
+                "de": "der Faktor"
+              }
+            ],
+            "why": "weltweit على مستوى العالم · zukünftig مستقبلي (في المستقبل!) · der Faktor العامل (الرقمي) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -253,6 +272,16 @@
             "q": "Das ist ein ___. (عامل!)",
             "a": "Faktor",
             "why": "der Faktor العامل (الرقمي) (der! مذكّر (der!) وجمعه die Faktoren (-en!) — قرض لاتيني.) — Das ist ein Faktor."
+          },
+          {
+            "q": "Wir verkaufen ___. (على مستوى العالم!)",
+            "a": "weltweit",
+            "why": "weltweit على مستوى العالم (صفة (weltweit) — بلا جمع.) — Wir verkaufen weltweit."
+          },
+          {
+            "q": "Das ist ___ wichtig. (مستقبلاً!)",
+            "a": "zukünftig",
+            "why": "zukünftig مستقبلي (في المستقبل!) (صفة (zukünftig) — بلا جمع.) — Das ist zukünftig wichtig."
           }
         ]
       },
@@ -303,6 +332,16 @@
             "q": "~~Das ist eine Faktor.~~",
             "a": "Das ist ein Faktor.",
             "why": "der Faktor = مذكّر: ein Faktor (لا eine!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir verkaufen weltweites~~",
+            "a": "Wir verkaufen weltweit",
+            "why": "الصفة weltweit تبقى كما هي بعد الفعل! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist zukünftiges wichtig~~",
+            "a": "Das ist zukünftig wichtig",
+            "why": "الصفة zukünftig تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -347,6 +386,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Faktor)",
             "a": "Der Faktor ist wichtig. Die Zahlen sind klar.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: weltweit · zukünftig)",
+            "a": "Heute haben wir zwei neue Wörter: weltweit und zukünftig. Wir verkaufen weltweit. Das ist zukünftig wichtig.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -453,6 +497,30 @@
             ],
             "a": "العامل (الرقمي)",
             "why": "الصوت يقول «der Faktor» — معناها «العامل (الرقمي)». ركّز!"
+          },
+          {
+            "audioId": "word-weltweit",
+            "speakText": "weltweit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "على مستوى العالم",
+              "مستقبلي (في المستقبل!)",
+              "الحصيلة"
+            ],
+            "a": "على مستوى العالم",
+            "why": "الصوت يقول «weltweit» — معناها «على مستوى العالم». ركّز!"
+          },
+          {
+            "audioId": "word-zukuenftig",
+            "speakText": "zukünftig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مستقبلي (في المستقبل!)",
+              "على مستوى العالم",
+              "الحصيلة"
+            ],
+            "a": "مستقبلي (في المستقبل!)",
+            "why": "الصوت يقول «zukünftig» — معناها «مستقبلي (في المستقبل!)». ركّز!"
           }
         ]
       },
@@ -492,6 +560,18 @@
             "speakText": "der Faktor.",
             "a": "der Faktor",
             "why": "اكتب ما تسمعه حرفياً: «der Faktor» تعني «العامل (الرقمي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-weltweit",
+            "speakText": "weltweit.",
+            "a": "weltweit",
+            "why": "اكتب ما تسمعه حرفياً: «weltweit» تعني «على مستوى العالم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zukuenftig",
+            "speakText": "zukünftig.",
+            "a": "zukünftig",
+            "why": "اكتب ما تسمعه حرفياً: «zukünftig» تعني «مستقبلي (في المستقبل!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -535,6 +615,16 @@
             "q": "Das ist ein ___. (عامل!)",
             "a": "Faktor",
             "why": "der Faktor العامل (الرقمي) (der! مذكّر (der!) وجمعه die Faktoren (-en!) — قرض لاتيني.) — Das ist ein Faktor."
+          },
+          {
+            "q": "Wir verkaufen ___. (على مستوى العالم!)",
+            "a": "weltweit",
+            "why": "weltweit على مستوى العالم (صفة (weltweit) — بلا جمع.) — Wir verkaufen weltweit."
+          },
+          {
+            "q": "Das ist ___ wichtig. (مستقبلاً!)",
+            "a": "zukünftig",
+            "why": "zukünftig مستقبلي (في المستقبل!) (صفة (zukünftig) — بلا جمع.) — Das ist zukünftig wichtig."
           }
         ]
       },
@@ -568,6 +658,16 @@
             "q": "Das ist ein ___. (عامل!)",
             "a": "Faktor",
             "why": "der Faktor العامل (الرقمي) (der! مذكّر (der!) وجمعه die Faktoren (-en!) — قرض لاتيني.) — Das ist ein Faktor."
+          },
+          {
+            "q": "Wir verkaufen ___. (على مستوى العالم!)",
+            "a": "weltweit",
+            "why": "weltweit على مستوى العالم (صفة (weltweit) — بلا جمع.) — Wir verkaufen weltweit."
+          },
+          {
+            "q": "Das ist ___ wichtig. (مستقبلاً!)",
+            "a": "zukünftig",
+            "why": "zukünftig مستقبلي (في المستقبل!) (صفة (zukünftig) — بلا جمع.) — Das ist zukünftig wichtig."
           }
         ]
       },
@@ -601,6 +701,16 @@
             "q": "Das ist ein ___. (عامل!)",
             "a": "Faktor",
             "why": "der Faktor العامل (الرقمي) (der! مذكّر (der!) وجمعه die Faktoren (-en!) — قرض لاتيني.) — Das ist ein Faktor."
+          },
+          {
+            "q": "Wir verkaufen ___. (على مستوى العالم!)",
+            "a": "weltweit",
+            "why": "weltweit على مستوى العالم (صفة (weltweit) — بلا جمع.) — Wir verkaufen weltweit."
+          },
+          {
+            "q": "Das ist ___ wichtig. (مستقبلاً!)",
+            "a": "zukünftig",
+            "why": "zukünftig مستقبلي (في المستقبل!) (صفة (zukünftig) — بلا جمع.) — Das ist zukünftig wichtig."
           }
         ]
       }
@@ -608,14 +718,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Bilanz ist klar: Fünfundachtzig Komma drei Prozent. Ein Drittel ist genug und zwei Drittel sind hoch. Die Grafik zeigt den Verlauf und die Spitze ist deutlich. Die Erhebung ist repräsentativ und die Auswertung ist klar. Die Werte sind zahlreich und die Rate ist hoch. Das Fazit ist klar: Die Genauigkeit ist wichtig! Das ist ein Faktor.",
-      "ar": "الحصيلة واضحة: خمسة وثمانون فاصلة ثلاثة بالمئة. الثلث يكفي والثلثان مرتفعان. الرسم يُظهر المسار والقمة واضحة. المسح مُمثِّل والتحليل واضح. القيم كثيرة والمعدل عالٍ. الخلاصة واضحة: الدقّة مهمّة! هذا عامل."
+      "de": "Die Bilanz ist klar: Fünfundachtzig Komma drei Prozent. Ein Drittel ist genug und zwei Drittel sind hoch. Die Grafik zeigt den Verlauf und die Spitze ist deutlich. Die Erhebung ist repräsentativ und die Auswertung ist klar. Die Werte sind zahlreich und die Rate ist hoch. Das Fazit ist klar: Die Genauigkeit ist wichtig! Das ist ein Faktor. Wir verkaufen weltweit. Das ist zukünftig wichtig.",
+      "ar": "الحصيلة واضحة: خمسة وثمانون فاصلة ثلاثة بالمئة. الثلث يكفي والثلثان مرتفعان. الرسم يُظهر المسار والقمة واضحة. المسح مُمثِّل والتحليل واضح. القيم كثيرة والمعدل عالٍ. الخلاصة واضحة: الدقّة مهمّة! هذا عامل. نبيع على مستوى العالم. هذا مهم مستقبلاً."
     },
     "srsBundleWordIds": [
       "bilanz",
       "fazit",
       "genauigkeit",
-      "faktor"
+      "faktor",
+      "weltweit",
+      "zukuenftig"
     ],
     "warningCards": [
       {
@@ -682,7 +794,9 @@
     "word-bilanz",
     "word-fazit",
     "word-genauigkeit",
-    "word-faktor"
+    "word-faktor",
+    "word-weltweit",
+    "word-zukuenftig"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -691,7 +805,9 @@
       "bilanz",
       "fazit",
       "genauigkeit",
-      "faktor"
+      "faktor",
+      "weltweit",
+      "zukuenftig"
     ]
   }
 }

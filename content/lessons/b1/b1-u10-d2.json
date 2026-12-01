@@ -64,7 +64,10 @@
       "ruecklaeufig",
       "ansteigen",
       "abfallen",
-      "schwankung"
+      "schwankung",
+      "waagerecht",
+      "senkrecht",
+      "spitz"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Grafik zeigt alles — und der Verlauf ist klar!",
+        "de": "Die Grafik zeigt alles — und der Verlauf ist klar! Heute haben wir drei neue Wörter: waagerecht, senkrecht und spitz. Die Achse ist waagerecht. Die Achse ist senkrecht. Der Berg ist spitz.",
         "ar": "يصف رسماً إحصائياً في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "رسم! محور! عمود! وقمة واضحة!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الوصف!",
+        "كلمات اليوم الثمانية عشرة كلها في الوصف!",
         "البروتوكول: Grafik zeigt ← Zeitraum ← Verlauf ← Spitze/Tiefpunkt!",
         "الانفصال: steigen … an! fallen … ab!",
         "الصفة الثابتة: ist rückläufig (لا تتصرّف!)"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: das Prozent = «بالمئة» · der Anteil = «الحصة» · der Durchschnitt = «المتوسط»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "أفقي (مستوٍ!)",
+                "de": "waagerecht"
+              },
+              {
+                "ar": "رأسي (عمودي!)",
+                "de": "senkrecht"
+              },
+              {
+                "ar": "حادّ (مدبّب!)",
+                "de": "spitz"
+              }
+            ],
+            "why": "waagerecht أفقي (مستوٍ!) · senkrecht رأسي (عمودي!) · spitz حادّ (مدبّب!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Die ___ steigt.",
             "a": "Kurve",
             "why": "الكلمة الناقصة «Kurve» تعني «المنحنى» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die Achse ist ___. (أفقي!)",
+            "a": "waagerecht",
+            "why": "waagerecht أفقي (مستوٍ!) (صفة (waagerecht) — بلا جمع.) — Die Achse ist waagerecht."
+          },
+          {
+            "q": "Die Achse ist ___. (رأسي!)",
+            "a": "senkrecht",
+            "why": "senkrecht رأسي (عمودي!) (صفة (senkrecht) — بلا جمع.) — Die Achse ist senkrecht."
+          },
+          {
+            "q": "Der Berg ist ___. (مدبّب!)",
+            "a": "spitz",
+            "why": "spitz حادّ (مدبّب!) (صفة (spitz) — بلا جمع.) — Der Berg ist spitz."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Die kurve steigt.~~",
             "a": "Die Kurve steigt.",
             "why": "الخطأ في «kurve»! الصواب «Kurve» — راجع القاعدة (المنحنى)."
+          },
+          {
+            "q": "~~Die Achse ist waagerechtes~~",
+            "a": "Die Achse ist waagerecht",
+            "why": "الصفة waagerecht تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Achse ist senkrechtes~~",
+            "a": "Die Achse ist senkrecht",
+            "why": "الصفة senkrecht تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Berg ist spitzes~~",
+            "a": "Der Berg ist spitz",
+            "why": "الصفة spitz تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «die Kurve» («المنحنى») ثم تحدّث بها.",
             "a": "Die Kurve steigt.",
             "why": "استعمل «die Kurve» («المنحنى») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: waagerecht · senkrecht · spitz)",
+            "a": "Heute haben wir drei neue Wörter: waagerecht, senkrecht und spitz. Die Achse ist waagerecht. Die Achse ist senkrecht. Der Berg ist spitz.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Danke. Jetzt verstehe ich die Präsentation besser.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-waagerecht",
+            "speakText": "waagerecht.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أفقي (مستوٍ!)",
+              "رأسي (عمودي!)",
+              "حادّ (مدبّب!)"
+            ],
+            "a": "أفقي (مستوٍ!)",
+            "why": "الصوت يقول «waagerecht» — معناها «أفقي (مستوٍ!)». ركّز!"
+          },
+          {
+            "audioId": "word-senkrecht",
+            "speakText": "senkrecht.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "رأسي (عمودي!)",
+              "أفقي (مستوٍ!)",
+              "حادّ (مدبّب!)"
+            ],
+            "a": "رأسي (عمودي!)",
+            "why": "الصوت يقول «senkrecht» — معناها «رأسي (عمودي!)». ركّز!"
+          },
+          {
+            "audioId": "word-spitz",
+            "speakText": "spitz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "حادّ (مدبّب!)",
+              "أفقي (مستوٍ!)",
+              "رأسي (عمودي!)"
+            ],
+            "a": "حادّ (مدبّب!)",
+            "why": "الصوت يقول «spitz» — معناها «حادّ (مدبّب!)». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "die Kurve.",
             "a": "die Kurve",
             "why": "اكتب ما تسمعه حرفياً: «die Kurve» تعني «المنحنى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-waagerecht",
+            "speakText": "waagerecht.",
+            "a": "waagerecht",
+            "why": "اكتب ما تسمعه حرفياً: «waagerecht» تعني «أفقي (مستوٍ!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-senkrecht",
+            "speakText": "senkrecht.",
+            "a": "senkrecht",
+            "why": "اكتب ما تسمعه حرفياً: «senkrecht» تعني «رأسي (عمودي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-spitz",
+            "speakText": "spitz.",
+            "a": "spitz",
+            "why": "اكتب ما تسمعه حرفياً: «spitz» تعني «حادّ (مدبّب!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«الرسم البياني»؟",
             "a": "das Diagramm"
+          },
+          {
+            "q": "Die Achse ist ___. (أفقي!)",
+            "a": "waagerecht",
+            "why": "waagerecht أفقي (مستوٍ!) (صفة (waagerecht) — بلا جمع.) — Die Achse ist waagerecht."
+          },
+          {
+            "q": "Die Achse ist ___. (رأسي!)",
+            "a": "senkrecht",
+            "why": "senkrecht رأسي (عمودي!) (صفة (senkrecht) — بلا جمع.) — Die Achse ist senkrecht."
+          },
+          {
+            "q": "Der Berg ist ___. (مدبّب!)",
+            "a": "spitz",
+            "why": "spitz حادّ (مدبّب!) (صفة (spitz) — بلا جمع.) — Der Berg ist spitz."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«الرسم البياني»؟",
             "a": "das Diagramm"
+          },
+          {
+            "q": "Die Achse ist ___. (أفقي!)",
+            "a": "waagerecht",
+            "why": "waagerecht أفقي (مستوٍ!) (صفة (waagerecht) — بلا جمع.) — Die Achse ist waagerecht."
+          },
+          {
+            "q": "Die Achse ist ___. (رأسي!)",
+            "a": "senkrecht",
+            "why": "senkrecht رأسي (عمودي!) (صفة (senkrecht) — بلا جمع.) — Die Achse ist senkrecht."
+          },
+          {
+            "q": "Der Berg ist ___. (مدبّب!)",
+            "a": "spitz",
+            "why": "spitz حادّ (مدبّب!) (صفة (spitz) — بلا جمع.) — Der Berg ist spitz."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«الرسم البياني»؟",
             "a": "das Diagramm"
+          },
+          {
+            "q": "Die Achse ist ___. (أفقي!)",
+            "a": "waagerecht",
+            "why": "waagerecht أفقي (مستوٍ!) (صفة (waagerecht) — بلا جمع.) — Die Achse ist waagerecht."
+          },
+          {
+            "q": "Die Achse ist ___. (رأسي!)",
+            "a": "senkrecht",
+            "why": "senkrecht رأسي (عمودي!) (صفة (senkrecht) — بلا جمع.) — Die Achse ist senkrecht."
+          },
+          {
+            "q": "Der Berg ist ___. (مدبّب!)",
+            "a": "spitz",
+            "why": "spitz حادّ (مدبّب!) (صفة (spitz) — بلا جمع.) — Der Berg ist spitz."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Grafik zeigt den Verlauf. Das Diagramm ist klar und die Achse ist lang. Die Skala ist deutlich und die Balken sind hoch. Der Zeitraum ist lang. Die Werte steigen an und die Spitze ist groß. Dann fallen die Werte ab: Der Tiefpunkt ist klar und die Zahl ist rückläufig. Die Werte stagnieren. Die Schwankung ist klein und die Tabelle zeigt alles!",
-      "ar": "الرسم يُظهر المسار. الرسم البياني واضح والمحور طويل. المقياس واضح والأعمدة مرتفعة. المدة طويلة. القيم ترتفع والقمة كبيرة. ثم تهبط القيم: النقطة الدنيا واضحة والرقم متراجع. القيم راكدة. التذبذب صغير والجدول يُظهر كل شيء!"
+      "de": "Die Grafik zeigt den Verlauf. Das Diagramm ist klar und die Achse ist lang. Die Skala ist deutlich und die Balken sind hoch. Der Zeitraum ist lang. Die Werte steigen an und die Spitze ist groß. Dann fallen die Werte ab: Der Tiefpunkt ist klar und die Zahl ist rückläufig. Die Werte stagnieren. Die Schwankung ist klein und die Tabelle zeigt alles! Die Achse ist waagerecht. Die Achse ist senkrecht. Der Berg ist spitz.",
+      "ar": "الرسم يُظهر المسار. الرسم البياني واضح والمحور طويل. المقياس واضح والأعمدة مرتفعة. المدة طويلة. القيم ترتفع والقمة كبيرة. ثم تهبط القيم: النقطة الدنيا واضحة والرقم متراجع. القيم راكدة. التذبذب صغير والجدول يُظهر كل شيء! المحور أفقي. المحور رأسي. الجبل مدبّب."
     },
     "srsBundleWordIds": [
       "diagramm",
@@ -566,7 +720,10 @@
       "ruecklaeufig",
       "ansteigen",
       "abfallen",
-      "schwankung"
+      "schwankung",
+      "waagerecht",
+      "senkrecht",
+      "spitz"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-ruecklaeufig",
     "word-ansteigen",
     "word-abfallen",
-    "word-schwankung"
+    "word-schwankung",
+    "word-waagerecht",
+    "word-senkrecht",
+    "word-spitz"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "ruecklaeufig",
       "ansteigen",
       "abfallen",
-      "schwankung"
+      "schwankung",
+      "waagerecht",
+      "senkrecht",
+      "spitz"
     ]
   }
 }

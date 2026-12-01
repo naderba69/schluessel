@@ -65,7 +65,9 @@
       "schwanken",
       "stabil",
       "kurve",
-      "komma"
+      "komma",
+      "statistisch",
+      "durchschnittlich"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +84,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Zahlen sprechen — und die Tendenz ist klar!",
+        "de": "Die Zahlen sprechen — und die Tendenz ist klar! Heute haben wir zwei neue Wörter: statistisch und durchschnittlich. Das ist statistisch wichtig. Der Preis ist durchschnittlich.",
         "ar": "يقرأ ويصف إحصاءً في 8 جمل!"
       },
       "situation": {
@@ -90,7 +92,7 @@
         "ar": "إحصاء! ارتفاع! انخفاض! واتجاه واضح!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الوصف!",
+        "كلمات اليوم الثمانية عشرة كلها في الوصف!",
         "القراءة بالفاصلة: 85,3% = Komma drei Prozent!",
         "الاتجاه بأفعاله: steigt! sinkt! schwankt! (الماضي ist!)",
         "العدد + Prozent = جمع: Zwanzig Prozent sind!"
@@ -189,6 +191,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Versöhnung = «التصالح» · sich versöhnen = «يتصالح» · der Frieden = «السلام»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "إحصائي",
+                "de": "statistisch"
+              },
+              {
+                "ar": "متوسط (في الوسط!)",
+                "de": "durchschnittlich"
+              },
+              {
+                "ar": "الفاصلة (الرقمية)",
+                "de": "das Komma"
+              }
+            ],
+            "why": "statistisch إحصائي · durchschnittlich متوسط (في الوسط!) · das Komma الفاصلة (الرقمية) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +262,16 @@
             "q": "Wir ___ uns.",
             "a": "versöhnen",
             "why": "الكلمة الناقصة «versöhnen» تعني «يتصالح» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist ___ wichtig. (إحصائياً!)",
+            "a": "statistisch",
+            "why": "statistisch إحصائي (صفة (statistisch) — بلا جمع.) — Das ist statistisch wichtig."
+          },
+          {
+            "q": "Der Preis ist ___. (متوسط!)",
+            "a": "durchschnittlich",
+            "why": "durchschnittlich متوسط (في الوسط!) (صفة (durchschnittlich) — بلا جمع.) — Der Preis ist durchschnittlich."
           }
         ]
       },
@@ -282,6 +311,16 @@
             "q": "~~Wir Versöhnen uns.~~",
             "a": "Wir versöhnen uns.",
             "why": "الخطأ في «Versöhnen»! الصواب «versöhnen» — راجع القاعدة (يتصالح)."
+          },
+          {
+            "q": "~~Das ist statistisches wichtig~~",
+            "a": "Das ist statistisch wichtig",
+            "why": "الصفة statistisch تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Preis ist durchschnittliches~~",
+            "a": "Der Preis ist durchschnittlich",
+            "why": "الصفة durchschnittlich تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +360,11 @@
             "q": "كوّن جملة فيها «sich versöhnen» («يتصالح») ثم تحدّث بها.",
             "a": "Wir versöhnen uns.",
             "why": "استعمل «sich versöhnen» («يتصالح») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: statistisch · durchschnittlich)",
+            "a": "Heute haben wir zwei neue Wörter: statistisch und durchschnittlich. Das ist statistisch wichtig. Der Preis ist durchschnittlich.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +458,30 @@
             ],
             "a": "Danke, die Zahlen sind wirklich klar!",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-statistisch",
+            "speakText": "statistisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إحصائي",
+              "متوسط (في الوسط!)",
+              "بالمئة"
+            ],
+            "a": "إحصائي",
+            "why": "الصوت يقول «statistisch» — معناها «إحصائي». ركّز!"
+          },
+          {
+            "audioId": "word-durchschnittlich",
+            "speakText": "durchschnittlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "متوسط (في الوسط!)",
+              "إحصائي",
+              "بالمئة"
+            ],
+            "a": "متوسط (في الوسط!)",
+            "why": "الصوت يقول «durchschnittlich» — معناها «متوسط (في الوسط!)». ركّز!"
           }
         ]
       },
@@ -447,6 +515,18 @@
             "speakText": "sich versöhnen.",
             "a": "sich versöhnen",
             "why": "اكتب ما تسمعه حرفياً: «sich versöhnen» تعني «يتصالح». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-statistisch",
+            "speakText": "statistisch.",
+            "a": "statistisch",
+            "why": "اكتب ما تسمعه حرفياً: «statistisch» تعني «إحصائي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-durchschnittlich",
+            "speakText": "durchschnittlich.",
+            "a": "durchschnittlich",
+            "why": "اكتب ما تسمعه حرفياً: «durchschnittlich» تعني «متوسط (في الوسط!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +565,16 @@
           {
             "q": "«الإحصاء»؟",
             "a": "die Statistik"
+          },
+          {
+            "q": "Das ist ___ wichtig. (إحصائياً!)",
+            "a": "statistisch",
+            "why": "statistisch إحصائي (صفة (statistisch) — بلا جمع.) — Das ist statistisch wichtig."
+          },
+          {
+            "q": "Der Preis ist ___. (متوسط!)",
+            "a": "durchschnittlich",
+            "why": "durchschnittlich متوسط (في الوسط!) (صفة (durchschnittlich) — بلا جمع.) — Der Preis ist durchschnittlich."
           }
         ]
       },
@@ -513,6 +603,16 @@
           {
             "q": "«الحصة»؟",
             "a": "der Anteil"
+          },
+          {
+            "q": "Das ist ___ wichtig. (إحصائياً!)",
+            "a": "statistisch",
+            "why": "statistisch إحصائي (صفة (statistisch) — بلا جمع.) — Das ist statistisch wichtig."
+          },
+          {
+            "q": "Der Preis ist ___. (متوسط!)",
+            "a": "durchschnittlich",
+            "why": "durchschnittlich متوسط (في الوسط!) (صفة (durchschnittlich) — بلا جمع.) — Der Preis ist durchschnittlich."
           }
         ]
       },
@@ -541,6 +641,16 @@
           {
             "q": "«الحصة»؟",
             "a": "der Anteil"
+          },
+          {
+            "q": "Das ist ___ wichtig. (إحصائياً!)",
+            "a": "statistisch",
+            "why": "statistisch إحصائي (صفة (statistisch) — بلا جمع.) — Das ist statistisch wichtig."
+          },
+          {
+            "q": "Der Preis ist ___. (متوسط!)",
+            "a": "durchschnittlich",
+            "why": "durchschnittlich متوسط (في الوسط!) (صفة (durchschnittlich) — بلا جمع.) — Der Preis ist durchschnittlich."
           }
         ]
       }
@@ -548,8 +658,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Statistik ist klar: Fünfundachtzig Komma drei Prozent. Zwanzig Prozent sind genug. Der Anteil ist hoch und der Durchschnitt ist hoch. Der Anstieg ist groß und die Zunahme ist deutlich. Aber die Werte schwanken und die Zahl sinkt. Der Rückgang und die Abnahme sind klein. Die Hälfte ist genug und die Summe beträgt zwanzig. Die Kurve zeigt: Die Tendenz ist klar und die Zahl ist stabil!",
-      "ar": "الإحصاء واضح: خمسة وثمانون فاصلة ثلاثة بالمئة. عشرون بالمئة تكفي. الحصة عالية والمتوسط عالٍ. الارتفاع كبير والزيادة واضحة. لكن القيم تتذبذب والرقم ينخفض. الانخفاض والنقصان صغيران. النصف يكفي والمجموع يبلغ عشرين. المنحنى يُظهر: الاتجاه واضح والرقم مستقرّ!"
+      "de": "Die Statistik ist klar: Fünfundachtzig Komma drei Prozent. Zwanzig Prozent sind genug. Der Anteil ist hoch und der Durchschnitt ist hoch. Der Anstieg ist groß und die Zunahme ist deutlich. Aber die Werte schwanken und die Zahl sinkt. Der Rückgang und die Abnahme sind klein. Die Hälfte ist genug und die Summe beträgt zwanzig. Die Kurve zeigt: Die Tendenz ist klar und die Zahl ist stabil! Das ist statistisch wichtig. Der Preis ist durchschnittlich.",
+      "ar": "الإحصاء واضح: خمسة وثمانون فاصلة ثلاثة بالمئة. عشرون بالمئة تكفي. الحصة عالية والمتوسط عالٍ. الارتفاع كبير والزيادة واضحة. لكن القيم تتذبذب والرقم ينخفض. الانخفاض والنقصان صغيران. النصف يكفي والمجموع يبلغ عشرين. المنحنى يُظهر: الاتجاه واضح والرقم مستقرّ! هذا مهم إحصائياً. السعر متوسط."
     },
     "srsBundleWordIds": [
       "prozent",
@@ -567,7 +677,9 @@
       "schwanken",
       "stabil",
       "kurve",
-      "komma"
+      "komma",
+      "statistisch",
+      "durchschnittlich"
     ],
     "warningCards": [
       {
@@ -656,7 +768,9 @@
     "word-schwanken",
     "word-stabil",
     "word-kurve",
-    "word-komma"
+    "word-komma",
+    "word-statistisch",
+    "word-durchschnittlich"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -677,7 +791,9 @@
       "schwanken",
       "stabil",
       "kurve",
-      "komma"
+      "komma",
+      "statistisch",
+      "durchschnittlich"
     ]
   }
 }

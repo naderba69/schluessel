@@ -64,7 +64,10 @@
       "zahlreich",
       "genuegend",
       "million",
-      "rate"
+      "rate",
+      "saemtliche",
+      "zumindest",
+      "zusaetzlich"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -81,7 +84,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Problem — ein Drittel ist genug und die Menge ist reichlich!",
+        "de": "Kein Problem — ein Drittel ist genug und die Menge ist reichlich! Heute haben wir drei neue Wörter: sämtliche, zumindest und zusätzlich. Sämtliche Kinder sind hier. Wir haben zumindest Zeit. Wir bekommen zusätzlich Geld.",
         "ar": "يصف كمّيات في 8 جمل!"
       },
       "situation": {
@@ -89,7 +92,7 @@
         "ar": "ثلث! حفنة! ومليون! (الكمّيات بأسمائها!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الوصف!",
+        "كلمات اليوم الثمانية عشرة كلها في الوصف!",
         "الكسور: das Drittel/das Zehntel/der Bruch (die Drittel!)",
         "العدد + Drittel = جمع: Zwei Drittel sind!",
         "الكثافة بالمراتب: reichlich! knapp! teilweise! überwiegend!"
@@ -188,6 +191,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: das Prozent = «بالمئة» · die Hälfte = «النصف» · die Anzahl = «العدد (الكمّي)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "جميع (كل الـ!)",
+                "de": "sämtliche"
+              },
+              {
+                "ar": "على الأقل",
+                "de": "zumindest"
+              },
+              {
+                "ar": "إضافياً",
+                "de": "zusätzlich"
+              }
+            ],
+            "why": "sämtliche جميع (كل الـ!) · zumindest على الأقل · zusätzlich إضافياً (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -242,6 +262,21 @@
             "q": "Der ___ ist stabil.",
             "a": "Stand",
             "why": "الكلمة الناقصة «Stand» تعني «المستوى (الحالي)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "___ Kinder sind hier. (جميع!)",
+            "a": "Sämtliche",
+            "why": "sämtliche جميع (كل الـ!) (صفة جمع (sämtliche) — تُستعمل مع الجمع فقط!) — Sämtliche Kinder sind hier."
+          },
+          {
+            "q": "Wir haben ___ Zeit. (على الأقل!)",
+            "a": "zumindest",
+            "why": "zumindest على الأقل (ظرف (zumindest) — بلا جمع.) — Wir haben zumindest Zeit."
+          },
+          {
+            "q": "Wir bekommen ___ Geld. (إضافياً!)",
+            "a": "zusätzlich",
+            "why": "zusätzlich إضافياً (ظرف/صفة (zusätzlich) — بلا جمع.) — Wir bekommen zusätzlich Geld."
           }
         ]
       },
@@ -281,6 +316,21 @@
             "q": "~~Der stand ist stabil.~~",
             "a": "Der Stand ist stabil.",
             "why": "الخطأ في «stand»! الصواب «Stand» — راجع القاعدة (المستوى (الحالي))."
+          },
+          {
+            "q": "~~Sämtliches Kinder sind hier~~",
+            "a": "Sämtliche Kinder sind hier",
+            "why": "sämtliche صفة جمع — مع Kinder (جمع!) تبقى sämtliche! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir haben zumindestes Zeit~~",
+            "a": "Wir haben zumindest Zeit",
+            "why": "الظرف zumindest يبقى كما هو! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir bekommen zusätzliches Geld~~",
+            "a": "Wir bekommen zusätzlich Geld",
+            "why": "الظرف zusätzlich يبقى كما هو قبل الاسم! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -320,6 +370,11 @@
             "q": "كوّن جملة فيها «der Stand» («المستوى (الحالي)») ثم تحدّث بها.",
             "a": "Der Stand ist stabil.",
             "why": "استعمل «der Stand» («المستوى (الحالي)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: sämtliche · zumindest · zusätzlich)",
+            "a": "Heute haben wir drei neue Wörter: sämtliche, zumindest und zusätzlich. Sämtliche Kinder sind hier. Wir haben zumindest Zeit. Wir bekommen zusätzlich Geld.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -413,6 +468,42 @@
             ],
             "a": "Sehr gut! Die Zahlen gefallen mir.",
             "why": "«لينا» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-saemtliche",
+            "speakText": "sämtliche.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "جميع (كل الـ!)",
+              "على الأقل",
+              "إضافياً"
+            ],
+            "a": "جميع (كل الـ!)",
+            "why": "الصوت يقول «sämtliche» — معناها «جميع (كل الـ!)». ركّز!"
+          },
+          {
+            "audioId": "word-zumindest",
+            "speakText": "zumindest.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "على الأقل",
+              "جميع (كل الـ!)",
+              "إضافياً"
+            ],
+            "a": "على الأقل",
+            "why": "الصوت يقول «zumindest» — معناها «على الأقل». ركّز!"
+          },
+          {
+            "audioId": "word-zusaetzlich",
+            "speakText": "zusätzlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إضافياً",
+              "جميع (كل الـ!)",
+              "على الأقل"
+            ],
+            "a": "إضافياً",
+            "why": "الصوت يقول «zusätzlich» — معناها «إضافياً». ركّز!"
           }
         ]
       },
@@ -446,6 +537,24 @@
             "speakText": "der Stand.",
             "a": "der Stand",
             "why": "اكتب ما تسمعه حرفياً: «der Stand» تعني «المستوى (الحالي)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-saemtliche",
+            "speakText": "sämtliche.",
+            "a": "sämtliche",
+            "why": "اكتب ما تسمعه حرفياً: «sämtliche» تعني «جميع (كل الـ!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zumindest",
+            "speakText": "zumindest.",
+            "a": "zumindest",
+            "why": "اكتب ما تسمعه حرفياً: «zumindest» تعني «على الأقل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zusaetzlich",
+            "speakText": "zusätzlich.",
+            "a": "zusätzlich",
+            "why": "اكتب ما تسمعه حرفياً: «zusätzlich» تعني «إضافياً». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -484,6 +593,21 @@
           {
             "q": "«الثلث»؟",
             "a": "das Drittel"
+          },
+          {
+            "q": "___ Kinder sind hier. (جميع!)",
+            "a": "Sämtliche",
+            "why": "sämtliche جميع (كل الـ!) (صفة جمع (sämtliche) — تُستعمل مع الجمع فقط!) — Sämtliche Kinder sind hier."
+          },
+          {
+            "q": "Wir haben ___ Zeit. (على الأقل!)",
+            "a": "zumindest",
+            "why": "zumindest على الأقل (ظرف (zumindest) — بلا جمع.) — Wir haben zumindest Zeit."
+          },
+          {
+            "q": "Wir bekommen ___ Geld. (إضافياً!)",
+            "a": "zusätzlich",
+            "why": "zusätzlich إضافياً (ظرف/صفة (zusätzlich) — بلا جمع.) — Wir bekommen zusätzlich Geld."
           }
         ]
       },
@@ -512,6 +636,21 @@
           {
             "q": "«الثلث»؟",
             "a": "das Drittel"
+          },
+          {
+            "q": "___ Kinder sind hier. (جميع!)",
+            "a": "Sämtliche",
+            "why": "sämtliche جميع (كل الـ!) (صفة جمع (sämtliche) — تُستعمل مع الجمع فقط!) — Sämtliche Kinder sind hier."
+          },
+          {
+            "q": "Wir haben ___ Zeit. (على الأقل!)",
+            "a": "zumindest",
+            "why": "zumindest على الأقل (ظرف (zumindest) — بلا جمع.) — Wir haben zumindest Zeit."
+          },
+          {
+            "q": "Wir bekommen ___ Geld. (إضافياً!)",
+            "a": "zusätzlich",
+            "why": "zusätzlich إضافياً (ظرف/صفة (zusätzlich) — بلا جمع.) — Wir bekommen zusätzlich Geld."
           }
         ]
       },
@@ -540,6 +679,21 @@
           {
             "q": "«الثلث»؟",
             "a": "das Drittel"
+          },
+          {
+            "q": "___ Kinder sind hier. (جميع!)",
+            "a": "Sämtliche",
+            "why": "sämtliche جميع (كل الـ!) (صفة جمع (sämtliche) — تُستعمل مع الجمع فقط!) — Sämtliche Kinder sind hier."
+          },
+          {
+            "q": "Wir haben ___ Zeit. (على الأقل!)",
+            "a": "zumindest",
+            "why": "zumindest على الأقل (ظرف (zumindest) — بلا جمع.) — Wir haben zumindest Zeit."
+          },
+          {
+            "q": "Wir bekommen ___ Geld. (إضافياً!)",
+            "a": "zusätzlich",
+            "why": "zusätzlich إضافياً (ظرف/صفة (zusätzlich) — بلا جمع.) — Wir bekommen zusätzlich Geld."
           }
         ]
       }
@@ -547,8 +701,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ein Drittel ist genug und ein Zehntel ist klein. Zwei Drittel sind hoch und der Bruch ist klar. Eine Handvoll ist klein und das Dutzend ist groß. Die Mehrzahl ist klar und die Werte sind zahlreich. Die Menge ist reichlich und die Anzahl ist knapp. Die Werte sind teilweise hoch und überwiegend stabil. Die Summe ist vollständig und die Hälfte ist genügend. Eine Million ist viel und die Rate ist hoch!",
-      "ar": "الثلث يكفي والعُشر صغير. الثلثان مرتفعان والكسر واضح. حفنة صغيرة والدزينة كبيرة. الأكثرية واضحة والقيم كثيرة. الكمية وفيرة والعدد بالكاد يكفي. القيم عالية جزئياً ومستقرّة في الغالب. المجموع كامل والنصف كافٍ. مليون كثير والمعدل عالٍ!"
+      "de": "Ein Drittel ist genug und ein Zehntel ist klein. Zwei Drittel sind hoch und der Bruch ist klar. Eine Handvoll ist klein und das Dutzend ist groß. Die Mehrzahl ist klar und die Werte sind zahlreich. Die Menge ist reichlich und die Anzahl ist knapp. Die Werte sind teilweise hoch und überwiegend stabil. Die Summe ist vollständig und die Hälfte ist genügend. Eine Million ist viel und die Rate ist hoch! Sämtliche Kinder sind hier. Wir haben zumindest Zeit. Wir bekommen zusätzlich Geld.",
+      "ar": "الثلث يكفي والعُشر صغير. الثلثان مرتفعان والكسر واضح. حفنة صغيرة والدزينة كبيرة. الأكثرية واضحة والقيم كثيرة. الكمية وفيرة والعدد بالكاد يكفي. القيم عالية جزئياً ومستقرّة في الغالب. المجموع كامل والنصف كافٍ. مليون كثير والمعدل عالٍ! جميع الأطفال هنا. لدينا على الأقل وقت. نحصل على مال إضافياً."
     },
     "srsBundleWordIds": [
       "drittel",
@@ -565,7 +719,10 @@
       "zahlreich",
       "genuegend",
       "million",
-      "rate"
+      "rate",
+      "saemtliche",
+      "zumindest",
+      "zusaetzlich"
     ],
     "warningCards": [
       {
@@ -653,7 +810,10 @@
     "word-zahlreich",
     "word-genuegend",
     "word-million",
-    "word-rate"
+    "word-rate",
+    "word-saemtliche",
+    "word-zumindest",
+    "word-zusaetzlich"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -673,7 +833,10 @@
       "zahlreich",
       "genuegend",
       "million",
-      "rate"
+      "rate",
+      "saemtliche",
+      "zumindest",
+      "zusaetzlich"
     ]
   }
 }

@@ -64,7 +64,10 @@
       "skizzieren",
       "beachten",
       "bummeln",
-      "auffallen"
+      "auffallen",
+      "saal",
+      "teilnehmer",
+      "vorlesen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Szene hat eine Ordnung — Vordergrund, Hintergrund, Protokoll!",
+        "de": "Die Szene hat eine Ordnung — Vordergrund, Hintergrund, Protokoll! Heute haben wir drei neue Wörter: der Saal, der Teilnehmer und vorlesen. Der Saal ist groß. Die Teilnehmer sind hier. Wir möchten den Text vorlesen.",
         "ar": "يصف صورة ويكتب بروتوكولاً في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "صورة في المقهى! ثلاثة أشخاص! وبروتوكول: التوقيت والاتفاق!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الوصف والبروتوكول!",
+        "كلمات اليوم الثمانية عشرة كلها في الوصف والبروتوكول!",
         "الترتيب: Vordergrund أولاً! Hintergrund ثانياً! Mittelpunkt!",
         "الفعل بعد الظرف ثانياً: Im Vordergrund steht …!",
         "البروتوكول: Uhrzeit beachten! Absprache treffen! Übersicht geben!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: nachfragen = «يسأل مجدداً» · unterbrechen = «يقاطع» · der Einwand = «الاعتراض»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "القاعة (الصالة!)",
+                "de": "der Saal"
+              },
+              {
+                "ar": "المشارك",
+                "de": "der Teilnehmer"
+              },
+              {
+                "ar": "يقرأ بصوت عالٍ",
+                "de": "vorlesen"
+              }
+            ],
+            "why": "der Saal القاعة (الصالة!) · der Teilnehmer المشارك · vorlesen يقرأ بصوت عالٍ (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Meinen Sie ___ mich?",
             "a": "etwa",
             "why": "الكلمة الناقصة «etwa» تعني «ربّما — «هل تقصد …؟!»» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist groß. (القاعة!)",
+            "a": "Saal",
+            "why": "der Saal القاعة (الصالة!) (der! مذكّر (der!) وجمعه die Säle (تبدّل جذري!).) — Der Saal ist groß."
+          },
+          {
+            "q": "Die ___ sind hier. (المشاركون!)",
+            "a": "Teilnehmer",
+            "why": "der Teilnehmer المشارك (der! مذكّر (der!) وجمعه die Teilnehmer (علامة «-» = مطابق!) — والمؤنث die Teilnehmerin.) — Die Teilnehmer sind hier."
+          },
+          {
+            "q": "Wir möchten den Text ___. (نقرأ بصوت عالٍ!)",
+            "a": "vorlesen",
+            "why": "vorlesen يقرأ بصوت عالٍ (فعل منفصل (liest vor, las vor, hat vorgelesen) — بلا جمع.) — Wir möchten den Text vorlesen."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Meinen Sie Etwa mich?~~",
             "a": "Meinen Sie etwa mich?",
             "why": "الخطأ في «Etwa»! الصواب «etwa» — راجع القاعدة (ربّما — «هل تقصد …؟!»)."
+          },
+          {
+            "q": "~~das Saal ist groß~~",
+            "a": "Der Saal ist groß",
+            "why": "الألمانية: der Saal (der!) — لا das أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Teilnehmer sind hier~~",
+            "a": "Die Teilnehmer sind hier",
+            "why": "الألمانية: der Teilnehmer (der!) — الجمع die Teilnehmer! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir lesen den Text vor möchten~~",
+            "a": "Wir möchten den Text vorlesen",
+            "why": "الفعل المنفصل vorlesen: مع möchte يبقى infinitive في النهاية! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «etwa» («ربّما — «هل تقصد …؟!»») ثم تحدّث بها.",
             "a": "Meinen Sie etwa mich?",
             "why": "استعمل «etwa» («ربّما — «هل تقصد …؟!»») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Saal · der Teilnehmer · vorlesen)",
+            "a": "Heute haben wir drei neue Wörter: der Saal, der Teilnehmer und vorlesen. Der Saal ist groß. Die Teilnehmer sind hier. Wir möchten den Text vorlesen.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Ich schreibe das nächste Protokoll.",
             "why": "«يوسف» في الحوار: التزام"
+          },
+          {
+            "audioId": "word-saal",
+            "speakText": "der Saal.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القاعة (الصالة!)",
+              "المشارك",
+              "يقرأ بصوت عالٍ"
+            ],
+            "a": "القاعة (الصالة!)",
+            "why": "الصوت يقول «der Saal» — معناها «القاعة (الصالة!)». ركّز!"
+          },
+          {
+            "audioId": "word-teilnehmer",
+            "speakText": "der Teilnehmer.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المشارك",
+              "القاعة (الصالة!)",
+              "يقرأ بصوت عالٍ"
+            ],
+            "a": "المشارك",
+            "why": "الصوت يقول «der Teilnehmer» — معناها «المشارك». ركّز!"
+          },
+          {
+            "audioId": "word-vorlesen",
+            "speakText": "vorlesen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يقرأ بصوت عالٍ",
+              "القاعة (الصالة!)",
+              "المشارك"
+            ],
+            "a": "يقرأ بصوت عالٍ",
+            "why": "الصوت يقول «vorlesen» — معناها «يقرأ بصوت عالٍ». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "etwa.",
             "a": "etwa",
             "why": "اكتب ما تسمعه حرفياً: «etwa» تعني «ربّما — «هل تقصد …؟!»». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-saal",
+            "speakText": "der Saal.",
+            "a": "der Saal",
+            "why": "اكتب ما تسمعه حرفياً: «der Saal» تعني «القاعة (الصالة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-teilnehmer",
+            "speakText": "der Teilnehmer.",
+            "a": "der Teilnehmer",
+            "why": "اكتب ما تسمعه حرفياً: «der Teilnehmer» تعني «المشارك». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-vorlesen",
+            "speakText": "vorlesen.",
+            "a": "vorlesen",
+            "why": "اكتب ما تسمعه حرفياً: «vorlesen» تعني «يقرأ بصوت عالٍ». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«المركز»؟",
             "a": "der Mittelpunkt"
+          },
+          {
+            "q": "Der ___ ist groß. (القاعة!)",
+            "a": "Saal",
+            "why": "der Saal القاعة (الصالة!) (der! مذكّر (der!) وجمعه die Säle (تبدّل جذري!).) — Der Saal ist groß."
+          },
+          {
+            "q": "Die ___ sind hier. (المشاركون!)",
+            "a": "Teilnehmer",
+            "why": "der Teilnehmer المشارك (der! مذكّر (der!) وجمعه die Teilnehmer (علامة «-» = مطابق!) — والمؤنث die Teilnehmerin.) — Die Teilnehmer sind hier."
+          },
+          {
+            "q": "Wir möchten den Text ___. (نقرأ بصوت عالٍ!)",
+            "a": "vorlesen",
+            "why": "vorlesen يقرأ بصوت عالٍ (فعل منفصل (liest vor, las vor, hat vorgelesen) — بلا جمع.) — Wir möchten den Text vorlesen."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«الخلفية»؟",
             "a": "der Hintergrund"
+          },
+          {
+            "q": "Der ___ ist groß. (القاعة!)",
+            "a": "Saal",
+            "why": "der Saal القاعة (الصالة!) (der! مذكّر (der!) وجمعه die Säle (تبدّل جذري!).) — Der Saal ist groß."
+          },
+          {
+            "q": "Die ___ sind hier. (المشاركون!)",
+            "a": "Teilnehmer",
+            "why": "der Teilnehmer المشارك (der! مذكّر (der!) وجمعه die Teilnehmer (علامة «-» = مطابق!) — والمؤنث die Teilnehmerin.) — Die Teilnehmer sind hier."
+          },
+          {
+            "q": "Wir möchten den Text ___. (نقرأ بصوت عالٍ!)",
+            "a": "vorlesen",
+            "why": "vorlesen يقرأ بصوت عالٍ (فعل منفصل (liest vor, las vor, hat vorgelesen) — بلا جمع.) — Wir möchten den Text vorlesen."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«الخلفية»؟",
             "a": "der Hintergrund"
+          },
+          {
+            "q": "Der ___ ist groß. (القاعة!)",
+            "a": "Saal",
+            "why": "der Saal القاعة (الصالة!) (der! مذكّر (der!) وجمعه die Säle (تبدّل جذري!).) — Der Saal ist groß."
+          },
+          {
+            "q": "Die ___ sind hier. (المشاركون!)",
+            "a": "Teilnehmer",
+            "why": "der Teilnehmer المشارك (der! مذكّر (der!) وجمعه die Teilnehmer (علامة «-» = مطابق!) — والمؤنث die Teilnehmerin.) — Die Teilnehmer sind hier."
+          },
+          {
+            "q": "Wir möchten den Text ___. (نقرأ بصوت عالٍ!)",
+            "a": "vorlesen",
+            "why": "vorlesen يقرأ بصوت عالٍ (فعل منفصل (liest vor, las vor, hat vorgelesen) — بلا جمع.) — Wir möchten den Text vorlesen."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Ein Foto im Café: Im Vordergrund steht ein Tisch. Im Hintergrund ist ein Gebäude. Das ist der Mittelpunkt — und am Rand eine Geste. Das fällt auf! Wir bummeln durch die Stadt und beachten die Uhrzeit. Das war eine Absprache. Er skizziert die Szene und gibt eine Übersicht. Das ist das Protokoll!",
-      "ar": "صورة في المقهى: في المقدمة طاولة. في الخلفية مبنى. هذا المركز — وعلى الحافة إيماءة. هذا يلفت الانتباه! نتجوّل عبر المدينة ونلاحظ التوقيت. كان ذلك اتفاقاً مسبقاً. هو يوجز المشهد ويُعطي نظرة عامة. هذا هو البروتوكول!"
+      "de": "Ein Foto im Café: Im Vordergrund steht ein Tisch. Im Hintergrund ist ein Gebäude. Das ist der Mittelpunkt — und am Rand eine Geste. Das fällt auf! Wir bummeln durch die Stadt und beachten die Uhrzeit. Das war eine Absprache. Er skizziert die Szene und gibt eine Übersicht. Das ist das Protokoll! Der Saal ist groß. Die Teilnehmer sind hier. Wir möchten den Text vorlesen.",
+      "ar": "صورة في المقهى: في المقدمة طاولة. في الخلفية مبنى. هذا المركز — وعلى الحافة إيماءة. هذا يلفت الانتباه! نتجوّل عبر المدينة ونلاحظ التوقيت. كان ذلك اتفاقاً مسبقاً. هو يوجز المشهد ويُعطي نظرة عامة. هذا هو البروتوكول! القاعة كبيرة. المشاركون هنا. نريد أن نقرأ النص بصوت عالٍ."
     },
     "srsBundleWordIds": [
       "vordergrund",
@@ -566,7 +720,10 @@
       "skizzieren",
       "beachten",
       "bummeln",
-      "auffallen"
+      "auffallen",
+      "saal",
+      "teilnehmer",
+      "vorlesen"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-skizzieren",
     "word-beachten",
     "word-bummeln",
-    "word-auffallen"
+    "word-auffallen",
+    "word-saal",
+    "word-teilnehmer",
+    "word-vorlesen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "skizzieren",
       "beachten",
       "bummeln",
-      "auffallen"
+      "auffallen",
+      "saal",
+      "teilnehmer",
+      "vorlesen"
     ]
   }
 }

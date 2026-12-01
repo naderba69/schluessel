@@ -64,7 +64,10 @@
       "verzeihen",
       "behauptung",
       "schildern",
-      "bezweifeln"
+      "bezweifeln",
+      "dialog",
+      "wieso",
+      "durcheinander"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Missverständnis bleibt — die Klärung bringt die Einigung!",
+        "de": "Kein Missverständnis bleibt — die Klärung bringt die Einigung! Heute haben wir drei neue Wörter: der Dialog, wieso und durcheinander. Der Dialog ist lang. Wieso ist das so? Alles ist durcheinander.",
         "ar": "يكتب حوار استفسار وتوضيح في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "سوء فهم في الحديث! أسأل مجدداً! أوضّح! أوصل إلى اتفاق!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الحوار!",
+        "كلمات اليوم الثمانية عشرة كلها في الحوار!",
         "الاستفسار المهذّب: Darf ich nachfragen? Wie genau meinen Sie das?",
         "تسمية سوء الفهم: Das war ein Missverständnis! + وصف الموقف (schildern!)",
         "الحلّ: Vereinbarung treffen! Einigung finden! Konflikt lösen!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Zusage = «القبول» · besetzen = «يشغل (الوظيفة)» · der Auftrag = «الطلب (المهمة!)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الحوار",
+                "de": "der Dialog"
+              },
+              {
+                "ar": "لماذا (بالتفسير!)",
+                "de": "wieso"
+              },
+              {
+                "ar": "مختلط (في خلطة!)",
+                "de": "durcheinander"
+              }
+            ],
+            "why": "der Dialog الحوار · wieso لماذا (بالتفسير!) · durcheinander مختلط (في خلطة!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Nach dem Interview bekomme ich eine ___.",
             "a": "Zusage",
             "why": "الكلمة الناقصة «Zusage» تعني «القبول» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist lang. (الحوار!)",
+            "a": "Dialog",
+            "why": "der Dialog الحوار (der! مذكّر (der!) وجمعه die Dialoge (علامة -e!).) — Der Dialog ist lang."
+          },
+          {
+            "q": "___ ist das so? (لماذا!)",
+            "a": "Wieso",
+            "why": "wieso لماذا (بالتفسير!) (ظرف استفهام (wieso) — بلا جمع.) — Wieso ist das so?"
+          },
+          {
+            "q": "Alles ist ___. (مختلط!)",
+            "a": "durcheinander",
+            "why": "durcheinander مختلط (في خلطة!) (ظرف/صفة (durcheinander) — بلا جمع.) — Alles ist durcheinander."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Nach dem Interview bekomme ich eine zusage.~~",
             "a": "Nach dem Interview bekomme ich eine Zusage.",
             "why": "الخطأ في «zusage»! الصواب «Zusage» — راجع القاعدة (القبول)."
+          },
+          {
+            "q": "~~der Dialog ist lang~~",
+            "a": "Der Dialog ist lang",
+            "why": "الألمانية: der Dialog (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~wieso ist das so?~~",
+            "a": "Wieso ist das so?",
+            "why": "wieso ظرف استفهام يبدأ الجملة بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Alles ist durcheinanderes~~",
+            "a": "Alles ist durcheinander",
+            "why": "durcheinander يبقى كما هو بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «die Zusage» («القبول») ثم تحدّث بها.",
             "a": "Nach dem Interview bekomme ich eine Zusage.",
             "why": "استعمل «die Zusage» («القبول») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Dialog · wieso · durcheinander)",
+            "a": "Heute haben wir drei neue Wörter: der Dialog, wieso und durcheinander. Der Dialog ist lang. Wieso ist das so? Alles ist durcheinander.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Immer! Nachfragen hilft.",
             "why": "«لينا» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-dialog",
+            "speakText": "der Dialog.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحوار",
+              "لماذا (بالتفسير!)",
+              "مختلط (في خلطة!)"
+            ],
+            "a": "الحوار",
+            "why": "الصوت يقول «der Dialog» — معناها «الحوار». ركّز!"
+          },
+          {
+            "audioId": "word-wieso",
+            "speakText": "wieso.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "لماذا (بالتفسير!)",
+              "الحوار",
+              "مختلط (في خلطة!)"
+            ],
+            "a": "لماذا (بالتفسير!)",
+            "why": "الصوت يقول «wieso» — معناها «لماذا (بالتفسير!)». ركّز!"
+          },
+          {
+            "audioId": "word-durcheinander",
+            "speakText": "durcheinander.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مختلط (في خلطة!)",
+              "الحوار",
+              "لماذا (بالتفسير!)"
+            ],
+            "a": "مختلط (في خلطة!)",
+            "why": "الصوت يقول «durcheinander» — معناها «مختلط (في خلطة!)». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "die Zusage.",
             "a": "die Zusage",
             "why": "اكتب ما تسمعه حرفياً: «die Zusage» تعني «القبول». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-dialog",
+            "speakText": "der Dialog.",
+            "a": "der Dialog",
+            "why": "اكتب ما تسمعه حرفياً: «der Dialog» تعني «الحوار». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wieso",
+            "speakText": "wieso.",
+            "a": "wieso",
+            "why": "اكتب ما تسمعه حرفياً: «wieso» تعني «لماذا (بالتفسير!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-durcheinander",
+            "speakText": "durcheinander.",
+            "a": "durcheinander",
+            "why": "اكتب ما تسمعه حرفياً: «durcheinander» تعني «مختلط (في خلطة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«يصف (الأحداث)»؟",
             "a": "schildern"
+          },
+          {
+            "q": "Der ___ ist lang. (الحوار!)",
+            "a": "Dialog",
+            "why": "der Dialog الحوار (der! مذكّر (der!) وجمعه die Dialoge (علامة -e!).) — Der Dialog ist lang."
+          },
+          {
+            "q": "___ ist das so? (لماذا!)",
+            "a": "Wieso",
+            "why": "wieso لماذا (بالتفسير!) (ظرف استفهام (wieso) — بلا جمع.) — Wieso ist das so?"
+          },
+          {
+            "q": "Alles ist ___. (مختلط!)",
+            "a": "durcheinander",
+            "why": "durcheinander مختلط (في خلطة!) (ظرف/صفة (durcheinander) — بلا جمع.) — Alles ist durcheinander."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«يصف (الأحداث)»؟",
             "a": "schildern"
+          },
+          {
+            "q": "Der ___ ist lang. (الحوار!)",
+            "a": "Dialog",
+            "why": "der Dialog الحوار (der! مذكّر (der!) وجمعه die Dialoge (علامة -e!).) — Der Dialog ist lang."
+          },
+          {
+            "q": "___ ist das so? (لماذا!)",
+            "a": "Wieso",
+            "why": "wieso لماذا (بالتفسير!) (ظرف استفهام (wieso) — بلا جمع.) — Wieso ist das so?"
+          },
+          {
+            "q": "Alles ist ___. (مختلط!)",
+            "a": "durcheinander",
+            "why": "durcheinander مختلط (في خلطة!) (ظرف/صفة (durcheinander) — بلا جمع.) — Alles ist durcheinander."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«يصف (الأحداث)»؟",
             "a": "schildern"
+          },
+          {
+            "q": "Der ___ ist lang. (الحوار!)",
+            "a": "Dialog",
+            "why": "der Dialog الحوار (der! مذكّر (der!) وجمعه die Dialoge (علامة -e!).) — Der Dialog ist lang."
+          },
+          {
+            "q": "___ ist das so? (لماذا!)",
+            "a": "Wieso",
+            "why": "wieso لماذا (بالتفسير!) (ظرف استفهام (wieso) — بلا جمع.) — Wieso ist das so?"
+          },
+          {
+            "q": "Alles ist ___. (مختلط!)",
+            "a": "durcheinander",
+            "why": "durcheinander مختلط (في خلطة!) (ظرف/صفة (durcheinander) — بلا جمع.) — Alles ist durcheinander."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Entschuldigung! Darf ich nachfragen? Ich habe eine Rückfrage: Was meinen Sie konkret? Das war ein Missverständnis — ich habe dich missverstanden! Können Sie das bitte wiederholen? Danke für den Hinweis und für die Klärung! Schildern Sie die Situation, bitte! Ich habe Zweifel! Wir finden eine Einigung. Wir treffen eine Vereinbarung. Wir lösen den Konflikt. Kannst du mir verzeihen?",
-      "ar": "عذراً! هل لي أن أسأل مجدداً؟ لديّ استفسار: ماذا تقصد محدَّداً؟ كان ذلك سوء فهم — فهمتك خطأً! هل يمكنك إعادة ذلك من فضلك؟ شكراً على التنبيه وعلى التوضيح! صِف الموقف من فضلك! أشكّك في ذلك. نبحث عن اتفاق واتفاقية. نحلّ النزاع. هل يمكنك أن تسامحني؟"
+      "de": "Entschuldigung! Darf ich nachfragen? Ich habe eine Rückfrage: Was meinen Sie konkret? Das war ein Missverständnis — ich habe dich missverstanden! Können Sie das bitte wiederholen? Danke für den Hinweis und für die Klärung! Schildern Sie die Situation, bitte! Ich habe Zweifel! Wir finden eine Einigung. Wir treffen eine Vereinbarung. Wir lösen den Konflikt. Kannst du mir verzeihen? Der Dialog ist lang. Wieso ist das so? Alles ist durcheinander.",
+      "ar": "عذراً! هل لي أن أسأل مجدداً؟ لديّ استفسار: ماذا تقصد محدَّداً؟ كان ذلك سوء فهم — فهمتك خطأً! هل يمكنك إعادة ذلك من فضلك؟ شكراً على التنبيه وعلى التوضيح! صِف الموقف من فضلك! أشكّك في ذلك. نبحث عن اتفاق واتفاقية. نحلّ النزاع. هل يمكنك أن تسامحني؟ الحوار طويل. لماذا هذا هكذا؟ كل شيء مختلط."
     },
     "srsBundleWordIds": [
       "nachfragen",
@@ -566,7 +720,10 @@
       "verzeihen",
       "behauptung",
       "schildern",
-      "bezweifeln"
+      "bezweifeln",
+      "dialog",
+      "wieso",
+      "durcheinander"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-verzeihen",
     "word-behauptung",
     "word-schildern",
-    "word-bezweifeln"
+    "word-bezweifeln",
+    "word-dialog",
+    "word-wieso",
+    "word-durcheinander"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "verzeihen",
       "behauptung",
       "schildern",
-      "bezweifeln"
+      "bezweifeln",
+      "dialog",
+      "wieso",
+      "durcheinander"
     ]
   }
 }

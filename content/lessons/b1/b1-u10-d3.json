@@ -64,7 +64,10 @@
       "zuhoerer",
       "zuhoererschaft",
       "ausfuehren",
-      "ueberleitung"
+      "ueberleitung",
+      "unterstreichen",
+      "virtuell",
+      "sichtbar"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Problem — der Vortrag ist kurz und die Gliederung ist klar!",
+        "de": "Kein Problem — der Vortrag ist kurz und die Gliederung ist klar! Heute haben wir drei neue Wörter: unterstreichen, virtuell und sichtbar. Wir unterstreichen das Wort. Der Kurs ist virtuell. Das Wort ist sichtbar.",
         "ar": "يُلقي عرضاً شفهياً في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "عرض! شرائح! شرح! وأسئلة النهاية!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في العرض!",
+        "كلمات اليوم الثمانية عشرة كلها في العرض!",
         "البروتوكول: Vortrag ← Gliederung ← Folien ← erläutern ← Gibt es Fragen?",
         "الانفصال: hebt … hervor! führt … aus!",
         "الشرائح Stichwörter لا جُمل كاملة!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Grafik = «الرسم (الإحصائي)» · die Tabelle = «الجدول» · der Verlauf = «المسار»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "يُسطِّر (يُبرز!)",
+                "de": "unterstreichen"
+              },
+              {
+                "ar": "افتراضي (عن بعد!)",
+                "de": "virtuell"
+              },
+              {
+                "ar": "مرئي (ظاهر!)",
+                "de": "sichtbar"
+              }
+            ],
+            "why": "unterstreichen يُسطِّر (يُبرز!) · virtuell افتراضي (عن بعد!) · sichtbar مرئي (ظاهر!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Die Werte fallen ___.",
             "a": "ab",
             "why": "الكلمة الناقصة «ab» تعني «يهبط» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Wir ___ das Wort. (نُسطِّر!)",
+            "a": "unterstreichen",
+            "why": "unterstreichen يُسطِّر (يُبرز!) (فعل (unterstreicht, unterstrich, hat unterstrichen) — بلا جمع.) — Wir unterstreichen das Wort."
+          },
+          {
+            "q": "Der Kurs ist ___. (افتراضية!)",
+            "a": "virtuell",
+            "why": "virtuell افتراضي (عن بعد!) (صفة (virtuell) — بلا جمع.) — Der Kurs ist virtuell."
+          },
+          {
+            "q": "Das Wort ist ___. (مرئية!)",
+            "a": "sichtbar",
+            "why": "sichtbar مرئي (ظاهر!) (صفة (sichtbar) — بلا جمع.) — Das Wort ist sichtbar."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Die Werte fallen Ab.~~",
             "a": "Die Werte fallen ab.",
             "why": "الخطأ في «Ab»! الصواب «ab» — راجع القاعدة (يهبط)."
+          },
+          {
+            "q": "~~Wir unterstreichst das Wort~~",
+            "a": "Wir unterstreichen das Wort",
+            "why": "الفعل unterstreichen: ich unterstreiche · du unterstreichst · er/sie unterstreicht — مع wir يبقى unterstreichen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Kurs ist virtuelles~~",
+            "a": "Der Kurs ist virtuell",
+            "why": "الصفة virtuell تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Wort ist sichtbares~~",
+            "a": "Das Wort ist sichtbar",
+            "why": "الصفة sichtbar تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «abfallen» («يهبط») ثم تحدّث بها.",
             "a": "Die Werte fallen ab.",
             "why": "استعمل «abfallen» («يهبط») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: unterstreichen · virtuell · sichtbar)",
+            "a": "Heute haben wir drei neue Wörter: unterstreichen, virtuell und sichtbar. Wir unterstreichen das Wort. Der Kurs ist virtuell. Das Wort ist sichtbar.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Sehr gut! Du machst das.",
             "why": "«يوسف» في الحوار: تشجيع"
+          },
+          {
+            "audioId": "word-unterstreichen",
+            "speakText": "unterstreichen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُسطِّر (يُبرز!)",
+              "افتراضي (عن بعد!)",
+              "مرئي (ظاهر!)"
+            ],
+            "a": "يُسطِّر (يُبرز!)",
+            "why": "الصوت يقول «unterstreichen» — معناها «يُسطِّر (يُبرز!)». ركّز!"
+          },
+          {
+            "audioId": "word-virtuell",
+            "speakText": "virtuell.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "افتراضي (عن بعد!)",
+              "يُسطِّر (يُبرز!)",
+              "مرئي (ظاهر!)"
+            ],
+            "a": "افتراضي (عن بعد!)",
+            "why": "الصوت يقول «virtuell» — معناها «افتراضي (عن بعد!)». ركّز!"
+          },
+          {
+            "audioId": "word-sichtbar",
+            "speakText": "sichtbar.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مرئي (ظاهر!)",
+              "يُسطِّر (يُبرز!)",
+              "افتراضي (عن بعد!)"
+            ],
+            "a": "مرئي (ظاهر!)",
+            "why": "الصوت يقول «sichtbar» — معناها «مرئي (ظاهر!)». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "abfallen.",
             "a": "abfallen",
             "why": "اكتب ما تسمعه حرفياً: «abfallen» تعني «يهبط». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-unterstreichen",
+            "speakText": "unterstreichen.",
+            "a": "unterstreichen",
+            "why": "اكتب ما تسمعه حرفياً: «unterstreichen» تعني «يُسطِّر (يُبرز!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-virtuell",
+            "speakText": "virtuell.",
+            "a": "virtuell",
+            "why": "اكتب ما تسمعه حرفياً: «virtuell» تعني «افتراضي (عن بعد!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sichtbar",
+            "speakText": "sichtbar.",
+            "a": "sichtbar",
+            "why": "اكتب ما تسمعه حرفياً: «sichtbar» تعني «مرئي (ظاهر!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«يشرح (بالتفصيل)»؟",
             "a": "ausführen"
+          },
+          {
+            "q": "Wir ___ das Wort. (نُسطِّر!)",
+            "a": "unterstreichen",
+            "why": "unterstreichen يُسطِّر (يُبرز!) (فعل (unterstreicht, unterstrich, hat unterstrichen) — بلا جمع.) — Wir unterstreichen das Wort."
+          },
+          {
+            "q": "Der Kurs ist ___. (افتراضية!)",
+            "a": "virtuell",
+            "why": "virtuell افتراضي (عن بعد!) (صفة (virtuell) — بلا جمع.) — Der Kurs ist virtuell."
+          },
+          {
+            "q": "Das Wort ist ___. (مرئية!)",
+            "a": "sichtbar",
+            "why": "sichtbar مرئي (ظاهر!) (صفة (sichtbar) — بلا جمع.) — Das Wort ist sichtbar."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«يشرح (بالتفصيل)»؟",
             "a": "ausführen"
+          },
+          {
+            "q": "Wir ___ das Wort. (نُسطِّر!)",
+            "a": "unterstreichen",
+            "why": "unterstreichen يُسطِّر (يُبرز!) (فعل (unterstreicht, unterstrich, hat unterstrichen) — بلا جمع.) — Wir unterstreichen das Wort."
+          },
+          {
+            "q": "Der Kurs ist ___. (افتراضية!)",
+            "a": "virtuell",
+            "why": "virtuell افتراضي (عن بعد!) (صفة (virtuell) — بلا جمع.) — Der Kurs ist virtuell."
+          },
+          {
+            "q": "Das Wort ist ___. (مرئية!)",
+            "a": "sichtbar",
+            "why": "sichtbar مرئي (ظاهر!) (صفة (sichtbar) — بلا جمع.) — Das Wort ist sichtbar."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«يشرح (بالتفصيل)»؟",
             "a": "ausführen"
+          },
+          {
+            "q": "Wir ___ das Wort. (نُسطِّر!)",
+            "a": "unterstreichen",
+            "why": "unterstreichen يُسطِّر (يُبرز!) (فعل (unterstreicht, unterstrich, hat unterstrichen) — بلا جمع.) — Wir unterstreichen das Wort."
+          },
+          {
+            "q": "Der Kurs ist ___. (افتراضية!)",
+            "a": "virtuell",
+            "why": "virtuell افتراضي (عن بعد!) (صفة (virtuell) — بلا جمع.) — Der Kurs ist virtuell."
+          },
+          {
+            "q": "Das Wort ist ___. (مرئية!)",
+            "a": "sichtbar",
+            "why": "sichtbar مرئي (ظاهر!) (صفة (sichtbar) — بلا جمع.) — Das Wort ist sichtbar."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Mein Vortrag ist kurz. Die Gliederung ist klar und die Überleitung ist kurz. Das Stichwort ist wichtig. Die Folie zeigt den Verlauf und er erläutert die Grafik. Er betont das Argument und hebt es hervor. Die Argumentation ist klar und er führt das aus. Die Zuhörerschaft ist groß und der Zuhörer hört zu. Gibt es Fragen?",
-      "ar": "عرضي قصير. الهيكل واضح والانتقال قصير. الكلمة المفتاحية مهمّة. الشريحة تُظهر المسار وهو يشرح الرسم. يُشدّد على الحجة ويُبرزها. سلسلة الحجج واضحة وهو يشرح ذلك بالتفصيل. الجمهور كبير والمستمع يُصغي. هل من أسئلة؟"
+      "de": "Mein Vortrag ist kurz. Die Gliederung ist klar und die Überleitung ist kurz. Das Stichwort ist wichtig. Die Folie zeigt den Verlauf und er erläutert die Grafik. Er betont das Argument und hebt es hervor. Die Argumentation ist klar und er führt das aus. Die Zuhörerschaft ist groß und der Zuhörer hört zu. Gibt es Fragen? Wir unterstreichen das Wort. Der Kurs ist virtuell. Das Wort ist sichtbar.",
+      "ar": "عرضي قصير. الهيكل واضح والانتقال قصير. الكلمة المفتاحية مهمّة. الشريحة تُظهر المسار وهو يشرح الرسم. يُشدّد على الحجة ويُبرزها. سلسلة الحجج واضحة وهو يشرح ذلك بالتفصيل. الجمهور كبير والمستمع يُصغي. هل من أسئلة؟ نُسطِّر الكلمة. الدورة افتراضية. الكلمة مرئية."
     },
     "srsBundleWordIds": [
       "vortrag",
@@ -566,7 +720,10 @@
       "zuhoerer",
       "zuhoererschaft",
       "ausfuehren",
-      "ueberleitung"
+      "ueberleitung",
+      "unterstreichen",
+      "virtuell",
+      "sichtbar"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-zuhoerer",
     "word-zuhoererschaft",
     "word-ausfuehren",
-    "word-ueberleitung"
+    "word-ueberleitung",
+    "word-unterstreichen",
+    "word-virtuell",
+    "word-sichtbar"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "zuhoerer",
       "zuhoererschaft",
       "ausfuehren",
-      "ueberleitung"
+      "ueberleitung",
+      "unterstreichen",
+      "virtuell",
+      "sichtbar"
     ]
   }
 }

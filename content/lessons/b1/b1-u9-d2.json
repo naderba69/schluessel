@@ -64,7 +64,10 @@
       "halt",
       "wohl",
       "etwa",
-      "erwidern"
+      "erwidern",
+      "ebenfalls",
+      "gleichfalls",
+      "schweigen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Unterbrechen, einwenden, zusammenfassen — das Gespräch hat seine Mittel!",
+        "de": "Unterbrechen, einwenden, zusammenfassen — das Gespräch hat seine Mittel! Heute haben wir drei neue Wörter: ebenfalls, gleichfalls und schweigen. Das ist ebenfalls wichtig. Das ist gleichfalls wichtig. Der Mann schweigt.",
         "ar": "يكتب حواراً بأدواته في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "محادثة طويلة! آراء كثيرة! ونهاية: الخلاصة!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في الحوار!",
+        "كلمات اليوم الثمانية عشرة كلها في الحوار!",
         "المقاطعة المهذّبة: Darf ich Sie unterbrechen?",
         "الاعتراض والخلاصة: Das ist ein Einwand! Er fasst das zusammen!",
         "التليين: halt/wohl/etwa/vermutlich/bestimmt — النبرة جزء من المعنى!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: nachfragen = «يسأل مجدداً» · klären = «يوضّح» · der Konflikt = «النزاع»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "أيضاً (كذلك!)",
+                "de": "ebenfalls"
+              },
+              {
+                "ar": "كذلك (بالمثل!)",
+                "de": "gleichfalls"
+              },
+              {
+                "ar": "يصمُت",
+                "de": "schweigen"
+              }
+            ],
+            "why": "ebenfalls أيضاً (كذلك!) · gleichfalls كذلك (بالمثل!) · schweigen يصمُت (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "___ Sie die Situation!",
             "a": "Schildern",
             "why": "الكلمة الناقصة «Schildern» تعني «يصف (الأحداث)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ist ___ wichtig. (أيضاً!)",
+            "a": "ebenfalls",
+            "why": "ebenfalls أيضاً (كذلك!) (ظرف (ebenfalls) — بلا جمع.) — Das ist ebenfalls wichtig."
+          },
+          {
+            "q": "Das ist ___ wichtig. (كذلك!)",
+            "a": "gleichfalls",
+            "why": "gleichfalls كذلك (بالمثل!) (ظرف (gleichfalls) — بلا جمع.) — Das ist gleichfalls wichtig."
+          },
+          {
+            "q": "Der Mann ___. (يصمُت!)",
+            "a": "schweigt",
+            "why": "schweigen يصمُت (فعل (schweigt, schwieg, hat geschwiegen) — بلا جمع.) — Der Mann schweigt."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~schildern Sie die Situation!~~",
             "a": "Schildern Sie die Situation!",
             "why": "الخطأ في «schildern»! الصواب «Schildern» — راجع القاعدة (يصف (الأحداث))."
+          },
+          {
+            "q": "~~Das ist ebenfallses wichtig~~",
+            "a": "Das ist ebenfalls wichtig",
+            "why": "الظرف ebenfalls يبقى كما هو! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist gleichfallses wichtig~~",
+            "a": "Das ist gleichfalls wichtig",
+            "why": "الظرف gleichfalls يبقى كما هو! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann schweigen~~",
+            "a": "Der Mann schweigt",
+            "why": "الفعل schweigen: er/sie schweigt (وليس schweigen!) — مع der Mann يبقى schweigt! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «schildern» («يصف (الأحداث)») ثم تحدّث بها.",
             "a": "Schildern Sie die Situation!",
             "why": "استعمل «schildern» («يصف (الأحداث)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: ebenfalls · gleichfalls · schweigen)",
+            "a": "Heute haben wir drei neue Wörter: ebenfalls, gleichfalls und schweigen. Das ist ebenfalls wichtig. Das ist gleichfalls wichtig. Der Mann schweigt.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Sehr gut gemacht!",
             "why": "«مولر» في الحوار: تعزيز"
+          },
+          {
+            "audioId": "word-ebenfalls",
+            "speakText": "ebenfalls.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "أيضاً (كذلك!)",
+              "كذلك (بالمثل!)",
+              "يصمُت"
+            ],
+            "a": "أيضاً (كذلك!)",
+            "why": "الصوت يقول «ebenfalls» — معناها «أيضاً (كذلك!)». ركّز!"
+          },
+          {
+            "audioId": "word-gleichfalls",
+            "speakText": "gleichfalls.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "كذلك (بالمثل!)",
+              "أيضاً (كذلك!)",
+              "يصمُت"
+            ],
+            "a": "كذلك (بالمثل!)",
+            "why": "الصوت يقول «gleichfalls» — معناها «كذلك (بالمثل!)». ركّز!"
+          },
+          {
+            "audioId": "word-schweigen",
+            "speakText": "schweigen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يصمُت",
+              "أيضاً (كذلك!)",
+              "كذلك (بالمثل!)"
+            ],
+            "a": "يصمُت",
+            "why": "الصوت يقول «schweigen» — معناها «يصمُت». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "schildern.",
             "a": "schildern",
             "why": "اكتب ما تسمعه حرفياً: «schildern» تعني «يصف (الأحداث)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ebenfalls",
+            "speakText": "ebenfalls.",
+            "a": "ebenfalls",
+            "why": "اكتب ما تسمعه حرفياً: «ebenfalls» تعني «أيضاً (كذلك!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gleichfalls",
+            "speakText": "gleichfalls.",
+            "a": "gleichfalls",
+            "why": "اكتب ما تسمعه حرفياً: «gleichfalls» تعني «كذلك (بالمثل!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schweigen",
+            "speakText": "schweigen.",
+            "a": "schweigen",
+            "why": "اكتب ما تسمعه حرفياً: «schweigen» تعني «يصمُت». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«المقاطعة»؟",
             "a": "die Unterbrechung"
+          },
+          {
+            "q": "Das ist ___ wichtig. (أيضاً!)",
+            "a": "ebenfalls",
+            "why": "ebenfalls أيضاً (كذلك!) (ظرف (ebenfalls) — بلا جمع.) — Das ist ebenfalls wichtig."
+          },
+          {
+            "q": "Das ist ___ wichtig. (كذلك!)",
+            "a": "gleichfalls",
+            "why": "gleichfalls كذلك (بالمثل!) (ظرف (gleichfalls) — بلا جمع.) — Das ist gleichfalls wichtig."
+          },
+          {
+            "q": "Der Mann ___. (يصمُت!)",
+            "a": "schweigt",
+            "why": "schweigen يصمُت (فعل (schweigt, schwieg, hat geschwiegen) — بلا جمع.) — Der Mann schweigt."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«المقاطعة»؟",
             "a": "die Unterbrechung"
+          },
+          {
+            "q": "Das ist ___ wichtig. (أيضاً!)",
+            "a": "ebenfalls",
+            "why": "ebenfalls أيضاً (كذلك!) (ظرف (ebenfalls) — بلا جمع.) — Das ist ebenfalls wichtig."
+          },
+          {
+            "q": "Das ist ___ wichtig. (كذلك!)",
+            "a": "gleichfalls",
+            "why": "gleichfalls كذلك (بالمثل!) (ظرف (gleichfalls) — بلا جمع.) — Das ist gleichfalls wichtig."
+          },
+          {
+            "q": "Der Mann ___. (يصمُت!)",
+            "a": "schweigt",
+            "why": "schweigen يصمُت (فعل (schweigt, schwieg, hat geschwiegen) — بلا جمع.) — Der Mann schweigt."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«المقاطعة»؟",
             "a": "die Unterbrechung"
+          },
+          {
+            "q": "Das ist ___ wichtig. (أيضاً!)",
+            "a": "ebenfalls",
+            "why": "ebenfalls أيضاً (كذلك!) (ظرف (ebenfalls) — بلا جمع.) — Das ist ebenfalls wichtig."
+          },
+          {
+            "q": "Das ist ___ wichtig. (كذلك!)",
+            "a": "gleichfalls",
+            "why": "gleichfalls كذلك (بالمثل!) (ظرف (gleichfalls) — بلا جمع.) — Das ist gleichfalls wichtig."
+          },
+          {
+            "q": "Der Mann ___. (يصمُت!)",
+            "a": "schweigt",
+            "why": "schweigen يصمُت (فعل (schweigt, schwieg, hat geschwiegen) — بلا جمع.) — Der Mann schweigt."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Entschuldigung — darf ich Sie unterbrechen? Das ist ein Einwand. Ich stimme zu, aber: vermutlich ist das so nicht richtig. Er fasst das zusammen: Das ist entscheidend. Wir schweifen ab! Eine kurze Unterhaltung — und dann: Das ist halt so. Meinen Sie etwa mich? Er erwidert höflich. Jedenfalls: eine Zusammenfassung zum Schluss.",
-      "ar": "عذراً — هل لي أن أقاطعكم؟ هذا اعتراض. أنا أوافق، لكن: يُرجَّح أنه ليس صحيحاً هكذا. هو يُلخّص: هذا حاسم. نشرد بالحديث! محادثة قصيرة — وبعدها: الأمر ببساطة كذلك. هل تقصدون أنا؟! هو يردّ بأدب. على أي حال: خلاصة في النهاية."
+      "de": "Entschuldigung — darf ich Sie unterbrechen? Das ist ein Einwand. Ich stimme zu, aber: vermutlich ist das so nicht richtig. Er fasst das zusammen: Das ist entscheidend. Wir schweifen ab! Eine kurze Unterhaltung — und dann: Das ist halt so. Meinen Sie etwa mich? Er erwidert höflich. Jedenfalls: eine Zusammenfassung zum Schluss. Das ist ebenfalls wichtig. Das ist gleichfalls wichtig. Der Mann schweigt.",
+      "ar": "عذراً — هل لي أن أقاطعكم؟ هذا اعتراض. أنا أوافق، لكن: يُرجَّح أنه ليس صحيحاً هكذا. هو يُلخّص: هذا حاسم. نشرد بالحديث! محادثة قصيرة — وبعدها: الأمر ببساطة كذلك. هل تقصدون أنا؟! هو يردّ بأدب. على أي حال: خلاصة في النهاية. هذا مهم أيضاً. هذا مهم كذلك. الرجل يصمُت."
     },
     "srsBundleWordIds": [
       "unterbrechen",
@@ -566,7 +720,10 @@
       "halt",
       "wohl",
       "etwa",
-      "erwidern"
+      "erwidern",
+      "ebenfalls",
+      "gleichfalls",
+      "schweigen"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-halt",
     "word-wohl",
     "word-etwa",
-    "word-erwidern"
+    "word-erwidern",
+    "word-ebenfalls",
+    "word-gleichfalls",
+    "word-schweigen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "halt",
       "wohl",
       "etwa",
-      "erwidern"
+      "erwidern",
+      "ebenfalls",
+      "gleichfalls",
+      "schweigen"
     ]
   }
 }

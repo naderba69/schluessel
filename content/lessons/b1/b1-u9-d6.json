@@ -54,7 +54,8 @@
       "versoehnen",
       "frieden",
       "gegner",
-      "prozess"
+      "prozess",
+      "strafe"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +72,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Am Ende steht die Versöhnung — der Frieden kommt! Der Gegner ist stark. Der Prozess beginnt heute.",
+        "de": "Am Ende steht die Versöhnung — der Frieden kommt! Der Gegner ist stark. Der Prozess beginnt heute. Heute haben wir ein neues Wort: die Strafe. Die Strafe ist neu. Der Mann bekommt eine Strafe.",
         "ar": "يُلخّص الوحدة في 8 جمل وصولاً إلى التصالح!"
       },
       "situation": {
@@ -79,7 +80,7 @@
         "ar": "نزاع! حلّ! وتصالح! (الوحدة كلها في خاتمة واحدة!)"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس + مراجعة كلمات الوحدة كلها!",
+        "كلمات اليوم الست + مراجعة كلمات الوحدة كلها!",
         "الترتيب الكامل: Nachfragen ← Klärung ← Bild ← Regelung ← Runde ← Versöhnung!",
         "المفردات الثابتة: sich versöhnen (uns!) Frieden schließen!",
         "الخاتمة: der Frieden kommt und bleibt!"
@@ -195,6 +196,23 @@
               }
             ],
             "why": "der Gegner الخصم · der Prozess القضية · المحاكمة · der Frieden السلام (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العقوبة (الغرامة!)",
+                "de": "die Strafe"
+              },
+              {
+                "ar": "القضية · المحاكمة",
+                "de": "der Prozess"
+              },
+              {
+                "ar": "الخصم",
+                "de": "der Gegner"
+              }
+            ],
+            "why": "die Strafe العقوبة (الغرامة!) · der Prozess القضية · المحاكمة · der Gegner الخصم (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -265,6 +283,11 @@
             "q": "Der ___ beginnt heute. (القضية!)",
             "a": "Prozess",
             "why": "der Prozess القضية · المحاكمة (der! مذكّر (der!) وجمعه die Prozesse — والكلمة قرض لاتيني (ss في المفرد!).) — Der Prozess beginnt heute."
+          },
+          {
+            "q": "Der Mann bekommt eine ___. (عقوبة!)",
+            "a": "Strafe",
+            "why": "die Strafe العقوبة (الغرامة!) (die! مؤنثة (die!) وجمعها die Strafen (علامة -n!).) — Der Mann bekommt eine Strafe."
           }
         ]
       },
@@ -320,6 +343,11 @@
             "q": "~~der Prozess beginne heute~~",
             "a": "Der Prozess beginnt heute.",
             "why": "الضمير der Prozess يطلب الفعل المُصرَّف beginnt (لا beginne!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann bekommt eine strafe~~",
+            "a": "Der Mann bekommt eine Strafe",
+            "why": "الألمانية: die Strafe (die!) — الأسماء تبدأ بحرف كبير: eine Strafe! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -364,6 +392,11 @@
           {
             "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Gegner · der Prozess)",
             "a": "Der Gegner ist stark. Der Prozess beginnt heute.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Strafe)",
+            "a": "Heute haben wir ein neues Wort: die Strafe. Die Strafe ist neu. Der Mann bekommt eine Strafe.",
             "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
@@ -482,6 +515,18 @@
             ],
             "a": "القضية · المحاكمة",
             "why": "الصوت يقول «der Prozess» — معناها «القضية · المحاكمة». ركّز!"
+          },
+          {
+            "audioId": "word-strafe",
+            "speakText": "die Strafe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العقوبة (الغرامة!)",
+              "التصالح",
+              "يتصالح"
+            ],
+            "a": "العقوبة (الغرامة!)",
+            "why": "الصوت يقول «die Strafe» — معناها «العقوبة (الغرامة!)». ركّز!"
           }
         ]
       },
@@ -527,6 +572,12 @@
             "speakText": "der Prozess.",
             "a": "der Prozess",
             "why": "اكتب ما تسمعه حرفياً: «der Prozess» تعني «القضية · المحاكمة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-strafe",
+            "speakText": "die Strafe.",
+            "a": "die Strafe",
+            "why": "اكتب ما تسمعه حرفياً: «die Strafe» تعني «العقوبة (الغرامة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -575,6 +626,11 @@
             "q": "Der ___ beginnt heute. (القضية!)",
             "a": "Prozess",
             "why": "der Prozess القضية · المحاكمة (der! مذكّر (der!) وجمعه die Prozesse — والكلمة قرض لاتيني (ss في المفرد!).) — Der Prozess beginnt heute."
+          },
+          {
+            "q": "Der Mann bekommt eine ___. (عقوبة!)",
+            "a": "Strafe",
+            "why": "die Strafe العقوبة (الغرامة!) (die! مؤنثة (die!) وجمعها die Strafen (علامة -n!).) — Der Mann bekommt eine Strafe."
           }
         ]
       },
@@ -613,6 +669,11 @@
             "q": "Der ___ beginnt heute. (القضية!)",
             "a": "Prozess",
             "why": "der Prozess القضية · المحاكمة (der! مذكّر (der!) وجمعه die Prozesse — والكلمة قرض لاتيني (ss في المفرد!).) — Der Prozess beginnt heute."
+          },
+          {
+            "q": "Der Mann bekommt eine ___. (عقوبة!)",
+            "a": "Strafe",
+            "why": "die Strafe العقوبة (الغرامة!) (die! مؤنثة (die!) وجمعها die Strafen (علامة -n!).) — Der Mann bekommt eine Strafe."
           }
         ]
       },
@@ -651,6 +712,11 @@
             "q": "Der ___ beginnt heute. (القضية!)",
             "a": "Prozess",
             "why": "der Prozess القضية · المحاكمة (der! مذكّر (der!) وجمعه die Prozesse — والكلمة قرض لاتيني (ss في المفرد!).) — Der Prozess beginnt heute."
+          },
+          {
+            "q": "Der Mann bekommt eine ___. (عقوبة!)",
+            "a": "Strafe",
+            "why": "die Strafe العقوبة (الغرامة!) (die! مؤنثة (die!) وجمعها die Strafen (علامة -n!).) — Der Mann bekommt eine Strafe."
           }
         ]
       }
@@ -658,15 +724,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Am Ende steht die Versöhnung! Die Einigung ist fertig, die Vereinbarung ist klar und der Kompromiss ist gut. Die Regelung ist klar: Wir erstatten die Kosten und die Zufriedenheit ist wichtig. Die Runde ist offen, der Beschluss steht und wir setzen ihn um. Jetzt versöhnen wir uns. Der Frieden kommt und bleibt! Der Gegner ist stark. Der Prozess beginnt heute.",
-      "ar": "في النهاية يقف التصالح! الاتفاق جاهز والموافقة واضحة والتنازل جيّد. التسوية واضحة: نُعيد المصاريف والرضا مهمّ. الجولة مفتوحة والقرار صار ونُنفّذه. الآن نتصالح. السلام قادم ويبقى! الخصم قويّ. القضية تبدأ اليوم."
+      "de": "Am Ende steht die Versöhnung! Die Einigung ist fertig, die Vereinbarung ist klar und der Kompromiss ist gut. Die Regelung ist klar: Wir erstatten die Kosten und die Zufriedenheit ist wichtig. Die Runde ist offen, der Beschluss steht und wir setzen ihn um. Jetzt versöhnen wir uns. Der Frieden kommt und bleibt! Der Gegner ist stark. Der Prozess beginnt heute. Der Mann bekommt eine Strafe.",
+      "ar": "في النهاية يقف التصالح! الاتفاق جاهز والموافقة واضحة والتنازل جيّد. التسوية واضحة: نُعيد المصاريف والرضا مهمّ. الجولة مفتوحة والقرار صار ونُنفّذه. الآن نتصالح. السلام قادم ويبقى! الخصم قويّ. القضية تبدأ اليوم. الرجل يحصل على عقوبة."
     },
     "srsBundleWordIds": [
       "versoehnung",
       "versoehnen",
       "frieden",
       "gegner",
-      "prozess"
+      "prozess",
+      "strafe"
     ],
     "warningCards": [
       {
@@ -735,7 +802,8 @@
     "word-versoehnen",
     "word-frieden",
     "word-gegner",
-    "word-prozess"
+    "word-prozess",
+    "word-strafe"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -745,7 +813,8 @@
       "versoehnen",
       "frieden",
       "gegner",
-      "prozess"
+      "prozess",
+      "strafe"
     ]
   }
 }

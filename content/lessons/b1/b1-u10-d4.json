@@ -64,7 +64,10 @@
       "spanne",
       "ergeben",
       "stand",
-      "anzahl"
+      "anzahl",
+      "studie",
+      "voraussichtlich",
+      "zufaellig"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -81,7 +84,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Kein Problem — die Erhebung ist repräsentativ und die Prognose klar!",
+        "de": "Kein Problem — die Erhebung ist repräsentativ und die Prognose klar! Heute haben wir drei neue Wörter: die Studie, voraussichtlich und zufällig. Die Studie ist fertig. Das ist voraussichtlich gut. Das ist zufällig.",
         "ar": "يكتب تقريراً رقمياً في 8 جمل!"
       },
       "situation": {
@@ -89,7 +92,7 @@
         "ar": "مسح! تحليل! وتوقّع واضح!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في التقرير!",
+        "كلمات اليوم الثمانية عشرة كلها في التقرير!",
         "البروتوكول: Erhebung ← Stichprobe ← Auswertung ← Stand ← Prognose!",
         "الماضي القويّ: hat erhoben! (لا erhebt!)",
         "النتيجة: die Summe ergibt zwanzig!"
@@ -188,6 +191,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Grafik = «الرسم (الإحصائي)» · der Verlauf = «المسار» · die Spitze = «القمة»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الدراسة (البحثية!)",
+                "de": "die Studie"
+              },
+              {
+                "ar": "على الأرجح (مُتوقَّع!)",
+                "de": "voraussichtlich"
+              },
+              {
+                "ar": "عشوائي (بالصدفة!)",
+                "de": "zufällig"
+              }
+            ],
+            "why": "die Studie الدراسة (البحثية!) · voraussichtlich على الأرجح (مُتوقَّع!) · zufällig عشوائي (بالصدفة!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -242,6 +262,21 @@
             "q": "Er ___ das aus.",
             "a": "führt",
             "why": "الكلمة الناقصة «führt» تعني «يشرح (بالتفصيل)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist fertig. (الدراسة!)",
+            "a": "Studie",
+            "why": "die Studie الدراسة (البحثية!) (die! مؤنثة (die!) وجمعها die Studien (علامة -n!).) — Die Studie ist fertig."
+          },
+          {
+            "q": "Das ist ___ gut. (مُتوقَّع!)",
+            "a": "voraussichtlich",
+            "why": "voraussichtlich على الأرجح (مُتوقَّع!) (صفة/ظرف (voraussichtlich) — بلا جمع.) — Das ist voraussichtlich gut."
+          },
+          {
+            "q": "Das ist ___. (بالصدفة!)",
+            "a": "zufällig",
+            "why": "zufällig عشوائي (بالصدفة!) (صفة (zufällig) — بلا جمع.) — Das ist zufällig."
           }
         ]
       },
@@ -281,6 +316,21 @@
             "q": "~~Er Führt das aus.~~",
             "a": "Er führt das aus.",
             "why": "الخطأ في «Führt»! الصواب «führt» — راجع القاعدة (يشرح (بالتفصيل))."
+          },
+          {
+            "q": "~~der Studie ist fertig~~",
+            "a": "Die Studie ist fertig",
+            "why": "الألمانية: die Studie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist voraussichtliches gut~~",
+            "a": "Das ist voraussichtlich gut",
+            "why": "الصفة voraussichtlich تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das ist zufälliges~~",
+            "a": "Das ist zufällig",
+            "why": "الصفة zufällig تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -320,6 +370,11 @@
             "q": "كوّن جملة فيها «ausführen» («يشرح (بالتفصيل)») ثم تحدّث بها.",
             "a": "Er führt das aus.",
             "why": "استعمل «ausführen» («يشرح (بالتفصيل)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Studie · voraussichtlich · zufällig)",
+            "a": "Heute haben wir drei neue Wörter: die Studie, voraussichtlich und zufällig. Die Studie ist fertig. Das ist voraussichtlich gut. Das ist zufällig.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -413,6 +468,42 @@
             ],
             "a": "Einverstanden. Die Auswertung hilft wirklich!",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-studie",
+            "speakText": "die Studie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الدراسة (البحثية!)",
+              "على الأرجح (مُتوقَّع!)",
+              "عشوائي (بالصدفة!)"
+            ],
+            "a": "الدراسة (البحثية!)",
+            "why": "الصوت يقول «die Studie» — معناها «الدراسة (البحثية!)». ركّز!"
+          },
+          {
+            "audioId": "word-voraussichtlich",
+            "speakText": "voraussichtlich.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "على الأرجح (مُتوقَّع!)",
+              "الدراسة (البحثية!)",
+              "عشوائي (بالصدفة!)"
+            ],
+            "a": "على الأرجح (مُتوقَّع!)",
+            "why": "الصوت يقول «voraussichtlich» — معناها «على الأرجح (مُتوقَّع!)». ركّز!"
+          },
+          {
+            "audioId": "word-zufaellig",
+            "speakText": "zufällig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عشوائي (بالصدفة!)",
+              "الدراسة (البحثية!)",
+              "على الأرجح (مُتوقَّع!)"
+            ],
+            "a": "عشوائي (بالصدفة!)",
+            "why": "الصوت يقول «zufällig» — معناها «عشوائي (بالصدفة!)». ركّز!"
           }
         ]
       },
@@ -446,6 +537,24 @@
             "speakText": "ausführen.",
             "a": "ausführen",
             "why": "اكتب ما تسمعه حرفياً: «ausführen» تعني «يشرح (بالتفصيل)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-studie",
+            "speakText": "die Studie.",
+            "a": "die Studie",
+            "why": "اكتب ما تسمعه حرفياً: «die Studie» تعني «الدراسة (البحثية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-voraussichtlich",
+            "speakText": "voraussichtlich.",
+            "a": "voraussichtlich",
+            "why": "اكتب ما تسمعه حرفياً: «voraussichtlich» تعني «على الأرجح (مُتوقَّع!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zufaellig",
+            "speakText": "zufällig.",
+            "a": "zufällig",
+            "why": "اكتب ما تسمعه حرفياً: «zufällig» تعني «عشوائي (بالصدفة!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -484,6 +593,21 @@
           {
             "q": "«يُحلّل (البيانات)»؟",
             "a": "auswerten"
+          },
+          {
+            "q": "Die ___ ist fertig. (الدراسة!)",
+            "a": "Studie",
+            "why": "die Studie الدراسة (البحثية!) (die! مؤنثة (die!) وجمعها die Studien (علامة -n!).) — Die Studie ist fertig."
+          },
+          {
+            "q": "Das ist ___ gut. (مُتوقَّع!)",
+            "a": "voraussichtlich",
+            "why": "voraussichtlich على الأرجح (مُتوقَّع!) (صفة/ظرف (voraussichtlich) — بلا جمع.) — Das ist voraussichtlich gut."
+          },
+          {
+            "q": "Das ist ___. (بالصدفة!)",
+            "a": "zufällig",
+            "why": "zufällig عشوائي (بالصدفة!) (صفة (zufällig) — بلا جمع.) — Das ist zufällig."
           }
         ]
       },
@@ -512,6 +636,21 @@
           {
             "q": "«يُحلّل (البيانات)»؟",
             "a": "auswerten"
+          },
+          {
+            "q": "Die ___ ist fertig. (الدراسة!)",
+            "a": "Studie",
+            "why": "die Studie الدراسة (البحثية!) (die! مؤنثة (die!) وجمعها die Studien (علامة -n!).) — Die Studie ist fertig."
+          },
+          {
+            "q": "Das ist ___ gut. (مُتوقَّع!)",
+            "a": "voraussichtlich",
+            "why": "voraussichtlich على الأرجح (مُتوقَّع!) (صفة/ظرف (voraussichtlich) — بلا جمع.) — Das ist voraussichtlich gut."
+          },
+          {
+            "q": "Das ist ___. (بالصدفة!)",
+            "a": "zufällig",
+            "why": "zufällig عشوائي (بالصدفة!) (صفة (zufällig) — بلا جمع.) — Das ist zufällig."
           }
         ]
       },
@@ -540,6 +679,21 @@
           {
             "q": "«يُحلّل (البيانات)»؟",
             "a": "auswerten"
+          },
+          {
+            "q": "Die ___ ist fertig. (الدراسة!)",
+            "a": "Studie",
+            "why": "die Studie الدراسة (البحثية!) (die! مؤنثة (die!) وجمعها die Studien (علامة -n!).) — Die Studie ist fertig."
+          },
+          {
+            "q": "Das ist ___ gut. (مُتوقَّع!)",
+            "a": "voraussichtlich",
+            "why": "voraussichtlich على الأرجح (مُتوقَّع!) (صفة/ظرف (voraussichtlich) — بلا جمع.) — Das ist voraussichtlich gut."
+          },
+          {
+            "q": "Das ist ___. (بالصدفة!)",
+            "a": "zufällig",
+            "why": "zufällig عشوائي (بالصدفة!) (صفة (zufällig) — بلا جمع.) — Das ist zufällig."
           }
         ]
       }
@@ -547,8 +701,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Erhebung ist repräsentativ und die Stichprobe ist klein. Er erhebt die Werte und wir werten die Summe aus. Die Auswertung ist klar. Die Verteilung ist deutlich und er verteilt die Werte. Das Niveau ist hoch und der Stand ist stabil. Die Spanne ist groß und die Anzahl steigt. Die Summe ergibt zwanzig. Das Wachstum ist stark und die Prognose ist deutlich!",
-      "ar": "المسح مُمثِّل والعيّنة صغيرة. يجمع القيم ونُحلّل المجموع. التحليل واضح. التوزيع واضح وهو يوزّع القيم. المستوى عالٍ والوضع مستقرّ. المدى كبير والعدد يرتفع. المجموع يعطي عشرين. النمو قويّ والتوقّع واضح!"
+      "de": "Die Erhebung ist repräsentativ und die Stichprobe ist klein. Er erhebt die Werte und wir werten die Summe aus. Die Auswertung ist klar. Die Verteilung ist deutlich und er verteilt die Werte. Das Niveau ist hoch und der Stand ist stabil. Die Spanne ist groß und die Anzahl steigt. Die Summe ergibt zwanzig. Das Wachstum ist stark und die Prognose ist deutlich! Die Studie ist fertig. Das ist voraussichtlich gut. Das ist zufällig.",
+      "ar": "المسح مُمثِّل والعيّنة صغيرة. يجمع القيم ونُحلّل المجموع. التحليل واضح. التوزيع واضح وهو يوزّع القيم. المستوى عالٍ والوضع مستقرّ. المدى كبير والعدد يرتفع. المجموع يعطي عشرين. النمو قويّ والتوقّع واضح! الدراسة جاهزة. هذا مُتوقَّع أن يكون جيداً. هذا بالصدفة."
     },
     "srsBundleWordIds": [
       "auswerten",
@@ -565,7 +719,10 @@
       "spanne",
       "ergeben",
       "stand",
-      "anzahl"
+      "anzahl",
+      "studie",
+      "voraussichtlich",
+      "zufaellig"
     ],
     "warningCards": [
       {
@@ -653,7 +810,10 @@
     "word-spanne",
     "word-ergeben",
     "word-stand",
-    "word-anzahl"
+    "word-anzahl",
+    "word-studie",
+    "word-voraussichtlich",
+    "word-zufaellig"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -673,7 +833,10 @@
       "spanne",
       "ergeben",
       "stand",
-      "anzahl"
+      "anzahl",
+      "studie",
+      "voraussichtlich",
+      "zufaellig"
     ]
   }
 }

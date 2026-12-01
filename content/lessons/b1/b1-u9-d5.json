@@ -64,7 +64,10 @@
       "umsetzen",
       "uebereinstimmen",
       "rolle",
-      "these"
+      "these",
+      "zweitsprache",
+      "siezen",
+      "treffpunkt"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -82,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Keine Angst — die Runde ist offen und der Beschluss kommt!",
+        "de": "Keine Angst — die Runde ist offen und der Beschluss kommt! Heute haben wir drei neue Wörter: die Zweitsprache, siezen und der Treffpunkt. Deutsch ist meine Zweitsprache. Wir siezen den Lehrer. Der Treffpunkt ist am Bahnhof.",
         "ar": "يُدير نقاشاً قصيراً في 8 جمل!"
       },
       "situation": {
@@ -90,7 +93,7 @@
         "ar": "جولة! مساهمات! تصويت! وقرار!"
       },
       "successCriteria": [
-        "كلمات اليوم الخمس عشرة كلها في النقاش!",
+        "كلمات اليوم الثمانية عشرة كلها في النقاش!",
         "الترتيب الإداري: Runde ← Redebeitrag ← Abstimmung ← Beschluss umsetzen!",
         "الحروف الثابتة: sich beteiligen AN! übereinstimmen (ein آخر!)",
         "الجولة مفتوحة للجميع: mitreden!"
@@ -189,6 +192,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Entschädigung = «التعويض» · die Reklamation = «الشكوى (على البضاعة)» · die Regelung = «التسوية»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "اللغة الثانية",
+                "de": "die Zweitsprache"
+              },
+              {
+                "ar": "يخاطب بـ«أنتم» (بالتوقير!)",
+                "de": "siezen"
+              },
+              {
+                "ar": "نقطة اللقاء",
+                "de": "der Treffpunkt"
+              }
+            ],
+            "why": "die Zweitsprache اللغة الثانية · siezen يخاطب بـ«أنتم» (بالتوقير!) · der Treffpunkt نقطة اللقاء (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -243,6 +263,21 @@
             "q": "Er ___ den Streit bei.",
             "a": "legt",
             "why": "الكلمة الناقصة «legt» تعني «يسوّي (النزاع)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Deutsch ist meine ___. (لغتي الثانية!)",
+            "a": "Zweitsprache",
+            "why": "die Zweitsprache اللغة الثانية (die! مؤنثة (die!) وجمعها die Zweitsprachen (علامة -n!).) — Deutsch ist meine Zweitsprache."
+          },
+          {
+            "q": "Wir ___ den Lehrer. (نخاطب بالتوقير!)",
+            "a": "siezen",
+            "why": "siezen يخاطب بـ«أنتم» (بالتوقير!) (فعل (siezt, siezte, hat gesiezt) — بلا جمع.) — Wir siezen den Lehrer."
+          },
+          {
+            "q": "Der ___ ist am Bahnhof. (نقطة اللقاء!)",
+            "a": "Treffpunkt",
+            "why": "der Treffpunkt نقطة اللقاء (der! مذكّر (der!) وجمعه die Treffpunkte (علامة -e!).) — Der Treffpunkt ist am Bahnhof."
           }
         ]
       },
@@ -282,6 +317,21 @@
             "q": "~~Er Legt den Streit bei.~~",
             "a": "Er legt den Streit bei.",
             "why": "الخطأ في «Legt»! الصواب «legt» — راجع القاعدة (يسوّي (النزاع))."
+          },
+          {
+            "q": "~~Deutsch ist meine Zweitsprachen~~",
+            "a": "Deutsch ist meine Zweitsprache",
+            "why": "الألمانية: die Zweitsprache (die!) — المفرد هنا (لغتي الثانية واحدة!)! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Wir siezest den Lehrer~~",
+            "a": "Wir siezen den Lehrer",
+            "why": "الفعل siezen: ich sieze · du siezest · er/sie siezt — مع wir يبقى siezen! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Treffpunkt ist am Bahnhof~~",
+            "a": "Der Treffpunkt ist am Bahnhof",
+            "why": "الألمانية: der Treffpunkt (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -321,6 +371,11 @@
             "q": "كوّن جملة فيها «beilegen» («يسوّي (النزاع)») ثم تحدّث بها.",
             "a": "Er legt den Streit bei.",
             "why": "استعمل «beilegen» («يسوّي (النزاع)») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Zweitsprache · siezen · der Treffpunkt)",
+            "a": "Heute haben wir drei neue Wörter: die Zweitsprache, siezen und der Treffpunkt. Deutsch ist meine Zweitsprache. Wir siezen den Lehrer. Der Treffpunkt ist am Bahnhof.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -414,6 +469,42 @@
             ],
             "a": "Ich freue mich.",
             "why": "«يوسف» في الحوار: مشاركة"
+          },
+          {
+            "audioId": "word-zweitsprache",
+            "speakText": "die Zweitsprache.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اللغة الثانية",
+              "يخاطب بـ«أنتم» (بالتوقير!)",
+              "نقطة اللقاء"
+            ],
+            "a": "اللغة الثانية",
+            "why": "الصوت يقول «die Zweitsprache» — معناها «اللغة الثانية». ركّز!"
+          },
+          {
+            "audioId": "word-siezen",
+            "speakText": "siezen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يخاطب بـ«أنتم» (بالتوقير!)",
+              "اللغة الثانية",
+              "نقطة اللقاء"
+            ],
+            "a": "يخاطب بـ«أنتم» (بالتوقير!)",
+            "why": "الصوت يقول «siezen» — معناها «يخاطب بـ«أنتم» (بالتوقير!)». ركّز!"
+          },
+          {
+            "audioId": "word-treffpunkt",
+            "speakText": "der Treffpunkt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "نقطة اللقاء",
+              "اللغة الثانية",
+              "يخاطب بـ«أنتم» (بالتوقير!)"
+            ],
+            "a": "نقطة اللقاء",
+            "why": "الصوت يقول «der Treffpunkt» — معناها «نقطة اللقاء». ركّز!"
           }
         ]
       },
@@ -447,6 +538,24 @@
             "speakText": "beilegen.",
             "a": "beilegen",
             "why": "اكتب ما تسمعه حرفياً: «beilegen» تعني «يسوّي (النزاع)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-zweitsprache",
+            "speakText": "die Zweitsprache.",
+            "a": "die Zweitsprache",
+            "why": "اكتب ما تسمعه حرفياً: «die Zweitsprache» تعني «اللغة الثانية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-siezen",
+            "speakText": "siezen.",
+            "a": "siezen",
+            "why": "اكتب ما تسمعه حرفياً: «siezen» تعني «يخاطب بـ«أنتم» (بالتوقير!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-treffpunkt",
+            "speakText": "der Treffpunkt.",
+            "a": "der Treffpunkt",
+            "why": "اكتب ما تسمعه حرفياً: «der Treffpunkt» تعني «نقطة اللقاء». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -485,6 +594,21 @@
           {
             "q": "«يُدير (النقاش)»؟",
             "a": "moderieren"
+          },
+          {
+            "q": "Deutsch ist meine ___. (لغتي الثانية!)",
+            "a": "Zweitsprache",
+            "why": "die Zweitsprache اللغة الثانية (die! مؤنثة (die!) وجمعها die Zweitsprachen (علامة -n!).) — Deutsch ist meine Zweitsprache."
+          },
+          {
+            "q": "Wir ___ den Lehrer. (نخاطب بالتوقير!)",
+            "a": "siezen",
+            "why": "siezen يخاطب بـ«أنتم» (بالتوقير!) (فعل (siezt, siezte, hat gesiezt) — بلا جمع.) — Wir siezen den Lehrer."
+          },
+          {
+            "q": "Der ___ ist am Bahnhof. (نقطة اللقاء!)",
+            "a": "Treffpunkt",
+            "why": "der Treffpunkt نقطة اللقاء (der! مذكّر (der!) وجمعه die Treffpunkte (علامة -e!).) — Der Treffpunkt ist am Bahnhof."
           }
         ]
       },
@@ -513,6 +637,21 @@
           {
             "q": "«يُدير (النقاش)»؟",
             "a": "moderieren"
+          },
+          {
+            "q": "Deutsch ist meine ___. (لغتي الثانية!)",
+            "a": "Zweitsprache",
+            "why": "die Zweitsprache اللغة الثانية (die! مؤنثة (die!) وجمعها die Zweitsprachen (علامة -n!).) — Deutsch ist meine Zweitsprache."
+          },
+          {
+            "q": "Wir ___ den Lehrer. (نخاطب بالتوقير!)",
+            "a": "siezen",
+            "why": "siezen يخاطب بـ«أنتم» (بالتوقير!) (فعل (siezt, siezte, hat gesiezt) — بلا جمع.) — Wir siezen den Lehrer."
+          },
+          {
+            "q": "Der ___ ist am Bahnhof. (نقطة اللقاء!)",
+            "a": "Treffpunkt",
+            "why": "der Treffpunkt نقطة اللقاء (der! مذكّر (der!) وجمعه die Treffpunkte (علامة -e!).) — Der Treffpunkt ist am Bahnhof."
           }
         ]
       },
@@ -541,6 +680,21 @@
           {
             "q": "«إدارة (النقاش)»؟",
             "a": "die Moderation"
+          },
+          {
+            "q": "Deutsch ist meine ___. (لغتي الثانية!)",
+            "a": "Zweitsprache",
+            "why": "die Zweitsprache اللغة الثانية (die! مؤنثة (die!) وجمعها die Zweitsprachen (علامة -n!).) — Deutsch ist meine Zweitsprache."
+          },
+          {
+            "q": "Wir ___ den Lehrer. (نخاطب بالتوقير!)",
+            "a": "siezen",
+            "why": "siezen يخاطب بـ«أنتم» (بالتوقير!) (فعل (siezt, siezte, hat gesiezt) — بلا جمع.) — Wir siezen den Lehrer."
+          },
+          {
+            "q": "Der ___ ist am Bahnhof. (نقطة اللقاء!)",
+            "a": "Treffpunkt",
+            "why": "der Treffpunkt نقطة اللقاء (der! مذكّر (der!) وجمعه die Treffpunkte (علامة -e!).) — Der Treffpunkt ist am Bahnhof."
           }
         ]
       }
@@ -548,8 +702,8 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Runde ist offen! Die Moderation moderiert die Runde. Mein Redebeitrag ist kurz. Er beteiligt sich an der Runde — und wir reden mit. Die Beteiligung ist wichtig. Diese Rolle ist wichtig. Die Abstimmung kommt. Die Mehrheit stimmt zu — die Minderheit wartet. Der Beschluss ist klar. Wir setzen den Beschluss um. Wir stimmen überein. Die These ist klar!",
-      "ar": "الجولة مفتوحة! إدارة النقاش تُدير الجولة. مساهمتي قصيرة. هو يشارك في الجولة — ونشارك بالكلام. المشاركة مهمّة. هذا الدور مهمّ. التصويت قادم. الأكثرية تُوافق — والأقلية تنتظر. القرار واضح. نُنفّذ القرار. نُتفق. الفرضية واضحة!"
+      "de": "Die Runde ist offen! Die Moderation moderiert die Runde. Mein Redebeitrag ist kurz. Er beteiligt sich an der Runde — und wir reden mit. Die Beteiligung ist wichtig. Diese Rolle ist wichtig. Die Abstimmung kommt. Die Mehrheit stimmt zu — die Minderheit wartet. Der Beschluss ist klar. Wir setzen den Beschluss um. Wir stimmen überein. Die These ist klar! Deutsch ist meine Zweitsprache. Wir siezen den Lehrer. Der Treffpunkt ist am Bahnhof.",
+      "ar": "الجولة مفتوحة! إدارة النقاش تُدير الجولة. مساهمتي قصيرة. هو يشارك في الجولة — ونشارك بالكلام. المشاركة مهمّة. هذا الدور مهمّ. التصويت قادم. الأكثرية تُوافق — والأقلية تنتظر. القرار واضح. نُنفّذ القرار. نُتفق. الفرضية واضحة! الألمانية لغتي الثانية. نخاطب الأستاذ بالتوقير. نقطة اللقاء عند المحطة."
     },
     "srsBundleWordIds": [
       "moderieren",
@@ -566,7 +720,10 @@
       "umsetzen",
       "uebereinstimmen",
       "rolle",
-      "these"
+      "these",
+      "zweitsprache",
+      "siezen",
+      "treffpunkt"
     ],
     "warningCards": [
       {
@@ -654,7 +811,10 @@
     "word-umsetzen",
     "word-uebereinstimmen",
     "word-rolle",
-    "word-these"
+    "word-these",
+    "word-zweitsprache",
+    "word-siezen",
+    "word-treffpunkt"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -674,7 +834,10 @@
       "umsetzen",
       "uebereinstimmen",
       "rolle",
-      "these"
+      "these",
+      "zweitsprache",
+      "siezen",
+      "treffpunkt"
     ]
   }
 }
