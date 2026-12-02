@@ -5727,3 +5727,13 @@
 - **للقارئ:** أنت الآن أمام الدفعة 563 (D609) — **آخر دفعة تعبئة!** اثنتا عشرة وحدة B1 ممتلئة كلها. رحلت التعبئة: 783 → **608** كلمة رسمية في ستة أيام (175 كلمة!). الآن المسار ينتقل لمرحلة أعمق: توسيع محتوى الكلمات الباقية.
 - **البوابة:** validate 4084/0/0 · vitest أخضر · gate أخضر.
 
+
+## D610 (2026-12-01): تحديث (ب) — الدفعة 564: توسعة المحتوى B2 · b2-u1 «Gesellschaft» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 564 · **الموجّه:** 7.156
+- **القرار:** **توسعة المحتوى تدخل B2!** — D584: الفجوة الباقية الوحيدة = الميزانيات (B2 270/~1100 = −830!). u13/u14/u15 أسابيع تكثيف/امتحان (D594–D596) خارج التوسعة (D604) — التوسعة على الوحدات العادية 3→18/6. كلمات **مؤلفة** (لا قائمة goethe-b2 موجودة — الكشف في goetheList: []) مع kollocation على نهج gen-b2-u7 (word JSON مباشر — word-entry-generator لا يدعم kollocation!).
+- **النطاق:** b2-u1 (+78: d1–d5 +15/يوم · d6 +3) — Werte/Gemeinschaft/Recht/Wandel/Familie/Solidarität: akzeptanz/ausgrenzung/diskriminierung/vorurteil/zugehoerigkeit (d1) · gemeinschaftlich/gemeinde/zusammenleben/inklusion/chancengleichheit/teilhabe (d2) · demokratie/wahlrecht/rechtsstaat/verfassung/grundgesetz/menschenrecht/parlament (d3) · globalisierung/wandel/urbanisierung/einwanderung/fluechtling (d4) · partnerschaft/ehe/scheidung/familienleben/sozialarbeiter/stammbaum (d5) · solidaritaet/emanzipation/gleichstellung (d6). **صادف 18 كلمة رسمية goethe-b1!** (demokratie/partei/parlament/netzwerk/ehe/ehepaar/scheidung/neffe/nichte/kindheit/gemeinde/global/regional/interkulturell/…) — goethe-audit --apply ملأها (D110) → **goethe-b1: 608 → 594**!
+- **التنفيذ:** فحص التصادم موجتين (101 مرشح → 47 مصطدام = مُدرَّس أصلاً! · مرفوضات مُحترمة) · gen-b2-enrich1.py (RUN ONCE! kollocation tuples + word JSON مباشر + build_audio بطول length_scale 0.85→0.75! N-043 — Staatsangehörigkeit/Aufrichtigkeit تجاوزت 1.5s!) · ترقيع 6 دروس (18 كلمة + match مقسوم ≤6 + gap/hunt/listening/dictation + SPEAK + quiz×3 + ملخص) · SPEAK أُصلح («Nachbarschaft» d6 → «Zusammenleben»! «Staat» غير مدروس → «Recht und Demokratie»!) · 14 قرار نطق artifact (reviewed 177).
+- **الميزانية (D584):** كلمات **3122 → 3200** (A1 1042 · A2 548 · B1 ≈1262 · B2 270→**348**!) · B2 −830 → **−752**.
+- **للقارئ:** أول توسعة في B2! +78 كلمة مع kollocation، والصدفة الرسمية (18 كلمة goethe-b1!) قتلت عصفورين: التوسعة + تغطية القائمة (594). الصوت بطول length_scale لا حذف الأداة (D578!). التوسعة القادمة b2-u2 (أو وحدات أخرى حتى ~1100).
+- **التالي:** توسعة B2 التالية (b2-u2 «Arbeit» +78 → B2 426!) أو b2-u3..u6 — حتى الاقتراب من ~1100 · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 564 موثقة · validate 4162/0/0 · vitest ✅ · phrases 7098 · rotation 3146/3146 · goethe-b1 **594** · reviewed 177 · موجّه 7.156.

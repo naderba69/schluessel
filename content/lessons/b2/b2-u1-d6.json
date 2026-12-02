@@ -52,7 +52,10 @@
     "wordIds": [
       "nachbarschaft",
       "anteilnahme",
-      "vergeben"
+      "vergeben",
+      "solidaritaet",
+      "emanzipation",
+      "gleichstellung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +74,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "In der Nachbarschaft helfen, Anteilnahme zeigen und vergeben!",
+        "de": "In der Nachbarschaft helfen, Anteilnahme zeigen und vergeben! Heute haben wir drei neue Wörter: Solidarität, Emanzipation und Gleichstellung. Die Solidarität ist wichtig. Die Emanzipation ist gut. Die Gleichstellung ist fair.",
         "ar": "اليوم الأخير في الوحدة 1: الحيّ والمواساة والمسامحة — مع الناس!"
       },
       "situation": {
@@ -79,7 +82,7 @@
         "ar": "حيّ! مواساة! مسامحة! — نعيش معًا! (مع الناس!)"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الست كلها في التدريب!",
         "vergeben يأخذ المجرور (jemandem)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: in der Nachbarschaft helfen! Anteilnahme zeigen! jemandem vergeben!"
@@ -153,6 +156,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Ermutigung = «التشجيع» · warnen = «يحذّر» · die Ablehnung = «الرفض»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التضامن",
+                "de": "die Solidarität"
+              },
+              {
+                "ar": "التحرّر (المساواة!)",
+                "de": "die Emanzipation"
+              },
+              {
+                "ar": "المساواة",
+                "de": "die Gleichstellung"
+              }
+            ],
+            "why": "die Solidarität التضامن · die Emanzipation التحرّر (المساواة!) · die Gleichstellung المساواة (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +223,21 @@
             "q": "«Wir stehen den Freunden bei.» — اكتب الكلمة التي تعني «يساند»: ___",
             "a": "beistehen",
             "why": "الكلمة «beistehen» تعني «يساند» — اكتبها كما تُقال في الجملة."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التضامن!)",
+            "a": "Solidarität",
+            "why": "die Solidarität التضامن (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Solidarität.) — Die Solidarität ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التحرّر!)",
+            "a": "Emanzipation",
+            "why": "die Emanzipation التحرّر (المساواة!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Emanzipation.) — Die Emanzipation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المساواة!)",
+            "a": "Gleichstellung",
+            "why": "die Gleichstellung المساواة (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Gleichstellung.) — Die Gleichstellung ist wichtig."
           }
         ]
       },
@@ -243,6 +278,21 @@
             "q": "~~Ich brauche ruhe.~~",
             "a": "Ich brauche Ruhe.",
             "why": "الخطأ في «ruhe»! الصواب «Ruhe» — راجع القاعدة (الهدوء)."
+          },
+          {
+            "q": "~~der Solidarität ist wichtig~~",
+            "a": "Die Solidarität ist wichtig",
+            "why": "الألمانية: die Solidarität (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Emanzipation ist wichtig~~",
+            "a": "Die Emanzipation ist wichtig",
+            "why": "الألمانية: die Emanzipation (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gleichstellung ist wichtig~~",
+            "a": "Die Gleichstellung ist wichtig",
+            "why": "الألمانية: die Gleichstellung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -288,6 +338,11 @@
             "q": "كوّن جملة فيها «die Würde» («الكرامة») ثم تحدّث بها.",
             "a": "Alle Menschen haben Würde.",
             "why": "استعمل «die Würde» («الكرامة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Solidarität · die Emanzipation · die Gleichstellung)",
+            "a": "Heute haben wir drei neue Wörter: Solidarität, Emanzipation und Gleichstellung. Die Solidarität ist wichtig. Die Emanzipation ist gut. Die Gleichstellung ist fair.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -381,6 +436,42 @@
             ],
             "a": "Zusammen ist es leichter.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-solidaritaet",
+            "speakText": "die Solidarität.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التضامن",
+              "التحرّر (المساواة!)",
+              "المساواة"
+            ],
+            "a": "التضامن",
+            "why": "الصوت يقول «die Solidarität» — معناها «التضامن». ركّز!"
+          },
+          {
+            "audioId": "word-emanzipation",
+            "speakText": "die Emanzipation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التحرّر (المساواة!)",
+              "التضامن",
+              "المساواة"
+            ],
+            "a": "التحرّر (المساواة!)",
+            "why": "الصوت يقول «die Emanzipation» — معناها «التحرّر (المساواة!)». ركّز!"
+          },
+          {
+            "audioId": "word-gleichstellung",
+            "speakText": "die Gleichstellung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المساواة",
+              "التضامن",
+              "التحرّر (المساواة!)"
+            ],
+            "a": "المساواة",
+            "why": "الصوت يقول «die Gleichstellung» — معناها «المساواة». ركّز!"
           }
         ]
       },
@@ -414,6 +505,24 @@
             "speakText": "spenden.",
             "a": "spenden",
             "why": "اكتب ما تسمعه حرفياً: «spenden» تعني «يتبرّع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-solidaritaet",
+            "speakText": "die Solidarität.",
+            "a": "die Solidarität",
+            "why": "اكتب ما تسمعه حرفياً: «die Solidarität» تعني «التضامن». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-emanzipation",
+            "speakText": "die Emanzipation.",
+            "a": "die Emanzipation",
+            "why": "اكتب ما تسمعه حرفياً: «die Emanzipation» تعني «التحرّر (المساواة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gleichstellung",
+            "speakText": "die Gleichstellung.",
+            "a": "die Gleichstellung",
+            "why": "اكتب ما تسمعه حرفياً: «die Gleichstellung» تعني «المساواة». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -452,6 +561,21 @@
           {
             "q": "«المواساة»؟",
             "a": "die Anteilnahme"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التضامن!)",
+            "a": "Solidarität",
+            "why": "die Solidarität التضامن (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Solidarität.) — Die Solidarität ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التحرّر!)",
+            "a": "Emanzipation",
+            "why": "die Emanzipation التحرّر (المساواة!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Emanzipation.) — Die Emanzipation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المساواة!)",
+            "a": "Gleichstellung",
+            "why": "die Gleichstellung المساواة (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Gleichstellung.) — Die Gleichstellung ist wichtig."
           }
         ]
       },
@@ -480,6 +604,21 @@
           {
             "q": "«المواساة»؟",
             "a": "die Anteilnahme"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التضامن!)",
+            "a": "Solidarität",
+            "why": "die Solidarität التضامن (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Solidarität.) — Die Solidarität ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التحرّر!)",
+            "a": "Emanzipation",
+            "why": "die Emanzipation التحرّر (المساواة!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Emanzipation.) — Die Emanzipation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المساواة!)",
+            "a": "Gleichstellung",
+            "why": "die Gleichstellung المساواة (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Gleichstellung.) — Die Gleichstellung ist wichtig."
           }
         ]
       },
@@ -508,6 +647,21 @@
           {
             "q": "«المواساة»؟",
             "a": "die Anteilnahme"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التضامن!)",
+            "a": "Solidarität",
+            "why": "die Solidarität التضامن (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Solidarität.) — Die Solidarität ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التحرّر!)",
+            "a": "Emanzipation",
+            "why": "die Emanzipation التحرّر (المساواة!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Emanzipation.) — Die Emanzipation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المساواة!)",
+            "a": "Gleichstellung",
+            "why": "die Gleichstellung المساواة (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Gleichstellung.) — Die Gleichstellung ist wichtig."
           }
         ]
       }
@@ -515,13 +669,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Nachbarschaft ist wichtig und die Anteilnahme ist da. Wir sollen den Menschen vergeben und der Tag ist schön. Er hilft in der Nachbarschaft und zeigt Anteilnahme.",
-      "ar": "الحيّ والمواساة يقوّيان المجتمع — والمسامحة أجمل!"
+      "de": "Die Nachbarschaft ist wichtig und die Anteilnahme ist da. Wir sollen den Menschen vergeben und der Tag ist schön. Er hilft in der Nachbarschaft und zeigt Anteilnahme. Die Solidarität ist wichtig. Die Emanzipation ist wichtig. Die Gleichstellung ist wichtig.",
+      "ar": "الحيّ والمواساة يقوّيان المجتمع — والمسامحة أجمل! التضامن مهم. التحرّر مهم. المساواة مهمة."
     },
     "srsBundleWordIds": [
       "nachbarschaft",
       "anteilnahme",
-      "vergeben"
+      "vergeben",
+      "solidaritaet",
+      "emanzipation",
+      "gleichstellung"
     ],
     "warningCards": [
       {
@@ -585,7 +742,10 @@
   "audioManifestRefs": [
     "word-nachbarschaft",
     "word-anteilnahme",
-    "word-vergeben"
+    "word-vergeben",
+    "word-solidaritaet",
+    "word-emanzipation",
+    "word-gleichstellung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -593,7 +753,10 @@
     "goetheWordListOverlap": [
       "nachbarschaft",
       "anteilnahme",
-      "vergeben"
+      "vergeben",
+      "solidaritaet",
+      "emanzipation",
+      "gleichstellung"
     ]
   }
 }
