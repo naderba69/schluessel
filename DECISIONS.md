@@ -5747,3 +5747,13 @@
 - **للقارئ:** الوحدة الثانية من B2 تمتلئ! (78 كلمة بيئية بkollocation). مجموع التوسعة: b2-u1+u2 = 156 كلمة في يومين. متبقٍ ~674 للهدف ~1100.
 - **التالي:** b2-u3 «Technik und Bildung» +78 → B2 504 · أو b2-u4..u6 · لا مستوى بعد B2 (D494).
 - **البوابة:** الدفعة 565 موثقة · validate 4240/0/0 · vitest ✅ · phrases 7182 · rotation 3224/3224 · goethe-b1 **592** · reviewed 204 · موجّه 7.157.
+
+## D612 (2026-12-01): تحديث (ب) — الدفعة 566: توسعة المحتوى B2 · b2-u3 «Technik und Bildung» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 566 · **الموجّه:** 7.158
+- **القرار:** **التوسعة B2 مستمرة** (D610/D611)! b2-u3 «التقنية والتعليم» 3→18/6 = +78 كلمة مؤلفة بkollocation (goetheList: []) — 6 أفعال بصيغ forms (lehren/ausbilden/bilden/montieren/konstruieren/weiterlernen!) + 10 صفات + 62 اسماً. gen-b2-enrich3 (RUN ONCE!) بحارس slugify مدمج (درس D611!).
+- **النطاق:** b2-u3 (+78: d1–d5 +15/يوم · d6 +3) — Dozent/Master/Bachelor/Promotion/Gymnasium/Berufsschule/Fernstudium/Fakultät/Curriculum (d1) · Lehrbuch/Kreide/Feder/Lehrplan/Lernstoff/Begabung/Klugheit/Wissensdurst + أفعال lehren/ausbilden/bilden (d2) · Elektriker/Elektronik/Magnet/Schaltung/Schraube/Werkzeug/Konstruktion/Funktion + montieren/konstruieren (d3) · Taschenrechner/Tastatur/Scanner/Smartphone/Software/Hardware/Server/Cloud/WLAN/Chat/Onlinekurs (d4) · Forscher/Labor/Patent/Forschungsprojekt/Schuljahr/Schulhof/Klassenzimmer/Versetzung/Abschlussfeier/Wissensgesellschaft + weiterlernen (d5) · geistig/Lehrmaterial/Hochschulreife (d6). صدفة رسمية: goethe-b1 **592 → 587** (--apply 12 ملفاً!).
+- **التنفيذ:** موجتا تصادم (130 مرشحاً → 52 مصطدام!) · أخطاء D610/D611 أُصلحت مبكراً (match ≤6 فوراً! SPEAK «Wissenschaft» d6 → «Forschung»! «digital» غير مدروس → «moderne Welt»!) · أصوات fernstudium/unterrichtszeit أُعيدت بـ0.75 (حدّ 1.50s!) · 24 قرار نطق artifact (reviewed **228**).
+- **الميزانية (D584):** كلمات **3278 → 3356** (B2 426→**504**!) · B2 −674 → **−596**.
+- **للقارئ:** الوحدة الثالثة تمتلئ — نصف وحدات B2 الست الآن 18/6! (b2-u1+u2+u3 = 234 كلمة في ثلاث دفعات). التوسعة تدبّر أخطاءها القديمة بشكل أسرع كل مرة.
+- **التالي:** b2-u4 «Medien» +78 → B2 582 · ثم u5+u6 · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 566 موثقة · validate 4318/0/0 · vitest ✅ · phrases 7266 · rotation 3302/3302 · goethe-b1 **587** · reviewed 228 · موجّه 7.158.

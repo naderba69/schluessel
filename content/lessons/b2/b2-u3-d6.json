@@ -52,7 +52,10 @@
     "wordIds": [
       "wissenschaft",
       "gedaechtnis",
-      "gehirn"
+      "gehirn",
+      "geistig",
+      "lehrmaterial",
+      "hochschulreife"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +74,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Gehirn und Gedächtnis: Die Wissenschaft ist wichtig!",
+        "de": "Gehirn und Gedächtnis: Die Wissenschaft ist wichtig! Heute haben wir drei neue Wörter: geistig, Lehrmaterial und Hochschulreife. Das Lehrmaterial ist wichtig. Der Mensch ist geistig aktiv. Die Hochschulreife ist gut.",
         "ar": "اليوم السادس: العلم والذاكرة والدماغ!"
       },
       "situation": {
@@ -79,7 +82,7 @@
         "ar": "علم! ذاكرة! دماغ! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الست كلها في التدريب!",
         "الاستثناء: das Gedächtnis محايد (خلافاً لكلمات -nis المؤنثة!)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Wissenschaft verstehen! das Gedächtnis nutzen! das Gehirn arbeitet!"
@@ -153,6 +156,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Kenntnis = «الدراية» · das Fachwissen = «المعرفة التخصصية» · wandeln = «يحوّل»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "ذهني (عقلي!)",
+                "de": "geistig"
+              },
+              {
+                "ar": "المواد التعليمية",
+                "de": "das Lehrmaterial"
+              },
+              {
+                "ar": "الأهلية الجامعية (شهادة الالتحاق!)",
+                "de": "die Hochschulreife"
+              }
+            ],
+            "why": "geistig ذهني (عقلي!) · das Lehrmaterial المواد التعليمية · die Hochschulreife الأهلية الجامعية (شهادة الالتحاق!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +223,21 @@
             "q": "Wir entwickeln die ___.",
             "a": "Technologie",
             "why": "الكلمة الناقصة «Technologie» تعني «التكنولوجيا» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der Mensch ist ___ aktiv. (ذهنياً!)",
+            "a": "geistig",
+            "why": "geistig ذهني (عقلي!) (صفة (geistig) — بلا جمع.) — Der Mensch ist geistig aktiv."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المواد التعليمية!)",
+            "a": "Lehrmaterial",
+            "why": "das Lehrmaterial المواد التعليمية (das! محايد (das!) وجمعه die Lehrmaterialien (علامة -ien!).) — Das Lehrmaterial ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الأهلية الجامعية!)",
+            "a": "Hochschulreife",
+            "why": "die Hochschulreife الأهلية الجامعية (شهادة الالتحاق!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Hochschulreife.) — Die Hochschulreife ist wichtig."
           }
         ]
       },
@@ -253,6 +288,21 @@
             "q": "~~Die vernetzung kommt.~~",
             "a": "Die Vernetzung kommt.",
             "why": "الخطأ في «vernetzung»! الصواب «Vernetzung» — راجع القاعدة (الشبكة)."
+          },
+          {
+            "q": "~~Der Mensch ist geistiges aktiv~~",
+            "a": "Der Mensch ist geistig aktiv",
+            "why": "الصفة geistig تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Lehrmaterial ist wichtig~~",
+            "a": "Das Lehrmaterial ist wichtig",
+            "why": "الألمانية: das Lehrmaterial (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Hochschulreife ist wichtig~~",
+            "a": "Die Hochschulreife ist wichtig",
+            "why": "الألمانية: die Hochschulreife (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +348,11 @@
             "q": "كوّن جملة فيها «die Erkenntnis» («المعرفة») ثم تحدّث بها.",
             "a": "Wir haben eine Erkenntnis.",
             "why": "استعمل «die Erkenntnis» («المعرفة») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: geistig · das Lehrmaterial · die Hochschulreife)",
+            "a": "Heute haben wir drei neue Wörter: geistig, Lehrmaterial und Hochschulreife. Das Lehrmaterial ist wichtig. Der Mensch ist geistig aktiv. Die Hochschulreife ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +446,42 @@
             ],
             "a": "Dann trainiere ich jeden Tag!",
             "why": "«لينا» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-geistig",
+            "speakText": "geistig.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ذهني (عقلي!)",
+              "المواد التعليمية",
+              "الأهلية الجامعية (شهادة الالتحاق!)"
+            ],
+            "a": "ذهني (عقلي!)",
+            "why": "الصوت يقول «geistig» — معناها «ذهني (عقلي!)». ركّز!"
+          },
+          {
+            "audioId": "word-lehrmaterial",
+            "speakText": "das Lehrmaterial.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المواد التعليمية",
+              "ذهني (عقلي!)",
+              "الأهلية الجامعية (شهادة الالتحاق!)"
+            ],
+            "a": "المواد التعليمية",
+            "why": "الصوت يقول «das Lehrmaterial» — معناها «المواد التعليمية». ركّز!"
+          },
+          {
+            "audioId": "word-hochschulreife",
+            "speakText": "die Hochschulreife.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأهلية الجامعية (شهادة الالتحاق!)",
+              "ذهني (عقلي!)",
+              "المواد التعليمية"
+            ],
+            "a": "الأهلية الجامعية (شهادة الالتحاق!)",
+            "why": "الصوت يقول «die Hochschulreife» — معناها «الأهلية الجامعية (شهادة الالتحاق!)». ركّز!"
           }
         ]
       },
@@ -424,6 +515,24 @@
             "speakText": "das Fachwissen.",
             "a": "das Fachwissen",
             "why": "اكتب ما تسمعه حرفياً: «das Fachwissen» تعني «المعرفة التخصصية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geistig",
+            "speakText": "geistig.",
+            "a": "geistig",
+            "why": "اكتب ما تسمعه حرفياً: «geistig» تعني «ذهني (عقلي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lehrmaterial",
+            "speakText": "das Lehrmaterial.",
+            "a": "das Lehrmaterial",
+            "why": "اكتب ما تسمعه حرفياً: «das Lehrmaterial» تعني «المواد التعليمية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-hochschulreife",
+            "speakText": "die Hochschulreife.",
+            "a": "die Hochschulreife",
+            "why": "اكتب ما تسمعه حرفياً: «die Hochschulreife» تعني «الأهلية الجامعية (شهادة الالتحاق!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +571,21 @@
           {
             "q": "«نستخدم الذاكرة.»؟",
             "a": "Wir nutzen das Gedächtnis."
+          },
+          {
+            "q": "Der Mensch ist ___ aktiv. (ذهنياً!)",
+            "a": "geistig",
+            "why": "geistig ذهني (عقلي!) (صفة (geistig) — بلا جمع.) — Der Mensch ist geistig aktiv."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المواد التعليمية!)",
+            "a": "Lehrmaterial",
+            "why": "das Lehrmaterial المواد التعليمية (das! محايد (das!) وجمعه die Lehrmaterialien (علامة -ien!).) — Das Lehrmaterial ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الأهلية الجامعية!)",
+            "a": "Hochschulreife",
+            "why": "die Hochschulreife الأهلية الجامعية (شهادة الالتحاق!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Hochschulreife.) — Die Hochschulreife ist wichtig."
           }
         ]
       },
@@ -490,6 +614,21 @@
           {
             "q": "«الذاكرة»؟",
             "a": "das Gedächtnis"
+          },
+          {
+            "q": "Der Mensch ist ___ aktiv. (ذهنياً!)",
+            "a": "geistig",
+            "why": "geistig ذهني (عقلي!) (صفة (geistig) — بلا جمع.) — Der Mensch ist geistig aktiv."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المواد التعليمية!)",
+            "a": "Lehrmaterial",
+            "why": "das Lehrmaterial المواد التعليمية (das! محايد (das!) وجمعه die Lehrmaterialien (علامة -ien!).) — Das Lehrmaterial ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الأهلية الجامعية!)",
+            "a": "Hochschulreife",
+            "why": "die Hochschulreife الأهلية الجامعية (شهادة الالتحاق!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Hochschulreife.) — Die Hochschulreife ist wichtig."
           }
         ]
       },
@@ -518,6 +657,21 @@
           {
             "q": "«الذاكرة»؟",
             "a": "das Gedächtnis"
+          },
+          {
+            "q": "Der Mensch ist ___ aktiv. (ذهنياً!)",
+            "a": "geistig",
+            "why": "geistig ذهني (عقلي!) (صفة (geistig) — بلا جمع.) — Der Mensch ist geistig aktiv."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المواد التعليمية!)",
+            "a": "Lehrmaterial",
+            "why": "das Lehrmaterial المواد التعليمية (das! محايد (das!) وجمعه die Lehrmaterialien (علامة -ien!).) — Das Lehrmaterial ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الأهلية الجامعية!)",
+            "a": "Hochschulreife",
+            "why": "die Hochschulreife الأهلية الجامعية (شهادة الالتحاق!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Hochschulreife.) — Die Hochschulreife ist wichtig."
           }
         ]
       }
@@ -525,13 +679,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Wissenschaft ist wichtig und das Gedächtnis ist da. Das Gehirn arbeitet und wir nutzen das Gedächtnis. Der Tag ist gut und wir sind zusammen.",
-      "ar": "العلم يبدأ من الدماغ والذاكرة — ثلاثتهم معاً!"
+      "de": "Die Wissenschaft ist wichtig und das Gedächtnis ist da. Das Gehirn arbeitet und wir nutzen das Gedächtnis. Der Tag ist gut und wir sind zusammen. Der Mensch ist geistig aktiv. Das Lehrmaterial ist wichtig. Die Hochschulreife ist wichtig.",
+      "ar": "العلم يبدأ من الدماغ والذاكرة — ثلاثتهم معاً! الإنسان نشط ذهنياً. المواد التعليمية مهمة. الأهلية الجامعية مهمة."
     },
     "srsBundleWordIds": [
       "wissenschaft",
       "gedaechtnis",
-      "gehirn"
+      "gehirn",
+      "geistig",
+      "lehrmaterial",
+      "hochschulreife"
     ],
     "warningCards": [
       {
@@ -595,7 +752,10 @@
   "audioManifestRefs": [
     "word-wissenschaft",
     "word-gedaechtnis",
-    "word-gehirn"
+    "word-gehirn",
+    "word-geistig",
+    "word-lehrmaterial",
+    "word-hochschulreife"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +763,10 @@
     "goetheWordListOverlap": [
       "wissenschaft",
       "gedaechtnis",
-      "gehirn"
+      "gehirn",
+      "geistig",
+      "lehrmaterial",
+      "hochschulreife"
     ]
   }
 }
