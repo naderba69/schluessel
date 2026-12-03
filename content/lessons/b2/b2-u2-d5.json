@@ -52,7 +52,22 @@
     "wordIds": [
       "hitze",
       "erderwaermung",
-      "bewahren"
+      "bewahren",
+      "abwasser",
+      "wasserverschmutzung",
+      "wasserknappheit",
+      "muellvermeidung",
+      "muellentsorgung",
+      "entsorgung",
+      "recycling",
+      "plastikmuell",
+      "kreislauf",
+      "kreislaufwirtschaft",
+      "grenzwert",
+      "messstation",
+      "energieeffizient",
+      "energiesparen",
+      "bedrohung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +86,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Hitze kommt — aber wir bewahren die Erde vor der Erderwärmung!",
+        "de": "Die Hitze kommt — aber wir bewahren die Erde vor der Erderwärmung! Heute haben wir viele neue Wörter zu Wasser und Abfall: Abwasser, Recycling und Müllvermeidung. Das Abwasser ist schlecht. Das Recycling ist wichtig. Die Müllvermeidung ist gut.",
         "ar": "اليوم الخامس: الحرارة وإحماء الأرض والصون — مع الأرض!"
       },
       "situation": {
@@ -79,7 +94,7 @@
         "ar": "حرارة! إحماء أرض! صون! — نحمي الأرض معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "الفعل الضعيف: hat bewahrt (بالـ t! لا بالنهاية!)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Erde bewahren! Angst vor der Hitze haben! die Erderwärmung vermeiden!"
@@ -153,6 +168,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Flut = «الفيضان» · das Trinkwasser = «ماء الشرب» · die Entdeckung = «الاكتشاف»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المياه العادمة",
+                "de": "das Abwasser"
+              },
+              {
+                "ar": "تلوث المياه",
+                "de": "die Wasserverschmutzung"
+              },
+              {
+                "ar": "شحّ المياه",
+                "de": "die Wasserknappheit"
+              },
+              {
+                "ar": "تجنّب النفايات",
+                "de": "die Müllvermeidung"
+              },
+              {
+                "ar": "التخلص من النفايات",
+                "de": "die Müllentsorgung"
+              },
+              {
+                "ar": "الإزالة (التخلص!)",
+                "de": "die Entsorgung"
+              }
+            ],
+            "why": "das Abwasser المياه العادمة · die Wasserverschmutzung تلوث المياه · die Wasserknappheit شحّ المياه · die Müllvermeidung تجنّب النفايات · die Müllentsorgung التخلص من النفايات · die Entsorgung الإزالة (التخلص!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "إعادة التدوير",
+                "de": "das Recycling"
+              },
+              {
+                "ar": "نفايات البلاستيك",
+                "de": "der Plastikmüll"
+              },
+              {
+                "ar": "الدورة (الدورة المغلقة!)",
+                "de": "der Kreislauf"
+              },
+              {
+                "ar": "الاقتصاد الدائري",
+                "de": "die Kreislaufwirtschaft"
+              },
+              {
+                "ar": "القيمة الحدّية",
+                "de": "der Grenzwert"
+              },
+              {
+                "ar": "محطة القياس",
+                "de": "die Messstation"
+              }
+            ],
+            "why": "das Recycling إعادة التدوير · der Plastikmüll نفايات البلاستيك · der Kreislauf الدورة (الدورة المغلقة!) · die Kreislaufwirtschaft الاقتصاد الدائري · der Grenzwert القيمة الحدّية · die Messstation محطة القياس (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "موفّر للطاقة (كفوء!)",
+                "de": "energieeffizient"
+              },
+              {
+                "ar": "ترشيد الطاقة",
+                "de": "das Energiesparen"
+              },
+              {
+                "ar": "التهديد",
+                "de": "die Bedrohung"
+              }
+            ],
+            "why": "energieeffizient موفّر للطاقة (كفوء!) · das Energiesparen ترشيد الطاقة · die Bedrohung التهديد (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +293,81 @@
             "q": "Wir ___ nichts.",
             "a": "verbrennen",
             "why": "الكلمة الناقصة «verbrennen» تعني «يحرق» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist schlecht. (المياه العادمة!)",
+            "a": "Abwasser",
+            "why": "das Abwasser المياه العادمة (das! محايد (das!) وجمعه die Abwässer (umlaut + علامة -er!).) — Das Abwasser ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlecht. (تلوث المياه!)",
+            "a": "Wasserverschmutzung",
+            "why": "die Wasserverschmutzung تلوث المياه (die! مؤنثة (die! -ung!) وجمعها die Wasserverschmutzungen (علامة -n!).) — Die Wasserverschmutzung ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlimm. (شحّ المياه!)",
+            "a": "Wasserknappheit",
+            "why": "die Wasserknappheit شحّ المياه (die! مؤنثة (die! -heit!) وجمعها die Wasserknappheiten (علامة -n!).) — Die Wasserknappheit ist schlimm."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تجنّب النفايات!)",
+            "a": "Müllvermeidung",
+            "why": "die Müllvermeidung تجنّب النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllvermeidung.) — Die Müllvermeidung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخلص من النفايات!)",
+            "a": "Müllentsorgung",
+            "why": "die Müllentsorgung التخلص من النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllentsorgung.) — Die Müllentsorgung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإزالة!)",
+            "a": "Entsorgung",
+            "why": "die Entsorgung الإزالة (التخلص!) (die! مؤنثة (die! -ung!) وجمعها die Entsorgungen (علامة -n!).) — Die Entsorgung ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (إعادة التدوير!)",
+            "a": "Recycling",
+            "why": "das Recycling إعادة التدوير (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Recycling.) — Das Recycling ist wichtig."
+          },
+          {
+            "q": "Der ___ ist schlecht. (نفايات البلاستيك!)",
+            "a": "Plastikmüll",
+            "why": "der Plastikmüll نفايات البلاستيك (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Plastikmüll.) — Der Plastikmüll ist schlecht."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الدورة!)",
+            "a": "Kreislauf",
+            "why": "der Kreislauf الدورة (الدورة المغلقة!) (der! مذكّر (der!) وجمعه die Kreisläufe (umlaut + علامة -e!).) — Der Kreislauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاقتصاد الدائري!)",
+            "a": "Kreislaufwirtschaft",
+            "why": "die Kreislaufwirtschaft الاقتصاد الدائري (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Kreislaufwirtschaft.) — Die Kreislaufwirtschaft ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (القيمة الحدّية!)",
+            "a": "Grenzwert",
+            "why": "der Grenzwert القيمة الحدّية (der! مذكّر (der!) وجمعه die Grenzwerte (علامة -e!).) — Der Grenzwert ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (محطة القياس!)",
+            "a": "Messstation",
+            "why": "die Messstation محطة القياس (die! مؤنثة (die!) وجمعها die Messstationen (علامة -n!).) — Die Messstation ist wichtig."
+          },
+          {
+            "q": "Das Haus ist ___. (موفّر للطاقة!)",
+            "a": "energieeffizient",
+            "why": "energieeffizient موفّر للطاقة (كفوء!) (صفة (energieeffizient) — بلا جمع.) — Das Haus ist energieeffizient."
+          },
+          {
+            "q": "Das ___ ist wichtig. (ترشيد الطاقة!)",
+            "a": "Energiesparen",
+            "why": "das Energiesparen ترشيد الطاقة (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Energiesparen.) — Das Energiesparen ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (التهديد!)",
+            "a": "Bedrohung",
+            "why": "die Bedrohung التهديد (die! مؤنثة (die! -ung!) وجمعها die Bedrohungen (علامة -n!).) — Die Bedrohung ist groß."
           }
         ]
       },
@@ -253,6 +418,81 @@
             "q": "~~Wir lösen den konflikt.~~",
             "a": "Wir lösen den Konflikt.",
             "why": "الخطأ في «konflikt»! الصواب «Konflikt» — راجع القاعدة (النزاع)."
+          },
+          {
+            "q": "~~der Abwasser ist schlecht~~",
+            "a": "Das Abwasser ist schlecht",
+            "why": "الألمانية: das Abwasser (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wasserverschmutzung ist schlecht~~",
+            "a": "Die Wasserverschmutzung ist schlecht",
+            "why": "الألمانية: die Wasserverschmutzung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wasserknappheit ist schlimm~~",
+            "a": "Die Wasserknappheit ist schlimm",
+            "why": "الألمانية: die Wasserknappheit (die! -heit!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Müllvermeidung ist wichtig~~",
+            "a": "Die Müllvermeidung ist wichtig",
+            "why": "الألمانية: die Müllvermeidung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Müllentsorgung ist wichtig~~",
+            "a": "Die Müllentsorgung ist wichtig",
+            "why": "الألمانية: die Müllentsorgung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Entsorgung ist wichtig~~",
+            "a": "Die Entsorgung ist wichtig",
+            "why": "الألمانية: die Entsorgung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Recycling ist wichtig~~",
+            "a": "Das Recycling ist wichtig",
+            "why": "الألمانية: das Recycling (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Plastikmüll ist schlecht~~",
+            "a": "Der Plastikmüll ist schlecht",
+            "why": "الألمانية: der Plastikmüll (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kreislauf ist wichtig~~",
+            "a": "Der Kreislauf ist wichtig",
+            "why": "الألمانية: der Kreislauf (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kreislaufwirtschaft ist wichtig~~",
+            "a": "Die Kreislaufwirtschaft ist wichtig",
+            "why": "الألمانية: die Kreislaufwirtschaft (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Grenzwert ist wichtig~~",
+            "a": "Der Grenzwert ist wichtig",
+            "why": "الألمانية: der Grenzwert (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Messstation ist wichtig~~",
+            "a": "Die Messstation ist wichtig",
+            "why": "الألمانية: die Messstation (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Haus ist energieeffizientes~~",
+            "a": "Das Haus ist energieeffizient",
+            "why": "الصفة energieeffizient تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Energiesparen ist wichtig~~",
+            "a": "Das Energiesparen ist wichtig",
+            "why": "الألمانية: das Energiesparen (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Bedrohung ist groß~~",
+            "a": "Die Bedrohung ist groß",
+            "why": "الألمانية: die Bedrohung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +538,11 @@
             "q": "كوّن جملة فيها «schonen» («يحافظ على») ثم تحدّث بها.",
             "a": "Wir schonen die Umwelt.",
             "why": "استعمل «schonen» («يحافظ على») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Abwasser · die Wasserverschmutzung · die Wasserknappheit · die Müllvermeidung · die Müllentsorgung · die Entsorgung · das Recycling · der Plastikmüll · der Kreislauf · die Kreislaufwirtschaft · der Grenzwert · die Messstation · energieeffizient · das Energiesparen · die Bedrohung)",
+            "a": "Heute haben wir viele neue Wörter zu Wasser und Abfall: Abwasser, Recycling und Müllvermeidung. Das Abwasser ist schlecht. Das Recycling ist wichtig. Die Müllvermeidung ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +636,186 @@
             ],
             "a": "Im Ernst: die Erde bewahren ist unsere Aufgabe.",
             "why": "«لينا» في الحوار: جدّية"
+          },
+          {
+            "audioId": "word-abwasser",
+            "speakText": "das Abwasser.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المياه العادمة",
+              "تلوث المياه",
+              "شحّ المياه"
+            ],
+            "a": "المياه العادمة",
+            "why": "الصوت يقول «das Abwasser» — معناها «المياه العادمة». ركّز!"
+          },
+          {
+            "audioId": "word-wasserverschmutzung",
+            "speakText": "die Wasserverschmutzung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تلوث المياه",
+              "المياه العادمة",
+              "شحّ المياه"
+            ],
+            "a": "تلوث المياه",
+            "why": "الصوت يقول «die Wasserverschmutzung» — معناها «تلوث المياه». ركّز!"
+          },
+          {
+            "audioId": "word-wasserknappheit",
+            "speakText": "die Wasserknappheit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "شحّ المياه",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "شحّ المياه",
+            "why": "الصوت يقول «die Wasserknappheit» — معناها «شحّ المياه». ركّز!"
+          },
+          {
+            "audioId": "word-muellvermeidung",
+            "speakText": "die Müllvermeidung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تجنّب النفايات",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "تجنّب النفايات",
+            "why": "الصوت يقول «die Müllvermeidung» — معناها «تجنّب النفايات». ركّز!"
+          },
+          {
+            "audioId": "word-muellentsorgung",
+            "speakText": "die Müllentsorgung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التخلص من النفايات",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "التخلص من النفايات",
+            "why": "الصوت يقول «die Müllentsorgung» — معناها «التخلص من النفايات». ركّز!"
+          },
+          {
+            "audioId": "word-entsorgung",
+            "speakText": "die Entsorgung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإزالة (التخلص!)",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "الإزالة (التخلص!)",
+            "why": "الصوت يقول «die Entsorgung» — معناها «الإزالة (التخلص!)». ركّز!"
+          },
+          {
+            "audioId": "word-recycling",
+            "speakText": "das Recycling.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "إعادة التدوير",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "إعادة التدوير",
+            "why": "الصوت يقول «das Recycling» — معناها «إعادة التدوير». ركّز!"
+          },
+          {
+            "audioId": "word-plastikmuell",
+            "speakText": "der Plastikmüll.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "نفايات البلاستيك",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "نفايات البلاستيك",
+            "why": "الصوت يقول «der Plastikmüll» — معناها «نفايات البلاستيك». ركّز!"
+          },
+          {
+            "audioId": "word-kreislauf",
+            "speakText": "der Kreislauf.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الدورة (الدورة المغلقة!)",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "الدورة (الدورة المغلقة!)",
+            "why": "الصوت يقول «der Kreislauf» — معناها «الدورة (الدورة المغلقة!)». ركّز!"
+          },
+          {
+            "audioId": "word-kreislaufwirtschaft",
+            "speakText": "die Kreislaufwirtschaft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاقتصاد الدائري",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "الاقتصاد الدائري",
+            "why": "الصوت يقول «die Kreislaufwirtschaft» — معناها «الاقتصاد الدائري». ركّز!"
+          },
+          {
+            "audioId": "word-grenzwert",
+            "speakText": "der Grenzwert.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القيمة الحدّية",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "القيمة الحدّية",
+            "why": "الصوت يقول «der Grenzwert» — معناها «القيمة الحدّية». ركّز!"
+          },
+          {
+            "audioId": "word-messstation",
+            "speakText": "die Messstation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "محطة القياس",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "محطة القياس",
+            "why": "الصوت يقول «die Messstation» — معناها «محطة القياس». ركّز!"
+          },
+          {
+            "audioId": "word-energieeffizient",
+            "speakText": "energieeffizient.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "موفّر للطاقة (كفوء!)",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "موفّر للطاقة (كفوء!)",
+            "why": "الصوت يقول «energieeffizient» — معناها «موفّر للطاقة (كفوء!)». ركّز!"
+          },
+          {
+            "audioId": "word-energiesparen",
+            "speakText": "das Energiesparen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ترشيد الطاقة",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "ترشيد الطاقة",
+            "why": "الصوت يقول «das Energiesparen» — معناها «ترشيد الطاقة». ركّز!"
+          },
+          {
+            "audioId": "word-bedrohung",
+            "speakText": "die Bedrohung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التهديد",
+              "المياه العادمة",
+              "تلوث المياه"
+            ],
+            "a": "التهديد",
+            "why": "الصوت يقول «die Bedrohung» — معناها «التهديد». ركّز!"
           }
         ]
       },
@@ -424,6 +849,96 @@
             "speakText": "das Trinkwasser.",
             "a": "das Trinkwasser",
             "why": "اكتب ما تسمعه حرفياً: «das Trinkwasser» تعني «ماء الشرب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-abwasser",
+            "speakText": "das Abwasser.",
+            "a": "das Abwasser",
+            "why": "اكتب ما تسمعه حرفياً: «das Abwasser» تعني «المياه العادمة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wasserverschmutzung",
+            "speakText": "die Wasserverschmutzung.",
+            "a": "die Wasserverschmutzung",
+            "why": "اكتب ما تسمعه حرفياً: «die Wasserverschmutzung» تعني «تلوث المياه». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wasserknappheit",
+            "speakText": "die Wasserknappheit.",
+            "a": "die Wasserknappheit",
+            "why": "اكتب ما تسمعه حرفياً: «die Wasserknappheit» تعني «شحّ المياه». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-muellvermeidung",
+            "speakText": "die Müllvermeidung.",
+            "a": "die Müllvermeidung",
+            "why": "اكتب ما تسمعه حرفياً: «die Müllvermeidung» تعني «تجنّب النفايات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-muellentsorgung",
+            "speakText": "die Müllentsorgung.",
+            "a": "die Müllentsorgung",
+            "why": "اكتب ما تسمعه حرفياً: «die Müllentsorgung» تعني «التخلص من النفايات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-entsorgung",
+            "speakText": "die Entsorgung.",
+            "a": "die Entsorgung",
+            "why": "اكتب ما تسمعه حرفياً: «die Entsorgung» تعني «الإزالة (التخلص!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-recycling",
+            "speakText": "das Recycling.",
+            "a": "das Recycling",
+            "why": "اكتب ما تسمعه حرفياً: «das Recycling» تعني «إعادة التدوير». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-plastikmuell",
+            "speakText": "der Plastikmüll.",
+            "a": "der Plastikmüll",
+            "why": "اكتب ما تسمعه حرفياً: «der Plastikmüll» تعني «نفايات البلاستيك». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kreislauf",
+            "speakText": "der Kreislauf.",
+            "a": "der Kreislauf",
+            "why": "اكتب ما تسمعه حرفياً: «der Kreislauf» تعني «الدورة (الدورة المغلقة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kreislaufwirtschaft",
+            "speakText": "die Kreislaufwirtschaft.",
+            "a": "die Kreislaufwirtschaft",
+            "why": "اكتب ما تسمعه حرفياً: «die Kreislaufwirtschaft» تعني «الاقتصاد الدائري». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-grenzwert",
+            "speakText": "der Grenzwert.",
+            "a": "der Grenzwert",
+            "why": "اكتب ما تسمعه حرفياً: «der Grenzwert» تعني «القيمة الحدّية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-messstation",
+            "speakText": "die Messstation.",
+            "a": "die Messstation",
+            "why": "اكتب ما تسمعه حرفياً: «die Messstation» تعني «محطة القياس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-energieeffizient",
+            "speakText": "energieeffizient.",
+            "a": "energieeffizient",
+            "why": "اكتب ما تسمعه حرفياً: «energieeffizient» تعني «موفّر للطاقة (كفوء!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-energiesparen",
+            "speakText": "das Energiesparen.",
+            "a": "das Energiesparen",
+            "why": "اكتب ما تسمعه حرفياً: «das Energiesparen» تعني «ترشيد الطاقة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bedrohung",
+            "speakText": "die Bedrohung.",
+            "a": "die Bedrohung",
+            "why": "اكتب ما تسمعه حرفياً: «die Bedrohung» تعني «التهديد». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +977,81 @@
           {
             "q": "«إحماء الأرض»؟",
             "a": "die Erderwärmung"
+          },
+          {
+            "q": "Das ___ ist schlecht. (المياه العادمة!)",
+            "a": "Abwasser",
+            "why": "das Abwasser المياه العادمة (das! محايد (das!) وجمعه die Abwässer (umlaut + علامة -er!).) — Das Abwasser ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlecht. (تلوث المياه!)",
+            "a": "Wasserverschmutzung",
+            "why": "die Wasserverschmutzung تلوث المياه (die! مؤنثة (die! -ung!) وجمعها die Wasserverschmutzungen (علامة -n!).) — Die Wasserverschmutzung ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlimm. (شحّ المياه!)",
+            "a": "Wasserknappheit",
+            "why": "die Wasserknappheit شحّ المياه (die! مؤنثة (die! -heit!) وجمعها die Wasserknappheiten (علامة -n!).) — Die Wasserknappheit ist schlimm."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تجنّب النفايات!)",
+            "a": "Müllvermeidung",
+            "why": "die Müllvermeidung تجنّب النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllvermeidung.) — Die Müllvermeidung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخلص من النفايات!)",
+            "a": "Müllentsorgung",
+            "why": "die Müllentsorgung التخلص من النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllentsorgung.) — Die Müllentsorgung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإزالة!)",
+            "a": "Entsorgung",
+            "why": "die Entsorgung الإزالة (التخلص!) (die! مؤنثة (die! -ung!) وجمعها die Entsorgungen (علامة -n!).) — Die Entsorgung ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (إعادة التدوير!)",
+            "a": "Recycling",
+            "why": "das Recycling إعادة التدوير (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Recycling.) — Das Recycling ist wichtig."
+          },
+          {
+            "q": "Der ___ ist schlecht. (نفايات البلاستيك!)",
+            "a": "Plastikmüll",
+            "why": "der Plastikmüll نفايات البلاستيك (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Plastikmüll.) — Der Plastikmüll ist schlecht."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الدورة!)",
+            "a": "Kreislauf",
+            "why": "der Kreislauf الدورة (الدورة المغلقة!) (der! مذكّر (der!) وجمعه die Kreisläufe (umlaut + علامة -e!).) — Der Kreislauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاقتصاد الدائري!)",
+            "a": "Kreislaufwirtschaft",
+            "why": "die Kreislaufwirtschaft الاقتصاد الدائري (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Kreislaufwirtschaft.) — Die Kreislaufwirtschaft ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (القيمة الحدّية!)",
+            "a": "Grenzwert",
+            "why": "der Grenzwert القيمة الحدّية (der! مذكّر (der!) وجمعه die Grenzwerte (علامة -e!).) — Der Grenzwert ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (محطة القياس!)",
+            "a": "Messstation",
+            "why": "die Messstation محطة القياس (die! مؤنثة (die!) وجمعها die Messstationen (علامة -n!).) — Die Messstation ist wichtig."
+          },
+          {
+            "q": "Das Haus ist ___. (موفّر للطاقة!)",
+            "a": "energieeffizient",
+            "why": "energieeffizient موفّر للطاقة (كفوء!) (صفة (energieeffizient) — بلا جمع.) — Das Haus ist energieeffizient."
+          },
+          {
+            "q": "Das ___ ist wichtig. (ترشيد الطاقة!)",
+            "a": "Energiesparen",
+            "why": "das Energiesparen ترشيد الطاقة (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Energiesparen.) — Das Energiesparen ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (التهديد!)",
+            "a": "Bedrohung",
+            "why": "die Bedrohung التهديد (die! مؤنثة (die! -ung!) وجمعها die Bedrohungen (علامة -n!).) — Die Bedrohung ist groß."
           }
         ]
       },
@@ -490,6 +1080,81 @@
           {
             "q": "«إحماء الأرض»؟",
             "a": "die Erderwärmung"
+          },
+          {
+            "q": "Das ___ ist schlecht. (المياه العادمة!)",
+            "a": "Abwasser",
+            "why": "das Abwasser المياه العادمة (das! محايد (das!) وجمعه die Abwässer (umlaut + علامة -er!).) — Das Abwasser ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlecht. (تلوث المياه!)",
+            "a": "Wasserverschmutzung",
+            "why": "die Wasserverschmutzung تلوث المياه (die! مؤنثة (die! -ung!) وجمعها die Wasserverschmutzungen (علامة -n!).) — Die Wasserverschmutzung ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlimm. (شحّ المياه!)",
+            "a": "Wasserknappheit",
+            "why": "die Wasserknappheit شحّ المياه (die! مؤنثة (die! -heit!) وجمعها die Wasserknappheiten (علامة -n!).) — Die Wasserknappheit ist schlimm."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تجنّب النفايات!)",
+            "a": "Müllvermeidung",
+            "why": "die Müllvermeidung تجنّب النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllvermeidung.) — Die Müllvermeidung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخلص من النفايات!)",
+            "a": "Müllentsorgung",
+            "why": "die Müllentsorgung التخلص من النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllentsorgung.) — Die Müllentsorgung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإزالة!)",
+            "a": "Entsorgung",
+            "why": "die Entsorgung الإزالة (التخلص!) (die! مؤنثة (die! -ung!) وجمعها die Entsorgungen (علامة -n!).) — Die Entsorgung ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (إعادة التدوير!)",
+            "a": "Recycling",
+            "why": "das Recycling إعادة التدوير (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Recycling.) — Das Recycling ist wichtig."
+          },
+          {
+            "q": "Der ___ ist schlecht. (نفايات البلاستيك!)",
+            "a": "Plastikmüll",
+            "why": "der Plastikmüll نفايات البلاستيك (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Plastikmüll.) — Der Plastikmüll ist schlecht."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الدورة!)",
+            "a": "Kreislauf",
+            "why": "der Kreislauf الدورة (الدورة المغلقة!) (der! مذكّر (der!) وجمعه die Kreisläufe (umlaut + علامة -e!).) — Der Kreislauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاقتصاد الدائري!)",
+            "a": "Kreislaufwirtschaft",
+            "why": "die Kreislaufwirtschaft الاقتصاد الدائري (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Kreislaufwirtschaft.) — Die Kreislaufwirtschaft ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (القيمة الحدّية!)",
+            "a": "Grenzwert",
+            "why": "der Grenzwert القيمة الحدّية (der! مذكّر (der!) وجمعه die Grenzwerte (علامة -e!).) — Der Grenzwert ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (محطة القياس!)",
+            "a": "Messstation",
+            "why": "die Messstation محطة القياس (die! مؤنثة (die!) وجمعها die Messstationen (علامة -n!).) — Die Messstation ist wichtig."
+          },
+          {
+            "q": "Das Haus ist ___. (موفّر للطاقة!)",
+            "a": "energieeffizient",
+            "why": "energieeffizient موفّر للطاقة (كفوء!) (صفة (energieeffizient) — بلا جمع.) — Das Haus ist energieeffizient."
+          },
+          {
+            "q": "Das ___ ist wichtig. (ترشيد الطاقة!)",
+            "a": "Energiesparen",
+            "why": "das Energiesparen ترشيد الطاقة (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Energiesparen.) — Das Energiesparen ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (التهديد!)",
+            "a": "Bedrohung",
+            "why": "die Bedrohung التهديد (die! مؤنثة (die! -ung!) وجمعها die Bedrohungen (علامة -n!).) — Die Bedrohung ist groß."
           }
         ]
       },
@@ -518,6 +1183,81 @@
           {
             "q": "«إحماء الأرض»؟",
             "a": "die Erderwärmung"
+          },
+          {
+            "q": "Das ___ ist schlecht. (المياه العادمة!)",
+            "a": "Abwasser",
+            "why": "das Abwasser المياه العادمة (das! محايد (das!) وجمعه die Abwässer (umlaut + علامة -er!).) — Das Abwasser ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlecht. (تلوث المياه!)",
+            "a": "Wasserverschmutzung",
+            "why": "die Wasserverschmutzung تلوث المياه (die! مؤنثة (die! -ung!) وجمعها die Wasserverschmutzungen (علامة -n!).) — Die Wasserverschmutzung ist schlecht."
+          },
+          {
+            "q": "Die ___ ist schlimm. (شحّ المياه!)",
+            "a": "Wasserknappheit",
+            "why": "die Wasserknappheit شحّ المياه (die! مؤنثة (die! -heit!) وجمعها die Wasserknappheiten (علامة -n!).) — Die Wasserknappheit ist schlimm."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تجنّب النفايات!)",
+            "a": "Müllvermeidung",
+            "why": "die Müllvermeidung تجنّب النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllvermeidung.) — Die Müllvermeidung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخلص من النفايات!)",
+            "a": "Müllentsorgung",
+            "why": "die Müllentsorgung التخلص من النفايات (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Müllentsorgung.) — Die Müllentsorgung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الإزالة!)",
+            "a": "Entsorgung",
+            "why": "die Entsorgung الإزالة (التخلص!) (die! مؤنثة (die! -ung!) وجمعها die Entsorgungen (علامة -n!).) — Die Entsorgung ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (إعادة التدوير!)",
+            "a": "Recycling",
+            "why": "das Recycling إعادة التدوير (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Recycling.) — Das Recycling ist wichtig."
+          },
+          {
+            "q": "Der ___ ist schlecht. (نفايات البلاستيك!)",
+            "a": "Plastikmüll",
+            "why": "der Plastikmüll نفايات البلاستيك (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Plastikmüll.) — Der Plastikmüll ist schlecht."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الدورة!)",
+            "a": "Kreislauf",
+            "why": "der Kreislauf الدورة (الدورة المغلقة!) (der! مذكّر (der!) وجمعه die Kreisläufe (umlaut + علامة -e!).) — Der Kreislauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاقتصاد الدائري!)",
+            "a": "Kreislaufwirtschaft",
+            "why": "die Kreislaufwirtschaft الاقتصاد الدائري (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Kreislaufwirtschaft.) — Die Kreislaufwirtschaft ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (القيمة الحدّية!)",
+            "a": "Grenzwert",
+            "why": "der Grenzwert القيمة الحدّية (der! مذكّر (der!) وجمعه die Grenzwerte (علامة -e!).) — Der Grenzwert ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (محطة القياس!)",
+            "a": "Messstation",
+            "why": "die Messstation محطة القياس (die! مؤنثة (die!) وجمعها die Messstationen (علامة -n!).) — Die Messstation ist wichtig."
+          },
+          {
+            "q": "Das Haus ist ___. (موفّر للطاقة!)",
+            "a": "energieeffizient",
+            "why": "energieeffizient موفّر للطاقة (كفوء!) (صفة (energieeffizient) — بلا جمع.) — Das Haus ist energieeffizient."
+          },
+          {
+            "q": "Das ___ ist wichtig. (ترشيد الطاقة!)",
+            "a": "Energiesparen",
+            "why": "das Energiesparen ترشيد الطاقة (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Energiesparen.) — Das Energiesparen ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (التهديد!)",
+            "a": "Bedrohung",
+            "why": "die Bedrohung التهديد (die! مؤنثة (die! -ung!) وجمعها die Bedrohungen (علامة -n!).) — Die Bedrohung ist groß."
           }
         ]
       }
@@ -525,13 +1265,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Hitze ist gefährlich und die Erderwärmung kommt. Wir bewahren die Erde und schützen das Wasser. Der Tag ist gut und wir sind zusammen.",
-      "ar": "الحرارة وإحماء الأرض يهدّدان الأرض — فنصونها!"
+      "de": "Die Hitze ist gefährlich und die Erderwärmung kommt. Wir bewahren die Erde und schützen das Wasser. Der Tag ist gut und wir sind zusammen. Das Abwasser ist schlecht. Die Wasserverschmutzung ist schlecht. Die Wasserknappheit ist schlimm. Die Müllvermeidung ist wichtig. Die Müllentsorgung ist wichtig. Die Entsorgung ist wichtig. Das Recycling ist wichtig. Der Plastikmüll ist schlecht. Der Kreislauf ist wichtig. Die Kreislaufwirtschaft ist wichtig. Der Grenzwert ist wichtig. Die Messstation ist wichtig. Das Haus ist energieeffizient. Das Energiesparen ist wichtig. Die Bedrohung ist groß.",
+      "ar": "الحرارة وإحماء الأرض يهدّدان الأرض — فنصونها! المياه العادمة سيئة. تلوث المياه سيء. شحّ المياه فادح. تجنّب النفايات مهم. التخلص من النفايات مهم. الإزالة مهمة. إعادة التدوير مهمة. نفايات البلاستيك سيئة. الدورة مهمة. الاقتصاد الدائري مهم. القيمة الحدّية مهمة. محطة القياس مهمة. البيت موفّر للطاقة. ترشيد الطاقة مهم. التهديد كبير."
     },
     "srsBundleWordIds": [
       "hitze",
       "erderwaermung",
-      "bewahren"
+      "bewahren",
+      "abwasser",
+      "wasserverschmutzung",
+      "wasserknappheit",
+      "muellvermeidung",
+      "muellentsorgung",
+      "entsorgung",
+      "recycling",
+      "plastikmuell",
+      "kreislauf",
+      "kreislaufwirtschaft",
+      "grenzwert",
+      "messstation",
+      "energieeffizient",
+      "energiesparen",
+      "bedrohung"
     ],
     "warningCards": [
       {
@@ -595,7 +1350,22 @@
   "audioManifestRefs": [
     "word-hitze",
     "word-erderwaermung",
-    "word-bewahren"
+    "word-bewahren",
+    "word-abwasser",
+    "word-wasserverschmutzung",
+    "word-wasserknappheit",
+    "word-muellvermeidung",
+    "word-muellentsorgung",
+    "word-entsorgung",
+    "word-recycling",
+    "word-plastikmuell",
+    "word-kreislauf",
+    "word-kreislaufwirtschaft",
+    "word-grenzwert",
+    "word-messstation",
+    "word-energieeffizient",
+    "word-energiesparen",
+    "word-bedrohung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +1373,22 @@
     "goetheWordListOverlap": [
       "hitze",
       "erderwaermung",
-      "bewahren"
+      "bewahren",
+      "abwasser",
+      "wasserverschmutzung",
+      "wasserknappheit",
+      "muellvermeidung",
+      "muellentsorgung",
+      "entsorgung",
+      "recycling",
+      "plastikmuell",
+      "kreislauf",
+      "kreislaufwirtschaft",
+      "grenzwert",
+      "messstation",
+      "energieeffizient",
+      "energiesparen",
+      "bedrohung"
     ]
   }
 }

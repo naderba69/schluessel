@@ -52,7 +52,22 @@
     "wordIds": [
       "ressource",
       "erneuerbar",
-      "verbrennen"
+      "verbrennen",
+      "energiewende",
+      "solar",
+      "sonnenenergie",
+      "windenergie",
+      "wasserkraft",
+      "atomkraft",
+      "kohle",
+      "gas",
+      "erdgas",
+      "brennstoff",
+      "kraftstoff",
+      "diesel",
+      "wasserstoff",
+      "rohstoff",
+      "oekostrom"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +86,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Die Ressourcen schützen, erneuerbare Energie nutzen und nichts verbrennen!",
+        "de": "Die Ressourcen schützen, erneuerbare Energie nutzen und nichts verbrennen! Heute haben wir viele neue Wörter zur Energie: Energiewende, Solar und Kohle. Die Energiewende ist wichtig. Die Kohle ist schlecht. Die Sonnenenergie ist gut.",
         "ar": "اليوم الثاني: الموارد والمتجدّد والحرق — مع الأرض!"
       },
       "situation": {
@@ -79,7 +94,7 @@
         "ar": "موارد! متجدّد! حرق! — نعيش معًا! (مع الأرض!)"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "الصفة قبل الاسم تأخذ لاحقة (erneuerbare Energie) وبعده بلا لاحقة (ist erneuerbar)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Ressourcen schützen! erneuerbare Energie nutzen! nichts verbrennen!"
@@ -153,6 +168,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Nachhaltigkeit = «الاستدامة» · die Auswirkung = «التأثير» · verschmutzen = «يلوّث»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "تحوّل الطاقة",
+                "de": "die Energiewende"
+              },
+              {
+                "ar": "شمسي (من الشمس!)",
+                "de": "solar"
+              },
+              {
+                "ar": "طاقة الشمس",
+                "de": "die Sonnenenergie"
+              },
+              {
+                "ar": "طاقة الرياح",
+                "de": "die Windenergie"
+              },
+              {
+                "ar": "طاقة المياه (الكهرومائية!)",
+                "de": "die Wasserkraft"
+              },
+              {
+                "ar": "الطاقة النووية",
+                "de": "die Atomkraft"
+              }
+            ],
+            "why": "die Energiewende تحوّل الطاقة · solar شمسي (من الشمس!) · die Sonnenenergie طاقة الشمس · die Windenergie طاقة الرياح · die Wasserkraft طاقة المياه (الكهرومائية!) · die Atomkraft الطاقة النووية (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الفحم",
+                "de": "die Kohle"
+              },
+              {
+                "ar": "الغاز",
+                "de": "das Gas"
+              },
+              {
+                "ar": "الغاز الطبيعي",
+                "de": "das Erdgas"
+              },
+              {
+                "ar": "الوقود",
+                "de": "der Brennstoff"
+              },
+              {
+                "ar": "وقود المحركات",
+                "de": "der Kraftstoff"
+              },
+              {
+                "ar": "الديزل (وقود!)",
+                "de": "der Diesel"
+              }
+            ],
+            "why": "die Kohle الفحم · das Gas الغاز · das Erdgas الغاز الطبيعي · der Brennstoff الوقود · der Kraftstoff وقود المحركات · der Diesel الديزل (وقود!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الهيدروجين",
+                "de": "der Wasserstoff"
+              },
+              {
+                "ar": "المادة الخام",
+                "de": "der Rohstoff"
+              },
+              {
+                "ar": "الكهرباء الخضراء",
+                "de": "der Ökostrom"
+              }
+            ],
+            "why": "der Wasserstoff الهيدروجين · der Rohstoff المادة الخام · der Ökostrom الكهرباء الخضراء (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +293,81 @@
             "q": "Alle Menschen haben ___.",
             "a": "Würde",
             "why": "الكلمة الناقصة «Würde» تعني «الكرامة» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig. (تحوّل الطاقة!)",
+            "a": "Energiewende",
+            "why": "die Energiewende تحوّل الطاقة (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Energiewende.) — Die Energiewende ist wichtig."
+          },
+          {
+            "q": "Die Energie ist ___. (شمسية!)",
+            "a": "solar",
+            "why": "solar شمسي (من الشمس!) (صفة (solar) — بلا جمع.) — Die Energie ist solar."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الشمس!)",
+            "a": "Sonnenenergie",
+            "why": "die Sonnenenergie طاقة الشمس (die! مؤنثة (die!) وجمعها die Sonnenenergien (علامة -n!).) — Die Sonnenenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الرياح!)",
+            "a": "Windenergie",
+            "why": "die Windenergie طاقة الرياح (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Windenergie.) — Die Windenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة المياه!)",
+            "a": "Wasserkraft",
+            "why": "die Wasserkraft طاقة المياه (الكهرومائية!) (die! مؤنثة (die!) وجمعها die Wasserkkräfte (umlaut + علامة -e!).) — Die Wasserkraft ist gut."
+          },
+          {
+            "q": "Die ___ ist gefährlich. (الطاقة النووية!)",
+            "a": "Atomkraft",
+            "why": "die Atomkraft الطاقة النووية (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Atomkraft.) — Die Atomkraft ist gefährlich."
+          },
+          {
+            "q": "Die ___ ist schwarz. (الفحم!)",
+            "a": "Kohle",
+            "why": "die Kohle الفحم (die! مؤنثة (die!) وجمعها die Kohlen (علامة -n!).) — Die Kohle ist schwarz."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز!)",
+            "a": "Gas",
+            "why": "das Gas الغاز (das! محايد (das!) وجمعه die Gase (علامة -e!).) — Das Gas ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز الطبيعي!)",
+            "a": "Erdgas",
+            "why": "das Erdgas الغاز الطبيعي (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Erdgas.) — Das Erdgas ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الوقود!)",
+            "a": "Brennstoff",
+            "why": "der Brennstoff الوقود (der! مذكّر (der!) وجمعه die Brennstoffe (علامة -e!).) — Der Brennstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist teuer. (وقود المحركات!)",
+            "a": "Kraftstoff",
+            "why": "der Kraftstoff وقود المحركات (der! مذكّر (der!) وجمعه die Kraftstoffe (علامة -e!).) — Der Kraftstoff ist teuer."
+          },
+          {
+            "q": "Der ___ ist teuer. (الديزل!)",
+            "a": "Diesel",
+            "why": "der Diesel الديزل (وقود!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diesel.) — Der Diesel ist teuer."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الهيدروجين!)",
+            "a": "Wasserstoff",
+            "why": "der Wasserstoff الهيدروجين (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Wasserstoff.) — Der Wasserstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المادة الخام!)",
+            "a": "Rohstoff",
+            "why": "der Rohstoff المادة الخام (der! مذكّر (der!) وجمعه die Rohstoffe (علامة -e!).) — Der Rohstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (الكهرباء الخضراء!)",
+            "a": "Ökostrom",
+            "why": "der Ökostrom الكهرباء الخضراء (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Ökostrom.) — Der Ökostrom ist gut."
           }
         ]
       },
@@ -253,6 +418,81 @@
             "q": "~~Ich brauche ruhe.~~",
             "a": "Ich brauche Ruhe.",
             "why": "الخطأ في «ruhe»! الصواب «Ruhe» — راجع القاعدة (الهدوء)."
+          },
+          {
+            "q": "~~der Energiewende ist wichtig~~",
+            "a": "Die Energiewende ist wichtig",
+            "why": "الألمانية: die Energiewende (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Energie ist solares~~",
+            "a": "Die Energie ist solar",
+            "why": "الصفة solar تبقى كما هي بعد ist! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Sonnenenergie ist gut~~",
+            "a": "Die Sonnenenergie ist gut",
+            "why": "الألمانية: die Sonnenenergie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Windenergie ist gut~~",
+            "a": "Die Windenergie ist gut",
+            "why": "الألمانية: die Windenergie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wasserkraft ist gut~~",
+            "a": "Die Wasserkraft ist gut",
+            "why": "الألمانية: die Wasserkraft (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Atomkraft ist gefährlich~~",
+            "a": "Die Atomkraft ist gefährlich",
+            "why": "الألمانية: die Atomkraft (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kohle ist schwarz~~",
+            "a": "Die Kohle ist schwarz",
+            "why": "الألمانية: die Kohle (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gas ist wichtig~~",
+            "a": "Das Gas ist wichtig",
+            "why": "الألمانية: das Gas (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Erdgas ist wichtig~~",
+            "a": "Das Erdgas ist wichtig",
+            "why": "الألمانية: das Erdgas (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Brennstoff ist wichtig~~",
+            "a": "Der Brennstoff ist wichtig",
+            "why": "الألمانية: der Brennstoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kraftstoff ist teuer~~",
+            "a": "Der Kraftstoff ist teuer",
+            "why": "الألمانية: der Kraftstoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Diesel ist teuer~~",
+            "a": "Der Diesel ist teuer",
+            "why": "الألمانية: der Diesel (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wasserstoff ist wichtig~~",
+            "a": "Der Wasserstoff ist wichtig",
+            "why": "الألمانية: der Wasserstoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Rohstoff ist wichtig~~",
+            "a": "Der Rohstoff ist wichtig",
+            "why": "الألمانية: der Rohstoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Ökostrom ist gut~~",
+            "a": "Der Ökostrom ist gut",
+            "why": "الألمانية: der Ökostrom (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +538,11 @@
             "q": "كوّن جملة فيها «die Ablehnung» («الرفض») ثم تحدّث بها.",
             "a": "Er bekommt Ablehnung.",
             "why": "استعمل «die Ablehnung» («الرفض») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Energiewende · solar · die Sonnenenergie · die Windenergie · die Wasserkraft · die Atomkraft · die Kohle · das Gas · das Erdgas · der Brennstoff · der Kraftstoff · der Diesel · der Wasserstoff · der Rohstoff · der Ökostrom)",
+            "a": "Heute haben wir viele neue Wörter zur Energie: Energiewende, Solar und Kohle. Die Energiewende ist wichtig. Die Kohle ist schlecht. Die Sonnenenergie ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +636,186 @@
             ],
             "a": "Ein gutes Ziel.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-energiewende",
+            "speakText": "die Energiewende.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)",
+              "طاقة الشمس"
+            ],
+            "a": "تحوّل الطاقة",
+            "why": "الصوت يقول «die Energiewende» — معناها «تحوّل الطاقة». ركّز!"
+          },
+          {
+            "audioId": "word-solar",
+            "speakText": "solar.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "شمسي (من الشمس!)",
+              "تحوّل الطاقة",
+              "طاقة الشمس"
+            ],
+            "a": "شمسي (من الشمس!)",
+            "why": "الصوت يقول «solar» — معناها «شمسي (من الشمس!)». ركّز!"
+          },
+          {
+            "audioId": "word-sonnenenergie",
+            "speakText": "die Sonnenenergie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "طاقة الشمس",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "طاقة الشمس",
+            "why": "الصوت يقول «die Sonnenenergie» — معناها «طاقة الشمس». ركّز!"
+          },
+          {
+            "audioId": "word-windenergie",
+            "speakText": "die Windenergie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "طاقة الرياح",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "طاقة الرياح",
+            "why": "الصوت يقول «die Windenergie» — معناها «طاقة الرياح». ركّز!"
+          },
+          {
+            "audioId": "word-wasserkraft",
+            "speakText": "die Wasserkraft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "طاقة المياه (الكهرومائية!)",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "طاقة المياه (الكهرومائية!)",
+            "why": "الصوت يقول «die Wasserkraft» — معناها «طاقة المياه (الكهرومائية!)». ركّز!"
+          },
+          {
+            "audioId": "word-atomkraft",
+            "speakText": "die Atomkraft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الطاقة النووية",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الطاقة النووية",
+            "why": "الصوت يقول «die Atomkraft» — معناها «الطاقة النووية». ركّز!"
+          },
+          {
+            "audioId": "word-kohle",
+            "speakText": "die Kohle.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الفحم",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الفحم",
+            "why": "الصوت يقول «die Kohle» — معناها «الفحم». ركّز!"
+          },
+          {
+            "audioId": "word-gas",
+            "speakText": "das Gas.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغاز",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الغاز",
+            "why": "الصوت يقول «das Gas» — معناها «الغاز». ركّز!"
+          },
+          {
+            "audioId": "word-erdgas",
+            "speakText": "das Erdgas.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغاز الطبيعي",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الغاز الطبيعي",
+            "why": "الصوت يقول «das Erdgas» — معناها «الغاز الطبيعي». ركّز!"
+          },
+          {
+            "audioId": "word-brennstoff",
+            "speakText": "der Brennstoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الوقود",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الوقود",
+            "why": "الصوت يقول «der Brennstoff» — معناها «الوقود». ركّز!"
+          },
+          {
+            "audioId": "word-kraftstoff",
+            "speakText": "der Kraftstoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "وقود المحركات",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "وقود المحركات",
+            "why": "الصوت يقول «der Kraftstoff» — معناها «وقود المحركات». ركّز!"
+          },
+          {
+            "audioId": "word-diesel",
+            "speakText": "der Diesel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الديزل (وقود!)",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الديزل (وقود!)",
+            "why": "الصوت يقول «der Diesel» — معناها «الديزل (وقود!)». ركّز!"
+          },
+          {
+            "audioId": "word-wasserstoff",
+            "speakText": "der Wasserstoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الهيدروجين",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الهيدروجين",
+            "why": "الصوت يقول «der Wasserstoff» — معناها «الهيدروجين». ركّز!"
+          },
+          {
+            "audioId": "word-rohstoff",
+            "speakText": "der Rohstoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المادة الخام",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "المادة الخام",
+            "why": "الصوت يقول «der Rohstoff» — معناها «المادة الخام». ركّز!"
+          },
+          {
+            "audioId": "word-oekostrom",
+            "speakText": "der Ökostrom.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكهرباء الخضراء",
+              "تحوّل الطاقة",
+              "شمسي (من الشمس!)"
+            ],
+            "a": "الكهرباء الخضراء",
+            "why": "الصوت يقول «der Ökostrom» — معناها «الكهرباء الخضراء». ركّز!"
           }
         ]
       },
@@ -424,6 +849,96 @@
             "speakText": "die Auswirkung.",
             "a": "die Auswirkung",
             "why": "اكتب ما تسمعه حرفياً: «die Auswirkung» تعني «التأثير». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-energiewende",
+            "speakText": "die Energiewende.",
+            "a": "die Energiewende",
+            "why": "اكتب ما تسمعه حرفياً: «die Energiewende» تعني «تحوّل الطاقة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-solar",
+            "speakText": "solar.",
+            "a": "solar",
+            "why": "اكتب ما تسمعه حرفياً: «solar» تعني «شمسي (من الشمس!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sonnenenergie",
+            "speakText": "die Sonnenenergie.",
+            "a": "die Sonnenenergie",
+            "why": "اكتب ما تسمعه حرفياً: «die Sonnenenergie» تعني «طاقة الشمس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-windenergie",
+            "speakText": "die Windenergie.",
+            "a": "die Windenergie",
+            "why": "اكتب ما تسمعه حرفياً: «die Windenergie» تعني «طاقة الرياح». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wasserkraft",
+            "speakText": "die Wasserkraft.",
+            "a": "die Wasserkraft",
+            "why": "اكتب ما تسمعه حرفياً: «die Wasserkraft» تعني «طاقة المياه (الكهرومائية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-atomkraft",
+            "speakText": "die Atomkraft.",
+            "a": "die Atomkraft",
+            "why": "اكتب ما تسمعه حرفياً: «die Atomkraft» تعني «الطاقة النووية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kohle",
+            "speakText": "die Kohle.",
+            "a": "die Kohle",
+            "why": "اكتب ما تسمعه حرفياً: «die Kohle» تعني «الفحم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gas",
+            "speakText": "das Gas.",
+            "a": "das Gas",
+            "why": "اكتب ما تسمعه حرفياً: «das Gas» تعني «الغاز». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-erdgas",
+            "speakText": "das Erdgas.",
+            "a": "das Erdgas",
+            "why": "اكتب ما تسمعه حرفياً: «das Erdgas» تعني «الغاز الطبيعي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-brennstoff",
+            "speakText": "der Brennstoff.",
+            "a": "der Brennstoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Brennstoff» تعني «الوقود». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kraftstoff",
+            "speakText": "der Kraftstoff.",
+            "a": "der Kraftstoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Kraftstoff» تعني «وقود المحركات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-diesel",
+            "speakText": "der Diesel.",
+            "a": "der Diesel",
+            "why": "اكتب ما تسمعه حرفياً: «der Diesel» تعني «الديزل (وقود!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wasserstoff",
+            "speakText": "der Wasserstoff.",
+            "a": "der Wasserstoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Wasserstoff» تعني «الهيدروجين». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-rohstoff",
+            "speakText": "der Rohstoff.",
+            "a": "der Rohstoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Rohstoff» تعني «المادة الخام». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-oekostrom",
+            "speakText": "der Ökostrom.",
+            "a": "der Ökostrom",
+            "why": "اكتب ما تسمعه حرفياً: «der Ökostrom» تعني «الكهرباء الخضراء». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +977,81 @@
           {
             "q": "«متجدّد»؟",
             "a": "erneuerbar"
+          },
+          {
+            "q": "Die ___ ist wichtig. (تحوّل الطاقة!)",
+            "a": "Energiewende",
+            "why": "die Energiewende تحوّل الطاقة (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Energiewende.) — Die Energiewende ist wichtig."
+          },
+          {
+            "q": "Die Energie ist ___. (شمسية!)",
+            "a": "solar",
+            "why": "solar شمسي (من الشمس!) (صفة (solar) — بلا جمع.) — Die Energie ist solar."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الشمس!)",
+            "a": "Sonnenenergie",
+            "why": "die Sonnenenergie طاقة الشمس (die! مؤنثة (die!) وجمعها die Sonnenenergien (علامة -n!).) — Die Sonnenenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الرياح!)",
+            "a": "Windenergie",
+            "why": "die Windenergie طاقة الرياح (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Windenergie.) — Die Windenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة المياه!)",
+            "a": "Wasserkraft",
+            "why": "die Wasserkraft طاقة المياه (الكهرومائية!) (die! مؤنثة (die!) وجمعها die Wasserkkräfte (umlaut + علامة -e!).) — Die Wasserkraft ist gut."
+          },
+          {
+            "q": "Die ___ ist gefährlich. (الطاقة النووية!)",
+            "a": "Atomkraft",
+            "why": "die Atomkraft الطاقة النووية (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Atomkraft.) — Die Atomkraft ist gefährlich."
+          },
+          {
+            "q": "Die ___ ist schwarz. (الفحم!)",
+            "a": "Kohle",
+            "why": "die Kohle الفحم (die! مؤنثة (die!) وجمعها die Kohlen (علامة -n!).) — Die Kohle ist schwarz."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز!)",
+            "a": "Gas",
+            "why": "das Gas الغاز (das! محايد (das!) وجمعه die Gase (علامة -e!).) — Das Gas ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز الطبيعي!)",
+            "a": "Erdgas",
+            "why": "das Erdgas الغاز الطبيعي (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Erdgas.) — Das Erdgas ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الوقود!)",
+            "a": "Brennstoff",
+            "why": "der Brennstoff الوقود (der! مذكّر (der!) وجمعه die Brennstoffe (علامة -e!).) — Der Brennstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist teuer. (وقود المحركات!)",
+            "a": "Kraftstoff",
+            "why": "der Kraftstoff وقود المحركات (der! مذكّر (der!) وجمعه die Kraftstoffe (علامة -e!).) — Der Kraftstoff ist teuer."
+          },
+          {
+            "q": "Der ___ ist teuer. (الديزل!)",
+            "a": "Diesel",
+            "why": "der Diesel الديزل (وقود!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diesel.) — Der Diesel ist teuer."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الهيدروجين!)",
+            "a": "Wasserstoff",
+            "why": "der Wasserstoff الهيدروجين (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Wasserstoff.) — Der Wasserstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المادة الخام!)",
+            "a": "Rohstoff",
+            "why": "der Rohstoff المادة الخام (der! مذكّر (der!) وجمعه die Rohstoffe (علامة -e!).) — Der Rohstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (الكهرباء الخضراء!)",
+            "a": "Ökostrom",
+            "why": "der Ökostrom الكهرباء الخضراء (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Ökostrom.) — Der Ökostrom ist gut."
           }
         ]
       },
@@ -490,6 +1080,81 @@
           {
             "q": "«متجدّد»؟",
             "a": "erneuerbar"
+          },
+          {
+            "q": "Die ___ ist wichtig. (تحوّل الطاقة!)",
+            "a": "Energiewende",
+            "why": "die Energiewende تحوّل الطاقة (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Energiewende.) — Die Energiewende ist wichtig."
+          },
+          {
+            "q": "Die Energie ist ___. (شمسية!)",
+            "a": "solar",
+            "why": "solar شمسي (من الشمس!) (صفة (solar) — بلا جمع.) — Die Energie ist solar."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الشمس!)",
+            "a": "Sonnenenergie",
+            "why": "die Sonnenenergie طاقة الشمس (die! مؤنثة (die!) وجمعها die Sonnenenergien (علامة -n!).) — Die Sonnenenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الرياح!)",
+            "a": "Windenergie",
+            "why": "die Windenergie طاقة الرياح (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Windenergie.) — Die Windenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة المياه!)",
+            "a": "Wasserkraft",
+            "why": "die Wasserkraft طاقة المياه (الكهرومائية!) (die! مؤنثة (die!) وجمعها die Wasserkkräfte (umlaut + علامة -e!).) — Die Wasserkraft ist gut."
+          },
+          {
+            "q": "Die ___ ist gefährlich. (الطاقة النووية!)",
+            "a": "Atomkraft",
+            "why": "die Atomkraft الطاقة النووية (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Atomkraft.) — Die Atomkraft ist gefährlich."
+          },
+          {
+            "q": "Die ___ ist schwarz. (الفحم!)",
+            "a": "Kohle",
+            "why": "die Kohle الفحم (die! مؤنثة (die!) وجمعها die Kohlen (علامة -n!).) — Die Kohle ist schwarz."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز!)",
+            "a": "Gas",
+            "why": "das Gas الغاز (das! محايد (das!) وجمعه die Gase (علامة -e!).) — Das Gas ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز الطبيعي!)",
+            "a": "Erdgas",
+            "why": "das Erdgas الغاز الطبيعي (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Erdgas.) — Das Erdgas ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الوقود!)",
+            "a": "Brennstoff",
+            "why": "der Brennstoff الوقود (der! مذكّر (der!) وجمعه die Brennstoffe (علامة -e!).) — Der Brennstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist teuer. (وقود المحركات!)",
+            "a": "Kraftstoff",
+            "why": "der Kraftstoff وقود المحركات (der! مذكّر (der!) وجمعه die Kraftstoffe (علامة -e!).) — Der Kraftstoff ist teuer."
+          },
+          {
+            "q": "Der ___ ist teuer. (الديزل!)",
+            "a": "Diesel",
+            "why": "der Diesel الديزل (وقود!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diesel.) — Der Diesel ist teuer."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الهيدروجين!)",
+            "a": "Wasserstoff",
+            "why": "der Wasserstoff الهيدروجين (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Wasserstoff.) — Der Wasserstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المادة الخام!)",
+            "a": "Rohstoff",
+            "why": "der Rohstoff المادة الخام (der! مذكّر (der!) وجمعه die Rohstoffe (علامة -e!).) — Der Rohstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (الكهرباء الخضراء!)",
+            "a": "Ökostrom",
+            "why": "der Ökostrom الكهرباء الخضراء (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Ökostrom.) — Der Ökostrom ist gut."
           }
         ]
       },
@@ -518,6 +1183,81 @@
           {
             "q": "«متجدّد»؟",
             "a": "erneuerbar"
+          },
+          {
+            "q": "Die ___ ist wichtig. (تحوّل الطاقة!)",
+            "a": "Energiewende",
+            "why": "die Energiewende تحوّل الطاقة (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Energiewende.) — Die Energiewende ist wichtig."
+          },
+          {
+            "q": "Die Energie ist ___. (شمسية!)",
+            "a": "solar",
+            "why": "solar شمسي (من الشمس!) (صفة (solar) — بلا جمع.) — Die Energie ist solar."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الشمس!)",
+            "a": "Sonnenenergie",
+            "why": "die Sonnenenergie طاقة الشمس (die! مؤنثة (die!) وجمعها die Sonnenenergien (علامة -n!).) — Die Sonnenenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة الرياح!)",
+            "a": "Windenergie",
+            "why": "die Windenergie طاقة الرياح (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Windenergie.) — Die Windenergie ist gut."
+          },
+          {
+            "q": "Die ___ ist gut. (طاقة المياه!)",
+            "a": "Wasserkraft",
+            "why": "die Wasserkraft طاقة المياه (الكهرومائية!) (die! مؤنثة (die!) وجمعها die Wasserkkräfte (umlaut + علامة -e!).) — Die Wasserkraft ist gut."
+          },
+          {
+            "q": "Die ___ ist gefährlich. (الطاقة النووية!)",
+            "a": "Atomkraft",
+            "why": "die Atomkraft الطاقة النووية (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Atomkraft.) — Die Atomkraft ist gefährlich."
+          },
+          {
+            "q": "Die ___ ist schwarz. (الفحم!)",
+            "a": "Kohle",
+            "why": "die Kohle الفحم (die! مؤنثة (die!) وجمعها die Kohlen (علامة -n!).) — Die Kohle ist schwarz."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز!)",
+            "a": "Gas",
+            "why": "das Gas الغاز (das! محايد (das!) وجمعه die Gase (علامة -e!).) — Das Gas ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الغاز الطبيعي!)",
+            "a": "Erdgas",
+            "why": "das Erdgas الغاز الطبيعي (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Erdgas.) — Das Erdgas ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الوقود!)",
+            "a": "Brennstoff",
+            "why": "der Brennstoff الوقود (der! مذكّر (der!) وجمعه die Brennstoffe (علامة -e!).) — Der Brennstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist teuer. (وقود المحركات!)",
+            "a": "Kraftstoff",
+            "why": "der Kraftstoff وقود المحركات (der! مذكّر (der!) وجمعه die Kraftstoffe (علامة -e!).) — Der Kraftstoff ist teuer."
+          },
+          {
+            "q": "Der ___ ist teuer. (الديزل!)",
+            "a": "Diesel",
+            "why": "der Diesel الديزل (وقود!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diesel.) — Der Diesel ist teuer."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الهيدروجين!)",
+            "a": "Wasserstoff",
+            "why": "der Wasserstoff الهيدروجين (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Wasserstoff.) — Der Wasserstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المادة الخام!)",
+            "a": "Rohstoff",
+            "why": "der Rohstoff المادة الخام (der! مذكّر (der!) وجمعه die Rohstoffe (علامة -e!).) — Der Rohstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (الكهرباء الخضراء!)",
+            "a": "Ökostrom",
+            "why": "der Ökostrom الكهرباء الخضراء (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Ökostrom.) — Der Ökostrom ist gut."
           }
         ]
       }
@@ -525,13 +1265,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Ressourcen sind wichtig und die Energie ist da. Wir sollen nichts verbrennen und der Tag ist schön. Er schützt die Ressourcen und nutzt erneuerbare Energie.",
-      "ar": "الموارد والطاقة المتجدّدة يقوّيان الأرض — ولا نحرق شيئاً!"
+      "de": "Die Ressourcen sind wichtig und die Energie ist da. Wir sollen nichts verbrennen und der Tag ist schön. Er schützt die Ressourcen und nutzt erneuerbare Energie. Die Energiewende ist wichtig. Die Energie ist solar. Die Sonnenenergie ist gut. Die Windenergie ist gut. Die Wasserkraft ist gut. Die Atomkraft ist gefährlich. Die Kohle ist schwarz. Das Gas ist wichtig. Das Erdgas ist wichtig. Der Brennstoff ist wichtig. Der Kraftstoff ist teuer. Der Diesel ist teuer. Der Wasserstoff ist wichtig. Der Rohstoff ist wichtig. Der Ökostrom ist gut.",
+      "ar": "الموارد والطاقة المتجدّدة يقوّيان الأرض — ولا نحرق شيئاً! تحوّل الطاقة مهم. الطاقة شمسية. طاقة الشمس جيدة. طاقة الرياح جيدة. طاقة المياه جيدة. الطاقة النووية خطرة. الفحم أسود. الغاز مهم. الغاز الطبيعي مهم. الوقود مهم. وقود المحركات غالٍ. الديزل غالٍ. الهيدروجين مهم. المادة الخام مهمة. الكهرباء الخضراء جيدة."
     },
     "srsBundleWordIds": [
       "ressource",
       "erneuerbar",
-      "verbrennen"
+      "verbrennen",
+      "energiewende",
+      "solar",
+      "sonnenenergie",
+      "windenergie",
+      "wasserkraft",
+      "atomkraft",
+      "kohle",
+      "gas",
+      "erdgas",
+      "brennstoff",
+      "kraftstoff",
+      "diesel",
+      "wasserstoff",
+      "rohstoff",
+      "oekostrom"
     ],
     "warningCards": [
       {
@@ -595,7 +1350,22 @@
   "audioManifestRefs": [
     "word-ressource",
     "word-erneuerbar",
-    "word-verbrennen"
+    "word-verbrennen",
+    "word-energiewende",
+    "word-solar",
+    "word-sonnenenergie",
+    "word-windenergie",
+    "word-wasserkraft",
+    "word-atomkraft",
+    "word-kohle",
+    "word-gas",
+    "word-erdgas",
+    "word-brennstoff",
+    "word-kraftstoff",
+    "word-diesel",
+    "word-wasserstoff",
+    "word-rohstoff",
+    "word-oekostrom"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +1373,22 @@
     "goetheWordListOverlap": [
       "ressource",
       "erneuerbar",
-      "verbrennen"
+      "verbrennen",
+      "energiewende",
+      "solar",
+      "sonnenenergie",
+      "windenergie",
+      "wasserkraft",
+      "atomkraft",
+      "kohle",
+      "gas",
+      "erdgas",
+      "brennstoff",
+      "kraftstoff",
+      "diesel",
+      "wasserstoff",
+      "rohstoff",
+      "oekostrom"
     ]
   }
 }

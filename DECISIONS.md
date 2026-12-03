@@ -5737,3 +5737,13 @@
 - **للقارئ:** أول توسعة في B2! +78 كلمة مع kollocation، والصدفة الرسمية (18 كلمة goethe-b1!) قتلت عصفورين: التوسعة + تغطية القائمة (594). الصوت بطول length_scale لا حذف الأداة (D578!). التوسعة القادمة b2-u2 (أو وحدات أخرى حتى ~1100).
 - **التالي:** توسعة B2 التالية (b2-u2 «Arbeit» +78 → B2 426!) أو b2-u3..u6 — حتى الاقتراب من ~1100 · لا مستوى بعد B2 (D494).
 - **البوابة:** الدفعة 564 موثقة · validate 4162/0/0 · vitest ✅ · phrases 7098 · rotation 3146/3146 · goethe-b1 **594** · reviewed 177 · موجّه 7.156.
+
+## D611 (2026-12-01): تحديث (ب) — الدفعة 565: توسعة المحتوى B2 · b2-u2 «Umwelt und Klima» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 565 · **الموجّه:** 7.157
+- **القرار:** **التوسعة B2 مستمرة** (D610)! b2-u2 «البيئة والمناخ» 3→18/6 = +78 كلمة مؤلفة بkollocation (goetheList: [] — الكشف!). النهج نفسه: word JSON مباشر (gen-b2-enrich2 — RUN ONCE!) + أصوات بطول length_scale متدرّج (D578!).
+- **النطاق:** b2-u2 (+78: d1–d5 +15/يوم · d6 +3) — Umweltbewusstsein/Klimaschutz/Abholzung/Waldsterben (d1) · Energiewende/Sonnenenergie/Windenergie/Wasserkraft/Atomkraft/Ökostrom (d2) · Treibhaus/Treibhausgas/Ausstoß/Ozonschicht/Frost/Kälte/Hurrikan/Tornado/Eisschmelze (d3) · Vulkan/Erdbeben/Lawine/Erdrutsch/Hochwasser/Polkappe/Eisschild/Meeresspiegel/Grundwasser (d4) · Abwasser/Wasserverschmutzung/Müllvermeidung/Recycling/Plastikmüll/Kreislaufwirtschaft/Grenzwert (d5) · Biodiversität/Artenvielfalt/Lebensraum (d6). صدفة رسمية: **2** كلمة goethe-b1 (--apply) → **592**.
+- **التنفيذ:** موجتا تصادم (115 مرشحاً → 55 مصطدام!) · gen-b2-enrich2.py (kollocation بأفعال مُدرَّسة فقط!) · ترقيع 6 دروس (match مقسوم ≤6! SPEAK «Naturgefahren» غير مدروس → «großen Gefahren»!) · 25 قرار نطق artifact (reviewed 204 — مركّبات st-sh + قروض + no-reference!).
+- **الميزانية (D584):** كلمات **3200 → 3278** (B2 348→**426**!) · B2 −752 → **−674**.
+- **للقارئ:** الوحدة الثانية من B2 تمتلئ! (78 كلمة بيئية بkollocation). مجموع التوسعة: b2-u1+u2 = 156 كلمة في يومين. متبقٍ ~674 للهدف ~1100.
+- **التالي:** b2-u3 «Technik und Bildung» +78 → B2 504 · أو b2-u4..u6 · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 565 موثقة · validate 4240/0/0 · vitest ✅ · phrases 7182 · rotation 3224/3224 · goethe-b1 **592** · reviewed 204 · موجّه 7.157.
