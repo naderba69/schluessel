@@ -52,7 +52,10 @@
     "wordIds": [
       "aufklaerung",
       "sachlich",
-      "gerecht"
+      "gerecht",
+      "fakt",
+      "image",
+      "verbreitung"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +74,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Aufklärung, sachlich, gerecht: Die Medien helfen!",
+        "de": "Aufklärung, sachlich, gerecht: Die Medien helfen! Heute haben wir drei neue Wörter: Fakt, Image und Verbreitung. Der Fakt ist wichtig. Das Image ist gut. Die Verbreitung ist groß.",
         "ar": "اليوم السادس: قيم الإعلام! (التوعية! الموضوعية! العدالة!)"
       },
       "situation": {
@@ -79,7 +82,7 @@
         "ar": "توعية! موضوعية! عدالة! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الست كلها في التدريب!",
         "الصفة ظرفاً وبعد bleiben بلا أداة وبلا نهاية (sachlich! gerecht!)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Aufklärung bringen! sachlich schreiben! gerecht bleiben!"
@@ -153,6 +156,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: kommentieren = «يعلّق على» · befragen = «يستطلع» · der Datenschutz = «حماية البيانات»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الحقيقة (الواقعة!)",
+                "de": "der Fakt"
+              },
+              {
+                "ar": "الصورة (الهوية العامة!)",
+                "de": "das Image"
+              },
+              {
+                "ar": "الانتشار (التعميم!)",
+                "de": "die Verbreitung"
+              }
+            ],
+            "why": "der Fakt الحقيقة (الواقعة!) · das Image الصورة (الهوية العامة!) · die Verbreitung الانتشار (التعميم!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +223,21 @@
             "q": "Wir ___ die Behauptung.",
             "a": "belegen",
             "why": "الكلمة الناقصة «belegen» تعني «يثبت» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الحقيقة!)",
+            "a": "Fakt",
+            "why": "der Fakt الحقيقة (الواقعة!) (der! مذكّر (der!) وجمعه die Fakten (علامة -en! — n-Deklination!).) — Der Fakt ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الصورة!)",
+            "a": "Image",
+            "why": "das Image الصورة (الهوية العامة!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Image.) — Das Image ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (الانتشار!)",
+            "a": "Verbreitung",
+            "why": "die Verbreitung الانتشار (التعميم!) (die! مؤنثة (die! -ung!) وجمعها die Verbreitungen (علامة -n!).) — Die Verbreitung ist groß."
           }
         ]
       },
@@ -253,6 +288,21 @@
             "q": "~~Die zensur ist schlimm.~~",
             "a": "Die Zensur ist schlimm.",
             "why": "الخطأ في «zensur»! الصواب «Zensur» — راجع القاعدة (الرقابة)."
+          },
+          {
+            "q": "~~der Fakt ist wichtig~~",
+            "a": "Der Fakt ist wichtig",
+            "why": "الألمانية: der Fakt (der! — n-Deklination!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Image ist wichtig~~",
+            "a": "Das Image ist wichtig",
+            "why": "الألمانية: das Image (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Verbreitung ist groß~~",
+            "a": "Die Verbreitung ist groß",
+            "why": "الألمانية: die Verbreitung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +348,11 @@
             "q": "كوّن جملة فيها «übertragen» («يبثّ») ثم تحدّث بها.",
             "a": "Der Sender überträgt das Ereignis.",
             "why": "استعمل «übertragen» («يبثّ») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Fakt · das Image · die Verbreitung)",
+            "a": "Heute haben wir drei neue Wörter: Fakt, Image und Verbreitung. Der Fakt ist wichtig. Das Image ist gut. Die Verbreitung ist groß.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +446,42 @@
             ],
             "a": "Danke. Das ist echte Aufklärung.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-fakt",
+            "speakText": "der Fakt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحقيقة (الواقعة!)",
+              "الصورة (الهوية العامة!)",
+              "الانتشار (التعميم!)"
+            ],
+            "a": "الحقيقة (الواقعة!)",
+            "why": "الصوت يقول «der Fakt» — معناها «الحقيقة (الواقعة!)». ركّز!"
+          },
+          {
+            "audioId": "word-image",
+            "speakText": "das Image.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الصورة (الهوية العامة!)",
+              "الحقيقة (الواقعة!)",
+              "الانتشار (التعميم!)"
+            ],
+            "a": "الصورة (الهوية العامة!)",
+            "why": "الصوت يقول «das Image» — معناها «الصورة (الهوية العامة!)». ركّز!"
+          },
+          {
+            "audioId": "word-verbreitung",
+            "speakText": "die Verbreitung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الانتشار (التعميم!)",
+              "الحقيقة (الواقعة!)",
+              "الصورة (الهوية العامة!)"
+            ],
+            "a": "الانتشار (التعميم!)",
+            "why": "الصوت يقول «die Verbreitung» — معناها «الانتشار (التعميم!)». ركّز!"
           }
         ]
       },
@@ -424,6 +515,24 @@
             "speakText": "befragen.",
             "a": "befragen",
             "why": "اكتب ما تسمعه حرفياً: «befragen» تعني «يستطلع». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fakt",
+            "speakText": "der Fakt.",
+            "a": "der Fakt",
+            "why": "اكتب ما تسمعه حرفياً: «der Fakt» تعني «الحقيقة (الواقعة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-image",
+            "speakText": "das Image.",
+            "a": "das Image",
+            "why": "اكتب ما تسمعه حرفياً: «das Image» تعني «الصورة (الهوية العامة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verbreitung",
+            "speakText": "die Verbreitung.",
+            "a": "die Verbreitung",
+            "why": "اكتب ما تسمعه حرفياً: «die Verbreitung» تعني «الانتشار (التعميم!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +571,21 @@
           {
             "q": "«بموضوعية»؟",
             "a": "sachlich"
+          },
+          {
+            "q": "Der ___ ist wichtig. (الحقيقة!)",
+            "a": "Fakt",
+            "why": "der Fakt الحقيقة (الواقعة!) (der! مذكّر (der!) وجمعه die Fakten (علامة -en! — n-Deklination!).) — Der Fakt ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الصورة!)",
+            "a": "Image",
+            "why": "das Image الصورة (الهوية العامة!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Image.) — Das Image ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (الانتشار!)",
+            "a": "Verbreitung",
+            "why": "die Verbreitung الانتشار (التعميم!) (die! مؤنثة (die! -ung!) وجمعها die Verbreitungen (علامة -n!).) — Die Verbreitung ist groß."
           }
         ]
       },
@@ -490,6 +614,21 @@
           {
             "q": "«موضوعي»؟",
             "a": "sachlich"
+          },
+          {
+            "q": "Der ___ ist wichtig. (الحقيقة!)",
+            "a": "Fakt",
+            "why": "der Fakt الحقيقة (الواقعة!) (der! مذكّر (der!) وجمعه die Fakten (علامة -en! — n-Deklination!).) — Der Fakt ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الصورة!)",
+            "a": "Image",
+            "why": "das Image الصورة (الهوية العامة!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Image.) — Das Image ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (الانتشار!)",
+            "a": "Verbreitung",
+            "why": "die Verbreitung الانتشار (التعميم!) (die! مؤنثة (die! -ung!) وجمعها die Verbreitungen (علامة -n!).) — Die Verbreitung ist groß."
           }
         ]
       },
@@ -518,6 +657,21 @@
           {
             "q": "«موضوعي»؟",
             "a": "sachlich"
+          },
+          {
+            "q": "Der ___ ist wichtig. (الحقيقة!)",
+            "a": "Fakt",
+            "why": "der Fakt الحقيقة (الواقعة!) (der! مذكّر (der!) وجمعه die Fakten (علامة -en! — n-Deklination!).) — Der Fakt ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الصورة!)",
+            "a": "Image",
+            "why": "das Image الصورة (الهوية العامة!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Image.) — Das Image ist wichtig."
+          },
+          {
+            "q": "Die ___ ist groß. (الانتشار!)",
+            "a": "Verbreitung",
+            "why": "die Verbreitung الانتشار (التعميم!) (die! مؤنثة (die! -ung!) وجمعها die Verbreitungen (علامة -n!).) — Die Verbreitung ist groß."
           }
         ]
       }
@@ -525,13 +679,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Aufklärung ist wichtig und wir schreiben sachlich. Wir bleiben gerecht und das ist gut. Der Tag ist gut und wir sind zusammen.",
-      "ar": "قيم الإعلام: نُوعّي ونكتب بموضوعية ونبقى عادلين!"
+      "de": "Die Aufklärung ist wichtig und wir schreiben sachlich. Wir bleiben gerecht und das ist gut. Der Tag ist gut und wir sind zusammen. Der Fakt ist wichtig. Das Image ist wichtig. Die Verbreitung ist groß.",
+      "ar": "قيم الإعلام: نُوعّي ونكتب بموضوعية ونبقى عادلين! الحقيقة مهمة. الصورة مهمة. الانتشار كبير."
     },
     "srsBundleWordIds": [
       "aufklaerung",
       "sachlich",
-      "gerecht"
+      "gerecht",
+      "fakt",
+      "image",
+      "verbreitung"
     ],
     "warningCards": [
       {
@@ -595,7 +752,10 @@
   "audioManifestRefs": [
     "word-aufklaerung",
     "word-sachlich",
-    "word-gerecht"
+    "word-gerecht",
+    "word-fakt",
+    "word-image",
+    "word-verbreitung"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +763,10 @@
     "goetheWordListOverlap": [
       "aufklaerung",
       "sachlich",
-      "gerecht"
+      "gerecht",
+      "fakt",
+      "image",
+      "verbreitung"
     ]
   }
 }

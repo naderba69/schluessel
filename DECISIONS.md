@@ -5757,3 +5757,13 @@
 - **للقارئ:** الوحدة الثالثة تمتلئ — نصف وحدات B2 الست الآن 18/6! (b2-u1+u2+u3 = 234 كلمة في ثلاث دفعات). التوسعة تدبّر أخطاءها القديمة بشكل أسرع كل مرة.
 - **التالي:** b2-u4 «Medien» +78 → B2 582 · ثم u5+u6 · لا مستوى بعد B2 (D494).
 - **البوابة:** الدفعة 566 موثقة · validate 4318/0/0 · vitest ✅ · phrases 7266 · rotation 3302/3302 · goethe-b1 **587** · reviewed 228 · موجّه 7.158.
+
+## D613 (2026-12-01): تحديث (ب) — الدفعة 567: توسعة المحتوى B2 · b2-u4 «Medien» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 567 · **الموجّه:** 7.159
+- **القرار:** **التوسعة B2 مستمرة** (D610–D612)! b2-u4 «الإعلام» 3→18/6 = +78 كلمة مؤلفة بkollocation (goetheList: []) — 68 اسماً + 7 صفات + 3 أفعال forms (filmen/drehen/streamen!). gen-b2-enrich4 (RUN ONCE!).
+- **النطاق:** b2-u4 (+78: d1–d5 +15/يوم · d6 +3) — Journalistin/Berichterstattung/Nachrichten/Schlagzeile/Kolumne/Leserbrief/Druckerei/Auflage/Redakteur/Chefredakteur/Korrespondent/Eilmeldung/Tageszeitung/Wochenzeitung (d1) · Nachrichtensendung/Radiosender/Fernsehprogramm/Fernsehshow/Dokumentation/Hörspiel/Tonstudio/Hörbuch/Untertitel/Schnitt/Kameramann/Werbeblock/Werbefläche/Werbefilm/Werbezeit (d2) · Drehbuch/Regie/Regisseur/Darsteller/Premiere/Schauspiel/Künstler/Song/Album/Playlist/Sponsor/Finanzierung + filmen/drehen (d3) · Livestream/Streaming/Podcast/Forum/Medienkonsum/Medienwelt/Medienfreiheit/Informationsfreiheit/Journalismus/Agentur/Archiv/Datenbank/Mikrofon + streamen (d4) · Debatte/Lob/Tadel/Meinungsfreiheit/Pressefreiheit/Manipulation/objektiv/neutral/parteiisch/Skandal/Aufdeckung/Propaganda (d5) · Fakt/Image/Verbreitung (d6). صدفة رسمية: goethe-b1 **587 → 585** (--apply 6 ملفات!).
+- **التنفيذ:** موجتا تصادم (125 مرشحاً → 47 مصطدام!) · match ≤6 فورياً · أصوات wochenzeitung/radiosender أُعيدت بـ0.75 (حدّ 1.50s!) · 28 قرار نطق artifact (reviewed **256**).
+- **الميزانية (D584):** كلمات **3356 → 3434** (B2 504→**582**!) · B2 −596 → **−518**.
+- **للقارئ:** أربع وحدات B2 الآن 18/6! (312 كلمة توسعة في أربع دفعات). تبقّت u5+u6 للوصول إلى ~1100.
+- **التالي:** b2-u5 «Wirtschaft» +78 → B2 660 · ثم u6 · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 567 موثقة · validate 4396/0/0 · vitest ✅ · phrases 7350 · rotation 3380/3380 · goethe-b1 **585** · reviewed 256 · موجّه 7.159.
