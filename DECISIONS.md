@@ -5767,3 +5767,13 @@
 - **للقارئ:** أربع وحدات B2 الآن 18/6! (312 كلمة توسعة في أربع دفعات). تبقّت u5+u6 للوصول إلى ~1100.
 - **التالي:** b2-u5 «Wirtschaft» +78 → B2 660 · ثم u6 · لا مستوى بعد B2 (D494).
 - **البوابة:** الدفعة 567 موثقة · validate 4396/0/0 · vitest ✅ · phrases 7350 · rotation 3380/3380 · goethe-b1 **585** · reviewed 256 · موجّه 7.159.
+
+## D614 (2026-12-01): تحديث (ب) — الدفعة 568: توسعة المحتوى B2 · b2-u5 «Wirtschaft» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 568 · **الموجّه:** 7.160
+- **القرار:** **التوسعة B2 مستمرة** (D610–D613)! b2-u5 «الاقتصاد» 3→18/6 = +78 كلمة مؤلفة بkollocation (goetheList: []) — 69 اسماً + 5 صفات + 4 أفعل forms (investieren/exportieren/importieren/streiken!). gen-b2-enrich5 (RUN ONCE!).
+- **النطاق:** b2-u5 (+78: d1–d5 +15/يوم · d6 +3) — Wirtschaftswachstum/Wirtschaftskrise/Wirtschaftspolitik/Volkswirtschaft/Marktwirtschaft/Inflation/Deflation/Rezession/Konjunktur/Wirtschaftslage (d1) · Währung/Wechselkurs/Zentralbank/Geldpolitik/Bankkonto/Finanzamt/Schuldner/Gläubiger/Insolvenz/Bankrott/Wertpapier/Vermögen/Erbschaft (d2) · Export/Import/Exporteur/Importeur/Handelspartner/Handelsbilanz/Außenhandel/Einzelhandel/Handelsabkommen/Embargo/Sanktion/Lieferant + exportieren/importieren (d3) · Gründung/Geschäftsführer/Vorstand/Aktie/Aktienmarkt/Börse/Investition/Buchhaltung/Umsatz/Eigenkapital/Investor/Geschäftsjahr/Kundenservice + investieren (d4) · Mindestlohn/Tarifvertrag/Betriebsrat/Sozialversicherung/Sozialstaat/Sozialamt/Wohlfahrt/Stiftung/Dienstleistung/Altersarmut/Armutsquote/Existenzminimum/Umverteilung + streiken (d5) · Marketing/Kaufkraft/Logistik (d6). صدفة رسمية: goethe-b1 **585 → 581** (--apply 5 ملفات!).
+- **التنفيذ:** موجتا تصادم (158 مرشحاً → 58 مصطدام!) · scaffold SPEAK_MODEL {day:[جملتان]} + CRITERIA_FIX {lid:[(old,new)]} (الشكل الصحيح من enrich4!) · إصلاحات: komplex→klar · hunt الصفات (صيغ معدولة = غير معروفة!) → تصحيح ترتيب الكلمات · 21 قرار نطق artifact (reviewed **277**).
+- **الميزانية (D584):** كلمات **3434 → 3512** (B2 582→**660**!) · B2 −518 → **−440**.
+- **للقارئ:** خمس وحدات B2 الآن 18/6! (390 كلمة توسعة). **بقيت u6 «Gesundheit und Körper» +78 → B2 738** — تقترب الميزانية من الهدف ~1100!
+- **التالي:** الدفعة 569 = b2-u6 «Gesundheit und Körper» +78 → B2 738 · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 568 موثقة · validate 4474/0/0 · vitest ✅ · phrases 7434 · rotation 3458/3458 · goethe-b1 **581** · reviewed 277 · موجّه 7.160.

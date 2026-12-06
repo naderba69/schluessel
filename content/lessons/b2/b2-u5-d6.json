@@ -52,7 +52,10 @@
     "wordIds": [
       "armut",
       "reichtum",
-      "spende"
+      "spende",
+      "marketing",
+      "kaufkraft",
+      "logistik"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +74,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Armut, Reichtum, Spende: Wir helfen den Menschen!",
+        "de": "Armut, Reichtum, Spende: Wir helfen den Menschen! Heute haben wir drei neue Wörter: Marketing, Kaufkraft und Logistik. Das Marketing ist wichtig. Die Kaufkraft ist groß. Die Logistik ist gut.",
         "ar": "اليوم السادس: قيم الاقتصاد! (الفقر! الغنى! التبرّع!)"
       },
       "situation": {
@@ -79,7 +82,7 @@
         "ar": "فقر! غنى! تبرّع! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الست كلها في التدريب!",
         "der Reichtum (der!) استثناء كلمات -tum المحايدة (مثل das Wachstum!)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Spende geben! den Menschen helfen!"
@@ -153,6 +156,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: der Hersteller = «المصنّع» · gebraucht = «مستعمل» · die Rückgabe = «الإرجاع»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التسويق (الدعاية!)",
+                "de": "das Marketing"
+              },
+              {
+                "ar": "القوة الشرائية",
+                "de": "die Kaufkraft"
+              },
+              {
+                "ar": "اللوجستيات (الإمداد!)",
+                "de": "die Logistik"
+              }
+            ],
+            "why": "das Marketing التسويق (الدعاية!) · die Kaufkraft القوة الشرائية · die Logistik اللوجستيات (الإمداد!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +223,21 @@
             "q": "Er geht in den ___.",
             "a": "Ruhestand",
             "why": "الكلمة الناقصة «Ruhestand» تعني «التقاعد» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التسويق!)",
+            "a": "Marketing",
+            "why": "das Marketing التسويق (الدعاية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Marketing.) — Das Marketing ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (القوة الشرائية!)",
+            "a": "Kaufkraft",
+            "why": "die Kaufkraft القوة الشرائية (die! مؤنثة (die!) وجمعها die Kaufkräfte (umlaut + e!).) — Die Kaufkraft ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللوجستيات!)",
+            "a": "Logistik",
+            "why": "die Logistik اللوجستيات (الإمداد!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Logistik.) — Die Logistik ist wichtig."
           }
         ]
       },
@@ -253,6 +288,21 @@
             "q": "~~Wir bezahlen die zinsen.~~",
             "a": "Wir bezahlen die Zinsen.",
             "why": "الخطأ في «zinsen»! الصواب «Zinsen» — راجع القاعدة (الفوائد)."
+          },
+          {
+            "q": "~~der Marketing ist wichtig~~",
+            "a": "Das Marketing ist wichtig",
+            "why": "الألمانية: das Marketing (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kaufkraft ist wichtig~~",
+            "a": "Die Kaufkraft ist wichtig",
+            "why": "الألمانية: die Kaufkraft (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Logistik ist wichtig~~",
+            "a": "Die Logistik ist wichtig",
+            "why": "الألمانية: die Logistik (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +348,11 @@
             "q": "كوّن جملة فيها «sparsam» («مقتصد») ثم تحدّث بها.",
             "a": "Wir leben sparsam.",
             "why": "استعمل «sparsam» («مقتصد») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Marketing · die Kaufkraft · die Logistik)",
+            "a": "Heute haben wir drei neue Wörter: Marketing, Kaufkraft und Logistik. Das Marketing ist wichtig. Die Kaufkraft ist groß. Die Logistik ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +446,42 @@
             ],
             "a": "Ich bin dabei.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-marketing",
+            "speakText": "das Marketing.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التسويق (الدعاية!)",
+              "القوة الشرائية",
+              "اللوجستيات (الإمداد!)"
+            ],
+            "a": "التسويق (الدعاية!)",
+            "why": "الصوت يقول «das Marketing» — معناها «التسويق (الدعاية!)». ركّز!"
+          },
+          {
+            "audioId": "word-kaufkraft",
+            "speakText": "die Kaufkraft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القوة الشرائية",
+              "التسويق (الدعاية!)",
+              "اللوجستيات (الإمداد!)"
+            ],
+            "a": "القوة الشرائية",
+            "why": "الصوت يقول «die Kaufkraft» — معناها «القوة الشرائية». ركّز!"
+          },
+          {
+            "audioId": "word-logistik",
+            "speakText": "die Logistik.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اللوجستيات (الإمداد!)",
+              "التسويق (الدعاية!)",
+              "القوة الشرائية"
+            ],
+            "a": "اللوجستيات (الإمداد!)",
+            "why": "الصوت يقول «die Logistik» — معناها «اللوجستيات (الإمداد!)». ركّز!"
           }
         ]
       },
@@ -424,6 +515,24 @@
             "speakText": "gebraucht.",
             "a": "gebraucht",
             "why": "اكتب ما تسمعه حرفياً: «gebraucht» تعني «مستعمل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-marketing",
+            "speakText": "das Marketing.",
+            "a": "das Marketing",
+            "why": "اكتب ما تسمعه حرفياً: «das Marketing» تعني «التسويق (الدعاية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kaufkraft",
+            "speakText": "die Kaufkraft.",
+            "a": "die Kaufkraft",
+            "why": "اكتب ما تسمعه حرفياً: «die Kaufkraft» تعني «القوة الشرائية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-logistik",
+            "speakText": "die Logistik.",
+            "a": "die Logistik",
+            "why": "اكتب ما تسمعه حرفياً: «die Logistik» تعني «اللوجستيات (الإمداد!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +571,21 @@
           {
             "q": "«نُعطي التبرّع.»؟",
             "a": "Wir geben die Spende."
+          },
+          {
+            "q": "Das ___ ist wichtig. (التسويق!)",
+            "a": "Marketing",
+            "why": "das Marketing التسويق (الدعاية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Marketing.) — Das Marketing ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (القوة الشرائية!)",
+            "a": "Kaufkraft",
+            "why": "die Kaufkraft القوة الشرائية (die! مؤنثة (die!) وجمعها die Kaufkräfte (umlaut + e!).) — Die Kaufkraft ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللوجستيات!)",
+            "a": "Logistik",
+            "why": "die Logistik اللوجستيات (الإمداد!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Logistik.) — Die Logistik ist wichtig."
           }
         ]
       },
@@ -490,6 +614,21 @@
           {
             "q": "«الغنى»؟",
             "a": "der Reichtum"
+          },
+          {
+            "q": "Das ___ ist wichtig. (التسويق!)",
+            "a": "Marketing",
+            "why": "das Marketing التسويق (الدعاية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Marketing.) — Das Marketing ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (القوة الشرائية!)",
+            "a": "Kaufkraft",
+            "why": "die Kaufkraft القوة الشرائية (die! مؤنثة (die!) وجمعها die Kaufkräfte (umlaut + e!).) — Die Kaufkraft ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللوجستيات!)",
+            "a": "Logistik",
+            "why": "die Logistik اللوجستيات (الإمداد!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Logistik.) — Die Logistik ist wichtig."
           }
         ]
       },
@@ -518,6 +657,21 @@
           {
             "q": "«الغنى»؟",
             "a": "der Reichtum"
+          },
+          {
+            "q": "Das ___ ist wichtig. (التسويق!)",
+            "a": "Marketing",
+            "why": "das Marketing التسويق (الدعاية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Marketing.) — Das Marketing ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (القوة الشرائية!)",
+            "a": "Kaufkraft",
+            "why": "die Kaufkraft القوة الشرائية (die! مؤنثة (die!) وجمعها die Kaufkräfte (umlaut + e!).) — Die Kaufkraft ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللوجستيات!)",
+            "a": "Logistik",
+            "why": "die Logistik اللوجستيات (الإمداد!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Logistik.) — Die Logistik ist wichtig."
           }
         ]
       }
@@ -525,13 +679,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Armut ist schlimm und der Reichtum ist groß. Wir geben die Spende und helfen den Menschen. Der Tag ist gut und wir sind zusammen.",
-      "ar": "قيم الاقتصاد: نعرف الفقر ونفهم الغنى ونُعطي التبرّع!"
+      "de": "Die Armut ist schlimm und der Reichtum ist groß. Wir geben die Spende und helfen den Menschen. Der Tag ist gut und wir sind zusammen. Das Marketing ist wichtig. Die Kaufkraft ist wichtig. Die Logistik ist wichtig.",
+      "ar": "قيم الاقتصاد: نعرف الفقر ونفهم الغنى ونُعطي التبرّع! التسويق مهم. القوة الشرائية مهمة. اللوجستيات مهمة."
     },
     "srsBundleWordIds": [
       "armut",
       "reichtum",
-      "spende"
+      "spende",
+      "marketing",
+      "kaufkraft",
+      "logistik"
     ],
     "warningCards": [
       {
@@ -595,7 +752,10 @@
   "audioManifestRefs": [
     "word-armut",
     "word-reichtum",
-    "word-spende"
+    "word-spende",
+    "word-marketing",
+    "word-kaufkraft",
+    "word-logistik"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +763,10 @@
     "goetheWordListOverlap": [
       "armut",
       "reichtum",
-      "spende"
+      "spende",
+      "marketing",
+      "kaufkraft",
+      "logistik"
     ]
   }
 }

@@ -52,7 +52,22 @@
     "wordIds": [
       "arbeitgeber",
       "anstellung",
-      "ruhestand"
+      "ruhestand",
+      "gruendung",
+      "geschaeftsfuehrer",
+      "vorstand",
+      "aktie",
+      "aktienmarkt",
+      "boerse",
+      "investition",
+      "buchhaltung",
+      "umsatz",
+      "eigenkapital",
+      "investor",
+      "geschaeftsjahr",
+      "kundenservice",
+      "investieren",
+      "rentabel"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -71,7 +86,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Arbeitgeber, Anstellung, Ruhestand: Wir arbeiten zusammen!",
+        "de": "Arbeitgeber, Anstellung, Ruhestand: Wir arbeiten zusammen! Heute haben wir viele neue Wörter zum Unternehmen: Gründung, Aktie und Börse. Die Gründung ist wichtig. Die Aktie ist gut. Die Börse ist offen.",
         "ar": "اليوم الرابع: مسار العمل! (صاحب العمل! التوظيف! التقاعد!)"
       },
       "situation": {
@@ -79,7 +94,7 @@
         "ar": "صاحب عمل! توظيف! تقاعد! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "جملة ثابتة: in den Ruhestand gehen (den — النصب!)!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: der Arbeitgeber bezahlt! die Anstellung finden! in den Ruhestand gehen!"
@@ -153,6 +168,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: finanzieren = «يموّل» · die Finanzen = «المالية» · die Zinsen = «الفوائد»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التأسيس (الإنشاء!)",
+                "de": "die Gründung"
+              },
+              {
+                "ar": "المدير العام (رب العمل!)",
+                "de": "der Geschäftsführer"
+              },
+              {
+                "ar": "مجلس الإدارة",
+                "de": "der Vorstand"
+              },
+              {
+                "ar": "السهم (المالي!)",
+                "de": "die Aktie"
+              },
+              {
+                "ar": "سوق الأسهم",
+                "de": "der Aktienmarkt"
+              },
+              {
+                "ar": "البورصة",
+                "de": "die Börse"
+              }
+            ],
+            "why": "die Gründung التأسيس (الإنشاء!) · der Geschäftsführer المدير العام (رب العمل!) · der Vorstand مجلس الإدارة · die Aktie السهم (المالي!) · der Aktienmarkt سوق الأسهم · die Börse البورصة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الاستثمار (الاستثمارية!)",
+                "de": "die Investition"
+              },
+              {
+                "ar": "المحاسبة (الدفاتر!)",
+                "de": "die Buchhaltung"
+              },
+              {
+                "ar": "رقم الأعمال (المبيعات!)",
+                "de": "der Umsatz"
+              },
+              {
+                "ar": "رأس المال (الذاتي!)",
+                "de": "das Eigenkapital"
+              },
+              {
+                "ar": "المستثمر",
+                "de": "der Investor"
+              },
+              {
+                "ar": "السنة المالية",
+                "de": "das Geschäftsjahr"
+              }
+            ],
+            "why": "die Investition الاستثمار (الاستثمارية!) · die Buchhaltung المحاسبة (الدفاتر!) · der Umsatz رقم الأعمال (المبيعات!) · das Eigenkapital رأس المال (الذاتي!) · der Investor المستثمر · das Geschäftsjahr السنة المالية (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "خدمة الزبائن",
+                "de": "der Kundenservice"
+              },
+              {
+                "ar": "يستثمر (يضع المال!)",
+                "de": "investieren"
+              },
+              {
+                "ar": "مُربح (قابل للربح!)",
+                "de": "rentabel"
+              }
+            ],
+            "why": "der Kundenservice خدمة الزبائن · investieren يستثمر (يضع المال!) · rentabel مُربح (قابل للربح!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -203,6 +293,81 @@
             "q": "Wir leben ___.",
             "a": "sparsam",
             "why": "الكلمة الناقصة «sparsam» تعني «مقتصد» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التأسيس!)",
+            "a": "Gründung",
+            "why": "die Gründung التأسيس (الإنشاء!) (die! مؤنثة (die! -ung!) وجمعها die Gründungen (علامة -n!).) — Die Gründung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المدير العام!)",
+            "a": "Geschäftsführer",
+            "why": "der Geschäftsführer المدير العام (رب العمل!) (der! مذكّر (der!) وجمعه die Geschäftsführer (علامة «-» = مطابق!).) — Der Geschäftsführer ist da."
+          },
+          {
+            "q": "Der ___ ist da. (مجلس الإدارة!)",
+            "a": "Vorstand",
+            "why": "der Vorstand مجلس الإدارة (der! مذكّر (der!) وجمعه die Vorstände (umlaut + e!).) — Der Vorstand ist da."
+          },
+          {
+            "q": "Die ___ ist wichtig. (السهم!)",
+            "a": "Aktie",
+            "why": "die Aktie السهم (المالي!) (die! مؤنثة (die!) وجمعها die Aktien (علامة -n!).) — Die Aktie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سوق الأسهم!)",
+            "a": "Aktienmarkt",
+            "why": "der Aktienmarkt سوق الأسهم (der! مذكّر (der!) وجمعه die Aktienmärkte (umlaut + e!).) — Der Aktienmarkt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (البورصة!)",
+            "a": "Börse",
+            "why": "die Börse البورصة (die! مؤنثة (die!) وجمعها die Börsen (علامة -n!).) — Die Börse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاستثمار!)",
+            "a": "Investition",
+            "why": "die Investition الاستثمار (الاستثمارية!) (die! مؤنثة (die!) وجمعها die Investitionen (علامة -n!).) — Die Investition ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المحاسبة!)",
+            "a": "Buchhaltung",
+            "why": "die Buchhaltung المحاسبة (الدفاتر!) (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Buchhaltung.) — Die Buchhaltung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hoch. (رقم الأعمال!)",
+            "a": "Umsatz",
+            "why": "der Umsatz رقم الأعمال (المبيعات!) (der! مذكّر (der!) وجمعه die Umsätze (umlaut + e!).) — Der Umsatz ist hoch."
+          },
+          {
+            "q": "Das ___ ist wichtig. (رأس المال!)",
+            "a": "Eigenkapital",
+            "why": "das Eigenkapital رأس المال (الذاتي!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Eigenkapital.) — Das Eigenkapital ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المستثمر!)",
+            "a": "Investor",
+            "why": "der Investor المستثمر (der! مذكّر (der!) وجمعه die Investoren (علامة -en! — n-Deklination!).) — Der Investor ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (السنة المالية!)",
+            "a": "Geschäftsjahr",
+            "why": "das Geschäftsjahr السنة المالية (das! محايد (das!) وجمعه die Geschäftsjahre (علامة -e!).) — Das Geschäftsjahr ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (خدمة الزبائن!)",
+            "a": "Kundenservice",
+            "why": "der Kundenservice خدمة الزبائن (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Kundenservice.) — Der Kundenservice ist gut."
+          },
+          {
+            "q": "Das Land ___. (يستثمر!)",
+            "a": "investiert",
+            "why": "investieren يستثمر (يضع المال!) (فعل (investieren) — بلا جمع.) — Das Land investiert."
+          },
+          {
+            "q": "Das Geschäft ist ___. (مُربح!)",
+            "a": "rentabel",
+            "why": "rentabel مُربح (قابل للربح!) (صفة (rentabel) — بلا جمع.) — Das Geschäft ist rentabel."
           }
         ]
       },
@@ -253,6 +418,81 @@
             "q": "~~Die verschwendung ist schlimm.~~",
             "a": "Die Verschwendung ist schlimm.",
             "why": "الخطأ في «verschwendung»! الصواب «Verschwendung» — راجع القاعدة (التبذير)."
+          },
+          {
+            "q": "~~der Gründung ist wichtig~~",
+            "a": "Die Gründung ist wichtig",
+            "why": "الألمانية: die Gründung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Geschäftsführer ist da~~",
+            "a": "Der Geschäftsführer ist da",
+            "why": "الألمانية: der Geschäftsführer (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Vorstand ist da~~",
+            "a": "Der Vorstand ist da",
+            "why": "الألمانية: der Vorstand (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Aktie ist wichtig~~",
+            "a": "Die Aktie ist wichtig",
+            "why": "الألمانية: die Aktie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Aktienmarkt ist wichtig~~",
+            "a": "Der Aktienmarkt ist wichtig",
+            "why": "الألمانية: der Aktienmarkt (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Börse ist wichtig~~",
+            "a": "Die Börse ist wichtig",
+            "why": "الألمانية: die Börse (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Investition ist wichtig~~",
+            "a": "Die Investition ist wichtig",
+            "why": "الألمانية: die Investition (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Buchhaltung ist wichtig~~",
+            "a": "Die Buchhaltung ist wichtig",
+            "why": "الألمانية: die Buchhaltung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Umsatz ist hoch~~",
+            "a": "Der Umsatz ist hoch",
+            "why": "الألمانية: der Umsatz (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Eigenkapital ist wichtig~~",
+            "a": "Das Eigenkapital ist wichtig",
+            "why": "الألمانية: das Eigenkapital (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Investor ist wichtig~~",
+            "a": "Der Investor ist wichtig",
+            "why": "الألمانية: der Investor (der! — n-Deklination!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Geschäftsjahr ist wichtig~~",
+            "a": "Das Geschäftsjahr ist wichtig",
+            "why": "الألمانية: das Geschäftsjahr (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kundenservice ist gut~~",
+            "a": "Der Kundenservice ist gut",
+            "why": "الألمانية: der Kundenservice (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Land investieren~~",
+            "a": "Das Land investiert",
+            "why": "الفعل مع das Land (he/she/it) يأخذ -t! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Geschäft rentabel ist~~",
+            "a": "Das Geschäft ist rentabel",
+            "why": "الصفة rentabel تبقى كما هي! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -298,6 +538,11 @@
             "q": "كوّن جملة فيها «gerecht» («عادل») ثم تحدّث بها.",
             "a": "Wir bleiben gerecht.",
             "why": "استعمل «gerecht» («عادل») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Gründung · der Geschäftsführer · der Vorstand · die Aktie · der Aktienmarkt · die Börse · die Investition · die Buchhaltung · der Umsatz · das Eigenkapital · der Investor · das Geschäftsjahr · der Kundenservice · investieren · rentabel)",
+            "a": "Heute haben wir viele neue Wörter zum Unternehmen: Gründung, Aktie und Börse. Die Gründung ist wichtig. Die Aktie ist gut. Die Börse ist offen.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -391,6 +636,186 @@
             ],
             "a": "Genießen Sie es!",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-gruendung",
+            "speakText": "die Gründung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)",
+              "مجلس الإدارة"
+            ],
+            "a": "التأسيس (الإنشاء!)",
+            "why": "الصوت يقول «die Gründung» — معناها «التأسيس (الإنشاء!)». ركّز!"
+          },
+          {
+            "audioId": "word-geschaeftsfuehrer",
+            "speakText": "der Geschäftsführer.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المدير العام (رب العمل!)",
+              "التأسيس (الإنشاء!)",
+              "مجلس الإدارة"
+            ],
+            "a": "المدير العام (رب العمل!)",
+            "why": "الصوت يقول «der Geschäftsführer» — معناها «المدير العام (رب العمل!)». ركّز!"
+          },
+          {
+            "audioId": "word-vorstand",
+            "speakText": "der Vorstand.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مجلس الإدارة",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "مجلس الإدارة",
+            "why": "الصوت يقول «der Vorstand» — معناها «مجلس الإدارة». ركّز!"
+          },
+          {
+            "audioId": "word-aktie",
+            "speakText": "die Aktie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السهم (المالي!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "السهم (المالي!)",
+            "why": "الصوت يقول «die Aktie» — معناها «السهم (المالي!)». ركّز!"
+          },
+          {
+            "audioId": "word-aktienmarkt",
+            "speakText": "der Aktienmarkt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "سوق الأسهم",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "سوق الأسهم",
+            "why": "الصوت يقول «der Aktienmarkt» — معناها «سوق الأسهم». ركّز!"
+          },
+          {
+            "audioId": "word-boerse",
+            "speakText": "die Börse.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البورصة",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "البورصة",
+            "why": "الصوت يقول «die Börse» — معناها «البورصة». ركّز!"
+          },
+          {
+            "audioId": "word-investition",
+            "speakText": "die Investition.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاستثمار (الاستثمارية!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "الاستثمار (الاستثمارية!)",
+            "why": "الصوت يقول «die Investition» — معناها «الاستثمار (الاستثمارية!)». ركّز!"
+          },
+          {
+            "audioId": "word-buchhaltung",
+            "speakText": "die Buchhaltung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المحاسبة (الدفاتر!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "المحاسبة (الدفاتر!)",
+            "why": "الصوت يقول «die Buchhaltung» — معناها «المحاسبة (الدفاتر!)». ركّز!"
+          },
+          {
+            "audioId": "word-umsatz",
+            "speakText": "der Umsatz.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "رقم الأعمال (المبيعات!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "رقم الأعمال (المبيعات!)",
+            "why": "الصوت يقول «der Umsatz» — معناها «رقم الأعمال (المبيعات!)». ركّز!"
+          },
+          {
+            "audioId": "word-eigenkapital",
+            "speakText": "das Eigenkapital.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "رأس المال (الذاتي!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "رأس المال (الذاتي!)",
+            "why": "الصوت يقول «das Eigenkapital» — معناها «رأس المال (الذاتي!)». ركّز!"
+          },
+          {
+            "audioId": "word-investor",
+            "speakText": "der Investor.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المستثمر",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "المستثمر",
+            "why": "الصوت يقول «der Investor» — معناها «المستثمر». ركّز!"
+          },
+          {
+            "audioId": "word-geschaeftsjahr",
+            "speakText": "das Geschäftsjahr.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السنة المالية",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "السنة المالية",
+            "why": "الصوت يقول «das Geschäftsjahr» — معناها «السنة المالية». ركّز!"
+          },
+          {
+            "audioId": "word-kundenservice",
+            "speakText": "der Kundenservice.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "خدمة الزبائن",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "خدمة الزبائن",
+            "why": "الصوت يقول «der Kundenservice» — معناها «خدمة الزبائن». ركّز!"
+          },
+          {
+            "audioId": "word-investieren",
+            "speakText": "investieren.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يستثمر (يضع المال!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "يستثمر (يضع المال!)",
+            "why": "الصوت يقول «investieren» — معناها «يستثمر (يضع المال!)». ركّز!"
+          },
+          {
+            "audioId": "word-rentabel",
+            "speakText": "rentabel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مُربح (قابل للربح!)",
+              "التأسيس (الإنشاء!)",
+              "المدير العام (رب العمل!)"
+            ],
+            "a": "مُربح (قابل للربح!)",
+            "why": "الصوت يقول «rentabel» — معناها «مُربح (قابل للربح!)». ركّز!"
           }
         ]
       },
@@ -424,6 +849,96 @@
             "speakText": "die Finanzen.",
             "a": "die Finanzen",
             "why": "اكتب ما تسمعه حرفياً: «die Finanzen» تعني «المالية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gruendung",
+            "speakText": "die Gründung.",
+            "a": "die Gründung",
+            "why": "اكتب ما تسمعه حرفياً: «die Gründung» تعني «التأسيس (الإنشاء!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geschaeftsfuehrer",
+            "speakText": "der Geschäftsführer.",
+            "a": "der Geschäftsführer",
+            "why": "اكتب ما تسمعه حرفياً: «der Geschäftsführer» تعني «المدير العام (رب العمل!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-vorstand",
+            "speakText": "der Vorstand.",
+            "a": "der Vorstand",
+            "why": "اكتب ما تسمعه حرفياً: «der Vorstand» تعني «مجلس الإدارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-aktie",
+            "speakText": "die Aktie.",
+            "a": "die Aktie",
+            "why": "اكتب ما تسمعه حرفياً: «die Aktie» تعني «السهم (المالي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-aktienmarkt",
+            "speakText": "der Aktienmarkt.",
+            "a": "der Aktienmarkt",
+            "why": "اكتب ما تسمعه حرفياً: «der Aktienmarkt» تعني «سوق الأسهم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-boerse",
+            "speakText": "die Börse.",
+            "a": "die Börse",
+            "why": "اكتب ما تسمعه حرفياً: «die Börse» تعني «البورصة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-investition",
+            "speakText": "die Investition.",
+            "a": "die Investition",
+            "why": "اكتب ما تسمعه حرفياً: «die Investition» تعني «الاستثمار (الاستثمارية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-buchhaltung",
+            "speakText": "die Buchhaltung.",
+            "a": "die Buchhaltung",
+            "why": "اكتب ما تسمعه حرفياً: «die Buchhaltung» تعني «المحاسبة (الدفاتر!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-umsatz",
+            "speakText": "der Umsatz.",
+            "a": "der Umsatz",
+            "why": "اكتب ما تسمعه حرفياً: «der Umsatz» تعني «رقم الأعمال (المبيعات!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-eigenkapital",
+            "speakText": "das Eigenkapital.",
+            "a": "das Eigenkapital",
+            "why": "اكتب ما تسمعه حرفياً: «das Eigenkapital» تعني «رأس المال (الذاتي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-investor",
+            "speakText": "der Investor.",
+            "a": "der Investor",
+            "why": "اكتب ما تسمعه حرفياً: «der Investor» تعني «المستثمر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-geschaeftsjahr",
+            "speakText": "das Geschäftsjahr.",
+            "a": "das Geschäftsjahr",
+            "why": "اكتب ما تسمعه حرفياً: «das Geschäftsjahr» تعني «السنة المالية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kundenservice",
+            "speakText": "der Kundenservice.",
+            "a": "der Kundenservice",
+            "why": "اكتب ما تسمعه حرفياً: «der Kundenservice» تعني «خدمة الزبائن». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-investieren",
+            "speakText": "investieren.",
+            "a": "investieren",
+            "why": "اكتب ما تسمعه حرفياً: «investieren» تعني «يستثمر (يضع المال!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-rentabel",
+            "speakText": "rentabel.",
+            "a": "rentabel",
+            "why": "اكتب ما تسمعه حرفياً: «rentabel» تعني «مُربح (قابل للربح!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -462,6 +977,81 @@
           {
             "q": "«يتقاعد.»؟",
             "a": "Er geht in den Ruhestand."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التأسيس!)",
+            "a": "Gründung",
+            "why": "die Gründung التأسيس (الإنشاء!) (die! مؤنثة (die! -ung!) وجمعها die Gründungen (علامة -n!).) — Die Gründung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المدير العام!)",
+            "a": "Geschäftsführer",
+            "why": "der Geschäftsführer المدير العام (رب العمل!) (der! مذكّر (der!) وجمعه die Geschäftsführer (علامة «-» = مطابق!).) — Der Geschäftsführer ist da."
+          },
+          {
+            "q": "Der ___ ist da. (مجلس الإدارة!)",
+            "a": "Vorstand",
+            "why": "der Vorstand مجلس الإدارة (der! مذكّر (der!) وجمعه die Vorstände (umlaut + e!).) — Der Vorstand ist da."
+          },
+          {
+            "q": "Die ___ ist wichtig. (السهم!)",
+            "a": "Aktie",
+            "why": "die Aktie السهم (المالي!) (die! مؤنثة (die!) وجمعها die Aktien (علامة -n!).) — Die Aktie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سوق الأسهم!)",
+            "a": "Aktienmarkt",
+            "why": "der Aktienmarkt سوق الأسهم (der! مذكّر (der!) وجمعه die Aktienmärkte (umlaut + e!).) — Der Aktienmarkt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (البورصة!)",
+            "a": "Börse",
+            "why": "die Börse البورصة (die! مؤنثة (die!) وجمعها die Börsen (علامة -n!).) — Die Börse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاستثمار!)",
+            "a": "Investition",
+            "why": "die Investition الاستثمار (الاستثمارية!) (die! مؤنثة (die!) وجمعها die Investitionen (علامة -n!).) — Die Investition ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المحاسبة!)",
+            "a": "Buchhaltung",
+            "why": "die Buchhaltung المحاسبة (الدفاتر!) (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Buchhaltung.) — Die Buchhaltung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hoch. (رقم الأعمال!)",
+            "a": "Umsatz",
+            "why": "der Umsatz رقم الأعمال (المبيعات!) (der! مذكّر (der!) وجمعه die Umsätze (umlaut + e!).) — Der Umsatz ist hoch."
+          },
+          {
+            "q": "Das ___ ist wichtig. (رأس المال!)",
+            "a": "Eigenkapital",
+            "why": "das Eigenkapital رأس المال (الذاتي!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Eigenkapital.) — Das Eigenkapital ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المستثمر!)",
+            "a": "Investor",
+            "why": "der Investor المستثمر (der! مذكّر (der!) وجمعه die Investoren (علامة -en! — n-Deklination!).) — Der Investor ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (السنة المالية!)",
+            "a": "Geschäftsjahr",
+            "why": "das Geschäftsjahr السنة المالية (das! محايد (das!) وجمعه die Geschäftsjahre (علامة -e!).) — Das Geschäftsjahr ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (خدمة الزبائن!)",
+            "a": "Kundenservice",
+            "why": "der Kundenservice خدمة الزبائن (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Kundenservice.) — Der Kundenservice ist gut."
+          },
+          {
+            "q": "Das Land ___. (يستثمر!)",
+            "a": "investiert",
+            "why": "investieren يستثمر (يضع المال!) (فعل (investieren) — بلا جمع.) — Das Land investiert."
+          },
+          {
+            "q": "Das Geschäft ist ___. (مُربح!)",
+            "a": "rentabel",
+            "why": "rentabel مُربح (قابل للربح!) (صفة (rentabel) — بلا جمع.) — Das Geschäft ist rentabel."
           }
         ]
       },
@@ -490,6 +1080,81 @@
           {
             "q": "«التوظيف»؟",
             "a": "die Anstellung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التأسيس!)",
+            "a": "Gründung",
+            "why": "die Gründung التأسيس (الإنشاء!) (die! مؤنثة (die! -ung!) وجمعها die Gründungen (علامة -n!).) — Die Gründung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المدير العام!)",
+            "a": "Geschäftsführer",
+            "why": "der Geschäftsführer المدير العام (رب العمل!) (der! مذكّر (der!) وجمعه die Geschäftsführer (علامة «-» = مطابق!).) — Der Geschäftsführer ist da."
+          },
+          {
+            "q": "Der ___ ist da. (مجلس الإدارة!)",
+            "a": "Vorstand",
+            "why": "der Vorstand مجلس الإدارة (der! مذكّر (der!) وجمعه die Vorstände (umlaut + e!).) — Der Vorstand ist da."
+          },
+          {
+            "q": "Die ___ ist wichtig. (السهم!)",
+            "a": "Aktie",
+            "why": "die Aktie السهم (المالي!) (die! مؤنثة (die!) وجمعها die Aktien (علامة -n!).) — Die Aktie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سوق الأسهم!)",
+            "a": "Aktienmarkt",
+            "why": "der Aktienmarkt سوق الأسهم (der! مذكّر (der!) وجمعه die Aktienmärkte (umlaut + e!).) — Der Aktienmarkt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (البورصة!)",
+            "a": "Börse",
+            "why": "die Börse البورصة (die! مؤنثة (die!) وجمعها die Börsen (علامة -n!).) — Die Börse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاستثمار!)",
+            "a": "Investition",
+            "why": "die Investition الاستثمار (الاستثمارية!) (die! مؤنثة (die!) وجمعها die Investitionen (علامة -n!).) — Die Investition ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المحاسبة!)",
+            "a": "Buchhaltung",
+            "why": "die Buchhaltung المحاسبة (الدفاتر!) (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Buchhaltung.) — Die Buchhaltung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hoch. (رقم الأعمال!)",
+            "a": "Umsatz",
+            "why": "der Umsatz رقم الأعمال (المبيعات!) (der! مذكّر (der!) وجمعه die Umsätze (umlaut + e!).) — Der Umsatz ist hoch."
+          },
+          {
+            "q": "Das ___ ist wichtig. (رأس المال!)",
+            "a": "Eigenkapital",
+            "why": "das Eigenkapital رأس المال (الذاتي!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Eigenkapital.) — Das Eigenkapital ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المستثمر!)",
+            "a": "Investor",
+            "why": "der Investor المستثمر (der! مذكّر (der!) وجمعه die Investoren (علامة -en! — n-Deklination!).) — Der Investor ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (السنة المالية!)",
+            "a": "Geschäftsjahr",
+            "why": "das Geschäftsjahr السنة المالية (das! محايد (das!) وجمعه die Geschäftsjahre (علامة -e!).) — Das Geschäftsjahr ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (خدمة الزبائن!)",
+            "a": "Kundenservice",
+            "why": "der Kundenservice خدمة الزبائن (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Kundenservice.) — Der Kundenservice ist gut."
+          },
+          {
+            "q": "Das Land ___. (يستثمر!)",
+            "a": "investiert",
+            "why": "investieren يستثمر (يضع المال!) (فعل (investieren) — بلا جمع.) — Das Land investiert."
+          },
+          {
+            "q": "Das Geschäft ist ___. (مُربح!)",
+            "a": "rentabel",
+            "why": "rentabel مُربح (قابل للربح!) (صفة (rentabel) — بلا جمع.) — Das Geschäft ist rentabel."
           }
         ]
       },
@@ -518,6 +1183,81 @@
           {
             "q": "«التوظيف»؟",
             "a": "die Anstellung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التأسيس!)",
+            "a": "Gründung",
+            "why": "die Gründung التأسيس (الإنشاء!) (die! مؤنثة (die! -ung!) وجمعها die Gründungen (علامة -n!).) — Die Gründung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المدير العام!)",
+            "a": "Geschäftsführer",
+            "why": "der Geschäftsführer المدير العام (رب العمل!) (der! مذكّر (der!) وجمعه die Geschäftsführer (علامة «-» = مطابق!).) — Der Geschäftsführer ist da."
+          },
+          {
+            "q": "Der ___ ist da. (مجلس الإدارة!)",
+            "a": "Vorstand",
+            "why": "der Vorstand مجلس الإدارة (der! مذكّر (der!) وجمعه die Vorstände (umlaut + e!).) — Der Vorstand ist da."
+          },
+          {
+            "q": "Die ___ ist wichtig. (السهم!)",
+            "a": "Aktie",
+            "why": "die Aktie السهم (المالي!) (die! مؤنثة (die!) وجمعها die Aktien (علامة -n!).) — Die Aktie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سوق الأسهم!)",
+            "a": "Aktienmarkt",
+            "why": "der Aktienmarkt سوق الأسهم (der! مذكّر (der!) وجمعه die Aktienmärkte (umlaut + e!).) — Der Aktienmarkt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (البورصة!)",
+            "a": "Börse",
+            "why": "die Börse البورصة (die! مؤنثة (die!) وجمعها die Börsen (علامة -n!).) — Die Börse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الاستثمار!)",
+            "a": "Investition",
+            "why": "die Investition الاستثمار (الاستثمارية!) (die! مؤنثة (die!) وجمعها die Investitionen (علامة -n!).) — Die Investition ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المحاسبة!)",
+            "a": "Buchhaltung",
+            "why": "die Buchhaltung المحاسبة (الدفاتر!) (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Buchhaltung.) — Die Buchhaltung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist hoch. (رقم الأعمال!)",
+            "a": "Umsatz",
+            "why": "der Umsatz رقم الأعمال (المبيعات!) (der! مذكّر (der!) وجمعه die Umsätze (umlaut + e!).) — Der Umsatz ist hoch."
+          },
+          {
+            "q": "Das ___ ist wichtig. (رأس المال!)",
+            "a": "Eigenkapital",
+            "why": "das Eigenkapital رأس المال (الذاتي!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Eigenkapital.) — Das Eigenkapital ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المستثمر!)",
+            "a": "Investor",
+            "why": "der Investor المستثمر (der! مذكّر (der!) وجمعه die Investoren (علامة -en! — n-Deklination!).) — Der Investor ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (السنة المالية!)",
+            "a": "Geschäftsjahr",
+            "why": "das Geschäftsjahr السنة المالية (das! محايد (das!) وجمعه die Geschäftsjahre (علامة -e!).) — Das Geschäftsjahr ist wichtig."
+          },
+          {
+            "q": "Der ___ ist gut. (خدمة الزبائن!)",
+            "a": "Kundenservice",
+            "why": "der Kundenservice خدمة الزبائن (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Kundenservice.) — Der Kundenservice ist gut."
+          },
+          {
+            "q": "Das Land ___. (يستثمر!)",
+            "a": "investiert",
+            "why": "investieren يستثمر (يضع المال!) (فعل (investieren) — بلا جمع.) — Das Land investiert."
+          },
+          {
+            "q": "Das Geschäft ist ___. (مُربح!)",
+            "a": "rentabel",
+            "why": "rentabel مُربح (قابل للربح!) (صفة (rentabel) — بلا جمع.) — Das Geschäft ist rentabel."
           }
         ]
       }
@@ -525,13 +1265,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Der Arbeitgeber bezahlt und wir finden die Anstellung. Dann gehen wir in den Ruhestand und das ist gut. Der Tag ist gut und wir sind zusammen.",
-      "ar": "مسار العمل: صاحب العمل يدفع ونجد الوظيفة ثم نتقاعد!"
+      "de": "Der Arbeitgeber bezahlt und wir finden die Anstellung. Dann gehen wir in den Ruhestand und das ist gut. Der Tag ist gut und wir sind zusammen. Die Gründung ist wichtig. Der Geschäftsführer ist da. Der Vorstand ist da. Die Aktie ist wichtig. Der Aktienmarkt ist wichtig. Die Börse ist wichtig. Die Investition ist wichtig. Die Buchhaltung ist wichtig. Der Umsatz ist hoch. Das Eigenkapital ist wichtig. Der Investor ist wichtig. Das Geschäftsjahr ist wichtig. Der Kundenservice ist gut. Das Land investiert. Das Geschäft ist rentabel.",
+      "ar": "مسار العمل: صاحب العمل يدفع ونجد الوظيفة ثم نتقاعد! التأسيس مهم. المدير العام موجود. مجلس الإدارة موجود. السهم مهم. سوق الأسهم مهم. البورصة مهمة. الاستثمار مهم. المحاسبة مهمة. رقم الأعمال مرتفع. رأس المال مهم. المستثمر مهم. السنة المالية مهمة. خدمة الزبائن جيدة. البلد يستثمر. الصفقة مربحة."
     },
     "srsBundleWordIds": [
       "arbeitgeber",
       "anstellung",
-      "ruhestand"
+      "ruhestand",
+      "gruendung",
+      "geschaeftsfuehrer",
+      "vorstand",
+      "aktie",
+      "aktienmarkt",
+      "boerse",
+      "investition",
+      "buchhaltung",
+      "umsatz",
+      "eigenkapital",
+      "investor",
+      "geschaeftsjahr",
+      "kundenservice",
+      "investieren",
+      "rentabel"
     ],
     "warningCards": [
       {
@@ -595,7 +1350,22 @@
   "audioManifestRefs": [
     "word-arbeitgeber",
     "word-anstellung",
-    "word-ruhestand"
+    "word-ruhestand",
+    "word-gruendung",
+    "word-geschaeftsfuehrer",
+    "word-vorstand",
+    "word-aktie",
+    "word-aktienmarkt",
+    "word-boerse",
+    "word-investition",
+    "word-buchhaltung",
+    "word-umsatz",
+    "word-eigenkapital",
+    "word-investor",
+    "word-geschaeftsjahr",
+    "word-kundenservice",
+    "word-investieren",
+    "word-rentabel"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -603,7 +1373,22 @@
     "goetheWordListOverlap": [
       "arbeitgeber",
       "anstellung",
-      "ruhestand"
+      "ruhestand",
+      "gruendung",
+      "geschaeftsfuehrer",
+      "vorstand",
+      "aktie",
+      "aktienmarkt",
+      "boerse",
+      "investition",
+      "buchhaltung",
+      "umsatz",
+      "eigenkapital",
+      "investor",
+      "geschaeftsjahr",
+      "kundenservice",
+      "investieren",
+      "rentabel"
     ]
   }
 }
