@@ -52,7 +52,10 @@
     "wordIds": [
       "aktivitaet",
       "erschoepfung",
-      "gesundheitswesen"
+      "gesundheitswesen",
+      "schutzmaske",
+      "maske",
+      "impfen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -72,7 +75,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Aktivität, Erschöpfung, Gesundheitswesen: Wir leben gesund und kennen das System!",
+        "de": "Aktivität, Erschöpfung, Gesundheitswesen: Wir leben gesund und kennen das System! Heute haben wir drei neue Wörter: Schutzmaske, Maske und impfen. Die Schutzmaske ist wichtig. Die Maske ist neu. Die Impfung ist gut.",
         "ar": "اليوم الأخير من B2! (النشاط! الإرهاق! النظام الصحي!)"
       },
       "situation": {
@@ -80,7 +83,7 @@
         "ar": "نشاط! إرهاق! نظام صحي! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الست كلها في التدريب!",
         "die Aktivität (die! -tät!) · die Erschöpfung (die! -ung!) · das Gesundheitswesen (das! مركّب!)",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Erschöpfung haben! das Gesundheitswesen ist wichtig!"
@@ -150,6 +153,23 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Belastung = «الإجهاد (العبء!)» · die Genesung = «التعافي» · das Nahrungsmittel = «الغذاء (المادة الغذائية!)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "كمامة الحماية",
+                "de": "die Schutzmaske"
+              },
+              {
+                "ar": "القناع (الكمامة!)",
+                "de": "die Maske"
+              },
+              {
+                "ar": "يُلقّح (يُحصّن!)",
+                "de": "impfen"
+              }
+            ],
+            "why": "die Schutzmaske كمامة الحماية · die Maske القناع (الكمامة!) · impfen يُلقّح (يُحصّن!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -200,6 +220,21 @@
             "q": "Das ___ ist stark.",
             "a": "Immunsystem",
             "why": "الكلمة الناقصة «Immunsystem» تعني «الجهاز المناعي» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig. (كمامة الحماية!)",
+            "a": "Schutzmaske",
+            "why": "die Schutzmaske كمامة الحماية (die! مؤنثة (die!) وجمعها die Schutzmasken (علامة -n!).) — Die Schutzmaske ist wichtig."
+          },
+          {
+            "q": "Die ___ ist neu. (القناع!)",
+            "a": "Maske",
+            "why": "die Maske القناع (الكمامة!) (die! مؤنثة (die!) وجمعها die Masken (علامة -n!).) — Die Maske ist neu."
+          },
+          {
+            "q": "Der Arzt ___. (يُلقّح!)",
+            "a": "impft",
+            "why": "impfen يُلقّح (يُحصّن!) (فعل (impfen) — بلا جمع.) — Der Arzt impft."
           }
         ]
       },
@@ -250,6 +285,21 @@
             "q": "~~Das symptom ist klar.~~",
             "a": "Das Symptom ist klar.",
             "why": "الخطأ في «symptom»! الصواب «Symptom» — راجع القاعدة (العَرَض (المرض!))."
+          },
+          {
+            "q": "~~der Schutzmaske ist wichtig~~",
+            "a": "Die Schutzmaske ist wichtig",
+            "why": "الألمانية: die Schutzmaske (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Maske ist neu~~",
+            "a": "Die Maske ist neu",
+            "why": "الألمانية: die Maske (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Arzt impfen~~",
+            "a": "Der Arzt impft",
+            "why": "الفعل مع der Arzt (he/she/it) يأخذ -t! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +345,11 @@
             "q": "كوّن جملة فيها «die Pflege» («الرعاية») ثم تحدّث بها.",
             "a": "Die Pflege ist wichtig.",
             "why": "استعمل «die Pflege» («الرعاية») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Schutzmaske · die Maske · impfen)",
+            "a": "Heute haben wir drei neue Wörter: Schutzmaske, Maske und impfen. Die Schutzmaske ist wichtig. Die Maske ist neu. Die Impfung ist gut.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -388,6 +443,42 @@
             ],
             "a": "Danke für alles.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-schutzmaske",
+            "speakText": "die Schutzmaske.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "كمامة الحماية",
+              "القناع (الكمامة!)",
+              "يُلقّح (يُحصّن!)"
+            ],
+            "a": "كمامة الحماية",
+            "why": "الصوت يقول «die Schutzmaske» — معناها «كمامة الحماية». ركّز!"
+          },
+          {
+            "audioId": "word-maske",
+            "speakText": "die Maske.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "القناع (الكمامة!)",
+              "كمامة الحماية",
+              "يُلقّح (يُحصّن!)"
+            ],
+            "a": "القناع (الكمامة!)",
+            "why": "الصوت يقول «die Maske» — معناها «القناع (الكمامة!)». ركّز!"
+          },
+          {
+            "audioId": "word-impfen",
+            "speakText": "impfen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يُلقّح (يُحصّن!)",
+              "كمامة الحماية",
+              "القناع (الكمامة!)"
+            ],
+            "a": "يُلقّح (يُحصّن!)",
+            "why": "الصوت يقول «impfen» — معناها «يُلقّح (يُحصّن!)». ركّز!"
           }
         ]
       },
@@ -421,6 +512,24 @@
             "speakText": "die Genesung.",
             "a": "die Genesung",
             "why": "اكتب ما تسمعه حرفياً: «die Genesung» تعني «التعافي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schutzmaske",
+            "speakText": "die Schutzmaske.",
+            "a": "die Schutzmaske",
+            "why": "اكتب ما تسمعه حرفياً: «die Schutzmaske» تعني «كمامة الحماية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-maske",
+            "speakText": "die Maske.",
+            "a": "die Maske",
+            "why": "اكتب ما تسمعه حرفياً: «die Maske» تعني «القناع (الكمامة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-impfen",
+            "speakText": "impfen.",
+            "a": "impfen",
+            "why": "اكتب ما تسمعه حرفياً: «impfen» تعني «يُلقّح (يُحصّن!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -459,6 +568,21 @@
           {
             "q": "«نظام الصحّة مهم.»؟",
             "a": "Das Gesundheitswesen ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (كمامة الحماية!)",
+            "a": "Schutzmaske",
+            "why": "die Schutzmaske كمامة الحماية (die! مؤنثة (die!) وجمعها die Schutzmasken (علامة -n!).) — Die Schutzmaske ist wichtig."
+          },
+          {
+            "q": "Die ___ ist neu. (القناع!)",
+            "a": "Maske",
+            "why": "die Maske القناع (الكمامة!) (die! مؤنثة (die!) وجمعها die Masken (علامة -n!).) — Die Maske ist neu."
+          },
+          {
+            "q": "Der Arzt ___. (يُلقّح!)",
+            "a": "impft",
+            "why": "impfen يُلقّح (يُحصّن!) (فعل (impfen) — بلا جمع.) — Der Arzt impft."
           }
         ]
       },
@@ -487,6 +611,21 @@
           {
             "q": "«الإرهاق (الإنهاك!)»؟",
             "a": "die Erschöpfung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (كمامة الحماية!)",
+            "a": "Schutzmaske",
+            "why": "die Schutzmaske كمامة الحماية (die! مؤنثة (die!) وجمعها die Schutzmasken (علامة -n!).) — Die Schutzmaske ist wichtig."
+          },
+          {
+            "q": "Die ___ ist neu. (القناع!)",
+            "a": "Maske",
+            "why": "die Maske القناع (الكمامة!) (die! مؤنثة (die!) وجمعها die Masken (علامة -n!).) — Die Maske ist neu."
+          },
+          {
+            "q": "Der Arzt ___. (يُلقّح!)",
+            "a": "impft",
+            "why": "impfen يُلقّح (يُحصّن!) (فعل (impfen) — بلا جمع.) — Der Arzt impft."
           }
         ]
       },
@@ -515,6 +654,21 @@
           {
             "q": "«الإرهاق (الإنهاك!)»؟",
             "a": "die Erschöpfung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (كمامة الحماية!)",
+            "a": "Schutzmaske",
+            "why": "die Schutzmaske كمامة الحماية (die! مؤنثة (die!) وجمعها die Schutzmasken (علامة -n!).) — Die Schutzmaske ist wichtig."
+          },
+          {
+            "q": "Die ___ ist neu. (القناع!)",
+            "a": "Maske",
+            "why": "die Maske القناع (الكمامة!) (die! مؤنثة (die!) وجمعها die Masken (علامة -n!).) — Die Maske ist neu."
+          },
+          {
+            "q": "Der Arzt ___. (يُلقّح!)",
+            "a": "impft",
+            "why": "impfen يُلقّح (يُحصّن!) (فعل (impfen) — بلا جمع.) — Der Arzt impft."
           }
         ]
       }
@@ -522,13 +676,16 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Aktivität ist wichtig und die Erschöpfung ist schlimm. Das Gesundheitswesen ist wichtig und es hilft. Der Tag ist gut und wir sind zusammen.",
-      "ar": "الختام: نعرف النشاط ونفهم الإرهاق ونثق بالنظام الصحي! الوحدة 6 تكتمل وB2 كاملاً يكتمل!"
+      "de": "Die Aktivität ist wichtig und die Erschöpfung ist schlimm. Das Gesundheitswesen ist wichtig und es hilft. Der Tag ist gut und wir sind zusammen. Die Schutzmaske ist wichtig. Die Maske ist neu. Der Arzt impft.",
+      "ar": "الختام: نعرف النشاط ونفهم الإرهاق ونثق بالنظام الصحي! الوحدة 6 تكتمل وB2 كاملاً يكتمل! كمامة الحماية مهمة. القناع جديد. الطبيب يُلقّح."
     },
     "srsBundleWordIds": [
       "aktivitaet",
       "erschoepfung",
-      "gesundheitswesen"
+      "gesundheitswesen",
+      "schutzmaske",
+      "maske",
+      "impfen"
     ],
     "warningCards": [
       {
@@ -592,7 +749,10 @@
   "audioManifestRefs": [
     "word-aktivitaet",
     "word-erschoepfung",
-    "word-gesundheitswesen"
+    "word-gesundheitswesen",
+    "word-schutzmaske",
+    "word-maske",
+    "word-impfen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -600,7 +760,10 @@
     "goetheWordListOverlap": [
       "aktivitaet",
       "erschoepfung",
-      "gesundheitswesen"
+      "gesundheitswesen",
+      "schutzmaske",
+      "maske",
+      "impfen"
     ]
   }
 }

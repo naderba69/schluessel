@@ -52,7 +52,22 @@
     "wordIds": [
       "belastung",
       "genesung",
-      "nahrungsmittel"
+      "nahrungsmittel",
+      "seele",
+      "depression",
+      "burnout",
+      "wohlbefinden",
+      "schlafstoerung",
+      "gemuet",
+      "psychotherapie",
+      "therapeut",
+      "psychologe",
+      "uebergewicht",
+      "fitness",
+      "blutdruck",
+      "psychisch",
+      "depressiv",
+      "einschlafen"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -72,7 +87,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Belastung, Genesung, Nahrungsmittel: Wir leben gesund und essen gut!",
+        "de": "Belastung, Genesung, Nahrungsmittel: Wir leben gesund und essen gut! Heute haben wir viele neue Wörter für die Seele: Seele, Depression und Burnout. Die Seele ist wichtig. Die Depression ist schwer. Das Burnout ist schwer.",
         "ar": "اليوم الخامس: توازن الصحّة! (الإجهاد! التعافي! الغذاء!)"
       },
       "situation": {
@@ -80,7 +95,7 @@
         "ar": "إجهاد! تعافٍ! غذاء! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "die Belastung (die! -ung!) · die Genesung (die! جمعية!) · das Nahrungsmittel (das! مركّب والجمع بلا تغيير!)",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Genesung brauchen! das Nahrungsmittel ist wichtig!"
@@ -150,6 +165,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Hygiene = «النظافة الصحية» · die Ansteckung = «العدوى» · das Immunsystem = «الجهاز المناعي»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "النفس (الروح!)",
+                "de": "die Seele"
+              },
+              {
+                "ar": "الاكتئاب",
+                "de": "die Depression"
+              },
+              {
+                "ar": "الإحتراق النفسي (الإنهاك!)",
+                "de": "das Burnout"
+              },
+              {
+                "ar": "الرفاهية (الراحة النفسية!)",
+                "de": "das Wohlbefinden"
+              },
+              {
+                "ar": "اضطراب النوم",
+                "de": "die Schlafstörung"
+              },
+              {
+                "ar": "المزاج (النفس!)",
+                "de": "das Gemüt"
+              }
+            ],
+            "why": "die Seele النفس (الروح!) · die Depression الاكتئاب · das Burnout الإحتراق النفسي (الإنهاك!) · das Wohlbefinden الرفاهية (الراحة النفسية!) · die Schlafstörung اضطراب النوم · das Gemüt المزاج (النفس!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "العلاج النفسي",
+                "de": "die Psychotherapie"
+              },
+              {
+                "ar": "المعالج (النفسي!)",
+                "de": "der Therapeut"
+              },
+              {
+                "ar": "عالم النفس",
+                "de": "der Psychologe"
+              },
+              {
+                "ar": "السمنة (الوزن الزائد!)",
+                "de": "das Übergewicht"
+              },
+              {
+                "ar": "اللياقة (البدنية!)",
+                "de": "die Fitness"
+              },
+              {
+                "ar": "ضغط الدم",
+                "de": "der Blutdruck"
+              }
+            ],
+            "why": "die Psychotherapie العلاج النفسي · der Therapeut المعالج (النفسي!) · der Psychologe عالم النفس · das Übergewicht السمنة (الوزن الزائد!) · die Fitness اللياقة (البدنية!) · der Blutdruck ضغط الدم (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "نفسي (متعلق بالنفس!)",
+                "de": "psychisch"
+              },
+              {
+                "ar": "مكتئب (حزين!)",
+                "de": "depressiv"
+              },
+              {
+                "ar": "يغط في النوم (ينام!)",
+                "de": "einschlafen"
+              }
+            ],
+            "why": "psychisch نفسي (متعلق بالنفس!) · depressiv مكتئب (حزين!) · einschlafen يغط في النوم (ينام!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -200,6 +290,81 @@
             "q": "Das ___ ist klar.",
             "a": "Symptom",
             "why": "الكلمة الناقصة «Symptom» تعني «العَرَض (المرض!)» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig. (النفس!)",
+            "a": "Seele",
+            "why": "die Seele النفس (الروح!) (die! مؤنثة (die!) وجمعها die Seelen (علامة -n!).) — Die Seele ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الاكتئاب!)",
+            "a": "Depression",
+            "why": "die Depression الاكتئاب (die! مؤنثة (die!) وجمعها die Depressionen (علامة -n!).) — Die Depression ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الإنهاك!)",
+            "a": "Burnout",
+            "why": "das Burnout الإحتراق النفسي (الإنهاك!) (das! محايد (das!) وجمعه die Burnouts (علامة -s!).) — Das Burnout ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الراحة النفسية!)",
+            "a": "Wohlbefinden",
+            "why": "das Wohlbefinden الرفاهية (الراحة النفسية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Wohlbefinden.) — Das Wohlbefinden ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (اضطراب النوم!)",
+            "a": "Schlafstörung",
+            "why": "die Schlafstörung اضطراب النوم (die! مؤنثة (die! -ung!) وجمعها die Schlafstörungen (علامة -n!).) — Die Schlafstörung ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المزاج!)",
+            "a": "Gemüt",
+            "why": "das Gemüt المزاج (النفس!) (das! محايد (das!) وجمعه die Gemüter (علامة -er! — الـü أصلية في المفرد!).) — Das Gemüt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العلاج النفسي!)",
+            "a": "Psychotherapie",
+            "why": "die Psychotherapie العلاج النفسي (die! مؤنثة (die!) وجمعها die Psychotherapien (علامة -n!).) — Die Psychotherapie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المعالج!)",
+            "a": "Therapeut",
+            "why": "der Therapeut المعالج (النفسي!) (der! مذكّر (der!) وجمعه die Therapeuten (علامة -en! — n-Deklination!).) — Der Therapeut ist da."
+          },
+          {
+            "q": "Der ___ ist da. (عالم النفس!)",
+            "a": "Psychologe",
+            "why": "der Psychologe عالم النفس (der! مذكّر (der!) وجمعه die Psychologen (علامة -n! — n-Deklination!).) — Der Psychologe ist da."
+          },
+          {
+            "q": "Das ___ ist schwer. (السمنة!)",
+            "a": "Übergewicht",
+            "why": "das Übergewicht السمنة (الوزن الزائد!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Übergewicht.) — Das Übergewicht ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللياقة!)",
+            "a": "Fitness",
+            "why": "die Fitness اللياقة (البدنية!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Fitness.) — Die Fitness ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (ضغط الدم!)",
+            "a": "Blutdruck",
+            "why": "der Blutdruck ضغط الدم (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Blutdruck.) — Der Blutdruck ist wichtig."
+          },
+          {
+            "q": "Das Problem ist ___. (نفسي!)",
+            "a": "psychisch",
+            "why": "psychisch نفسي (متعلق بالنفس!) (صفة (psychisch) — بلا جمع.) — Das Problem ist psychisch."
+          },
+          {
+            "q": "Der Mann ist ___. (مكتئب!)",
+            "a": "depressiv",
+            "why": "depressiv مكتئب (حزين!) (صفة (depressiv) — بلا جمع.) — Der Mann ist depressiv."
+          },
+          {
+            "q": "Ich möchte ___. (أغط في النوم!)",
+            "a": "einschlafen",
+            "why": "einschlafen يغط في النوم (ينام!) (فعل منفصل (einschlafen!) — بلا جمع.) — Ich möchte einschlafen."
           }
         ]
       },
@@ -250,6 +415,81 @@
             "q": "~~Die pflege ist wichtig.~~",
             "a": "Die Pflege ist wichtig.",
             "why": "الخطأ في «pflege»! الصواب «Pflege» — راجع القاعدة (الرعاية)."
+          },
+          {
+            "q": "~~der Seele ist wichtig~~",
+            "a": "Die Seele ist wichtig",
+            "why": "الألمانية: die Seele (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Depression ist schwer~~",
+            "a": "Die Depression ist schwer",
+            "why": "الألمانية: die Depression (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Burnout ist schwer~~",
+            "a": "Das Burnout ist schwer",
+            "why": "الألمانية: das Burnout (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wohlbefinden ist wichtig~~",
+            "a": "Das Wohlbefinden ist wichtig",
+            "why": "الألمانية: das Wohlbefinden (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Schlafstörung ist schwer~~",
+            "a": "Die Schlafstörung ist schwer",
+            "why": "الألمانية: die Schlafstörung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gemüt ist wichtig~~",
+            "a": "Das Gemüt ist wichtig",
+            "why": "الألمانية: das Gemüt (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Psychotherapie ist wichtig~~",
+            "a": "Die Psychotherapie ist wichtig",
+            "why": "الألمانية: die Psychotherapie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Therapeut ist da~~",
+            "a": "Der Therapeut ist da",
+            "why": "الألمانية: der Therapeut (der! — n-Deklination!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Psychologe ist da~~",
+            "a": "Der Psychologe ist da",
+            "why": "الألمانية: der Psychologe (der! — n-Deklination!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Übergewicht ist schwer~~",
+            "a": "Das Übergewicht ist schwer",
+            "why": "الألمانية: das Übergewicht (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Fitness ist wichtig~~",
+            "a": "Die Fitness ist wichtig",
+            "why": "الألمانية: die Fitness (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Blutdruck ist wichtig~~",
+            "a": "Der Blutdruck ist wichtig",
+            "why": "الألمانية: der Blutdruck (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Das Problem psychisch ist~~",
+            "a": "Das Problem ist psychisch",
+            "why": "الصفة psychisch تأتي بعد ist مباشرة! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann depressiv ist~~",
+            "a": "Der Mann ist depressiv",
+            "why": "الصفة depressiv تأتي بعد ist مباشرة! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Ich möchte einschlafe~~",
+            "a": "Ich möchte einschlafen",
+            "why": "بعد möchte يأتي الفعل بال مصدر! «möchte einschlafen»! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +535,11 @@
             "q": "كوّن جملة فيها «die Diagnose» («التشخيص») ثم تحدّث بها.",
             "a": "Die Diagnose ist klar.",
             "why": "استعمل «die Diagnose» («التشخيص») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Seele · die Depression · das Burnout · das Wohlbefinden · die Schlafstörung · das Gemüt · die Psychotherapie · der Therapeut · der Psychologe · das Übergewicht · die Fitness · der Blutdruck · psychisch · depressiv · einschlafen)",
+            "a": "Heute haben wir viele neue Wörter für die Seele: Seele, Depression und Burnout. Die Seele ist wichtig. Die Depression ist schwer. Das Burnout ist schwer.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -388,6 +633,186 @@
             ],
             "a": "Gut! Erhol dich weiter.",
             "why": "«لينا» في الحوار: دعم"
+          },
+          {
+            "audioId": "word-seele",
+            "speakText": "die Seele.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النفس (الروح!)",
+              "الاكتئاب",
+              "الإحتراق النفسي (الإنهاك!)"
+            ],
+            "a": "النفس (الروح!)",
+            "why": "الصوت يقول «die Seele» — معناها «النفس (الروح!)». ركّز!"
+          },
+          {
+            "audioId": "word-depression",
+            "speakText": "die Depression.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الاكتئاب",
+              "النفس (الروح!)",
+              "الإحتراق النفسي (الإنهاك!)"
+            ],
+            "a": "الاكتئاب",
+            "why": "الصوت يقول «die Depression» — معناها «الاكتئاب». ركّز!"
+          },
+          {
+            "audioId": "word-burnout",
+            "speakText": "das Burnout.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الإحتراق النفسي (الإنهاك!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "الإحتراق النفسي (الإنهاك!)",
+            "why": "الصوت يقول «das Burnout» — معناها «الإحتراق النفسي (الإنهاك!)». ركّز!"
+          },
+          {
+            "audioId": "word-wohlbefinden",
+            "speakText": "das Wohlbefinden.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرفاهية (الراحة النفسية!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "الرفاهية (الراحة النفسية!)",
+            "why": "الصوت يقول «das Wohlbefinden» — معناها «الرفاهية (الراحة النفسية!)». ركّز!"
+          },
+          {
+            "audioId": "word-schlafstoerung",
+            "speakText": "die Schlafstörung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اضطراب النوم",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "اضطراب النوم",
+            "why": "الصوت يقول «die Schlafstörung» — معناها «اضطراب النوم». ركّز!"
+          },
+          {
+            "audioId": "word-gemuet",
+            "speakText": "das Gemüt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المزاج (النفس!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "المزاج (النفس!)",
+            "why": "الصوت يقول «das Gemüt» — معناها «المزاج (النفس!)». ركّز!"
+          },
+          {
+            "audioId": "word-psychotherapie",
+            "speakText": "die Psychotherapie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العلاج النفسي",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "العلاج النفسي",
+            "why": "الصوت يقول «die Psychotherapie» — معناها «العلاج النفسي». ركّز!"
+          },
+          {
+            "audioId": "word-therapeut",
+            "speakText": "der Therapeut.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المعالج (النفسي!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "المعالج (النفسي!)",
+            "why": "الصوت يقول «der Therapeut» — معناها «المعالج (النفسي!)». ركّز!"
+          },
+          {
+            "audioId": "word-psychologe",
+            "speakText": "der Psychologe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عالم النفس",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "عالم النفس",
+            "why": "الصوت يقول «der Psychologe» — معناها «عالم النفس». ركّز!"
+          },
+          {
+            "audioId": "word-uebergewicht",
+            "speakText": "das Übergewicht.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السمنة (الوزن الزائد!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "السمنة (الوزن الزائد!)",
+            "why": "الصوت يقول «das Übergewicht» — معناها «السمنة (الوزن الزائد!)». ركّز!"
+          },
+          {
+            "audioId": "word-fitness",
+            "speakText": "die Fitness.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "اللياقة (البدنية!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "اللياقة (البدنية!)",
+            "why": "الصوت يقول «die Fitness» — معناها «اللياقة (البدنية!)». ركّز!"
+          },
+          {
+            "audioId": "word-blutdruck",
+            "speakText": "der Blutdruck.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "ضغط الدم",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "ضغط الدم",
+            "why": "الصوت يقول «der Blutdruck» — معناها «ضغط الدم». ركّز!"
+          },
+          {
+            "audioId": "word-psychisch",
+            "speakText": "psychisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "نفسي (متعلق بالنفس!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "نفسي (متعلق بالنفس!)",
+            "why": "الصوت يقول «psychisch» — معناها «نفسي (متعلق بالنفس!)». ركّز!"
+          },
+          {
+            "audioId": "word-depressiv",
+            "speakText": "depressiv.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مكتئب (حزين!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "مكتئب (حزين!)",
+            "why": "الصوت يقول «depressiv» — معناها «مكتئب (حزين!)». ركّز!"
+          },
+          {
+            "audioId": "word-einschlafen",
+            "speakText": "einschlafen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "يغط في النوم (ينام!)",
+              "النفس (الروح!)",
+              "الاكتئاب"
+            ],
+            "a": "يغط في النوم (ينام!)",
+            "why": "الصوت يقول «einschlafen» — معناها «يغط في النوم (ينام!)». ركّز!"
           }
         ]
       },
@@ -421,6 +846,96 @@
             "speakText": "die Ansteckung.",
             "a": "die Ansteckung",
             "why": "اكتب ما تسمعه حرفياً: «die Ansteckung» تعني «العدوى». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-seele",
+            "speakText": "die Seele.",
+            "a": "die Seele",
+            "why": "اكتب ما تسمعه حرفياً: «die Seele» تعني «النفس (الروح!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-depression",
+            "speakText": "die Depression.",
+            "a": "die Depression",
+            "why": "اكتب ما تسمعه حرفياً: «die Depression» تعني «الاكتئاب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-burnout",
+            "speakText": "das Burnout.",
+            "a": "das Burnout",
+            "why": "اكتب ما تسمعه حرفياً: «das Burnout» تعني «الإحتراق النفسي (الإنهاك!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wohlbefinden",
+            "speakText": "das Wohlbefinden.",
+            "a": "das Wohlbefinden",
+            "why": "اكتب ما تسمعه حرفياً: «das Wohlbefinden» تعني «الرفاهية (الراحة النفسية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schlafstoerung",
+            "speakText": "die Schlafstörung.",
+            "a": "die Schlafstörung",
+            "why": "اكتب ما تسمعه حرفياً: «die Schlafstörung» تعني «اضطراب النوم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gemuet",
+            "speakText": "das Gemüt.",
+            "a": "das Gemüt",
+            "why": "اكتب ما تسمعه حرفياً: «das Gemüt» تعني «المزاج (النفس!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-psychotherapie",
+            "speakText": "die Psychotherapie.",
+            "a": "die Psychotherapie",
+            "why": "اكتب ما تسمعه حرفياً: «die Psychotherapie» تعني «العلاج النفسي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-therapeut",
+            "speakText": "der Therapeut.",
+            "a": "der Therapeut",
+            "why": "اكتب ما تسمعه حرفياً: «der Therapeut» تعني «المعالج (النفسي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-psychologe",
+            "speakText": "der Psychologe.",
+            "a": "der Psychologe",
+            "why": "اكتب ما تسمعه حرفياً: «der Psychologe» تعني «عالم النفس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-uebergewicht",
+            "speakText": "das Übergewicht.",
+            "a": "das Übergewicht",
+            "why": "اكتب ما تسمعه حرفياً: «das Übergewicht» تعني «السمنة (الوزن الزائد!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-fitness",
+            "speakText": "die Fitness.",
+            "a": "die Fitness",
+            "why": "اكتب ما تسمعه حرفياً: «die Fitness» تعني «اللياقة (البدنية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-blutdruck",
+            "speakText": "der Blutdruck.",
+            "a": "der Blutdruck",
+            "why": "اكتب ما تسمعه حرفياً: «der Blutdruck» تعني «ضغط الدم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-psychisch",
+            "speakText": "psychisch.",
+            "a": "psychisch",
+            "why": "اكتب ما تسمعه حرفياً: «psychisch» تعني «نفسي (متعلق بالنفس!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-depressiv",
+            "speakText": "depressiv.",
+            "a": "depressiv",
+            "why": "اكتب ما تسمعه حرفياً: «depressiv» تعني «مكتئب (حزين!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-einschlafen",
+            "speakText": "einschlafen.",
+            "a": "einschlafen",
+            "why": "اكتب ما تسمعه حرفياً: «einschlafen» تعني «يغط في النوم (ينام!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -459,6 +974,81 @@
           {
             "q": "«التعافي جيّد.»؟",
             "a": "Die Genesung ist gut."
+          },
+          {
+            "q": "Die ___ ist wichtig. (النفس!)",
+            "a": "Seele",
+            "why": "die Seele النفس (الروح!) (die! مؤنثة (die!) وجمعها die Seelen (علامة -n!).) — Die Seele ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الاكتئاب!)",
+            "a": "Depression",
+            "why": "die Depression الاكتئاب (die! مؤنثة (die!) وجمعها die Depressionen (علامة -n!).) — Die Depression ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الإنهاك!)",
+            "a": "Burnout",
+            "why": "das Burnout الإحتراق النفسي (الإنهاك!) (das! محايد (das!) وجمعه die Burnouts (علامة -s!).) — Das Burnout ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الراحة النفسية!)",
+            "a": "Wohlbefinden",
+            "why": "das Wohlbefinden الرفاهية (الراحة النفسية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Wohlbefinden.) — Das Wohlbefinden ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (اضطراب النوم!)",
+            "a": "Schlafstörung",
+            "why": "die Schlafstörung اضطراب النوم (die! مؤنثة (die! -ung!) وجمعها die Schlafstörungen (علامة -n!).) — Die Schlafstörung ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المزاج!)",
+            "a": "Gemüt",
+            "why": "das Gemüt المزاج (النفس!) (das! محايد (das!) وجمعه die Gemüter (علامة -er! — الـü أصلية في المفرد!).) — Das Gemüt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العلاج النفسي!)",
+            "a": "Psychotherapie",
+            "why": "die Psychotherapie العلاج النفسي (die! مؤنثة (die!) وجمعها die Psychotherapien (علامة -n!).) — Die Psychotherapie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المعالج!)",
+            "a": "Therapeut",
+            "why": "der Therapeut المعالج (النفسي!) (der! مذكّر (der!) وجمعه die Therapeuten (علامة -en! — n-Deklination!).) — Der Therapeut ist da."
+          },
+          {
+            "q": "Der ___ ist da. (عالم النفس!)",
+            "a": "Psychologe",
+            "why": "der Psychologe عالم النفس (der! مذكّر (der!) وجمعه die Psychologen (علامة -n! — n-Deklination!).) — Der Psychologe ist da."
+          },
+          {
+            "q": "Das ___ ist schwer. (السمنة!)",
+            "a": "Übergewicht",
+            "why": "das Übergewicht السمنة (الوزن الزائد!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Übergewicht.) — Das Übergewicht ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللياقة!)",
+            "a": "Fitness",
+            "why": "die Fitness اللياقة (البدنية!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Fitness.) — Die Fitness ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (ضغط الدم!)",
+            "a": "Blutdruck",
+            "why": "der Blutdruck ضغط الدم (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Blutdruck.) — Der Blutdruck ist wichtig."
+          },
+          {
+            "q": "Das Problem ist ___. (نفسي!)",
+            "a": "psychisch",
+            "why": "psychisch نفسي (متعلق بالنفس!) (صفة (psychisch) — بلا جمع.) — Das Problem ist psychisch."
+          },
+          {
+            "q": "Der Mann ist ___. (مكتئب!)",
+            "a": "depressiv",
+            "why": "depressiv مكتئب (حزين!) (صفة (depressiv) — بلا جمع.) — Der Mann ist depressiv."
+          },
+          {
+            "q": "Ich möchte ___. (أغط في النوم!)",
+            "a": "einschlafen",
+            "why": "einschlafen يغط في النوم (ينام!) (فعل منفصل (einschlafen!) — بلا جمع.) — Ich möchte einschlafen."
           }
         ]
       },
@@ -487,6 +1077,81 @@
           {
             "q": "«التعافي»؟",
             "a": "die Genesung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (النفس!)",
+            "a": "Seele",
+            "why": "die Seele النفس (الروح!) (die! مؤنثة (die!) وجمعها die Seelen (علامة -n!).) — Die Seele ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الاكتئاب!)",
+            "a": "Depression",
+            "why": "die Depression الاكتئاب (die! مؤنثة (die!) وجمعها die Depressionen (علامة -n!).) — Die Depression ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الإنهاك!)",
+            "a": "Burnout",
+            "why": "das Burnout الإحتراق النفسي (الإنهاك!) (das! محايد (das!) وجمعه die Burnouts (علامة -s!).) — Das Burnout ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الراحة النفسية!)",
+            "a": "Wohlbefinden",
+            "why": "das Wohlbefinden الرفاهية (الراحة النفسية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Wohlbefinden.) — Das Wohlbefinden ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (اضطراب النوم!)",
+            "a": "Schlafstörung",
+            "why": "die Schlafstörung اضطراب النوم (die! مؤنثة (die! -ung!) وجمعها die Schlafstörungen (علامة -n!).) — Die Schlafstörung ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المزاج!)",
+            "a": "Gemüt",
+            "why": "das Gemüt المزاج (النفس!) (das! محايد (das!) وجمعه die Gemüter (علامة -er! — الـü أصلية في المفرد!).) — Das Gemüt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العلاج النفسي!)",
+            "a": "Psychotherapie",
+            "why": "die Psychotherapie العلاج النفسي (die! مؤنثة (die!) وجمعها die Psychotherapien (علامة -n!).) — Die Psychotherapie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المعالج!)",
+            "a": "Therapeut",
+            "why": "der Therapeut المعالج (النفسي!) (der! مذكّر (der!) وجمعه die Therapeuten (علامة -en! — n-Deklination!).) — Der Therapeut ist da."
+          },
+          {
+            "q": "Der ___ ist da. (عالم النفس!)",
+            "a": "Psychologe",
+            "why": "der Psychologe عالم النفس (der! مذكّر (der!) وجمعه die Psychologen (علامة -n! — n-Deklination!).) — Der Psychologe ist da."
+          },
+          {
+            "q": "Das ___ ist schwer. (السمنة!)",
+            "a": "Übergewicht",
+            "why": "das Übergewicht السمنة (الوزن الزائد!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Übergewicht.) — Das Übergewicht ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللياقة!)",
+            "a": "Fitness",
+            "why": "die Fitness اللياقة (البدنية!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Fitness.) — Die Fitness ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (ضغط الدم!)",
+            "a": "Blutdruck",
+            "why": "der Blutdruck ضغط الدم (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Blutdruck.) — Der Blutdruck ist wichtig."
+          },
+          {
+            "q": "Das Problem ist ___. (نفسي!)",
+            "a": "psychisch",
+            "why": "psychisch نفسي (متعلق بالنفس!) (صفة (psychisch) — بلا جمع.) — Das Problem ist psychisch."
+          },
+          {
+            "q": "Der Mann ist ___. (مكتئب!)",
+            "a": "depressiv",
+            "why": "depressiv مكتئب (حزين!) (صفة (depressiv) — بلا جمع.) — Der Mann ist depressiv."
+          },
+          {
+            "q": "Ich möchte ___. (أغط في النوم!)",
+            "a": "einschlafen",
+            "why": "einschlafen يغط في النوم (ينام!) (فعل منفصل (einschlafen!) — بلا جمع.) — Ich möchte einschlafen."
           }
         ]
       },
@@ -515,6 +1180,81 @@
           {
             "q": "«التعافي»؟",
             "a": "die Genesung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (النفس!)",
+            "a": "Seele",
+            "why": "die Seele النفس (الروح!) (die! مؤنثة (die!) وجمعها die Seelen (علامة -n!).) — Die Seele ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الاكتئاب!)",
+            "a": "Depression",
+            "why": "die Depression الاكتئاب (die! مؤنثة (die!) وجمعها die Depressionen (علامة -n!).) — Die Depression ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الإنهاك!)",
+            "a": "Burnout",
+            "why": "das Burnout الإحتراق النفسي (الإنهاك!) (das! محايد (das!) وجمعه die Burnouts (علامة -s!).) — Das Burnout ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الراحة النفسية!)",
+            "a": "Wohlbefinden",
+            "why": "das Wohlbefinden الرفاهية (الراحة النفسية!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Wohlbefinden.) — Das Wohlbefinden ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (اضطراب النوم!)",
+            "a": "Schlafstörung",
+            "why": "die Schlafstörung اضطراب النوم (die! مؤنثة (die! -ung!) وجمعها die Schlafstörungen (علامة -n!).) — Die Schlafstörung ist schwer."
+          },
+          {
+            "q": "Das ___ ist wichtig. (المزاج!)",
+            "a": "Gemüt",
+            "why": "das Gemüt المزاج (النفس!) (das! محايد (das!) وجمعه die Gemüter (علامة -er! — الـü أصلية في المفرد!).) — Das Gemüt ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العلاج النفسي!)",
+            "a": "Psychotherapie",
+            "why": "die Psychotherapie العلاج النفسي (die! مؤنثة (die!) وجمعها die Psychotherapien (علامة -n!).) — Die Psychotherapie ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (المعالج!)",
+            "a": "Therapeut",
+            "why": "der Therapeut المعالج (النفسي!) (der! مذكّر (der!) وجمعه die Therapeuten (علامة -en! — n-Deklination!).) — Der Therapeut ist da."
+          },
+          {
+            "q": "Der ___ ist da. (عالم النفس!)",
+            "a": "Psychologe",
+            "why": "der Psychologe عالم النفس (der! مذكّر (der!) وجمعه die Psychologen (علامة -n! — n-Deklination!).) — Der Psychologe ist da."
+          },
+          {
+            "q": "Das ___ ist schwer. (السمنة!)",
+            "a": "Übergewicht",
+            "why": "das Übergewicht السمنة (الوزن الزائد!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Übergewicht.) — Das Übergewicht ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (اللياقة!)",
+            "a": "Fitness",
+            "why": "die Fitness اللياقة (البدنية!) (die! مؤنثة (die!) ويُستعمل عادةً بلا جمع: die Fitness.) — Die Fitness ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (ضغط الدم!)",
+            "a": "Blutdruck",
+            "why": "der Blutdruck ضغط الدم (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Blutdruck.) — Der Blutdruck ist wichtig."
+          },
+          {
+            "q": "Das Problem ist ___. (نفسي!)",
+            "a": "psychisch",
+            "why": "psychisch نفسي (متعلق بالنفس!) (صفة (psychisch) — بلا جمع.) — Das Problem ist psychisch."
+          },
+          {
+            "q": "Der Mann ist ___. (مكتئب!)",
+            "a": "depressiv",
+            "why": "depressiv مكتئب (حزين!) (صفة (depressiv) — بلا جمع.) — Der Mann ist depressiv."
+          },
+          {
+            "q": "Ich möchte ___. (أغط في النوم!)",
+            "a": "einschlafen",
+            "why": "einschlafen يغط في النوم (ينام!) (فعل منفصل (einschlafen!) — بلا جمع.) — Ich möchte einschlafen."
           }
         ]
       }
@@ -522,13 +1262,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Belastung ist schlimm und die Genesung ist gut. Das Nahrungsmittel ist wichtig und wir essen gut. Der Tag ist gut und wir sind zusammen.",
-      "ar": "توازن الصحّة: نفهم الإجهاد وننتظر التعافي ونختار الغذاء الجيّد!"
+      "de": "Die Belastung ist schlimm und die Genesung ist gut. Das Nahrungsmittel ist wichtig und wir essen gut. Der Tag ist gut und wir sind zusammen. Die Seele ist wichtig. Die Depression ist schwer. Das Burnout ist schwer. Das Wohlbefinden ist wichtig. Die Schlafstörung ist schwer. Das Gemüt ist wichtig. Die Psychotherapie ist wichtig. Der Therapeut ist da. Der Psychologe ist da. Das Übergewicht ist schwer. Die Fitness ist wichtig. Der Blutdruck ist wichtig. Das Problem ist psychisch. Der Mann ist depressiv. Ich möchte einschlafen.",
+      "ar": "توازن الصحّة: نفهم الإجهاد وننتظر التعافي ونختار الغذاء الجيّد! النفس مهمة. الاكتئاب صعب. الإنهاك صعب. الراحة النفسية مهمة. اضطراب النوم صعب. المزاج مهم. العلاج النفسي مهم. المعالج موجود. عالم النفس موجود. السمنة صعبة. اللياقة مهمة. ضغط الدم مهم. المشكلة نفسية. الرجل مكتئب. أريد أن أغط في النوم."
     },
     "srsBundleWordIds": [
       "belastung",
       "genesung",
-      "nahrungsmittel"
+      "nahrungsmittel",
+      "seele",
+      "depression",
+      "burnout",
+      "wohlbefinden",
+      "schlafstoerung",
+      "gemuet",
+      "psychotherapie",
+      "therapeut",
+      "psychologe",
+      "uebergewicht",
+      "fitness",
+      "blutdruck",
+      "psychisch",
+      "depressiv",
+      "einschlafen"
     ],
     "warningCards": [
       {
@@ -592,7 +1347,22 @@
   "audioManifestRefs": [
     "word-belastung",
     "word-genesung",
-    "word-nahrungsmittel"
+    "word-nahrungsmittel",
+    "word-seele",
+    "word-depression",
+    "word-burnout",
+    "word-wohlbefinden",
+    "word-schlafstoerung",
+    "word-gemuet",
+    "word-psychotherapie",
+    "word-therapeut",
+    "word-psychologe",
+    "word-uebergewicht",
+    "word-fitness",
+    "word-blutdruck",
+    "word-psychisch",
+    "word-depressiv",
+    "word-einschlafen"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -600,7 +1370,22 @@
     "goetheWordListOverlap": [
       "belastung",
       "genesung",
-      "nahrungsmittel"
+      "nahrungsmittel",
+      "seele",
+      "depression",
+      "burnout",
+      "wohlbefinden",
+      "schlafstoerung",
+      "gemuet",
+      "psychotherapie",
+      "therapeut",
+      "psychologe",
+      "uebergewicht",
+      "fitness",
+      "blutdruck",
+      "psychisch",
+      "depressiv",
+      "einschlafen"
     ]
   }
 }

@@ -5777,3 +5777,13 @@
 - **للقارئ:** خمس وحدات B2 الآن 18/6! (390 كلمة توسعة). **بقيت u6 «Gesundheit und Körper» +78 → B2 738** — تقترب الميزانية من الهدف ~1100!
 - **التالي:** الدفعة 569 = b2-u6 «Gesundheit und Körper» +78 → B2 738 · لا مستوى بعد B2 (D494).
 - **البوابة:** الدفعة 568 موثقة · validate 4474/0/0 · vitest ✅ · phrases 7434 · rotation 3458/3458 · goethe-b1 **581** · reviewed 277 · موجّه 7.160.
+
+## D615 (2026-12-01): تحديث (ب) — الدفعة 569: توسعة المحتوى B2 · b2-u6 «Gesundheit und Körper» (3/يوم → 18/6 = +78!)
+- **الدفعة:** 569 · **الموجّه:** 7.161
+- **القرار:** **التوسعة B2 مستمرة** (D610–D614)! b2-u6 «الصحة والجسد» 3→18/6 = +78 كلمة مؤلفة بkollocation (goetheList: []) — 71 اسماً + 5 صفات + فعلان forms (impfen + einschlafen منفصل «ist eingeschlafen»!). gen-b2-enrich6 (RUN ONCE!). **الوحدة B2 الأخيرة — الوحدات الستّ كلها الآن 18/6!**
+- **النطاق:** b2-u6 (+78: d1–d5 +15/يوم · d6 +3) — Befund/Injektion/Infusion/Dosierung/Nebenwirkung/Einweisung/Arzneimittel/Krankschreibung/Gesundheitszeugnis/Reha/Rehabilitation/Heilpraktiker/Kur (d1) · Röntgen/Blutbild/Blutprobe/Krankheitsverlauf/Epidemie/Pandemie/Seuche/Virus/Bakterium/Entzündung/Blutung/Krebs/Tumor/Diabetes (d2) · Mineralstoff/Ballaststoff/Eiweiß/Protein/Kohlenhydrat/Kalorie/Verdauung/Stoffwechsel/Allergie/Unverträglichkeit/Anämie/Schilddrüse/Drüse/Gallenblase (d3) · Atmung/Lunge/Niere/Leber/Darm/Wirbelsäule/Gelenk/Sehne/Verband/Bandage/Narkose/Intensivstation/Beatmung/Notarzt/Sanitäter (d4) · Seele/Depression/Burnout/Wohlbefinden/Schlafstörung/Gemüt/Psychotherapie/Therapeut/Psychologe/Übergewicht/Fitness/Blutdruck (d5) · Schutzmaske/Maske (d6). صدفة رسمية: goethe-b1 **581 → 580** (--apply ملف!).
+- **التنفيذ:** موجتا تصادم (142 مرشحاً → 50 مصطداماً!) · فخ slug: Ü الكبير لا يُحوَّل → ueberweisung تسلّل (تحويل بنكي A1!) → استُبدل بـ Gesundheitskarte · إصلاحات: quiz-dup ×3 أزواج (Reha/Rehabilitation · Epidemie/Seuche · Eiweiß/Protein — قواعد textually distinct!) · «Psyche» من نص SPEAK تسرب للهدف → «für die Seele» · 24 قرار نطق artifact (reviewed **301**).
+- **الميزانية (D584):** كلمات **3512 → 3590** (B2 660→**738**!) · B2 −440 → **−362**.
+- **للقارئ:** **كل وحدات B2 الستّ مكتملة التوسعة!** (468 كلمة توسعة في 6 دفعات). B2 = 738 مقابل هدف ~1100 — **يحتاج المالك قراراً**: يُقبل 738 أم دفعات إضافية (مثلاً 18→24/وحدة = +36 أخرى)؟
+- **التالي:** قرار المالك حول ميزانية B2 المتبقية (−362) · أو العودة لـgoethe-b1 (580 متبقية!) · لا مستوى بعد B2 (D494).
+- **البوابة:** الدفعة 569 موثقة · validate 4552/0/0 · vitest ✅ · phrases 7518 · rotation 3536/3536 · goethe-b1 **580** · reviewed 301 · موجّه 7.161.

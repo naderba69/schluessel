@@ -52,7 +52,22 @@
     "wordIds": [
       "hygiene",
       "ansteckung",
-      "immunsystem"
+      "immunsystem",
+      "atmung",
+      "lunge",
+      "niere",
+      "leber",
+      "darm",
+      "wirbelsaeule",
+      "gelenk",
+      "sehne",
+      "verband",
+      "bandage",
+      "narkose",
+      "intensivstation",
+      "beatmung",
+      "notarzt",
+      "sanitaeter"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -72,7 +87,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Hygiene, Ansteckung, Immunsystem: Wir schützen die Gesundheit!",
+        "de": "Hygiene, Ansteckung, Immunsystem: Wir schützen die Gesundheit! Heute haben wir viele neue Wörter zum Körper: Lunge, Niere und Gelenk. Die Lunge ist wichtig. Die Niere ist stark. Das Gelenk ist frei.",
         "ar": "اليوم الرابع: الوقاية والحماية! (النظافة! العدوى! المناعة!)"
       },
       "situation": {
@@ -80,7 +95,7 @@
         "ar": "نظافة! عدوى! مناعة! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "die Hygiene (die! -ie!) · die Ansteckung (die! -ung!) · das Immunsystem (das! مركّب!)",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: das Immunsystem haben! die Hygiene ist wichtig!"
@@ -150,6 +165,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Operation = «العملية الجراحية» · die Heilung = «الشفاء» · das Symptom = «العَرَض (المرض!)»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التنفس",
+                "de": "die Atmung"
+              },
+              {
+                "ar": "الرئة",
+                "de": "die Lunge"
+              },
+              {
+                "ar": "الكلية",
+                "de": "die Niere"
+              },
+              {
+                "ar": "الكبد",
+                "de": "die Leber"
+              },
+              {
+                "ar": "الأمعاء",
+                "de": "der Darm"
+              },
+              {
+                "ar": "العمود الفقري",
+                "de": "die Wirbelsäule"
+              }
+            ],
+            "why": "die Atmung التنفس · die Lunge الرئة · die Niere الكلية · die Leber الكبد · der Darm الأمعاء · die Wirbelsäule العمود الفقري (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المفصل",
+                "de": "das Gelenk"
+              },
+              {
+                "ar": "الوتر",
+                "de": "die Sehne"
+              },
+              {
+                "ar": "الضمادة (الضماد!)",
+                "de": "der Verband"
+              },
+              {
+                "ar": "الضمادة (المرنة!)",
+                "de": "die Bandage"
+              },
+              {
+                "ar": "التخدير",
+                "de": "die Narkose"
+              },
+              {
+                "ar": "العناية المركزة",
+                "de": "die Intensivstation"
+              }
+            ],
+            "why": "das Gelenk المفصل · die Sehne الوتر · der Verband الضمادة (الضماد!) · die Bandage الضمادة (المرنة!) · die Narkose التخدير · die Intensivstation العناية المركزة (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "التنفس الصناعي",
+                "de": "die Beatmung"
+              },
+              {
+                "ar": "طبيب الطوارئ",
+                "de": "der Notarzt"
+              },
+              {
+                "ar": "المسعف",
+                "de": "der Sanitäter"
+              }
+            ],
+            "why": "die Beatmung التنفس الصناعي · der Notarzt طبيب الطوارئ · der Sanitäter المسعف (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -200,6 +290,81 @@
             "q": "Die ___ ist wichtig.",
             "a": "Pflege",
             "why": "الكلمة الناقصة «Pflege» تعني «الرعاية» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس!)",
+            "a": "Atmung",
+            "why": "die Atmung التنفس (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Atmung.) — Die Atmung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الرئة!)",
+            "a": "Lunge",
+            "why": "die Lunge الرئة (die! مؤنثة (die!) وجمعها die Lungen (علامة -n!).) — Die Lunge ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكلية!)",
+            "a": "Niere",
+            "why": "die Niere الكلية (die! مؤنثة (die!) وجمعها die Nieren (علامة -n!).) — Die Niere ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكبد!)",
+            "a": "Leber",
+            "why": "die Leber الكبد (die! مؤنثة (die!) وجمعها die Lebern (علامة -n!).) — Die Leber ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأمعاء!)",
+            "a": "Darm",
+            "why": "der Darm الأمعاء (der! مذكّر (der!) وجمعه die Därme (umlaut + e!).) — Der Darm ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العمود الفقري!)",
+            "a": "Wirbelsäule",
+            "why": "die Wirbelsäule العمود الفقري (die! مؤنثة (die!) وجمعها die Wirbelsäulen (علامة -n!).) — Die Wirbelsäule ist wichtig."
+          },
+          {
+            "q": "Das ___ ist frei. (المفصل!)",
+            "a": "Gelenk",
+            "why": "das Gelenk المفصل (das! محايد (das!) وجمعه die Gelenke (علامة -e!).) — Das Gelenk ist frei."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوتر!)",
+            "a": "Sehne",
+            "why": "die Sehne الوتر (die! مؤنثة (die!) وجمعها die Sehnen (علامة -n!).) — Die Sehne ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الضمادة!)",
+            "a": "Verband",
+            "why": "der Verband الضمادة (الضماد!) (der! مذكّر (der!) وجمعه die Verbände (umlaut + e!).) — Der Verband ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الضمادة!)",
+            "a": "Bandage",
+            "why": "die Bandage الضمادة (المرنة!) (die! مؤنثة (die!) وجمعها die Bandagen (علامة -n!).) — Die Bandage ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخدير!)",
+            "a": "Narkose",
+            "why": "die Narkose التخدير (die! مؤنثة (die!) وجمعها die Narkosen (علامة -n!).) — Die Narkose ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العناية المركزة!)",
+            "a": "Intensivstation",
+            "why": "die Intensivstation العناية المركزة (die! مؤنثة (die!) وجمعها die Intensivstationen (علامة -n!).) — Die Intensivstation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس الصناعي!)",
+            "a": "Beatmung",
+            "why": "die Beatmung التنفس الصناعي (die! مؤنثة (die! -ung!) وجمعها die Beatmungen (علامة -n!).) — Die Beatmung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (طبيب الطوارئ!)",
+            "a": "Notarzt",
+            "why": "der Notarzt طبيب الطوارئ (der! مذكّر (der!) وجمعه die Notärzte (umlaut + e!).) — Der Notarzt ist da."
+          },
+          {
+            "q": "Der ___ ist da. (المسعف!)",
+            "a": "Sanitäter",
+            "why": "der Sanitäter المسعف (der! مذكّر (der!) وجمعه die Sanitäter (علامة «-» = مطابق!).) — Der Sanitäter ist da."
           }
         ]
       },
@@ -250,6 +415,81 @@
             "q": "~~Die diagnose ist klar.~~",
             "a": "Die Diagnose ist klar.",
             "why": "الخطأ في «diagnose»! الصواب «Diagnose» — راجع القاعدة (التشخيص)."
+          },
+          {
+            "q": "~~der Atmung ist wichtig~~",
+            "a": "Die Atmung ist wichtig",
+            "why": "الألمانية: die Atmung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Lunge ist wichtig~~",
+            "a": "Die Lunge ist wichtig",
+            "why": "الألمانية: die Lunge (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Niere ist wichtig~~",
+            "a": "Die Niere ist wichtig",
+            "why": "الألمانية: die Niere (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Leber ist wichtig~~",
+            "a": "Die Leber ist wichtig",
+            "why": "الألمانية: die Leber (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Darm ist wichtig~~",
+            "a": "Der Darm ist wichtig",
+            "why": "الألمانية: der Darm (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Wirbelsäule ist wichtig~~",
+            "a": "Die Wirbelsäule ist wichtig",
+            "why": "الألمانية: die Wirbelsäule (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gelenk ist frei~~",
+            "a": "Das Gelenk ist frei",
+            "why": "الألمانية: das Gelenk (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Sehne ist wichtig~~",
+            "a": "Die Sehne ist wichtig",
+            "why": "الألمانية: die Sehne (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Verband ist wichtig~~",
+            "a": "Der Verband ist wichtig",
+            "why": "الألمانية: der Verband (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Bandage ist wichtig~~",
+            "a": "Die Bandage ist wichtig",
+            "why": "الألمانية: die Bandage (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Narkose ist wichtig~~",
+            "a": "Die Narkose ist wichtig",
+            "why": "الألمانية: die Narkose (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Intensivstation ist wichtig~~",
+            "a": "Die Intensivstation ist wichtig",
+            "why": "الألمانية: die Intensivstation (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Beatmung ist wichtig~~",
+            "a": "Die Beatmung ist wichtig",
+            "why": "الألمانية: die Beatmung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Notarzt ist da~~",
+            "a": "Der Notarzt ist da",
+            "why": "الألمانية: der Notarzt (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Sanitäter ist da~~",
+            "a": "Der Sanitäter ist da",
+            "why": "الألمانية: der Sanitäter (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +535,11 @@
             "q": "كوّن جملة فيها «die Spende» («التبرّع») ثم تحدّث بها.",
             "a": "Wir geben die Spende.",
             "why": "استعمل «die Spende» («التبرّع») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: die Atmung · die Lunge · die Niere · die Leber · der Darm · die Wirbelsäule · das Gelenk · die Sehne · der Verband · die Bandage · die Narkose · die Intensivstation · die Beatmung · der Notarzt · der Sanitäter)",
+            "a": "Heute haben wir viele neue Wörter zum Körper: Lunge, Niere und Gelenk. Die Lunge ist wichtig. Die Niere ist stark. Das Gelenk ist frei.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -388,6 +633,186 @@
             ],
             "a": "Danke für die guten Tipps.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-atmung",
+            "speakText": "die Atmung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التنفس",
+              "الرئة",
+              "الكلية"
+            ],
+            "a": "التنفس",
+            "why": "الصوت يقول «die Atmung» — معناها «التنفس». ركّز!"
+          },
+          {
+            "audioId": "word-lunge",
+            "speakText": "die Lunge.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الرئة",
+              "التنفس",
+              "الكلية"
+            ],
+            "a": "الرئة",
+            "why": "الصوت يقول «die Lunge» — معناها «الرئة». ركّز!"
+          },
+          {
+            "audioId": "word-niere",
+            "speakText": "die Niere.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكلية",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الكلية",
+            "why": "الصوت يقول «die Niere» — معناها «الكلية». ركّز!"
+          },
+          {
+            "audioId": "word-leber",
+            "speakText": "die Leber.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكبد",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الكبد",
+            "why": "الصوت يقول «die Leber» — معناها «الكبد». ركّز!"
+          },
+          {
+            "audioId": "word-darm",
+            "speakText": "der Darm.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأمعاء",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الأمعاء",
+            "why": "الصوت يقول «der Darm» — معناها «الأمعاء». ركّز!"
+          },
+          {
+            "audioId": "word-wirbelsaeule",
+            "speakText": "die Wirbelsäule.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العمود الفقري",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "العمود الفقري",
+            "why": "الصوت يقول «die Wirbelsäule» — معناها «العمود الفقري». ركّز!"
+          },
+          {
+            "audioId": "word-gelenk",
+            "speakText": "das Gelenk.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المفصل",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "المفصل",
+            "why": "الصوت يقول «das Gelenk» — معناها «المفصل». ركّز!"
+          },
+          {
+            "audioId": "word-sehne",
+            "speakText": "die Sehne.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الوتر",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الوتر",
+            "why": "الصوت يقول «die Sehne» — معناها «الوتر». ركّز!"
+          },
+          {
+            "audioId": "word-verband",
+            "speakText": "der Verband.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الضمادة (الضماد!)",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الضمادة (الضماد!)",
+            "why": "الصوت يقول «der Verband» — معناها «الضمادة (الضماد!)». ركّز!"
+          },
+          {
+            "audioId": "word-bandage",
+            "speakText": "die Bandage.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الضمادة (المرنة!)",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "الضمادة (المرنة!)",
+            "why": "الصوت يقول «die Bandage» — معناها «الضمادة (المرنة!)». ركّز!"
+          },
+          {
+            "audioId": "word-narkose",
+            "speakText": "die Narkose.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التخدير",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "التخدير",
+            "why": "الصوت يقول «die Narkose» — معناها «التخدير». ركّز!"
+          },
+          {
+            "audioId": "word-intensivstation",
+            "speakText": "die Intensivstation.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "العناية المركزة",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "العناية المركزة",
+            "why": "الصوت يقول «die Intensivstation» — معناها «العناية المركزة». ركّز!"
+          },
+          {
+            "audioId": "word-beatmung",
+            "speakText": "die Beatmung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "التنفس الصناعي",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "التنفس الصناعي",
+            "why": "الصوت يقول «die Beatmung» — معناها «التنفس الصناعي». ركّز!"
+          },
+          {
+            "audioId": "word-notarzt",
+            "speakText": "der Notarzt.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "طبيب الطوارئ",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "طبيب الطوارئ",
+            "why": "الصوت يقول «der Notarzt» — معناها «طبيب الطوارئ». ركّز!"
+          },
+          {
+            "audioId": "word-sanitaeter",
+            "speakText": "der Sanitäter.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المسعف",
+              "التنفس",
+              "الرئة"
+            ],
+            "a": "المسعف",
+            "why": "الصوت يقول «der Sanitäter» — معناها «المسعف». ركّز!"
           }
         ]
       },
@@ -421,6 +846,96 @@
             "speakText": "die Heilung.",
             "a": "die Heilung",
             "why": "اكتب ما تسمعه حرفياً: «die Heilung» تعني «الشفاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-atmung",
+            "speakText": "die Atmung.",
+            "a": "die Atmung",
+            "why": "اكتب ما تسمعه حرفياً: «die Atmung» تعني «التنفس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-lunge",
+            "speakText": "die Lunge.",
+            "a": "die Lunge",
+            "why": "اكتب ما تسمعه حرفياً: «die Lunge» تعني «الرئة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-niere",
+            "speakText": "die Niere.",
+            "a": "die Niere",
+            "why": "اكتب ما تسمعه حرفياً: «die Niere» تعني «الكلية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-leber",
+            "speakText": "die Leber.",
+            "a": "die Leber",
+            "why": "اكتب ما تسمعه حرفياً: «die Leber» تعني «الكبد». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-darm",
+            "speakText": "der Darm.",
+            "a": "der Darm",
+            "why": "اكتب ما تسمعه حرفياً: «der Darm» تعني «الأمعاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-wirbelsaeule",
+            "speakText": "die Wirbelsäule.",
+            "a": "die Wirbelsäule",
+            "why": "اكتب ما تسمعه حرفياً: «die Wirbelsäule» تعني «العمود الفقري». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gelenk",
+            "speakText": "das Gelenk.",
+            "a": "das Gelenk",
+            "why": "اكتب ما تسمعه حرفياً: «das Gelenk» تعني «المفصل». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sehne",
+            "speakText": "die Sehne.",
+            "a": "die Sehne",
+            "why": "اكتب ما تسمعه حرفياً: «die Sehne» تعني «الوتر». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verband",
+            "speakText": "der Verband.",
+            "a": "der Verband",
+            "why": "اكتب ما تسمعه حرفياً: «der Verband» تعني «الضمادة (الضماد!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bandage",
+            "speakText": "die Bandage.",
+            "a": "die Bandage",
+            "why": "اكتب ما تسمعه حرفياً: «die Bandage» تعني «الضمادة (المرنة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-narkose",
+            "speakText": "die Narkose.",
+            "a": "die Narkose",
+            "why": "اكتب ما تسمعه حرفياً: «die Narkose» تعني «التخدير». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-intensivstation",
+            "speakText": "die Intensivstation.",
+            "a": "die Intensivstation",
+            "why": "اكتب ما تسمعه حرفياً: «die Intensivstation» تعني «العناية المركزة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-beatmung",
+            "speakText": "die Beatmung.",
+            "a": "die Beatmung",
+            "why": "اكتب ما تسمعه حرفياً: «die Beatmung» تعني «التنفس الصناعي». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-notarzt",
+            "speakText": "der Notarzt.",
+            "a": "der Notarzt",
+            "why": "اكتب ما تسمعه حرفياً: «der Notarzt» تعني «طبيب الطوارئ». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-sanitaeter",
+            "speakText": "der Sanitäter.",
+            "a": "der Sanitäter",
+            "why": "اكتب ما تسمعه حرفياً: «der Sanitäter» تعني «المسعف». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -459,6 +974,81 @@
           {
             "q": "«الجهاز المناعي قويّ.»؟",
             "a": "Das Immunsystem ist stark."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس!)",
+            "a": "Atmung",
+            "why": "die Atmung التنفس (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Atmung.) — Die Atmung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الرئة!)",
+            "a": "Lunge",
+            "why": "die Lunge الرئة (die! مؤنثة (die!) وجمعها die Lungen (علامة -n!).) — Die Lunge ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكلية!)",
+            "a": "Niere",
+            "why": "die Niere الكلية (die! مؤنثة (die!) وجمعها die Nieren (علامة -n!).) — Die Niere ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكبد!)",
+            "a": "Leber",
+            "why": "die Leber الكبد (die! مؤنثة (die!) وجمعها die Lebern (علامة -n!).) — Die Leber ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأمعاء!)",
+            "a": "Darm",
+            "why": "der Darm الأمعاء (der! مذكّر (der!) وجمعه die Därme (umlaut + e!).) — Der Darm ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العمود الفقري!)",
+            "a": "Wirbelsäule",
+            "why": "die Wirbelsäule العمود الفقري (die! مؤنثة (die!) وجمعها die Wirbelsäulen (علامة -n!).) — Die Wirbelsäule ist wichtig."
+          },
+          {
+            "q": "Das ___ ist frei. (المفصل!)",
+            "a": "Gelenk",
+            "why": "das Gelenk المفصل (das! محايد (das!) وجمعه die Gelenke (علامة -e!).) — Das Gelenk ist frei."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوتر!)",
+            "a": "Sehne",
+            "why": "die Sehne الوتر (die! مؤنثة (die!) وجمعها die Sehnen (علامة -n!).) — Die Sehne ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الضمادة!)",
+            "a": "Verband",
+            "why": "der Verband الضمادة (الضماد!) (der! مذكّر (der!) وجمعه die Verbände (umlaut + e!).) — Der Verband ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الضمادة!)",
+            "a": "Bandage",
+            "why": "die Bandage الضمادة (المرنة!) (die! مؤنثة (die!) وجمعها die Bandagen (علامة -n!).) — Die Bandage ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخدير!)",
+            "a": "Narkose",
+            "why": "die Narkose التخدير (die! مؤنثة (die!) وجمعها die Narkosen (علامة -n!).) — Die Narkose ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العناية المركزة!)",
+            "a": "Intensivstation",
+            "why": "die Intensivstation العناية المركزة (die! مؤنثة (die!) وجمعها die Intensivstationen (علامة -n!).) — Die Intensivstation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس الصناعي!)",
+            "a": "Beatmung",
+            "why": "die Beatmung التنفس الصناعي (die! مؤنثة (die! -ung!) وجمعها die Beatmungen (علامة -n!).) — Die Beatmung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (طبيب الطوارئ!)",
+            "a": "Notarzt",
+            "why": "der Notarzt طبيب الطوارئ (der! مذكّر (der!) وجمعه die Notärzte (umlaut + e!).) — Der Notarzt ist da."
+          },
+          {
+            "q": "Der ___ ist da. (المسعف!)",
+            "a": "Sanitäter",
+            "why": "der Sanitäter المسعف (der! مذكّر (der!) وجمعه die Sanitäter (علامة «-» = مطابق!).) — Der Sanitäter ist da."
           }
         ]
       },
@@ -487,6 +1077,81 @@
           {
             "q": "«العدوى»؟",
             "a": "die Ansteckung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس!)",
+            "a": "Atmung",
+            "why": "die Atmung التنفس (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Atmung.) — Die Atmung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الرئة!)",
+            "a": "Lunge",
+            "why": "die Lunge الرئة (die! مؤنثة (die!) وجمعها die Lungen (علامة -n!).) — Die Lunge ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكلية!)",
+            "a": "Niere",
+            "why": "die Niere الكلية (die! مؤنثة (die!) وجمعها die Nieren (علامة -n!).) — Die Niere ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكبد!)",
+            "a": "Leber",
+            "why": "die Leber الكبد (die! مؤنثة (die!) وجمعها die Lebern (علامة -n!).) — Die Leber ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأمعاء!)",
+            "a": "Darm",
+            "why": "der Darm الأمعاء (der! مذكّر (der!) وجمعه die Därme (umlaut + e!).) — Der Darm ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العمود الفقري!)",
+            "a": "Wirbelsäule",
+            "why": "die Wirbelsäule العمود الفقري (die! مؤنثة (die!) وجمعها die Wirbelsäulen (علامة -n!).) — Die Wirbelsäule ist wichtig."
+          },
+          {
+            "q": "Das ___ ist frei. (المفصل!)",
+            "a": "Gelenk",
+            "why": "das Gelenk المفصل (das! محايد (das!) وجمعه die Gelenke (علامة -e!).) — Das Gelenk ist frei."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوتر!)",
+            "a": "Sehne",
+            "why": "die Sehne الوتر (die! مؤنثة (die!) وجمعها die Sehnen (علامة -n!).) — Die Sehne ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الضمادة!)",
+            "a": "Verband",
+            "why": "der Verband الضمادة (الضماد!) (der! مذكّر (der!) وجمعه die Verbände (umlaut + e!).) — Der Verband ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الضمادة!)",
+            "a": "Bandage",
+            "why": "die Bandage الضمادة (المرنة!) (die! مؤنثة (die!) وجمعها die Bandagen (علامة -n!).) — Die Bandage ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخدير!)",
+            "a": "Narkose",
+            "why": "die Narkose التخدير (die! مؤنثة (die!) وجمعها die Narkosen (علامة -n!).) — Die Narkose ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العناية المركزة!)",
+            "a": "Intensivstation",
+            "why": "die Intensivstation العناية المركزة (die! مؤنثة (die!) وجمعها die Intensivstationen (علامة -n!).) — Die Intensivstation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس الصناعي!)",
+            "a": "Beatmung",
+            "why": "die Beatmung التنفس الصناعي (die! مؤنثة (die! -ung!) وجمعها die Beatmungen (علامة -n!).) — Die Beatmung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (طبيب الطوارئ!)",
+            "a": "Notarzt",
+            "why": "der Notarzt طبيب الطوارئ (der! مذكّر (der!) وجمعه die Notärzte (umlaut + e!).) — Der Notarzt ist da."
+          },
+          {
+            "q": "Der ___ ist da. (المسعف!)",
+            "a": "Sanitäter",
+            "why": "der Sanitäter المسعف (der! مذكّر (der!) وجمعه die Sanitäter (علامة «-» = مطابق!).) — Der Sanitäter ist da."
           }
         ]
       },
@@ -515,6 +1180,81 @@
           {
             "q": "«العدوى»؟",
             "a": "die Ansteckung"
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس!)",
+            "a": "Atmung",
+            "why": "die Atmung التنفس (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Atmung.) — Die Atmung ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الرئة!)",
+            "a": "Lunge",
+            "why": "die Lunge الرئة (die! مؤنثة (die!) وجمعها die Lungen (علامة -n!).) — Die Lunge ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكلية!)",
+            "a": "Niere",
+            "why": "die Niere الكلية (die! مؤنثة (die!) وجمعها die Nieren (علامة -n!).) — Die Niere ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الكبد!)",
+            "a": "Leber",
+            "why": "die Leber الكبد (die! مؤنثة (die!) وجمعها die Lebern (علامة -n!).) — Die Leber ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأمعاء!)",
+            "a": "Darm",
+            "why": "der Darm الأمعاء (der! مذكّر (der!) وجمعه die Därme (umlaut + e!).) — Der Darm ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العمود الفقري!)",
+            "a": "Wirbelsäule",
+            "why": "die Wirbelsäule العمود الفقري (die! مؤنثة (die!) وجمعها die Wirbelsäulen (علامة -n!).) — Die Wirbelsäule ist wichtig."
+          },
+          {
+            "q": "Das ___ ist frei. (المفصل!)",
+            "a": "Gelenk",
+            "why": "das Gelenk المفصل (das! محايد (das!) وجمعه die Gelenke (علامة -e!).) — Das Gelenk ist frei."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الوتر!)",
+            "a": "Sehne",
+            "why": "die Sehne الوتر (die! مؤنثة (die!) وجمعها die Sehnen (علامة -n!).) — Die Sehne ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الضمادة!)",
+            "a": "Verband",
+            "why": "der Verband الضمادة (الضماد!) (der! مذكّر (der!) وجمعه die Verbände (umlaut + e!).) — Der Verband ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الضمادة!)",
+            "a": "Bandage",
+            "why": "die Bandage الضمادة (المرنة!) (die! مؤنثة (die!) وجمعها die Bandagen (علامة -n!).) — Die Bandage ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التخدير!)",
+            "a": "Narkose",
+            "why": "die Narkose التخدير (die! مؤنثة (die!) وجمعها die Narkosen (علامة -n!).) — Die Narkose ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (العناية المركزة!)",
+            "a": "Intensivstation",
+            "why": "die Intensivstation العناية المركزة (die! مؤنثة (die!) وجمعها die Intensivstationen (علامة -n!).) — Die Intensivstation ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (التنفس الصناعي!)",
+            "a": "Beatmung",
+            "why": "die Beatmung التنفس الصناعي (die! مؤنثة (die! -ung!) وجمعها die Beatmungen (علامة -n!).) — Die Beatmung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist da. (طبيب الطوارئ!)",
+            "a": "Notarzt",
+            "why": "der Notarzt طبيب الطوارئ (der! مذكّر (der!) وجمعه die Notärzte (umlaut + e!).) — Der Notarzt ist da."
+          },
+          {
+            "q": "Der ___ ist da. (المسعف!)",
+            "a": "Sanitäter",
+            "why": "der Sanitäter المسعف (der! مذكّر (der!) وجمعه die Sanitäter (علامة «-» = مطابق!).) — Der Sanitäter ist da."
           }
         ]
       }
@@ -522,13 +1262,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Hygiene ist wichtig und die Ansteckung ist schlimm. Das Immunsystem ist stark und wir haben ein gutes Immunsystem. Der Tag ist gut und wir sind zusammen.",
-      "ar": "الوقاية والحماية: نعرف النظافة ونتجنّب العدوى ونقوّي المناعة!"
+      "de": "Die Hygiene ist wichtig und die Ansteckung ist schlimm. Das Immunsystem ist stark und wir haben ein gutes Immunsystem. Der Tag ist gut und wir sind zusammen. Die Atmung ist wichtig. Die Lunge ist wichtig. Die Niere ist wichtig. Die Leber ist wichtig. Der Darm ist wichtig. Die Wirbelsäule ist wichtig. Das Gelenk ist frei. Die Sehne ist wichtig. Der Verband ist wichtig. Die Bandage ist wichtig. Die Narkose ist wichtig. Die Intensivstation ist wichtig. Die Beatmung ist wichtig. Der Notarzt ist da. Der Sanitäter ist da.",
+      "ar": "الوقاية والحماية: نعرف النظافة ونتجنّب العدوى ونقوّي المناعة! التنفس مهم. الرئة مهمة. الكلية مهمة. الكبد مهم. الأمعاء مهمة. العمود الفقري مهم. المفصل حر. الوتر مهم. الضمادة مهمة. الضمادة مهمة. التخدير مهم. العناية المركزة مهمة. التنفس الصناعي مهم. طبيب الطوارئ موجود. المسعف موجود."
     },
     "srsBundleWordIds": [
       "hygiene",
       "ansteckung",
-      "immunsystem"
+      "immunsystem",
+      "atmung",
+      "lunge",
+      "niere",
+      "leber",
+      "darm",
+      "wirbelsaeule",
+      "gelenk",
+      "sehne",
+      "verband",
+      "bandage",
+      "narkose",
+      "intensivstation",
+      "beatmung",
+      "notarzt",
+      "sanitaeter"
     ],
     "warningCards": [
       {
@@ -592,7 +1347,22 @@
   "audioManifestRefs": [
     "word-hygiene",
     "word-ansteckung",
-    "word-immunsystem"
+    "word-immunsystem",
+    "word-atmung",
+    "word-lunge",
+    "word-niere",
+    "word-leber",
+    "word-darm",
+    "word-wirbelsaeule",
+    "word-gelenk",
+    "word-sehne",
+    "word-verband",
+    "word-bandage",
+    "word-narkose",
+    "word-intensivstation",
+    "word-beatmung",
+    "word-notarzt",
+    "word-sanitaeter"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -600,7 +1370,22 @@
     "goetheWordListOverlap": [
       "hygiene",
       "ansteckung",
-      "immunsystem"
+      "immunsystem",
+      "atmung",
+      "lunge",
+      "niere",
+      "leber",
+      "darm",
+      "wirbelsaeule",
+      "gelenk",
+      "sehne",
+      "verband",
+      "bandage",
+      "narkose",
+      "intensivstation",
+      "beatmung",
+      "notarzt",
+      "sanitaeter"
     ]
   }
 }

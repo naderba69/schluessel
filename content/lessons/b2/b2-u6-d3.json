@@ -52,7 +52,22 @@
     "wordIds": [
       "operation",
       "heilung",
-      "symptom"
+      "symptom",
+      "mineralstoff",
+      "ballaststoff",
+      "eiweiss",
+      "protein",
+      "kohlenhydrat",
+      "kalorie",
+      "verdauung",
+      "stoffwechsel",
+      "allergie",
+      "unvertraeglichkeit",
+      "anaemie",
+      "schilddruese",
+      "druese",
+      "gallenblase",
+      "allergisch"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -70,7 +85,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Symptom, Operation, Heilung: Wir verstehen den Weg der Behandlung!",
+        "de": "Symptom, Operation, Heilung: Wir verstehen den Weg der Behandlung! Heute haben wir viele neue Wörter zur Ernährung: Eiweiß, Kalorie und Allergie. Das Eiweiß ist wichtig. Die Kalorie ist hoch. Die Allergie ist schwer.",
         "ar": "اليوم الثالث: مسار العلاج! (العَرَض! العملية! الشفاء!)"
       },
       "situation": {
@@ -78,7 +93,7 @@
         "ar": "عَرَض! عملية! شفاء! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "das Symptom (das! أجنسي!) · die Operation (die! -ion!) · die Heilung (die! -ung!)",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Heilung brauchen! das Symptom haben!"
@@ -148,6 +163,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Ernährung = «التغذية» · die Entspannung = «الاسترخاء» · die Pflege = «الرعاية»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "المعدن (الغذائي!)",
+                "de": "der Mineralstoff"
+              },
+              {
+                "ar": "الألياف (الغذائية!)",
+                "de": "der Ballaststoff"
+              },
+              {
+                "ar": "البروتين (البياض الغذائي!)",
+                "de": "das Eiweiß"
+              },
+              {
+                "ar": "البروتين (الجزيء!)",
+                "de": "das Protein"
+              },
+              {
+                "ar": "الكربوهيدرات",
+                "de": "das Kohlenhydrat"
+              },
+              {
+                "ar": "السعر الحراري",
+                "de": "die Kalorie"
+              }
+            ],
+            "why": "der Mineralstoff المعدن (الغذائي!) · der Ballaststoff الألياف (الغذائية!) · das Eiweiß البروتين (البياض الغذائي!) · das Protein البروتين (الجزيء!) · das Kohlenhydrat الكربوهيدرات · die Kalorie السعر الحراري (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الهضم",
+                "de": "die Verdauung"
+              },
+              {
+                "ar": "الأيض (الاستقلاب!)",
+                "de": "der Stoffwechsel"
+              },
+              {
+                "ar": "الحساسية",
+                "de": "die Allergie"
+              },
+              {
+                "ar": "عدم التحمل (الحساسية الغذائية!)",
+                "de": "die Unverträglichkeit"
+              },
+              {
+                "ar": "فقر الدم",
+                "de": "die Anämie"
+              },
+              {
+                "ar": "الدرقية (الغدة!)",
+                "de": "die Schilddrüse"
+              }
+            ],
+            "why": "die Verdauung الهضم · der Stoffwechsel الأيض (الاستقلاب!) · die Allergie الحساسية · die Unverträglichkeit عدم التحمل (الحساسية الغذائية!) · die Anämie فقر الدم · die Schilddrüse الدرقية (الغدة!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الغدة",
+                "de": "die Drüse"
+              },
+              {
+                "ar": "المرارة",
+                "de": "die Gallenblase"
+              },
+              {
+                "ar": "حسّاس (مصاب بالحساسية!)",
+                "de": "allergisch"
+              }
+            ],
+            "why": "die Drüse الغدة · die Gallenblase المرارة · allergisch حسّاس (مصاب بالحساسية!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -198,6 +288,81 @@
             "q": "Die ___ ist klar.",
             "a": "Diagnose",
             "why": "الكلمة الناقصة «Diagnose» تعني «التشخيص» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Der ___ ist wichtig. (المعدن!)",
+            "a": "Mineralstoff",
+            "why": "der Mineralstoff المعدن (الغذائي!) (der! مذكّر (der!) وجمعه die Mineralstoffe (علامة -e!).) — Der Mineralstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الألياف!)",
+            "a": "Ballaststoff",
+            "why": "der Ballaststoff الألياف (الغذائية!) (der! مذكّر (der!) وجمعه die Ballaststoffe (علامة -e!).) — Der Ballaststoff ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الجزيئي!)",
+            "a": "Eiweiß",
+            "why": "das Eiweiß البروتين (البياض الغذائي!) (das! محايد (das!) وجمعه die Eiweiße (علامة -e!).) — Das Eiweiß ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الجزيئي!)",
+            "a": "Protein",
+            "why": "das Protein البروتين (الجزيء!) (das! محايد (das!) وجمعه die Proteine (علامة -e!).) — Das Protein ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الكربوهيدرات!)",
+            "a": "Kohlenhydrat",
+            "why": "das Kohlenhydrat الكربوهيدرات (das! محايد (das!) وجمعه die Kohlenhydrate (علامة -e!).) — Das Kohlenhydrat ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hoch. (السعر الحراري!)",
+            "a": "Kalorie",
+            "why": "die Kalorie السعر الحراري (die! مؤنثة (die!) وجمعها die Kalorien (علامة -n!).) — Die Kalorie ist hoch."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الهضم!)",
+            "a": "Verdauung",
+            "why": "die Verdauung الهضم (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Verdauung.) — Die Verdauung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأيض!)",
+            "a": "Stoffwechsel",
+            "why": "der Stoffwechsel الأيض (الاستقلاب!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Stoffwechsel.) — Der Stoffwechsel ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الحساسية!)",
+            "a": "Allergie",
+            "why": "die Allergie الحساسية (die! مؤنثة (die!) وجمعها die Allergien (علامة -n!).) — Die Allergie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (عدم التحمل!)",
+            "a": "Unverträglichkeit",
+            "why": "die Unverträglichkeit عدم التحمل (الحساسية الغذائية!) (die! مؤنثة (die!) وجمعها die Unverträglichkeiten (علامة -n!).) — Die Unverträglichkeit ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (فقر الدم!)",
+            "a": "Anämie",
+            "why": "die Anämie فقر الدم (die! مؤنثة (die!) وجمعها die Anämien (علامة -n!).) — Die Anämie ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الدرقية!)",
+            "a": "Schilddrüse",
+            "why": "die Schilddrüse الدرقية (الغدة!) (die! مؤنثة (die!) وجمعها die Schilddrüsen (علامة -n!).) — Die Schilddrüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الغدة!)",
+            "a": "Drüse",
+            "why": "die Drüse الغدة (die! مؤنثة (die!) وجمعها die Drüsen (علامة -n!).) — Die Drüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المرارة!)",
+            "a": "Gallenblase",
+            "why": "die Gallenblase المرارة (die! مؤنثة (die!) وجمعها die Gallenblasen (علامة -n!).) — Die Gallenblase ist wichtig."
+          },
+          {
+            "q": "Der Mann ist ___. (حسّاس!)",
+            "a": "allergisch",
+            "why": "allergisch حسّاس (مصاب بالحساسية!) (صفة (allergisch) — بلا جمع.) — Der Mann ist allergisch."
           }
         ]
       },
@@ -248,6 +413,81 @@
             "q": "~~Wir geben die spende.~~",
             "a": "Wir geben die Spende.",
             "why": "الخطأ في «spende»! الصواب «Spende» — راجع القاعدة (التبرّع)."
+          },
+          {
+            "q": "~~der Mineralstoff ist wichtig~~",
+            "a": "Der Mineralstoff ist wichtig",
+            "why": "الألمانية: der Mineralstoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Ballaststoff ist wichtig~~",
+            "a": "Der Ballaststoff ist wichtig",
+            "why": "الألمانية: der Ballaststoff (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Eiweiß ist wichtig~~",
+            "a": "Das Eiweiß ist wichtig",
+            "why": "الألمانية: das Eiweiß (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Protein ist wichtig~~",
+            "a": "Das Protein ist wichtig",
+            "why": "الألمانية: das Protein (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kohlenhydrat ist wichtig~~",
+            "a": "Das Kohlenhydrat ist wichtig",
+            "why": "الألمانية: das Kohlenhydrat (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Kalorie ist hoch~~",
+            "a": "Die Kalorie ist hoch",
+            "why": "الألمانية: die Kalorie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Verdauung ist wichtig~~",
+            "a": "Die Verdauung ist wichtig",
+            "why": "الألمانية: die Verdauung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Stoffwechsel ist wichtig~~",
+            "a": "Der Stoffwechsel ist wichtig",
+            "why": "الألمانية: der Stoffwechsel (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Allergie ist schwer~~",
+            "a": "Die Allergie ist schwer",
+            "why": "الألمانية: die Allergie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Unverträglichkeit ist schwer~~",
+            "a": "Die Unverträglichkeit ist schwer",
+            "why": "الألمانية: die Unverträglichkeit (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Anämie ist schwer~~",
+            "a": "Die Anämie ist schwer",
+            "why": "الألمانية: die Anämie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Schilddrüse ist wichtig~~",
+            "a": "Die Schilddrüse ist wichtig",
+            "why": "الألمانية: die Schilddrüse (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Drüse ist wichtig~~",
+            "a": "Die Drüse ist wichtig",
+            "why": "الألمانية: die Drüse (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Gallenblase ist wichtig~~",
+            "a": "Die Gallenblase ist wichtig",
+            "why": "الألمانية: die Gallenblase (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Der Mann allergisch ist~~",
+            "a": "Der Mann ist allergisch",
+            "why": "الصفة allergisch تأتي بعد ist مباشرة! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -293,6 +533,11 @@
             "q": "كوّن جملة فيها «die Rückgabe» («الإرجاع») ثم تحدّث بها.",
             "a": "Die Rückgabe ist möglich.",
             "why": "استعمل «die Rückgabe» («الإرجاع») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: der Mineralstoff · der Ballaststoff · das Eiweiß · das Protein · das Kohlenhydrat · die Kalorie · die Verdauung · der Stoffwechsel · die Allergie · die Unverträglichkeit · die Anämie · die Schilddrüse · die Drüse · die Gallenblase · allergisch)",
+            "a": "Heute haben wir viele neue Wörter zur Ernährung: Eiweiß, Kalorie und Allergie. Das Eiweiß ist wichtig. Die Kalorie ist hoch. Die Allergie ist schwer.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -386,6 +631,186 @@
             ],
             "a": "Danke. Dann beginnen wir.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-mineralstoff",
+            "speakText": "der Mineralstoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)",
+              "البروتين (البياض الغذائي!)"
+            ],
+            "a": "المعدن (الغذائي!)",
+            "why": "الصوت يقول «der Mineralstoff» — معناها «المعدن (الغذائي!)». ركّز!"
+          },
+          {
+            "audioId": "word-ballaststoff",
+            "speakText": "der Ballaststoff.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الألياف (الغذائية!)",
+              "المعدن (الغذائي!)",
+              "البروتين (البياض الغذائي!)"
+            ],
+            "a": "الألياف (الغذائية!)",
+            "why": "الصوت يقول «der Ballaststoff» — معناها «الألياف (الغذائية!)». ركّز!"
+          },
+          {
+            "audioId": "word-eiweiss",
+            "speakText": "das Eiweiß.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البروتين (البياض الغذائي!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "البروتين (البياض الغذائي!)",
+            "why": "الصوت يقول «das Eiweiß» — معناها «البروتين (البياض الغذائي!)». ركّز!"
+          },
+          {
+            "audioId": "word-protein",
+            "speakText": "das Protein.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البروتين (الجزيء!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "البروتين (الجزيء!)",
+            "why": "الصوت يقول «das Protein» — معناها «البروتين (الجزيء!)». ركّز!"
+          },
+          {
+            "audioId": "word-kohlenhydrat",
+            "speakText": "das Kohlenhydrat.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الكربوهيدرات",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الكربوهيدرات",
+            "why": "الصوت يقول «das Kohlenhydrat» — معناها «الكربوهيدرات». ركّز!"
+          },
+          {
+            "audioId": "word-kalorie",
+            "speakText": "die Kalorie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السعر الحراري",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "السعر الحراري",
+            "why": "الصوت يقول «die Kalorie» — معناها «السعر الحراري». ركّز!"
+          },
+          {
+            "audioId": "word-verdauung",
+            "speakText": "die Verdauung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الهضم",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الهضم",
+            "why": "الصوت يقول «die Verdauung» — معناها «الهضم». ركّز!"
+          },
+          {
+            "audioId": "word-stoffwechsel",
+            "speakText": "der Stoffwechsel.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأيض (الاستقلاب!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الأيض (الاستقلاب!)",
+            "why": "الصوت يقول «der Stoffwechsel» — معناها «الأيض (الاستقلاب!)». ركّز!"
+          },
+          {
+            "audioId": "word-allergie",
+            "speakText": "die Allergie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الحساسية",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الحساسية",
+            "why": "الصوت يقول «die Allergie» — معناها «الحساسية». ركّز!"
+          },
+          {
+            "audioId": "word-unvertraeglichkeit",
+            "speakText": "die Unverträglichkeit.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عدم التحمل (الحساسية الغذائية!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "عدم التحمل (الحساسية الغذائية!)",
+            "why": "الصوت يقول «die Unverträglichkeit» — معناها «عدم التحمل (الحساسية الغذائية!)». ركّز!"
+          },
+          {
+            "audioId": "word-anaemie",
+            "speakText": "die Anämie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "فقر الدم",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "فقر الدم",
+            "why": "الصوت يقول «die Anämie» — معناها «فقر الدم». ركّز!"
+          },
+          {
+            "audioId": "word-schilddruese",
+            "speakText": "die Schilddrüse.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الدرقية (الغدة!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الدرقية (الغدة!)",
+            "why": "الصوت يقول «die Schilddrüse» — معناها «الدرقية (الغدة!)». ركّز!"
+          },
+          {
+            "audioId": "word-druese",
+            "speakText": "die Drüse.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الغدة",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "الغدة",
+            "why": "الصوت يقول «die Drüse» — معناها «الغدة». ركّز!"
+          },
+          {
+            "audioId": "word-gallenblase",
+            "speakText": "die Gallenblase.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "المرارة",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "المرارة",
+            "why": "الصوت يقول «die Gallenblase» — معناها «المرارة». ركّز!"
+          },
+          {
+            "audioId": "word-allergisch",
+            "speakText": "allergisch.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "حسّاس (مصاب بالحساسية!)",
+              "المعدن (الغذائي!)",
+              "الألياف (الغذائية!)"
+            ],
+            "a": "حسّاس (مصاب بالحساسية!)",
+            "why": "الصوت يقول «allergisch» — معناها «حسّاس (مصاب بالحساسية!)». ركّز!"
           }
         ]
       },
@@ -419,6 +844,96 @@
             "speakText": "die Entspannung.",
             "a": "die Entspannung",
             "why": "اكتب ما تسمعه حرفياً: «die Entspannung» تعني «الاسترخاء». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-mineralstoff",
+            "speakText": "der Mineralstoff.",
+            "a": "der Mineralstoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Mineralstoff» تعني «المعدن (الغذائي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-ballaststoff",
+            "speakText": "der Ballaststoff.",
+            "a": "der Ballaststoff",
+            "why": "اكتب ما تسمعه حرفياً: «der Ballaststoff» تعني «الألياف (الغذائية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-eiweiss",
+            "speakText": "das Eiweiß.",
+            "a": "das Eiweiß",
+            "why": "اكتب ما تسمعه حرفياً: «das Eiweiß» تعني «البروتين (البياض الغذائي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-protein",
+            "speakText": "das Protein.",
+            "a": "das Protein",
+            "why": "اكتب ما تسمعه حرفياً: «das Protein» تعني «البروتين (الجزيء!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kohlenhydrat",
+            "speakText": "das Kohlenhydrat.",
+            "a": "das Kohlenhydrat",
+            "why": "اكتب ما تسمعه حرفياً: «das Kohlenhydrat» تعني «الكربوهيدرات». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-kalorie",
+            "speakText": "die Kalorie.",
+            "a": "die Kalorie",
+            "why": "اكتب ما تسمعه حرفياً: «die Kalorie» تعني «السعر الحراري». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-verdauung",
+            "speakText": "die Verdauung.",
+            "a": "die Verdauung",
+            "why": "اكتب ما تسمعه حرفياً: «die Verdauung» تعني «الهضم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-stoffwechsel",
+            "speakText": "der Stoffwechsel.",
+            "a": "der Stoffwechsel",
+            "why": "اكتب ما تسمعه حرفياً: «der Stoffwechsel» تعني «الأيض (الاستقلاب!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-allergie",
+            "speakText": "die Allergie.",
+            "a": "die Allergie",
+            "why": "اكتب ما تسمعه حرفياً: «die Allergie» تعني «الحساسية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-unvertraeglichkeit",
+            "speakText": "die Unverträglichkeit.",
+            "a": "die Unverträglichkeit",
+            "why": "اكتب ما تسمعه حرفياً: «die Unverträglichkeit» تعني «عدم التحمل (الحساسية الغذائية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-anaemie",
+            "speakText": "die Anämie.",
+            "a": "die Anämie",
+            "why": "اكتب ما تسمعه حرفياً: «die Anämie» تعني «فقر الدم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schilddruese",
+            "speakText": "die Schilddrüse.",
+            "a": "die Schilddrüse",
+            "why": "اكتب ما تسمعه حرفياً: «die Schilddrüse» تعني «الدرقية (الغدة!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-druese",
+            "speakText": "die Drüse.",
+            "a": "die Drüse",
+            "why": "اكتب ما تسمعه حرفياً: «die Drüse» تعني «الغدة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-gallenblase",
+            "speakText": "die Gallenblase.",
+            "a": "die Gallenblase",
+            "why": "اكتب ما تسمعه حرفياً: «die Gallenblase» تعني «المرارة». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-allergisch",
+            "speakText": "allergisch.",
+            "a": "allergisch",
+            "why": "اكتب ما تسمعه حرفياً: «allergisch» تعني «حسّاس (مصاب بالحساسية!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -457,6 +972,81 @@
           {
             "q": "«العَرَض (المرض!)»؟",
             "a": "das Symptom"
+          },
+          {
+            "q": "Der ___ ist wichtig. (المعدن!)",
+            "a": "Mineralstoff",
+            "why": "der Mineralstoff المعدن (الغذائي!) (der! مذكّر (der!) وجمعه die Mineralstoffe (علامة -e!).) — Der Mineralstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الألياف!)",
+            "a": "Ballaststoff",
+            "why": "der Ballaststoff الألياف (الغذائية!) (der! مذكّر (der!) وجمعه die Ballaststoffe (علامة -e!).) — Der Ballaststoff ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الغذائي!)",
+            "a": "Eiweiß",
+            "why": "das Eiweiß البروتين (البياض الغذائي!) (das! محايد (das!) وجمعه die Eiweiße (علامة -e!).) — Das Eiweiß ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الجزيئي!)",
+            "a": "Protein",
+            "why": "das Protein البروتين (الجزيء!) (das! محايد (das!) وجمعه die Proteine (علامة -e!).) — Das Protein ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الكربوهيدرات!)",
+            "a": "Kohlenhydrat",
+            "why": "das Kohlenhydrat الكربوهيدرات (das! محايد (das!) وجمعه die Kohlenhydrate (علامة -e!).) — Das Kohlenhydrat ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hoch. (السعر الحراري!)",
+            "a": "Kalorie",
+            "why": "die Kalorie السعر الحراري (die! مؤنثة (die!) وجمعها die Kalorien (علامة -n!).) — Die Kalorie ist hoch."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الهضم!)",
+            "a": "Verdauung",
+            "why": "die Verdauung الهضم (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Verdauung.) — Die Verdauung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأيض!)",
+            "a": "Stoffwechsel",
+            "why": "der Stoffwechsel الأيض (الاستقلاب!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Stoffwechsel.) — Der Stoffwechsel ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الحساسية!)",
+            "a": "Allergie",
+            "why": "die Allergie الحساسية (die! مؤنثة (die!) وجمعها die Allergien (علامة -n!).) — Die Allergie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (عدم التحمل!)",
+            "a": "Unverträglichkeit",
+            "why": "die Unverträglichkeit عدم التحمل (الحساسية الغذائية!) (die! مؤنثة (die!) وجمعها die Unverträglichkeiten (علامة -n!).) — Die Unverträglichkeit ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (فقر الدم!)",
+            "a": "Anämie",
+            "why": "die Anämie فقر الدم (die! مؤنثة (die!) وجمعها die Anämien (علامة -n!).) — Die Anämie ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الدرقية!)",
+            "a": "Schilddrüse",
+            "why": "die Schilddrüse الدرقية (الغدة!) (die! مؤنثة (die!) وجمعها die Schilddrüsen (علامة -n!).) — Die Schilddrüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الغدة!)",
+            "a": "Drüse",
+            "why": "die Drüse الغدة (die! مؤنثة (die!) وجمعها die Drüsen (علامة -n!).) — Die Drüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المرارة!)",
+            "a": "Gallenblase",
+            "why": "die Gallenblase المرارة (die! مؤنثة (die!) وجمعها die Gallenblasen (علامة -n!).) — Die Gallenblase ist wichtig."
+          },
+          {
+            "q": "Der Mann ist ___. (حسّاس!)",
+            "a": "allergisch",
+            "why": "allergisch حسّاس (مصاب بالحساسية!) (صفة (allergisch) — بلا جمع.) — Der Mann ist allergisch."
           }
         ]
       },
@@ -485,6 +1075,81 @@
           {
             "q": "«الشفاء»؟",
             "a": "die Heilung"
+          },
+          {
+            "q": "Der ___ ist wichtig. (المعدن!)",
+            "a": "Mineralstoff",
+            "why": "der Mineralstoff المعدن (الغذائي!) (der! مذكّر (der!) وجمعه die Mineralstoffe (علامة -e!).) — Der Mineralstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الألياف!)",
+            "a": "Ballaststoff",
+            "why": "der Ballaststoff الألياف (الغذائية!) (der! مذكّر (der!) وجمعه die Ballaststoffe (علامة -e!).) — Der Ballaststoff ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الغذائي!)",
+            "a": "Eiweiß",
+            "why": "das Eiweiß البروتين (البياض الغذائي!) (das! محايد (das!) وجمعه die Eiweiße (علامة -e!).) — Das Eiweiß ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الجزيئي!)",
+            "a": "Protein",
+            "why": "das Protein البروتين (الجزيء!) (das! محايد (das!) وجمعه die Proteine (علامة -e!).) — Das Protein ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الكربوهيدرات!)",
+            "a": "Kohlenhydrat",
+            "why": "das Kohlenhydrat الكربوهيدرات (das! محايد (das!) وجمعه die Kohlenhydrate (علامة -e!).) — Das Kohlenhydrat ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hoch. (السعر الحراري!)",
+            "a": "Kalorie",
+            "why": "die Kalorie السعر الحراري (die! مؤنثة (die!) وجمعها die Kalorien (علامة -n!).) — Die Kalorie ist hoch."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الهضم!)",
+            "a": "Verdauung",
+            "why": "die Verdauung الهضم (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Verdauung.) — Die Verdauung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأيض!)",
+            "a": "Stoffwechsel",
+            "why": "der Stoffwechsel الأيض (الاستقلاب!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Stoffwechsel.) — Der Stoffwechsel ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الحساسية!)",
+            "a": "Allergie",
+            "why": "die Allergie الحساسية (die! مؤنثة (die!) وجمعها die Allergien (علامة -n!).) — Die Allergie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (عدم التحمل!)",
+            "a": "Unverträglichkeit",
+            "why": "die Unverträglichkeit عدم التحمل (الحساسية الغذائية!) (die! مؤنثة (die!) وجمعها die Unverträglichkeiten (علامة -n!).) — Die Unverträglichkeit ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (فقر الدم!)",
+            "a": "Anämie",
+            "why": "die Anämie فقر الدم (die! مؤنثة (die!) وجمعها die Anämien (علامة -n!).) — Die Anämie ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الدرقية!)",
+            "a": "Schilddrüse",
+            "why": "die Schilddrüse الدرقية (الغدة!) (die! مؤنثة (die!) وجمعها die Schilddrüsen (علامة -n!).) — Die Schilddrüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الغدة!)",
+            "a": "Drüse",
+            "why": "die Drüse الغدة (die! مؤنثة (die!) وجمعها die Drüsen (علامة -n!).) — Die Drüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المرارة!)",
+            "a": "Gallenblase",
+            "why": "die Gallenblase المرارة (die! مؤنثة (die!) وجمعها die Gallenblasen (علامة -n!).) — Die Gallenblase ist wichtig."
+          },
+          {
+            "q": "Der Mann ist ___. (حسّاس!)",
+            "a": "allergisch",
+            "why": "allergisch حسّاس (مصاب بالحساسية!) (صفة (allergisch) — بلا جمع.) — Der Mann ist allergisch."
           }
         ]
       },
@@ -513,6 +1178,81 @@
           {
             "q": "«الشفاء»؟",
             "a": "die Heilung"
+          },
+          {
+            "q": "Der ___ ist wichtig. (المعدن!)",
+            "a": "Mineralstoff",
+            "why": "der Mineralstoff المعدن (الغذائي!) (der! مذكّر (der!) وجمعه die Mineralstoffe (علامة -e!).) — Der Mineralstoff ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الألياف!)",
+            "a": "Ballaststoff",
+            "why": "der Ballaststoff الألياف (الغذائية!) (der! مذكّر (der!) وجمعه die Ballaststoffe (علامة -e!).) — Der Ballaststoff ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الغذائي!)",
+            "a": "Eiweiß",
+            "why": "das Eiweiß البروتين (البياض الغذائي!) (das! محايد (das!) وجمعه die Eiweiße (علامة -e!).) — Das Eiweiß ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (البروتين الجزيئي!)",
+            "a": "Protein",
+            "why": "das Protein البروتين (الجزيء!) (das! محايد (das!) وجمعه die Proteine (علامة -e!).) — Das Protein ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الكربوهيدرات!)",
+            "a": "Kohlenhydrat",
+            "why": "das Kohlenhydrat الكربوهيدرات (das! محايد (das!) وجمعه die Kohlenhydrate (علامة -e!).) — Das Kohlenhydrat ist wichtig."
+          },
+          {
+            "q": "Die ___ ist hoch. (السعر الحراري!)",
+            "a": "Kalorie",
+            "why": "die Kalorie السعر الحراري (die! مؤنثة (die!) وجمعها die Kalorien (علامة -n!).) — Die Kalorie ist hoch."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الهضم!)",
+            "a": "Verdauung",
+            "why": "die Verdauung الهضم (die! مؤنثة (die! -ung!) ويُستعمل عادةً بلا جمع: die Verdauung.) — Die Verdauung ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (الأيض!)",
+            "a": "Stoffwechsel",
+            "why": "der Stoffwechsel الأيض (الاستقلاب!) (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Stoffwechsel.) — Der Stoffwechsel ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الحساسية!)",
+            "a": "Allergie",
+            "why": "die Allergie الحساسية (die! مؤنثة (die!) وجمعها die Allergien (علامة -n!).) — Die Allergie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (عدم التحمل!)",
+            "a": "Unverträglichkeit",
+            "why": "die Unverträglichkeit عدم التحمل (الحساسية الغذائية!) (die! مؤنثة (die!) وجمعها die Unverträglichkeiten (علامة -n!).) — Die Unverträglichkeit ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (فقر الدم!)",
+            "a": "Anämie",
+            "why": "die Anämie فقر الدم (die! مؤنثة (die!) وجمعها die Anämien (علامة -n!).) — Die Anämie ist schwer."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الدرقية!)",
+            "a": "Schilddrüse",
+            "why": "die Schilddrüse الدرقية (الغدة!) (die! مؤنثة (die!) وجمعها die Schilddrüsen (علامة -n!).) — Die Schilddrüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (الغدة!)",
+            "a": "Drüse",
+            "why": "die Drüse الغدة (die! مؤنثة (die!) وجمعها die Drüsen (علامة -n!).) — Die Drüse ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (المرارة!)",
+            "a": "Gallenblase",
+            "why": "die Gallenblase المرارة (die! مؤنثة (die!) وجمعها die Gallenblasen (علامة -n!).) — Die Gallenblase ist wichtig."
+          },
+          {
+            "q": "Der Mann ist ___. (حسّاس!)",
+            "a": "allergisch",
+            "why": "allergisch حسّاس (مصاب بالحساسية!) (صفة (allergisch) — بلا جمع.) — Der Mann ist allergisch."
           }
         ]
       }
@@ -520,13 +1260,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Das Symptom ist klar und die Operation ist wichtig. Die Heilung ist gut und wir brauchen die Heilung. Der Tag ist gut und wir sind zusammen.",
-      "ar": "مسار العلاج: نعرف العَرَض ونفهم العملية وننتظر الشفاء!"
+      "de": "Das Symptom ist klar und die Operation ist wichtig. Die Heilung ist gut und wir brauchen die Heilung. Der Tag ist gut und wir sind zusammen. Der Mineralstoff ist wichtig. Der Ballaststoff ist wichtig. Das Eiweiß ist wichtig. Das Protein ist wichtig. Das Kohlenhydrat ist wichtig. Die Kalorie ist hoch. Die Verdauung ist wichtig. Der Stoffwechsel ist wichtig. Die Allergie ist schwer. Die Unverträglichkeit ist schwer. Die Anämie ist schwer. Die Schilddrüse ist wichtig. Die Drüse ist wichtig. Die Gallenblase ist wichtig. Der Mann ist allergisch.",
+      "ar": "مسار العلاج: نعرف العَرَض ونفهم العملية وننتظر الشفاء! المعدن مهم. الألياف مهمة. البروتين مهم. البروتين مهم. الكربوهيدرات مهمة. السعر الحراري مرتفع. الهضم مهم. الأيض مهم. الحساسية صعبة. عدم التحمل صعب. فقر الدم صعب. الدرقية مهمة. الغدة مهمة. المرارة مهمة. الرجل حسّاس."
     },
     "srsBundleWordIds": [
       "operation",
       "heilung",
-      "symptom"
+      "symptom",
+      "mineralstoff",
+      "ballaststoff",
+      "eiweiss",
+      "protein",
+      "kohlenhydrat",
+      "kalorie",
+      "verdauung",
+      "stoffwechsel",
+      "allergie",
+      "unvertraeglichkeit",
+      "anaemie",
+      "schilddruese",
+      "druese",
+      "gallenblase",
+      "allergisch"
     ],
     "warningCards": [
       {
@@ -590,7 +1345,22 @@
   "audioManifestRefs": [
     "word-operation",
     "word-heilung",
-    "word-symptom"
+    "word-symptom",
+    "word-mineralstoff",
+    "word-ballaststoff",
+    "word-eiweiss",
+    "word-protein",
+    "word-kohlenhydrat",
+    "word-kalorie",
+    "word-verdauung",
+    "word-stoffwechsel",
+    "word-allergie",
+    "word-unvertraeglichkeit",
+    "word-anaemie",
+    "word-schilddruese",
+    "word-druese",
+    "word-gallenblase",
+    "word-allergisch"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -598,7 +1368,22 @@
     "goetheWordListOverlap": [
       "operation",
       "heilung",
-      "symptom"
+      "symptom",
+      "mineralstoff",
+      "ballaststoff",
+      "eiweiss",
+      "protein",
+      "kohlenhydrat",
+      "kalorie",
+      "verdauung",
+      "stoffwechsel",
+      "allergie",
+      "unvertraeglichkeit",
+      "anaemie",
+      "schilddruese",
+      "druese",
+      "gallenblase",
+      "allergisch"
     ]
   }
 }

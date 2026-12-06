@@ -52,7 +52,22 @@
     "wordIds": [
       "ernaehrung",
       "entspannung",
-      "pflege"
+      "pflege",
+      "roentgen",
+      "blutbild",
+      "blutprobe",
+      "krankheitsverlauf",
+      "epidemie",
+      "pandemie",
+      "seuche",
+      "virus",
+      "bakterium",
+      "entzuendung",
+      "blutung",
+      "krebs",
+      "tumor",
+      "diabetes",
+      "schmerzhaft"
     ],
     "borrowedWords": [],
     "grammarArsenalIds": [
@@ -72,7 +87,7 @@
   "uebung": {
     "communicativeTask": {
       "goal": {
-        "de": "Ernährung, Entspannung, Pflege: Wir kümmern uns um die Gesundheit!",
+        "de": "Ernährung, Entspannung, Pflege: Wir kümmern uns um die Gesundheit! Heute haben wir viele neue Wörter zur Diagnose: Röntgen, Blutbild und Virus. Das Röntgen ist wichtig. Das Blutbild ist neu. Das Virus ist schwer.",
         "ar": "اليوم الثاني: عادات الصحّة! (التغذية! الاسترخاء! الرعاية!)"
       },
       "situation": {
@@ -80,7 +95,7 @@
         "ar": "تغذية! استرخاء! رعاية! — نتعلّم معًا!"
       },
       "successCriteria": [
-        "كلمات اليوم الثلاث كلها في التدريب!",
+        "كلمات اليوم الثمانية عشرة كلها في التدريب!",
         "الثلاث كلها جمعية (بلا جمع!) — Ernährung وEntspannung على -ung وPflege على -e!",
         "الكلام أولًا ثم التقييم!",
         "المفردات الثابتة: die Pflege bekommen! die Entspannung brauchen!"
@@ -150,6 +165,81 @@
               }
             ],
             "why": "صِل كل كلمة بمعناها الصحيح: die Behandlung = «العلاج» · die Vorsorge = «الوقاية» · die Diagnose = «التشخيص»"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الأشعة (التصوير!)",
+                "de": "das Röntgen"
+              },
+              {
+                "ar": "صورة الدم (الفحص!)",
+                "de": "das Blutbild"
+              },
+              {
+                "ar": "عينة الدم",
+                "de": "die Blutprobe"
+              },
+              {
+                "ar": "سير المرض",
+                "de": "der Krankheitsverlauf"
+              },
+              {
+                "ar": "الوباء (المحلّي!)",
+                "de": "die Epidemie"
+              },
+              {
+                "ar": "الجائحة (العالمية!)",
+                "de": "die Pandemie"
+              }
+            ],
+            "why": "das Röntgen الأشعة (التصوير!) · das Blutbild صورة الدم (الفحص!) · die Blutprobe عينة الدم · der Krankheitsverlauf سير المرض · die Epidemie الوباء (المحلّي!) · die Pandemie الجائحة (العالمية!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الوباء (الخطير!)",
+                "de": "die Seuche"
+              },
+              {
+                "ar": "الفيروس",
+                "de": "das Virus"
+              },
+              {
+                "ar": "البكتيريا",
+                "de": "das Bakterium"
+              },
+              {
+                "ar": "الالتهاب",
+                "de": "die Entzündung"
+              },
+              {
+                "ar": "النزيف",
+                "de": "die Blutung"
+              },
+              {
+                "ar": "السرطان (المرض!)",
+                "de": "der Krebs"
+              }
+            ],
+            "why": "die Seuche الوباء (الخطير!) · das Virus الفيروس · das Bakterium البكتيريا · die Entzündung الالتهاب · die Blutung النزيف · der Krebs السرطان (المرض!) (خريطة التداخل 10-ي!)"
+          },
+          {
+            "pairs": [
+              {
+                "ar": "الورم",
+                "de": "der Tumor"
+              },
+              {
+                "ar": "مرض السكري",
+                "de": "der Diabetes"
+              },
+              {
+                "ar": "مؤلم (موجع!)",
+                "de": "schmerzhaft"
+              }
+            ],
+            "why": "der Tumor الورم · der Diabetes مرض السكري · schmerzhaft مؤلم (موجع!) (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -200,6 +290,81 @@
             "q": "Wir geben die ___.",
             "a": "Spende",
             "why": "الكلمة الناقصة «Spende» تعني «التبرّع» — تذكر صيغتها في السياق."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الأشعة!)",
+            "a": "Röntgen",
+            "why": "das Röntgen الأشعة (التصوير!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Röntgen.) — Das Röntgen ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (صورة الدم!)",
+            "a": "Blutbild",
+            "why": "das Blutbild صورة الدم (الفحص!) (das! محايد (das!) وجمعه die Blutbilder (علامة -er! — بلا umlaut!).) — Das Blutbild ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (عينة الدم!)",
+            "a": "Blutprobe",
+            "why": "die Blutprobe عينة الدم (die! مؤنثة (die!) وجمعها die Blutproben (علامة -n!).) — Die Blutprobe ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سير المرض!)",
+            "a": "Krankheitsverlauf",
+            "why": "der Krankheitsverlauf سير المرض (der! مذكّر (der!) وجمعه die Krankheitsverläufe (umlaut + e!).) — Der Krankheitsverlauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء الخطير!)",
+            "a": "Epidemie",
+            "why": "die Epidemie الوباء (المحلّي!) (die! مؤنثة (die!) وجمعها die Epidemien (علامة -n!).) — Die Epidemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الجائحة!)",
+            "a": "Pandemie",
+            "why": "die Pandemie الجائحة (العالمية!) (die! مؤنثة (die!) وجمعها die Pandemien (علامة -n!).) — Die Pandemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء الخطير!)",
+            "a": "Seuche",
+            "why": "die Seuche الوباء (الخطير!) (die! مؤنثة (die!) وجمعها die Seuchen (علامة -n!).) — Die Seuche ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الفيروس!)",
+            "a": "Virus",
+            "why": "das Virus الفيروس (das! محايد (das!) وجمعه die Viren (لاتيني خاص!).) — Das Virus ist schwer."
+          },
+          {
+            "q": "Das ___ ist klein. (البكتيريا!)",
+            "a": "Bakterium",
+            "why": "das Bakterium البكتيريا (das! محايد (das!) وجمعه die Bakterien (لاتيني خاص!).) — Das Bakterium ist klein."
+          },
+          {
+            "q": "Die ___ ist schwer. (الالتهاب!)",
+            "a": "Entzündung",
+            "why": "die Entzündung الالتهاب (die! مؤنثة (die! -ung!) وجمعها die Entzündungen (علامة -n!).) — Die Entzündung ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (النزيف!)",
+            "a": "Blutung",
+            "why": "die Blutung النزيف (die! مؤنثة (die! -ung!) وجمعها die Blutungen (علامة -n!).) — Die Blutung ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (السرطان!)",
+            "a": "Krebs",
+            "why": "der Krebs السرطان (المرض!) (der! مذكّر (der!) وجمعه die Krebsarten (كلمة خاصة!).) — Der Krebs ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (الورم!)",
+            "a": "Tumor",
+            "why": "der Tumor الورم (der! مذكّر (der!) وجمعه die Tumore (علامة -e!).) — Der Tumor ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (مرض السكري!)",
+            "a": "Diabetes",
+            "why": "der Diabetes مرض السكري (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diabetes.) — Der Diabetes ist schwer."
+          },
+          {
+            "q": "Die Wunde ist ___. (مؤلم!)",
+            "a": "schmerzhaft",
+            "why": "schmerzhaft مؤلم (موجع!) (صفة (schmerzhaft) — بلا جمع.) — Die Wunde ist schmerzhaft."
           }
         ]
       },
@@ -250,6 +415,81 @@
             "q": "~~Die rückgabe ist möglich.~~",
             "a": "Die Rückgabe ist möglich.",
             "why": "الخطأ في «rückgabe»! الصواب «Rückgabe» — راجع القاعدة (الإرجاع)."
+          },
+          {
+            "q": "~~der Röntgen ist wichtig~~",
+            "a": "Das Röntgen ist wichtig",
+            "why": "الألمانية: das Röntgen (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Blutbild ist wichtig~~",
+            "a": "Das Blutbild ist wichtig",
+            "why": "الألمانية: das Blutbild (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Blutprobe ist wichtig~~",
+            "a": "Die Blutprobe ist wichtig",
+            "why": "الألمانية: die Blutprobe (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Krankheitsverlauf ist wichtig~~",
+            "a": "Der Krankheitsverlauf ist wichtig",
+            "why": "الألمانية: der Krankheitsverlauf (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Epidemie ist schwer~~",
+            "a": "Die Epidemie ist schwer",
+            "why": "الألمانية: die Epidemie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Pandemie ist schwer~~",
+            "a": "Die Pandemie ist schwer",
+            "why": "الألمانية: die Pandemie (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Seuche ist schwer~~",
+            "a": "Die Seuche ist schwer",
+            "why": "الألمانية: die Seuche (die!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Virus ist schwer~~",
+            "a": "Das Virus ist schwer",
+            "why": "الألمانية: das Virus (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Bakterium ist klein~~",
+            "a": "Das Bakterium ist klein",
+            "why": "الألمانية: das Bakterium (das!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Entzündung ist schwer~~",
+            "a": "Die Entzündung ist schwer",
+            "why": "الألمانية: die Entzündung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Blutung ist schwer~~",
+            "a": "Die Blutung ist schwer",
+            "why": "الألمانية: die Blutung (die! -ung!) — لا der أبداً! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Krebs ist schwer~~",
+            "a": "Der Krebs ist schwer",
+            "why": "الألمانية: der Krebs (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Tumor ist schwer~~",
+            "a": "Der Tumor ist schwer",
+            "why": "الألمانية: der Tumor (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~der Diabetes ist schwer~~",
+            "a": "Der Diabetes ist schwer",
+            "why": "الألمانية: der Diabetes (der!) — الجملة تبدأ بحرف كبير! (خريطة التداخل 10-ي!)"
+          },
+          {
+            "q": "~~Die Wunde schmerzhaft ist~~",
+            "a": "Die Wunde ist schmerzhaft",
+            "why": "الصفة schmerzhaft تأتي بعد ist مباشرة! (خريطة التداخل 10-ي!)"
           }
         ]
       },
@@ -295,6 +535,11 @@
             "q": "كوّن جملة فيها «der Ruhestand» («التقاعد») ثم تحدّث بها.",
             "a": "Er geht in den Ruhestand.",
             "why": "استعمل «der Ruhestand» («التقاعد») في جملة كاملة — الجملة النموذجية توضح الاستعمال."
+          },
+          {
+            "q": "تكلّم عن يومك! (جملتان! استعمل كلمات اليوم الجديدة: das Röntgen · das Blutbild · die Blutprobe · der Krankheitsverlauf · die Epidemie · die Pandemie · die Seuche · das Virus · das Bakterium · die Entzündung · die Blutung · der Krebs · der Tumor · der Diabetes · schmerzhaft)",
+            "a": "Heute haben wir viele neue Wörter zur Diagnose: Röntgen, Blutbild und Virus. Das Röntgen ist wichtig. Das Blutbild ist neu. Das Virus ist schwer.",
+            "why": "المراجعة بالكلام! كلمات اليوم الجديدة كلها في الجُمل."
           }
         ]
       },
@@ -388,6 +633,186 @@
             ],
             "a": "Danke! Ich fange heute an.",
             "why": "«يوسف» في الحوار: إغلاق"
+          },
+          {
+            "audioId": "word-roentgen",
+            "speakText": "das Röntgen.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)",
+              "عينة الدم"
+            ],
+            "a": "الأشعة (التصوير!)",
+            "why": "الصوت يقول «das Röntgen» — معناها «الأشعة (التصوير!)». ركّز!"
+          },
+          {
+            "audioId": "word-blutbild",
+            "speakText": "das Blutbild.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "صورة الدم (الفحص!)",
+              "الأشعة (التصوير!)",
+              "عينة الدم"
+            ],
+            "a": "صورة الدم (الفحص!)",
+            "why": "الصوت يقول «das Blutbild» — معناها «صورة الدم (الفحص!)». ركّز!"
+          },
+          {
+            "audioId": "word-blutprobe",
+            "speakText": "die Blutprobe.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "عينة الدم",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "عينة الدم",
+            "why": "الصوت يقول «die Blutprobe» — معناها «عينة الدم». ركّز!"
+          },
+          {
+            "audioId": "word-krankheitsverlauf",
+            "speakText": "der Krankheitsverlauf.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "سير المرض",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "سير المرض",
+            "why": "الصوت يقول «der Krankheitsverlauf» — معناها «سير المرض». ركّز!"
+          },
+          {
+            "audioId": "word-epidemie",
+            "speakText": "die Epidemie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الوباء (المحلّي!)",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الوباء (المحلّي!)",
+            "why": "الصوت يقول «die Epidemie» — معناها «الوباء (المحلّي!)». ركّز!"
+          },
+          {
+            "audioId": "word-pandemie",
+            "speakText": "die Pandemie.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الجائحة (العالمية!)",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الجائحة (العالمية!)",
+            "why": "الصوت يقول «die Pandemie» — معناها «الجائحة (العالمية!)». ركّز!"
+          },
+          {
+            "audioId": "word-seuche",
+            "speakText": "die Seuche.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الوباء (الخطير!)",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الوباء (الخطير!)",
+            "why": "الصوت يقول «die Seuche» — معناها «الوباء (الخطير!)». ركّز!"
+          },
+          {
+            "audioId": "word-virus",
+            "speakText": "das Virus.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الفيروس",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الفيروس",
+            "why": "الصوت يقول «das Virus» — معناها «الفيروس». ركّز!"
+          },
+          {
+            "audioId": "word-bakterium",
+            "speakText": "das Bakterium.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "البكتيريا",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "البكتيريا",
+            "why": "الصوت يقول «das Bakterium» — معناها «البكتيريا». ركّز!"
+          },
+          {
+            "audioId": "word-entzuendung",
+            "speakText": "die Entzündung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الالتهاب",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الالتهاب",
+            "why": "الصوت يقول «die Entzündung» — معناها «الالتهاب». ركّز!"
+          },
+          {
+            "audioId": "word-blutung",
+            "speakText": "die Blutung.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "النزيف",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "النزيف",
+            "why": "الصوت يقول «die Blutung» — معناها «النزيف». ركّز!"
+          },
+          {
+            "audioId": "word-krebs",
+            "speakText": "der Krebs.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "السرطان (المرض!)",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "السرطان (المرض!)",
+            "why": "الصوت يقول «der Krebs» — معناها «السرطان (المرض!)». ركّز!"
+          },
+          {
+            "audioId": "word-tumor",
+            "speakText": "der Tumor.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "الورم",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "الورم",
+            "why": "الصوت يقول «der Tumor» — معناها «الورم». ركّز!"
+          },
+          {
+            "audioId": "word-diabetes",
+            "speakText": "der Diabetes.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مرض السكري",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "مرض السكري",
+            "why": "الصوت يقول «der Diabetes» — معناها «مرض السكري». ركّز!"
+          },
+          {
+            "audioId": "word-schmerzhaft",
+            "speakText": "schmerzhaft.",
+            "q": "استمع: ماذا تعني الكلمة؟",
+            "choices": [
+              "مؤلم (موجع!)",
+              "الأشعة (التصوير!)",
+              "صورة الدم (الفحص!)"
+            ],
+            "a": "مؤلم (موجع!)",
+            "why": "الصوت يقول «schmerzhaft» — معناها «مؤلم (موجع!)». ركّز!"
           }
         ]
       },
@@ -421,6 +846,96 @@
             "speakText": "die Vorsorge.",
             "a": "die Vorsorge",
             "why": "اكتب ما تسمعه حرفياً: «die Vorsorge» تعني «الوقاية». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-roentgen",
+            "speakText": "das Röntgen.",
+            "a": "das Röntgen",
+            "why": "اكتب ما تسمعه حرفياً: «das Röntgen» تعني «الأشعة (التصوير!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-blutbild",
+            "speakText": "das Blutbild.",
+            "a": "das Blutbild",
+            "why": "اكتب ما تسمعه حرفياً: «das Blutbild» تعني «صورة الدم (الفحص!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-blutprobe",
+            "speakText": "die Blutprobe.",
+            "a": "die Blutprobe",
+            "why": "اكتب ما تسمعه حرفياً: «die Blutprobe» تعني «عينة الدم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-krankheitsverlauf",
+            "speakText": "der Krankheitsverlauf.",
+            "a": "der Krankheitsverlauf",
+            "why": "اكتب ما تسمعه حرفياً: «der Krankheitsverlauf» تعني «سير المرض». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-epidemie",
+            "speakText": "die Epidemie.",
+            "a": "die Epidemie",
+            "why": "اكتب ما تسمعه حرفياً: «die Epidemie» تعني «الوباء (المحلّي!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-pandemie",
+            "speakText": "die Pandemie.",
+            "a": "die Pandemie",
+            "why": "اكتب ما تسمعه حرفياً: «die Pandemie» تعني «الجائحة (العالمية!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-seuche",
+            "speakText": "die Seuche.",
+            "a": "die Seuche",
+            "why": "اكتب ما تسمعه حرفياً: «die Seuche» تعني «الوباء (الخطير!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-virus",
+            "speakText": "das Virus.",
+            "a": "das Virus",
+            "why": "اكتب ما تسمعه حرفياً: «das Virus» تعني «الفيروس». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-bakterium",
+            "speakText": "das Bakterium.",
+            "a": "das Bakterium",
+            "why": "اكتب ما تسمعه حرفياً: «das Bakterium» تعني «البكتيريا». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-entzuendung",
+            "speakText": "die Entzündung.",
+            "a": "die Entzündung",
+            "why": "اكتب ما تسمعه حرفياً: «die Entzündung» تعني «الالتهاب». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-blutung",
+            "speakText": "die Blutung.",
+            "a": "die Blutung",
+            "why": "اكتب ما تسمعه حرفياً: «die Blutung» تعني «النزيف». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-krebs",
+            "speakText": "der Krebs.",
+            "a": "der Krebs",
+            "why": "اكتب ما تسمعه حرفياً: «der Krebs» تعني «السرطان (المرض!)». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-tumor",
+            "speakText": "der Tumor.",
+            "a": "der Tumor",
+            "why": "اكتب ما تسمعه حرفياً: «der Tumor» تعني «الورم». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-diabetes",
+            "speakText": "der Diabetes.",
+            "a": "der Diabetes",
+            "why": "اكتب ما تسمعه حرفياً: «der Diabetes» تعني «مرض السكري». انتبه للحروف الكبيرة!"
+          },
+          {
+            "audioId": "word-schmerzhaft",
+            "speakText": "schmerzhaft.",
+            "a": "schmerzhaft",
+            "why": "اكتب ما تسمعه حرفياً: «schmerzhaft» تعني «مؤلم (موجع!)». انتبه للحروف الكبيرة!"
           }
         ]
       }
@@ -459,6 +974,81 @@
           {
             "q": "«الرعاية مهمة.»؟",
             "a": "Die Pflege ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (الأشعة!)",
+            "a": "Röntgen",
+            "why": "das Röntgen الأشعة (التصوير!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Röntgen.) — Das Röntgen ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (صورة الدم!)",
+            "a": "Blutbild",
+            "why": "das Blutbild صورة الدم (الفحص!) (das! محايد (das!) وجمعه die Blutbilder (علامة -er! — بلا umlaut!).) — Das Blutbild ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (عينة الدم!)",
+            "a": "Blutprobe",
+            "why": "die Blutprobe عينة الدم (die! مؤنثة (die!) وجمعها die Blutproben (علامة -n!).) — Die Blutprobe ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سير المرض!)",
+            "a": "Krankheitsverlauf",
+            "why": "der Krankheitsverlauf سير المرض (der! مذكّر (der!) وجمعه die Krankheitsverläufe (umlaut + e!).) — Der Krankheitsverlauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء المحلي!)",
+            "a": "Epidemie",
+            "why": "die Epidemie الوباء (المحلّي!) (die! مؤنثة (die!) وجمعها die Epidemien (علامة -n!).) — Die Epidemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الجائحة العالمية!)",
+            "a": "Pandemie",
+            "why": "die Pandemie الجائحة (العالمية!) (die! مؤنثة (die!) وجمعها die Pandemien (علامة -n!).) — Die Pandemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء الخطير!)",
+            "a": "Seuche",
+            "why": "die Seuche الوباء (الخطير!) (die! مؤنثة (die!) وجمعها die Seuchen (علامة -n!).) — Die Seuche ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الفيروس!)",
+            "a": "Virus",
+            "why": "das Virus الفيروس (das! محايد (das!) وجمعه die Viren (لاتيني خاص!).) — Das Virus ist schwer."
+          },
+          {
+            "q": "Das ___ ist klein. (البكتيريا!)",
+            "a": "Bakterium",
+            "why": "das Bakterium البكتيريا (das! محايد (das!) وجمعه die Bakterien (لاتيني خاص!).) — Das Bakterium ist klein."
+          },
+          {
+            "q": "Die ___ ist schwer. (الالتهاب!)",
+            "a": "Entzündung",
+            "why": "die Entzündung الالتهاب (die! مؤنثة (die! -ung!) وجمعها die Entzündungen (علامة -n!).) — Die Entzündung ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (النزيف!)",
+            "a": "Blutung",
+            "why": "die Blutung النزيف (die! مؤنثة (die! -ung!) وجمعها die Blutungen (علامة -n!).) — Die Blutung ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (السرطان!)",
+            "a": "Krebs",
+            "why": "der Krebs السرطان (المرض!) (der! مذكّر (der!) وجمعه die Krebsarten (كلمة خاصة!).) — Der Krebs ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (الورم!)",
+            "a": "Tumor",
+            "why": "der Tumor الورم (der! مذكّر (der!) وجمعه die Tumore (علامة -e!).) — Der Tumor ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (مرض السكري!)",
+            "a": "Diabetes",
+            "why": "der Diabetes مرض السكري (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diabetes.) — Der Diabetes ist schwer."
+          },
+          {
+            "q": "Die Wunde ist ___. (مؤلم!)",
+            "a": "schmerzhaft",
+            "why": "schmerzhaft مؤلم (موجع!) (صفة (schmerzhaft) — بلا جمع.) — Die Wunde ist schmerzhaft."
           }
         ]
       },
@@ -487,6 +1077,81 @@
           {
             "q": "«الاسترخاء»؟",
             "a": "die Entspannung"
+          },
+          {
+            "q": "Das ___ ist wichtig. (الأشعة!)",
+            "a": "Röntgen",
+            "why": "das Röntgen الأشعة (التصوير!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Röntgen.) — Das Röntgen ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (صورة الدم!)",
+            "a": "Blutbild",
+            "why": "das Blutbild صورة الدم (الفحص!) (das! محايد (das!) وجمعه die Blutbilder (علامة -er! — بلا umlaut!).) — Das Blutbild ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (عينة الدم!)",
+            "a": "Blutprobe",
+            "why": "die Blutprobe عينة الدم (die! مؤنثة (die!) وجمعها die Blutproben (علامة -n!).) — Die Blutprobe ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سير المرض!)",
+            "a": "Krankheitsverlauf",
+            "why": "der Krankheitsverlauf سير المرض (der! مذكّر (der!) وجمعه die Krankheitsverläufe (umlaut + e!).) — Der Krankheitsverlauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء المحلي!)",
+            "a": "Epidemie",
+            "why": "die Epidemie الوباء (المحلّي!) (die! مؤنثة (die!) وجمعها die Epidemien (علامة -n!).) — Die Epidemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الجائحة العالمية!)",
+            "a": "Pandemie",
+            "why": "die Pandemie الجائحة (العالمية!) (die! مؤنثة (die!) وجمعها die Pandemien (علامة -n!).) — Die Pandemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء الخطير!)",
+            "a": "Seuche",
+            "why": "die Seuche الوباء (الخطير!) (die! مؤنثة (die!) وجمعها die Seuchen (علامة -n!).) — Die Seuche ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الفيروس!)",
+            "a": "Virus",
+            "why": "das Virus الفيروس (das! محايد (das!) وجمعه die Viren (لاتيني خاص!).) — Das Virus ist schwer."
+          },
+          {
+            "q": "Das ___ ist klein. (البكتيريا!)",
+            "a": "Bakterium",
+            "why": "das Bakterium البكتيريا (das! محايد (das!) وجمعه die Bakterien (لاتيني خاص!).) — Das Bakterium ist klein."
+          },
+          {
+            "q": "Die ___ ist schwer. (الالتهاب!)",
+            "a": "Entzündung",
+            "why": "die Entzündung الالتهاب (die! مؤنثة (die! -ung!) وجمعها die Entzündungen (علامة -n!).) — Die Entzündung ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (النزيف!)",
+            "a": "Blutung",
+            "why": "die Blutung النزيف (die! مؤنثة (die! -ung!) وجمعها die Blutungen (علامة -n!).) — Die Blutung ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (السرطان!)",
+            "a": "Krebs",
+            "why": "der Krebs السرطان (المرض!) (der! مذكّر (der!) وجمعه die Krebsarten (كلمة خاصة!).) — Der Krebs ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (الورم!)",
+            "a": "Tumor",
+            "why": "der Tumor الورم (der! مذكّر (der!) وجمعه die Tumore (علامة -e!).) — Der Tumor ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (مرض السكري!)",
+            "a": "Diabetes",
+            "why": "der Diabetes مرض السكري (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diabetes.) — Der Diabetes ist schwer."
+          },
+          {
+            "q": "Die Wunde ist ___. (مؤلم!)",
+            "a": "schmerzhaft",
+            "why": "schmerzhaft مؤلم (موجع!) (صفة (schmerzhaft) — بلا جمع.) — Die Wunde ist schmerzhaft."
           }
         ]
       },
@@ -515,6 +1180,81 @@
           {
             "q": "«الاسترخاء»؟",
             "a": "die Entspannung"
+          },
+          {
+            "q": "Das ___ ist wichtig. (الأشعة!)",
+            "a": "Röntgen",
+            "why": "das Röntgen الأشعة (التصوير!) (das! محايد (das!) ويُستعمل عادةً بلا جمع: das Röntgen.) — Das Röntgen ist wichtig."
+          },
+          {
+            "q": "Das ___ ist wichtig. (صورة الدم!)",
+            "a": "Blutbild",
+            "why": "das Blutbild صورة الدم (الفحص!) (das! محايد (das!) وجمعه die Blutbilder (علامة -er! — بلا umlaut!).) — Das Blutbild ist wichtig."
+          },
+          {
+            "q": "Die ___ ist wichtig. (عينة الدم!)",
+            "a": "Blutprobe",
+            "why": "die Blutprobe عينة الدم (die! مؤنثة (die!) وجمعها die Blutproben (علامة -n!).) — Die Blutprobe ist wichtig."
+          },
+          {
+            "q": "Der ___ ist wichtig. (سير المرض!)",
+            "a": "Krankheitsverlauf",
+            "why": "der Krankheitsverlauf سير المرض (der! مذكّر (der!) وجمعه die Krankheitsverläufe (umlaut + e!).) — Der Krankheitsverlauf ist wichtig."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء المحلي!)",
+            "a": "Epidemie",
+            "why": "die Epidemie الوباء (المحلّي!) (die! مؤنثة (die!) وجمعها die Epidemien (علامة -n!).) — Die Epidemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الجائحة العالمية!)",
+            "a": "Pandemie",
+            "why": "die Pandemie الجائحة (العالمية!) (die! مؤنثة (die!) وجمعها die Pandemien (علامة -n!).) — Die Pandemie ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (الوباء الخطير!)",
+            "a": "Seuche",
+            "why": "die Seuche الوباء (الخطير!) (die! مؤنثة (die!) وجمعها die Seuchen (علامة -n!).) — Die Seuche ist schwer."
+          },
+          {
+            "q": "Das ___ ist schwer. (الفيروس!)",
+            "a": "Virus",
+            "why": "das Virus الفيروس (das! محايد (das!) وجمعه die Viren (لاتيني خاص!).) — Das Virus ist schwer."
+          },
+          {
+            "q": "Das ___ ist klein. (البكتيريا!)",
+            "a": "Bakterium",
+            "why": "das Bakterium البكتيريا (das! محايد (das!) وجمعه die Bakterien (لاتيني خاص!).) — Das Bakterium ist klein."
+          },
+          {
+            "q": "Die ___ ist schwer. (الالتهاب!)",
+            "a": "Entzündung",
+            "why": "die Entzündung الالتهاب (die! مؤنثة (die! -ung!) وجمعها die Entzündungen (علامة -n!).) — Die Entzündung ist schwer."
+          },
+          {
+            "q": "Die ___ ist schwer. (النزيف!)",
+            "a": "Blutung",
+            "why": "die Blutung النزيف (die! مؤنثة (die! -ung!) وجمعها die Blutungen (علامة -n!).) — Die Blutung ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (السرطان!)",
+            "a": "Krebs",
+            "why": "der Krebs السرطان (المرض!) (der! مذكّر (der!) وجمعه die Krebsarten (كلمة خاصة!).) — Der Krebs ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (الورم!)",
+            "a": "Tumor",
+            "why": "der Tumor الورم (der! مذكّر (der!) وجمعه die Tumore (علامة -e!).) — Der Tumor ist schwer."
+          },
+          {
+            "q": "Der ___ ist schwer. (مرض السكري!)",
+            "a": "Diabetes",
+            "why": "der Diabetes مرض السكري (der! مذكّر (der!) ويُستعمل عادةً بلا جمع: der Diabetes.) — Der Diabetes ist schwer."
+          },
+          {
+            "q": "Die Wunde ist ___. (مؤلم!)",
+            "a": "schmerzhaft",
+            "why": "schmerzhaft مؤلم (موجع!) (صفة (schmerzhaft) — بلا جمع.) — Die Wunde ist schmerzhaft."
           }
         ]
       }
@@ -522,13 +1262,28 @@
   },
   "zusammenfassung": {
     "summary": {
-      "de": "Die Ernährung ist wichtig und die Entspannung ist gut. Wir bekommen die Pflege und der Tag ist schön. Wir sind zusammen.",
-      "ar": "عادات الصحّة: نعرف التغذية ونفهم الاسترخاء ونحصل على الرعاية!"
+      "de": "Die Ernährung ist wichtig und die Entspannung ist gut. Wir bekommen die Pflege und der Tag ist schön. Wir sind zusammen. Das Röntgen ist wichtig. Das Blutbild ist wichtig. Die Blutprobe ist wichtig. Der Krankheitsverlauf ist wichtig. Die Epidemie ist schwer. Die Pandemie ist schwer. Die Seuche ist schwer. Das Virus ist schwer. Das Bakterium ist klein. Die Entzündung ist schwer. Die Blutung ist schwer. Der Krebs ist schwer. Der Tumor ist schwer. Der Diabetes ist schwer. Die Wunde ist schmerzhaft.",
+      "ar": "عادات الصحّة: نعرف التغذية ونفهم الاسترخاء ونحصل على الرعاية! الأشعة مهمة. صورة الدم مهمة. عينة الدم مهمة. سير المرض مهم. الوباء صعب. الجائحة صعبة. الوباء صعب. الفيروس صعب. البكتيريا صغيرة. الالتهاب صعب. النزيف صعب. السرطان صعب. الورم صعب. مرض السكري صعب. الجرح مؤلم."
     },
     "srsBundleWordIds": [
       "ernaehrung",
       "entspannung",
-      "pflege"
+      "pflege",
+      "roentgen",
+      "blutbild",
+      "blutprobe",
+      "krankheitsverlauf",
+      "epidemie",
+      "pandemie",
+      "seuche",
+      "virus",
+      "bakterium",
+      "entzuendung",
+      "blutung",
+      "krebs",
+      "tumor",
+      "diabetes",
+      "schmerzhaft"
     ],
     "warningCards": [
       {
@@ -592,7 +1347,22 @@
   "audioManifestRefs": [
     "word-ernaehrung",
     "word-entspannung",
-    "word-pflege"
+    "word-pflege",
+    "word-roentgen",
+    "word-blutbild",
+    "word-blutprobe",
+    "word-krankheitsverlauf",
+    "word-epidemie",
+    "word-pandemie",
+    "word-seuche",
+    "word-virus",
+    "word-bakterium",
+    "word-entzuendung",
+    "word-blutung",
+    "word-krebs",
+    "word-tumor",
+    "word-diabetes",
+    "word-schmerzhaft"
   ],
   "imageManifestRefs": [],
   "curriculumRef": {
@@ -600,7 +1370,22 @@
     "goetheWordListOverlap": [
       "ernaehrung",
       "entspannung",
-      "pflege"
+      "pflege",
+      "roentgen",
+      "blutbild",
+      "blutprobe",
+      "krankheitsverlauf",
+      "epidemie",
+      "pandemie",
+      "seuche",
+      "virus",
+      "bakterium",
+      "entzuendung",
+      "blutung",
+      "krebs",
+      "tumor",
+      "diabetes",
+      "schmerzhaft"
     ]
   }
 }
